@@ -9,6 +9,27 @@
     },
     {
       "published_at": "2026-11-27",
+      "source": "Barron's",
+      "title": "China Stocks Jump After Beijing Soothes the Market",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-112726/card/china-stocks-jump-after-beijing-soothes-the-market-325SjmV2gaDGL8SoMYKY",
+      "summary": "中国股市周五大涨：上证涨3.7%、深证成指涨7.2%、创业板涨11.6%创两年多最大单日涨幅；国务院常务会议罕见表态支持资本市场、明确“国家队”稳市作用，阿里、京东、长鑫存储等领涨；此前沪深300一度跌至2025年6月以来最低。"
+    },
+    {
+      "published_at": "2026-11-27",
+      "source": "Morningstar",
+      "title": "Dow Jones Top Markets Headlines at 9 AM ET: Stock Futures Jump as AI Trade Set for Rebound",
+      "url": "https://www.morningstar.com/news/dow-jones/202611273225/dow-jones-top-markets-headlines-at-9-am-et-stock-futures-jump-as-ai-trade-set-for-rebound-france",
+      "summary": "美股期货走高、AI交易反弹在即；中国10月工业利润逆势大增，科技产品出口需求强劲；下周焦点为美国非农就业报告，是美联储12月9日议息前最后一项关键数据。"
+    },
+    {
+      "published_at": "2026-11-26",
+      "source": "Morningstar",
+      "title": "OPEC, Allies Face Tough Choices as Surplus Builds, Hormuz Risks Persist — Commodities Roundup",
+      "url": "https://www.morningstar.com/news/dow-jones/202611263485/opec-allies-face-tough-choices-as-surplus-builds-hormuz-risks-persist-commodities-roundup",
+      "summary": "OPEC+周日会议面临两难：2027年产量目标与全球石油过剩预期并存，叠加中东供应风险；布伦特涨1.3%至95.84美元，现有减产协议年底到期，各成员国产能评估分歧待解。"
+    },
+    {
+      "published_at": "2026-11-27",
       "source": "FXStreet",
       "title": "Gold rebounds, Oil holds $85, and Crypto tests a floor: How November ends and what awaits in December",
       "url": "https://www.fxstreet.com/analysis/gold-rebounds-oil-holds-85-and-crypto-tests-a-floor-how-november-ends-and-what-awaits-in-december-202611271019",
@@ -118,31 +139,10 @@
       "title": "Advisor Insights — Brought to You By The Motley Fool",
       "url": "https://www.fool.com/retirement/advisor/2026/11/27/advisor-insights-brought-to-you-by-the-motley-fool/",
       "summary": "标普500上周跌8.6%后周一反弹4.7%，道指收于50000点上方；三季度GDP上修至4.3%、核心PCE同比3.3%超预期，市场几乎完全定价美联储12月9日会议加息25个基点。"
-    },
-    {
-      "published_at": "2026-11-27",
-      "source": "Kitco (Reuters)",
-      "title": "US stocks set for weekly advance as battered AI shares hold their ground",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-11-27/us-stocks-set-weekly-advance-battered-ai-shares-hold-their-ground",
-      "summary": "美股感恩节后缩短交易时段上涨，投资者回补超跌 AI 股，标普500与纳指有望创4月/8月以来最佳单周；英伟达跌1.3%、较10月高点跌近40%；市场几乎完全定价美联储12月加息25个基点。"
-    },
-    {
-      "published_at": "2026-11-27",
-      "source": "Kitco (Reuters)",
-      "title": "Global stocks rally on AI rebound after bruising month, while Treasuries dip",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-11-27/global-stocks-rally-ai-rebound-after-bruising-month-while-treasuries",
-      "summary": "全球股市周五反弹，日经涨2.1%、欧股涨1%，纳指100期货涨2.8%；11月科技股重挫后市场喘息，但标普500与纳指仍将创2008年以来最差11月；10年期美债收益率升至4.92%，期货定价美联储12月加息概率99%。"
-    },
-    {
-      "published_at": "2026-11-27",
-      "source": "Morningstar",
-      "title": "Stock Futures Jump as AI Trade Set for Rebound — Update",
-      "url": "https://www.morningstar.com/news/dow-jones/202611273039/stock-futures-jump-as-ai-trade-set-for-rebound-update",
-      "summary": "美股感恩节后缩短交易时段开盘前期货走高，纳指期货涨约2%、标普500期货涨1.4%，英伟达盘前涨超3%；白银涨超9%、金价涨3.6%至3660美元附近，10年期美债收益率升破4.90%，市场几乎完全定价美联储12月加息25个基点。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-28 19:25"
+    "updated_at": "2026-11-28 21:25"
   }
 }
