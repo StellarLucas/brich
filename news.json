@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-11-29",
+      "source": "ZeroHedge",
+      "title": "AI Bubble Burst Is The Headline, But Not In The Fundamentals",
+      "url": "https://www.zerohedge.com/markets/ai-bubble-burst-headline-not-fundamentals",
+      "summary": "标普500自10月6日高点跌11.6%至11月20日低点后本周反弹5.6%，收于7297.49点；FactSet数据显示前瞻12个月每股收益预期在9月30日至11月19日间反升4.4%，与1980年以来六次泡沫破裂时盈利同步下滑不同；三季度GDP上修至4.3%、核心PCE同比涨3.3%，市场定价美联储12月加息概率94%、1月再加息概率57%。"
+    },
+    {
+      "published_at": "2026-11-29",
+      "source": "Moneycontrol",
+      "title": "US jobs data, OPEC+ and BoJ outlook to take centre stage next week ahead of Fed meeting",
+      "url": "https://www.moneycontrol.com/news/opinion/us-jobs-data-opec-and-boj-outlook-to-take-centre-stage-next-week-ahead-of-fed-meeting-14091240.html",
+      "summary": "下周焦点为12月4日公布的美国11月非农就业报告，是美联储12月8-9日议息前的最后关键数据；OPEC+周日会议定2027年初产量目标；日本央行行长植田和男周一讲话，市场关注12月是否加息至1.5%；美元指数连续第五周上涨、收于104上方，现货金约3650美元/盎司。"
+    },
+    {
+      "published_at": "2026-11-28",
+      "source": "ActivTrades",
+      "title": "Weekly Outlook: Fed Hike Bets Firm as US Readies New Tariffs",
+      "url": "https://www.activtrades.com/en/news/weekly-outlook-fed-hike-bets-firm-as-us-readies-new-tariffs",
+      "summary": "最新PCE与三季度GDP数据强化了市场对美联储12月加息25基点的预期；美国正准备对中国、欧盟等贸易伙伴加征新关税，最早明年1月生效；日本央行委员田村直树呼吁及时应对通胀加速，强化12月加息预期；中国11月官方制造业PMI将于周一公布，前值49.3、预期49.5。"
+    },
+    {
+      "published_at": "2026-11-27",
+      "source": "FXStreet",
+      "title": "Gold rebounds, Oil holds $85, and Crypto tests a floor: How November ends and what awaits in December",
+      "url": "https://www.fxstreet.com/analysis/gold-rebounds-oil-holds-85-and-crypto-tests-a-floor-how-november-ends-and-what-awaits-in-december-202611271019",
+      "summary": "11月收官呈现跨资产分化：黄金自52周低点反弹2.45%至约3670.80美元/盎司，白银大涨6.75%至44.15美元；WTI原油涨1.9%至85.76美元，等待周日OPEC+会议；比特币11月重挫22%后试图筑底。12月上半月三大催化剂：12月4日非农、12月8-9日美联储议息与点阵图、12月10日CPI。"
+    },
+    {
+      "published_at": "2026-11-29",
       "source": "TradingView",
       "title": "Global markets rise as AI stocks rebound",
       "url": "https://www.tradingview.com/news/seekingalpha:a02df440c094b:0-global-markets-rise-as-ai-stocks-rebound/",
@@ -111,38 +139,10 @@
       "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
       "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550",
       "summary": "油价周五回落：布伦特1月合约跌1.2%至95.44美元、周涨3.1%终结三周连跌，WTI跌0.7%至83.08美元、周跌0.4%连跌四周；市场等待周日（11月29日）OPEC+会议决定2027年产量政策，现有协议年底到期。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "Wall Street Journal",
-      "title": "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed's December Rate Decision",
-      "url": "https://www.wsj.com/finance/investing/week-ahead-for-fx-bonds-key-labor-data-in-focus-ahead-of-feds-december-rate-decision-52cad754",
-      "summary": "下周焦点为美国就业数据：11 月非农将于 12 月 4 日公布，是美联储 12 月 9 日议息前的最后一项关键数据；市场已基本定价 12 月加息 25 基点，ADP 私营就业、JOLTS 职位空缺与密歇根消费者信心也将陆续出炉。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "Moneycontrol",
-      "title": "Crude oil snaps 3-week losing streak: Why Brent is back near $100 as Middle East tensions flare",
-      "url": "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html",
-      "summary": "布伦特原油收复至 95.44 美元、终结三周连跌，本周有望录得月内首个周涨幅；霍尔木兹海峡原油流量已降至战前 55%，OPEC+ 周日（11 月 29 日）会议料维持 2027 年一季度产量目标不变，部分分析师认为油价可能上破 100 美元。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "Tekedia",
-      "title": "Global Stocks Rebound as AI Fears Ease, but Bond Yields, Fed Rate Outlook Keep Investors Cautious",
-      "url": "https://www.tekedia.com/global-stocks-rebound-as-ai-fears-ease-but-bond-yields-fed-rate-outlook-keep-investors-cautious/",
-      "summary": "全球股市周五反弹：纳指100期货涨2.8%、标普500期货涨2%、日经涨2.1%、沪深300涨4.2%；11月MSCI全球指数仍跌约5%，纳指100一度较10月高点跌20%；市场定价美联储12月加息25基点概率99%，10年期美债收益率升至4.92%。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "Reuters",
-      "title": "US STOCKS-Wall Street ends higher as battered AI stocks gain in volatile week",
-      "url": "https://www.devdiscourse.com/article/international/4013357-us-stocks-wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week?amp",
-      "summary": "美股周五收高：道指涨1.18%至50774.94点、标普500涨1.6%至7297.49点、纳指涨2.31%至24129.50点；全周标普涨5.6%、纳指涨6.68%、道指涨5.46%，为逾一年最佳单周；但11月仍是2008年以来最差11月，AI股超跌反弹、芯片股领涨。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-30 01:27"
+    "updated_at": "2026-11-30 03:26"
   }
 }
