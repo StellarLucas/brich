@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-11-29",
+      "source": "Reuters",
+      "title": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high",
+      "url": "https://www.reuters.com/world/middle-east/most-gulf-equities-gain-global-rally-gold-rebound-houthi-threats-keep-caution-2026-11-29/",
+      "summary": "海湾股市周日跟随上周五全球反弹收高，黄金反弹提振矿业股；胡塞威胁、OPEC+产量决定与海湾航运中断仍令市场谨慎；OPEC+周日会议料维持2027年一季度产量目标不变。"
+    },
+    {
+      "published_at": "2026-11-28",
+      "source": "HDFC Sky",
+      "title": "US Stock Market Weekly: Nasdaq Jumps 6.7%",
+      "url": "https://hdfcsky.com/news/nasdaq-surges-6-7percent-as-ai-stocks-rebound-but-fed-rate-hike-fears-cap-gains",
+      "summary": "美股感恩节缩短周大幅收高，纳指周涨6.7%、标普500涨5.6%、道指涨5.5%，均为2025年4月以来最佳单周；AI股反弹主导，12月美联储加息25基点概率升至约95%。"
+    },
+    {
+      "published_at": "2026-11-27",
+      "source": "The Motley Fool",
+      "title": "Advisor Insights — Brought to You By The Motley Fool",
+      "url": "https://www.fool.com/retirement/advisor/2026/11/27/advisor-insights-brought-to-you-by-the-motley-fool/",
+      "summary": "感恩节周美股剧烈波动：标普500上周跌8.6%后周一单日反弹4.7%，创2025年4月以来最佳单日；CME FedWatch显示12月9日加息25基点概率97%；下周看点为12月4日非农与12月8-9日美联储议息。"
+    },
+    {
+      "published_at": "2026-11-29",
       "source": "ZeroHedge",
       "title": "AI Bubble Burst Is The Headline, But Not In The Fundamentals",
       "url": "https://www.zerohedge.com/markets/ai-bubble-burst-headline-not-fundamentals",
@@ -118,31 +139,10 @@
       "title": "U.S. Stock Futures Rally as AI Trade Roars Back",
       "url": "https://www.barchart.com/story/news/9030671/u-s-stock-futures-rally-as-ai-trade-roars-back",
       "summary": "美国三季度GDP增速上修至4.3%、为近三年最快，10月核心PCE同比涨3.3%、初请失业金降至四个月低点18.9万；中国10月工业利润同比大增20.1%、创五个月最快，AI制造与高科技出口强劲；美股期货走高，AI交易反弹在即。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "Daijiworld",
-      "title": "Global markets rally, Indian shares buck positive trend",
-      "url": "https://daijiworld.com/index.php/news/newsDisplay?newsID=1336497",
-      "summary": "全球股市周五收高：标普500涨1.2%、道指涨1%、纳指涨1.5%，日经涨2.1%、恒生涨2.1%、上证涨3.7%；印度股市逆势大跌，Sensex跌1.17%至83339.26点、Nifty跌1.07%，布伦特原油涨至97.62美元。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "The Business Times",
-      "title": "US: Wall Street ends higher as battered AI stocks gain in volatile week",
-      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-battered-ai-stocks-gain-volatile-week",
-      "summary": "美股周五收高：道指涨1.2%至50774.94点、标普500涨1.6%至7297.49点、纳指涨2.3%至24129.50点；全周标普涨5.6%创2025年4月以来最佳单周，纳指涨6.7%、道指涨5.5%；但11月仍是2008年以来最差11月，市场几乎完全定价美联储12月加息25基点。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "Wall Street Journal",
-      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550",
-      "summary": "油价周五回落：布伦特1月合约跌1.2%至95.44美元、周涨3.1%终结三周连跌，WTI跌0.7%至83.08美元、周跌0.4%连跌四周；市场等待周日（11月29日）OPEC+会议决定2027年产量政策，现有协议年底到期。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-30 03:26"
+    "updated_at": "2026-11-30 05:26"
   }
 }
