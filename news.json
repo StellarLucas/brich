@@ -1,18 +1,18 @@
 {
   "items": [
     {
-      "published_at": "2026-11-27",
-      "source": "The Motley Fool",
-      "title": "The Latest Interest Rate Forecast Is In, and It Spells Trouble for a Historically Expensive AI-Driven Bull Market",
-      "url": "https://www.fool.com/investing/2026/11/27/latest-interest-rate-forecast-is-in-spells-trouble-historically-expensive-ai-bull-market/",
-      "summary": "CME FedWatch显示12月9日加息25基点概率100%、且已连续两周锁定；到2027年1月27日累计加息至少50基点的概率升至64%，到6月9日联邦基金利率升至4.50%-4.75%以上的概率逾58%，意味着未来五次会议至少加息75基点；市场对高估值AI牛市的担忧随之升温。"
+      "published_at": "2026-11-29",
+      "source": "Daily Sabah",
+      "title": "Global central banks pushed back into rate hikes amid energy crisis",
+      "url": "https://www.dailysabah.com/business/economy/global-central-banks-pushed-back-into-rate-hikes-amid-energy-crisis/amp",
+      "summary": "能源价格飙升与中东紧张局势打乱降息预期，全球主要央行转回加息轨道：英国央行11月初已加息25基点至4%，市场定价美联储12月加息概率约90%、欧洲央行年底也有加息预期；10月美国核心PCE同比涨3.3%，创三年新高。"
     },
     {
-      "published_at": "2026-11-27",
-      "source": "Morningstar",
-      "title": "Precious Metals Rally as AI Trade Revives Risk Appetite — Commodities Roundup",
-      "url": "https://www.morningstar.com/news/dow-jones/202611273412/precious-metals-rally-as-ai-trade-revives-risk-appetite-commodities-roundup",
-      "summary": "贵金属领涨大宗商品：纽约期金涨2.7%至3657.60美元、白银期货涨10.3%至44.17美元，铜期货涨3%至12201美元/吨；布伦特原油跌1.2%至95.43美元，市场静待周末OPEC+会议，中东供应风险仍存。"
+      "published_at": "2026-11-29",
+      "source": "Stockcram",
+      "title": "Markets This Week: Jobs Report, Fed Hike Odds",
+      "url": "https://www.stockcram.com/analysis/week-ahead-2026-11-29",
+      "summary": "本周焦点为周五公布的11月非农就业报告，是美联储12月8-9日议息前的最后关键数据；布伦特原油收于95.44美元附近、OPEC+周日开会定2027年初产量目标；英伟达CEO黄仁勋周四赴参议院银行委员会作证。"
     },
     {
       "published_at": "2026-11-29",
@@ -30,24 +30,17 @@
     },
     {
       "published_at": "2026-11-28",
+      "source": "Webull",
+      "title": "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound",
+      "url": "https://www.webull.com/news/15997421658481664",
+      "summary": "美股周五收高，标普500涨1.6%、纳指100涨2.61%，芯片与AI股领涨反弹；三季度GDP增速上修至4.3%、10月核心PCE同比涨3.3%，市场定价美联储12月8-9日会议加息25基点概率98%。"
+    },
+    {
+      "published_at": "2026-11-28",
       "source": "NRB",
       "title": "Global Stocks Rebound Into a Wall of Inflation",
       "url": "http://nrb.bg/en/2026-11-27-global-markets-barometer-global-stocks-rebound-into-a-wall-of/",
       "summary": "欧亚股市周五反弹，欧洲斯托克600涨约1.8%、日韩中股市齐涨，但11月MSCI全球指数仍跌约5%；欧洲央行会议纪要显示广泛支持加息，东京核心CPI加速至2.9%、创16个月最快。"
-    },
-    {
-      "published_at": "2026-11-27",
-      "source": "FXStreet",
-      "title": "Gold rebounds, Oil holds $85, and Crypto tests a floor: How November ends and what awaits in December",
-      "url": "https://www.fxstreet.com/analysis/gold-rebounds-oil-holds-85-and-crypto-tests-a-floor-how-november-ends-and-what-awaits-in-december-202611271019",
-      "summary": "11月收官市场分化：金价周五反弹2.45%至3670.80美元、白银涨6.75%，WTI原油守住85美元上方、静待周日OPEC+会议，比特币在6万美元附近测试底部；美联储12月议息前金价自低点技术性反弹。"
-    },
-    {
-      "published_at": "2026-11-27",
-      "source": "GFM Review",
-      "title": "Stocks And Metals Rally As China Lifts Sentiment, But FX Rebound Defies Monthly Trend",
-      "url": "https://www.gfmreview.com/markets/stocks-and-metals-rally-as-china-lifts-sentiment-but-fx-rebound-defies-monthly-trend",
-      "summary": "全球股市周五延续反弹，日经涨2.11%、韩国KOSPI涨4.34%、沪深300创2024年10月以来最大单日涨幅，国务院承诺加强资本市场支持提振情绪；金银铜齐涨，澳元与纽元领涨汇市。"
     },
     {
       "published_at": "2026-11-28",
@@ -139,10 +132,17 @@
       "title": "US Black Friday online sales to cross $13 billion, Adobe says",
       "url": "https://www.reuters.com/business/retail-consumer/us-black-friday-online-sales-cross-13-billion-adobe-says-2026-11-28/",
       "summary": "Adobe数据：黑五当天截至美东18:30线上消费97亿美元、同比增12.8%，全天预计突破130亿美元；感恩节至网一五天线上消费预计475亿美元、同比增7.4%，网一预计151亿美元仍为季内最大单日。"
+    },
+    {
+      "published_at": "2026-11-27",
+      "source": "The Motley Fool",
+      "title": "The Latest Interest Rate Forecast Is In, and It Spells Trouble for a Historically Expensive AI-Driven Bull Market",
+      "url": "https://www.fool.com/investing/2026/11/27/latest-interest-rate-forecast-is-in-spells-trouble-historically-expensive-ai-bull-market/",
+      "summary": "CME FedWatch显示12月9日加息25基点概率100%、且已连续两周锁定；到2027年1月27日累计加息至少50基点的概率升至64%，到6月9日联邦基金利率升至4.50%-4.75%以上的概率逾58%，意味着未来五次会议至少加息75基点；市场对高估值AI牛市的担忧随之升温。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-29 21:25"
+    "updated_at": "2026-11-29 23:25"
   }
 }
