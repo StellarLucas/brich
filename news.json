@@ -2,6 +2,20 @@
   "items": [
     {
       "published_at": "2026-11-29",
+      "source": "TradingView",
+      "title": "Global markets rise as AI stocks rebound",
+      "url": "https://www.tradingview.com/news/seekingalpha:a02df440c094b:0-global-markets-rise-as-ai-stocks-rebound/",
+      "summary": "全球股市上周收高，AI股强劲反弹，英伟达在黄仁勋恢复CEO职务后一周大涨逾30%；白宫宣布明年起拟对中国、欧盟、日本等14个贸易伙伴加征最高20%的关税；韩国央行年内第三次加息25基点至3.25%，创两年新高。"
+    },
+    {
+      "published_at": "2026-11-29",
+      "source": "NDTV Profit",
+      "title": "Crude Oil Futures Set For Volatile Week As Supply Risks Loom: Analysts",
+      "url": "https://www.ndtvprofit.com/markets/crude-oil-futures-set-for-volatile-week-as-supply-risks-loom-analysts-12392513/amp/1",
+      "summary": "OPEC+周日会议决定产量配额维持不变、延至2027年初，布伦特1月合约周五收于95.44美元、周涨3.1%；分析师称西亚能源出口受威胁令本周油价波动加剧，若供应中断恶化布伦特或冲向98-100美元，若局势缓和则回落至90-92美元。"
+    },
+    {
+      "published_at": "2026-11-29",
       "source": "Daily Sabah",
       "title": "Global central banks pushed back into rate hikes amid energy crisis",
       "url": "https://www.dailysabah.com/business/economy/global-central-banks-pushed-back-into-rate-hikes-amid-energy-crisis/amp",
@@ -125,24 +139,10 @@
       "title": "US STOCKS-Wall Street ends higher as battered AI stocks gain in volatile week",
       "url": "https://www.devdiscourse.com/article/international/4013357-us-stocks-wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week?amp",
       "summary": "美股周五收高：道指涨1.18%至50774.94点、标普500涨1.6%至7297.49点、纳指涨2.31%至24129.50点；全周标普涨5.6%、纳指涨6.68%、道指涨5.46%，为逾一年最佳单周；但11月仍是2008年以来最差11月，AI股超跌反弹、芯片股领涨。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "Reuters",
-      "title": "US Black Friday online sales to cross $13 billion, Adobe says",
-      "url": "https://www.reuters.com/business/retail-consumer/us-black-friday-online-sales-cross-13-billion-adobe-says-2026-11-28/",
-      "summary": "Adobe数据：黑五当天截至美东18:30线上消费97亿美元、同比增12.8%，全天预计突破130亿美元；感恩节至网一五天线上消费预计475亿美元、同比增7.4%，网一预计151亿美元仍为季内最大单日。"
-    },
-    {
-      "published_at": "2026-11-27",
-      "source": "The Motley Fool",
-      "title": "The Latest Interest Rate Forecast Is In, and It Spells Trouble for a Historically Expensive AI-Driven Bull Market",
-      "url": "https://www.fool.com/investing/2026/11/27/latest-interest-rate-forecast-is-in-spells-trouble-historically-expensive-ai-bull-market/",
-      "summary": "CME FedWatch显示12月9日加息25基点概率100%、且已连续两周锁定；到2027年1月27日累计加息至少50基点的概率升至64%，到6月9日联邦基金利率升至4.50%-4.75%以上的概率逾58%，意味着未来五次会议至少加息75基点；市场对高估值AI牛市的担忧随之升温。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-29 23:25"
+    "updated_at": "2026-11-30 01:27"
   }
 }
