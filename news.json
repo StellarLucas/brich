@@ -8,27 +8,6 @@
       "summary": "全球股市周五收高：标普500涨1.2%、道指涨1%、纳指涨1.5%，日经涨2.1%、恒生涨2.1%、上证涨3.7%；印度股市逆势大跌，Sensex跌1.17%至83339.26点、Nifty跌1.07%，布伦特原油涨至97.62美元。"
     },
     {
-      "published_at": "2026-11-27",
-      "source": "Morningstar",
-      "title": "Precious Metals Rally as AI Trade Revives Risk Appetite — Commodities Roundup",
-      "url": "https://www.morningstar.com/news/dow-jones/202611273412/precious-metals-rally-as-ai-trade-revives-risk-appetite-commodities-roundup",
-      "summary": "贵金属大涨：纽约期金涨4.1%至3681.90美元、白银涨10.3%至44.17美元，金价周涨超4.5%；布伦特跌1.2%至95.43美元、铜涨3%至12201美元/吨；OPEC+周末会议前油价分化，中东供应风险仍存。"
-    },
-    {
-      "published_at": "2026-11-22",
-      "source": "TheStreet",
-      "title": "J.P. Morgan Sees More Fed Rate Hikes in 2027",
-      "url": "https://www.thestreet.com/fed/j-p-morgan-prices-in-stunning-shift-in-fed-rate-hike-call",
-      "summary": "摩根大通大幅修正预测：除12月加息25基点外，2027年1月和3月会议预计再各加25基点，以遏制持续高企的通胀；美联储主席沃什上任后取消前瞻指引，令政策路径更依赖 incoming 数据，2027年降息希望基本破灭。"
-    },
-    {
-      "published_at": "2026-11-05",
-      "source": "J.P. Morgan",
-      "title": "The Federal Reserve Isn't the Only Central Bank To Hike Rates in 2026",
-      "url": "https://www.jpmorgan.com/insights/markets-and-economy/economy/central-bank-rate-hikes-2026-what-global-tightening-means-for-investors",
-      "summary": "2026年全球主要央行集体转向紧缩：美联储9月加息25基点至3.75%-4.00%（2023年以来首次加息），欧洲央行、加拿大央行、日本央行、澳洲联储、新西兰联储和挪威央行均已加息，主因伊朗冲突推高能源价格、供应中断令通胀前景复杂化。"
-    },
-    {
       "published_at": "2026-11-28",
       "source": "The Business Times",
       "title": "US: Wall Street ends higher as battered AI stocks gain in volatile week",
@@ -76,6 +55,27 @@
       "title": "US Black Friday online sales to cross $13 billion, Adobe says",
       "url": "https://www.reuters.com/business/retail-consumer/us-black-friday-online-sales-cross-13-billion-adobe-says-2026-11-28/",
       "summary": "Adobe数据：黑五当天截至美东18:30线上消费97亿美元、同比增12.8%，全天预计突破130亿美元；感恩节至网一五天线上消费预计475亿美元、同比增7.4%，网一预计151亿美元仍为季内最大单日。"
+    },
+    {
+      "published_at": "2026-11-28",
+      "source": "Akhbar",
+      "title": "Brent Crude Climbs Toward $97 on Middle East Supply Fears",
+      "url": "https://akhbar.com/en/brief/brent-crude-climbs-toward-97-on-middle-east-supply-fears/",
+      "summary": "布伦特原油周五收复失地涨0.55%至97.10美元、WTI涨2.6%至85.85美元，波斯湾出口受扰忧虑升温；全球股市感恩节后反弹，日经涨2.1%、标普500期货涨1.8%，金价企稳于3567美元附近。"
+    },
+    {
+      "published_at": "2026-11-28",
+      "source": "NRB",
+      "title": "Sticky Inflation and Dollar Strength Squeeze Global Markets",
+      "url": "https://nrb.bg/en/2026-11-19-global-markets-barometer-sticky-inflation-and-dollar-strength/",
+      "summary": "全球市场承压分化：欧洲股市下跌、英国通胀升至3.6%、铜价创七个月新低、美元走强；IMF总裁格奥尔基耶娃警告能源冲击与AI需求或推升全球通胀至4.7%，欧洲央行拟讨论提高无息最低准备金率。"
+    },
+    {
+      "published_at": "2026-11-27",
+      "source": "Morningstar",
+      "title": "Precious Metals Rally as AI Trade Revives Risk Appetite — Commodities Roundup",
+      "url": "https://www.morningstar.com/news/dow-jones/202611273412/precious-metals-rally-as-ai-trade-revives-risk-appetite-commodities-roundup",
+      "summary": "贵金属大涨：纽约期金涨4.1%至3681.90美元、白银涨10.3%至44.17美元，金价周涨超4.5%；布伦特跌1.2%至95.43美元、铜涨3%至12201美元/吨；OPEC+周末会议前油价分化，中东供应风险仍存。"
     },
     {
       "published_at": "2026-11-27",
@@ -143,6 +143,6 @@
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-29 07:26"
+    "updated_at": "2026-11-29 09:25"
   }
 }
