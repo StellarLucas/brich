@@ -2,24 +2,31 @@
   "items": [
     {
       "published_at": "2026-11-29",
+      "source": "Morningstar",
+      "title": "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed's December Rate Decision",
+      "url": "https://www.morningstar.com/news/dow-jones/20261129677/week-ahead-for-fx-bonds-key-labor-data-in-focus-ahead-of-feds-december-rate-decision",
+      "summary": "本周焦点为12月4日公布的美国11月非农就业报告，是美联储12月8-9日议息前的最后关键数据；日本央行行长植田和男周一在名古屋讲话，市场关注12月是否加息至1.5%；中国11月官方制造业PMI周一公布，高盛预计49.5、仍处收缩区间。"
+    },
+    {
+      "published_at": "2026-11-29",
+      "source": "979 WEVE",
+      "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+      "url": "https://979weve.com/2026/11/29/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/",
+      "summary": "OPEC+周日会议未能就2027年关键产量决定达成一致，伊拉克阻挠产能评估；现行产量目标维持不变并延至2027年一季度，但会后声明未列明明年配额；伊朗战争扰乱海湾出口、成员国产能分歧加剧联盟裂痕。"
+    },
+    {
+      "published_at": "2026-11-29",
+      "source": "Stockbiz",
+      "title": "Markets last week, November 23-28: Oil regains upward momentum, gold and silver rebound from lows, coffee falls to a three-year low",
+      "url": "https://stockbiz.vn/en/news/markets-last-week-november-23-28-oil-regains-upward-momentum-gold-and-silver-rebound-from-lows-coffee-falls-to-a-three-year-low/42958733",
+      "summary": "上周布伦特原油周涨约3%至95.44美元，结束三周连跌，胡塞袭击沙特炼厂引发供应担忧；黄金自3426美元低点反弹、周涨近3%至约3640美元，白银周涨逾6%；咖啡跌至三年低点。"
+    },
+    {
+      "published_at": "2026-11-29",
       "source": "Reuters",
       "title": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high",
       "url": "https://www.reuters.com/world/middle-east/most-gulf-equities-gain-global-rally-gold-rebound-houthi-threats-keep-caution-2026-11-29/",
       "summary": "海湾股市周日跟随上周五全球反弹收高，黄金反弹提振矿业股；胡塞威胁、OPEC+产量决定与海湾航运中断仍令市场谨慎；OPEC+周日会议料维持2027年一季度产量目标不变。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "HDFC Sky",
-      "title": "US Stock Market Weekly: Nasdaq Jumps 6.7%",
-      "url": "https://hdfcsky.com/news/nasdaq-surges-6-7percent-as-ai-stocks-rebound-but-fed-rate-hike-fears-cap-gains",
-      "summary": "美股感恩节缩短周大幅收高，纳指周涨6.7%、标普500涨5.6%、道指涨5.5%，均为2025年4月以来最佳单周；AI股反弹主导，12月美联储加息25基点概率升至约95%。"
-    },
-    {
-      "published_at": "2026-11-27",
-      "source": "The Motley Fool",
-      "title": "Advisor Insights — Brought to You By The Motley Fool",
-      "url": "https://www.fool.com/retirement/advisor/2026/11/27/advisor-insights-brought-to-you-by-the-motley-fool/",
-      "summary": "感恩节周美股剧烈波动：标普500上周跌8.6%后周一单日反弹4.7%，创2025年4月以来最佳单日；CME FedWatch显示12月9日加息25基点概率97%；下周看点为12月4日非农与12月8-9日美联储议息。"
     },
     {
       "published_at": "2026-11-29",
@@ -34,20 +41,6 @@
       "title": "US jobs data, OPEC+ and BoJ outlook to take centre stage next week ahead of Fed meeting",
       "url": "https://www.moneycontrol.com/news/opinion/us-jobs-data-opec-and-boj-outlook-to-take-centre-stage-next-week-ahead-of-fed-meeting-14091240.html",
       "summary": "下周焦点为12月4日公布的美国11月非农就业报告，是美联储12月8-9日议息前的最后关键数据；OPEC+周日会议定2027年初产量目标；日本央行行长植田和男周一讲话，市场关注12月是否加息至1.5%；美元指数连续第五周上涨、收于104上方，现货金约3650美元/盎司。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "ActivTrades",
-      "title": "Weekly Outlook: Fed Hike Bets Firm as US Readies New Tariffs",
-      "url": "https://www.activtrades.com/en/news/weekly-outlook-fed-hike-bets-firm-as-us-readies-new-tariffs",
-      "summary": "最新PCE与三季度GDP数据强化了市场对美联储12月加息25基点的预期；美国正准备对中国、欧盟等贸易伙伴加征新关税，最早明年1月生效；日本央行委员田村直树呼吁及时应对通胀加速，强化12月加息预期；中国11月官方制造业PMI将于周一公布，前值49.3、预期49.5。"
-    },
-    {
-      "published_at": "2026-11-27",
-      "source": "FXStreet",
-      "title": "Gold rebounds, Oil holds $85, and Crypto tests a floor: How November ends and what awaits in December",
-      "url": "https://www.fxstreet.com/analysis/gold-rebounds-oil-holds-85-and-crypto-tests-a-floor-how-november-ends-and-what-awaits-in-december-202611271019",
-      "summary": "11月收官呈现跨资产分化：黄金自52周低点反弹2.45%至约3670.80美元/盎司，白银大涨6.75%至44.15美元；WTI原油涨1.9%至85.76美元，等待周日OPEC+会议；比特币11月重挫22%后试图筑底。12月上半月三大催化剂：12月4日非农、12月8-9日美联储议息与点阵图、12月10日CPI。"
     },
     {
       "published_at": "2026-11-29",
@@ -93,6 +86,20 @@
     },
     {
       "published_at": "2026-11-28",
+      "source": "HDFC Sky",
+      "title": "US Stock Market Weekly: Nasdaq Jumps 6.7%",
+      "url": "https://hdfcsky.com/news/nasdaq-surges-6-7percent-as-ai-stocks-rebound-but-fed-rate-hike-fears-cap-gains",
+      "summary": "美股感恩节缩短周大幅收高，纳指周涨6.7%、标普500涨5.6%、道指涨5.5%，均为2025年4月以来最佳单周；AI股反弹主导，12月美联储加息25基点概率升至约95%。"
+    },
+    {
+      "published_at": "2026-11-28",
+      "source": "ActivTrades",
+      "title": "Weekly Outlook: Fed Hike Bets Firm as US Readies New Tariffs",
+      "url": "https://www.activtrades.com/en/news/weekly-outlook-fed-hike-bets-firm-as-us-readies-new-tariffs",
+      "summary": "最新PCE与三季度GDP数据强化了市场对美联储12月加息25基点的预期；美国正准备对中国、欧盟等贸易伙伴加征新关税，最早明年1月生效；日本央行委员田村直树呼吁及时应对通胀加速，强化12月加息预期；中国11月官方制造业PMI将于周一公布，前值49.3、预期49.5。"
+    },
+    {
+      "published_at": "2026-11-28",
       "source": "Webull",
       "title": "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound",
       "url": "https://www.webull.com/news/15997421658481664",
@@ -132,17 +139,10 @@
       "title": "Trump proposes new tariffs on China, EU, 12 others",
       "url": "https://www.vanguardngr.com/2026/11/trump-proposes-new-tariffs-on-china-eu-12-others/",
       "summary": "美国贸易代表办公室11月25日提议对中国、欧盟等14个经济体加征新关税，理由是“结构性产能过剩”；中国多数商品拟加征20%、若美中贸易休战破裂可升至40%，欧盟拟征15%；措施依据1974年《贸易法》301条款，须经公众评议，最早明年1月生效。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "Barchart",
-      "title": "U.S. Stock Futures Rally as AI Trade Roars Back",
-      "url": "https://www.barchart.com/story/news/9030671/u-s-stock-futures-rally-as-ai-trade-roars-back",
-      "summary": "美国三季度GDP增速上修至4.3%、为近三年最快，10月核心PCE同比涨3.3%、初请失业金降至四个月低点18.9万；中国10月工业利润同比大增20.1%、创五个月最快，AI制造与高科技出口强劲；美股期货走高，AI交易反弹在即。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-30 05:26"
+    "updated_at": "2026-11-30 07:27"
   }
 }
