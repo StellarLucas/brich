@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "published_at": "2026-11-27",
+      "source": "The Motley Fool",
+      "title": "The Latest Interest Rate Forecast Is In, and It Spells Trouble for a Historically Expensive AI-Driven Bull Market",
+      "url": "https://www.fool.com/investing/2026/11/27/latest-interest-rate-forecast-is-in-spells-trouble-historically-expensive-ai-bull-market/",
+      "summary": "CME FedWatch显示12月9日加息25基点概率100%、且已连续两周锁定；到2027年1月27日累计加息至少50基点的概率升至64%，到6月9日联邦基金利率升至4.50%-4.75%以上的概率逾58%，意味着未来五次会议至少加息75基点；市场对高估值AI牛市的担忧随之升温。"
+    },
+    {
+      "published_at": "2026-11-27",
+      "source": "Morningstar",
+      "title": "Precious Metals Rally as AI Trade Revives Risk Appetite — Commodities Roundup",
+      "url": "https://www.morningstar.com/news/dow-jones/202611273412/precious-metals-rally-as-ai-trade-revives-risk-appetite-commodities-roundup",
+      "summary": "贵金属领涨大宗商品：纽约期金涨2.7%至3657.60美元、白银期货涨10.3%至44.17美元，铜期货涨3%至12201美元/吨；布伦特原油跌1.2%至95.43美元，市场静待周末OPEC+会议，中东供应风险仍存。"
+    },
+    {
       "published_at": "2026-11-29",
       "source": "Business Standard",
       "title": "OPEC+ to keep oil production quotas unchanged in early 2027, say delegates",
@@ -125,24 +139,10 @@
       "title": "US Black Friday online sales to cross $13 billion, Adobe says",
       "url": "https://www.reuters.com/business/retail-consumer/us-black-friday-online-sales-cross-13-billion-adobe-says-2026-11-28/",
       "summary": "Adobe数据：黑五当天截至美东18:30线上消费97亿美元、同比增12.8%，全天预计突破130亿美元；感恩节至网一五天线上消费预计475亿美元、同比增7.4%，网一预计151亿美元仍为季内最大单日。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "Akhbar",
-      "title": "Brent Crude Climbs Toward $97 on Middle East Supply Fears",
-      "url": "https://akhbar.com/en/brief/brent-crude-climbs-toward-97-on-middle-east-supply-fears/",
-      "summary": "布伦特原油周五收复失地涨0.55%至97.10美元、WTI涨2.6%至85.85美元，波斯湾出口受扰忧虑升温；全球股市感恩节后反弹，日经涨2.1%、标普500期货涨1.8%，金价企稳于3567美元附近。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "NRB",
-      "title": "Sticky Inflation and Dollar Strength Squeeze Global Markets",
-      "url": "https://nrb.bg/en/2026-11-19-global-markets-barometer-sticky-inflation-and-dollar-strength/",
-      "summary": "全球市场承压分化：欧洲股市下跌、英国通胀升至3.6%、铜价创七个月新低、美元走强；IMF总裁格奥尔基耶娃警告能源冲击与AI需求或推升全球通胀至4.7%，欧洲央行拟讨论提高无息最低准备金率。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-29 19:25"
+    "updated_at": "2026-11-29 21:25"
   }
 }
