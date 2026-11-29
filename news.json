@@ -2,6 +2,20 @@
   "items": [
     {
       "published_at": "2026-11-28",
+      "source": "Vanguard",
+      "title": "Trump proposes new tariffs on China, EU, 12 others",
+      "url": "https://www.vanguardngr.com/2026/11/trump-proposes-new-tariffs-on-china-eu-12-others/",
+      "summary": "美国贸易代表办公室11月25日提议对中国、欧盟等14个经济体加征新关税，理由是“结构性产能过剩”；中国多数商品拟加征20%、若美中贸易休战破裂可升至40%，欧盟拟征15%；措施依据1974年《贸易法》301条款，须经公众评议，最早明年1月生效。"
+    },
+    {
+      "published_at": "2026-11-28",
+      "source": "Barchart",
+      "title": "U.S. Stock Futures Rally as AI Trade Roars Back",
+      "url": "https://www.barchart.com/story/news/9030671/u-s-stock-futures-rally-as-ai-trade-roars-back",
+      "summary": "美国三季度GDP增速上修至4.3%、为近三年最快，10月核心PCE同比涨3.3%、初请失业金降至四个月低点18.9万；中国10月工业利润同比大增20.1%、创五个月最快，AI制造与高科技出口强劲；美股期货走高，AI交易反弹在即。"
+    },
+    {
+      "published_at": "2026-11-28",
       "source": "Daijiworld",
       "title": "Global markets rally, Indian shares buck positive trend",
       "url": "https://daijiworld.com/index.php/news/newsDisplay?newsID=1336497",
@@ -125,24 +139,10 @@
       "title": "Dow Jones Top Markets Headlines at 9 AM ET: Stock Futures Jump as AI Trade Set for Rebound",
       "url": "https://www.morningstar.com/news/dow-jones/202611273225/dow-jones-top-markets-headlines-at-9-am-et-stock-futures-jump-as-ai-trade-set-for-rebound-france",
       "summary": "美股期货走高、AI交易反弹在即；中国10月工业利润逆势大增，科技产品出口需求强劲；下周焦点为美国非农就业报告，是美联储12月9日议息前最后一项关键数据。"
-    },
-    {
-      "published_at": "2026-11-27",
-      "source": "FXStreet",
-      "title": "Gold rebounds, Oil holds $85, and Crypto tests a floor: How November ends and what awaits in December",
-      "url": "https://www.fxstreet.com/analysis/gold-rebounds-oil-holds-85-and-crypto-tests-a-floor-how-november-ends-and-what-awaits-in-december-202611271019",
-      "summary": "金价反弹2.45%至3670.80美元、白银涨6.75%至44.15美元，WTI涨1.9%至85.76美元；11月收官呈现跨资产分化，布伦特守在96美元附近，周日OPEC+会议将讨论2027年产量目标，是周末主要看点。"
-    },
-    {
-      "published_at": "2026-11-27",
-      "source": "CNN",
-      "title": "Middle East attacks send oil prices rising again",
-      "url": "https://www.cnn.com/2026/11/27/business/oil-prices-rising-intl?cid=external-feeds_iluminar_meta",
-      "summary": "中东能源设施与航运接连遇袭推高油价：布伦特周五约96美元、本周涨约3.5%，有望录得本月首个周涨幅；胡塞武装两天内先后袭击沙特最大炼油厂拉斯坦努拉和西南部贾赞炼油厂（致1名尼泊尔工人死亡、部分停产），伊朗在霍尔木兹海峡布雷袭击油轮，该海峡原油流量已降至战前55%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-29 09:25"
+    "updated_at": "2026-11-29 11:25"
   }
 }
