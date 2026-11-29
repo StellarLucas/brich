@@ -2,6 +2,13 @@
   "items": [
     {
       "published_at": "2026-11-29",
+      "source": "Business Standard",
+      "title": "OPEC+ to keep oil production quotas unchanged in early 2027, say delegates",
+      "url": "https://www.business-standard.com/world-news/opec-to-keep-oil-production-quotas-unchanged-in-early-2027-say-delegates-126112900386_1.html",
+      "summary": "彭博引述两名代表称，OPEC+已原则同意2027年一季度产量配额维持不变，沙特等成员国将于周日晚些时候的线上会议上正式批准；伊朗战争扰乱海湾出口、成员国产能评估分歧未解，正式决议仍待会议结果。"
+    },
+    {
+      "published_at": "2026-11-29",
       "source": "Reuters",
       "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
       "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
@@ -132,17 +139,10 @@
       "title": "Sticky Inflation and Dollar Strength Squeeze Global Markets",
       "url": "https://nrb.bg/en/2026-11-19-global-markets-barometer-sticky-inflation-and-dollar-strength/",
       "summary": "全球市场承压分化：欧洲股市下跌、英国通胀升至3.6%、铜价创七个月新低、美元走强；IMF总裁格奥尔基耶娃警告能源冲击与AI需求或推升全球通胀至4.7%，欧洲央行拟讨论提高无息最低准备金率。"
-    },
-    {
-      "published_at": "2026-11-27",
-      "source": "Morningstar",
-      "title": "Precious Metals Rally as AI Trade Revives Risk Appetite — Commodities Roundup",
-      "url": "https://www.morningstar.com/news/dow-jones/202611273412/precious-metals-rally-as-ai-trade-revives-risk-appetite-commodities-roundup",
-      "summary": "贵金属大涨：纽约期金涨4.1%至3681.90美元、白银涨10.3%至44.17美元，金价周涨超4.5%；布伦特跌1.2%至95.43美元、铜涨3%至12201美元/吨；OPEC+周末会议前油价分化，中东供应风险仍存。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-29 17:25"
+    "updated_at": "2026-11-29 19:25"
   }
 }
