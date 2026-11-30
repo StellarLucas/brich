@@ -3,6 +3,20 @@
     {
       "published_at": "2026-11-30",
       "source": "Reuters",
+      "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+      "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/",
+      "summary": "美元指数周一逼近20个月高点至104.08，11月累计涨逾2%；AI股反弹吸引资金流入美国资产、叠加美联储鹰派预期，市场押注12月9日加息25基点几成定局；日本央行行长植田和男释放鹰派信号，12月18日加息概率约70%，美元兑日元在159.44附近、欧元报1.0925美元。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "Morningstar",
+      "title": "Asian Stocks Rise as Chips Fuel Tech Rally",
+      "url": "https://www.morningstar.com/news/dow-jones/202611291214/asian-stocks-rise-as-chips-fuel-tech-rally",
+      "summary": "亚洲股市周一上涨，芯片股领涨科技反弹；韩国综合指数涨3.3%，SK海力士涨6.4%、三星电子涨3.1%，日经涨1.3%、台股涨2.2%、恒生涨0.3%；WTI原油涨0.4%至83.38美元、布伦特涨0.2%至95.60美元，现货金微涨0.2%至3661.85美元/盎司。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "Reuters",
       "title": "BOJ will make 'appropriate' rate decision including at next meeting, Ueda says",
       "url": "https://www.reuters.com/markets/us/boj-will-make-appropriate-rate-decision-including-next-meeting-ueda-says-2026-11-30/",
       "summary": "日本央行行长植田和男周一在名古屋表示，央行将在每次会议上作出“适当”政策决定，包括12月17-18日的会议，重点关注上行物价风险；企业加薪涨价行为增多，稳定核心通胀于2%的重要性日益上升，市场对12月加息预期升温。"
@@ -125,24 +139,10 @@
       "title": "US jobs data, OPEC+ and BoJ outlook to take centre stage next week ahead of Fed meeting",
       "url": "https://www.moneycontrol.com/news/opinion/us-jobs-data-opec-and-boj-outlook-to-take-centre-stage-next-week-ahead-of-fed-meeting-14091240.html",
       "summary": "下周焦点为12月4日公布的美国11月非农就业报告，是美联储12月8-9日议息前的最后关键数据；OPEC+周日会议定2027年初产量目标；日本央行行长植田和男周一讲话，市场关注12月是否加息至1.5%；美元指数连续第五周上涨、收于104上方，现货金约3650美元/盎司。"
-    },
-    {
-      "published_at": "2026-11-29",
-      "source": "TradingView",
-      "title": "Global markets rise as AI stocks rebound",
-      "url": "https://www.tradingview.com/news/seekingalpha:a02df440c094b:0-global-markets-rise-as-ai-stocks-rebound/",
-      "summary": "全球股市上周收高，AI股强劲反弹，英伟达在黄仁勋恢复CEO职务后一周大涨逾30%；白宫宣布明年起拟对中国、欧盟、日本等14个贸易伙伴加征最高20%的关税；韩国央行年内第三次加息25基点至3.25%，创两年新高。"
-    },
-    {
-      "published_at": "2026-11-29",
-      "source": "NDTV Profit",
-      "title": "Crude Oil Futures Set For Volatile Week As Supply Risks Loom: Analysts",
-      "url": "https://www.ndtvprofit.com/markets/crude-oil-futures-set-for-volatile-week-as-supply-risks-loom-analysts-12392513/amp/1",
-      "summary": "OPEC+周日会议决定产量配额维持不变、延至2027年初，布伦特1月合约周五收于95.44美元、周涨3.1%；分析师称西亚能源出口受威胁令本周油价波动加剧，若供应中断恶化布伦特或冲向98-100美元，若局势缓和则回落至90-92美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-30 15:25"
+    "updated_at": "2026-11-30 17:25"
   }
 }
