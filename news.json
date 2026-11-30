@@ -3,6 +3,20 @@
     {
       "published_at": "2026-11-30",
       "source": "Reuters",
+      "title": "Oil heads for first monthly loss in five on Middle East exports",
+      "url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/",
+      "summary": "油价周一走低，布伦特跌至约94.94美元、月跌约20%，料创6月以来首个单月下跌；中东出口持续恢复引发供应过剩担忧，海湾出口量达约1500万桶/日；OPEC+周日会议未能就2027年产量与产能评估达成一致，产量目标维持不变延至2027年一季度。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "TradingView",
+      "title": "Commodity Corner: Oil heads for first monthly decline since June; gold extends gains ahead of US jobs data",
+      "url": "https://www.tradingview.com/news/moneycontrol:38944fc17094b:0-commodity-corner-oil-heads-for-first-monthly-decline-since-june-gold-extends-gains-ahead-of-us-jobs-data/",
+      "summary": "大宗商品周一分化：布伦特原油跌向95美元、月跌约20%，为6月以来首个单月下跌，WTI约83美元；黄金延续涨势、盘中一度涨至近3700美元/盎司，上周已涨逾3%，白银亦上涨；市场等待周五公布的美国11月非农就业报告，该数据将影响利率预期。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "Reuters",
       "title": "Asia shares extend rally, Nvidia remains a risk",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
       "summary": "亚洲股市周一延续反弹，韩国综合指数涨2.7%、日经涨1.6%，但英伟达仍是风险点：标普已将其列入降级观察，11月股价仍跌26%、较10月高点蒸发2.2万亿美元；市场焦点转向周五公布的11月非农就业报告，期货定价美联储12月加息25基点概率达99%。"
@@ -125,24 +139,10 @@
       "title": "Global Stocks Rebound Into a Wall of Inflation",
       "url": "http://nrb.bg/en/2026-11-27-global-markets-barometer-global-stocks-rebound-into-a-wall-of/",
       "summary": "欧亚股市周五反弹，欧洲斯托克600涨约1.8%、日韩中股市齐涨，但11月MSCI全球指数仍跌约5%；欧洲央行会议纪要显示广泛支持加息，东京核心CPI加速至2.9%、创16个月最快。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "The Straits Times",
-      "title": "Nvidia Blackwell chips tied to China data centre probe",
-      "url": "https://www.straitstimes.com/asia/east-asia/nvidia-blackwell-tech-used-at-china-site-tied-to-alice-huang?ref=top-stories",
-      "summary": "彭博查阅中国监管文件发现，受美国出口管制的英伟达Blackwell芯片（GB300 NVL72与GB200机架）已装机于上海长江三角洲项目数据中心，该中心与处在英伟达董事会风波核心的Alice Huang及Megaspeed有关联；芯片如何入境尚不清楚，黄仁勋定于12月3日赴国会作证。"
-    },
-    {
-      "published_at": "2026-11-28",
-      "source": "Barron's",
-      "title": "OpenAI Countersues Apple in Trade Secret Dispute",
-      "url": "https://www.barrons.com/articles/openai-apple-lawsuit-2afce1b9",
-      "summary": "OpenAI周五在加州联邦法院反诉苹果，指控其窃取商业秘密并施压共享供应商不得为OpenAI硬件供货；此前苹果7月起诉OpenAI挖角员工、滥用专有信息；苹果称反诉是转移视线，双方关系自2024年合作整合ChatGPT与Siri后急剧恶化。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-30 09:25"
+    "updated_at": "2026-11-30 11:25"
   }
 }
