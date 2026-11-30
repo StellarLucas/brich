@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-11-30",
+      "source": "FXCM",
+      "title": "Global Macro and Markets Briefing - 30 November 2026",
+      "url": "https://www.fxcm.com/markets/insights/global-macro-and-markets-briefing-30-november-2026/",
+      "summary": "标普500上周涨5.6%、创2025年4月以来最大单周涨幅，纳指涨6.7%、罗素2000涨6.5%；美国三季度GDP年化增速上修至4.3%、PCE通胀3.8%，交易员预计美联储12月9日加息25基点概率达99%，10年期美债收益率约4.94%。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "Morningstar",
+      "title": "North American Morning Briefing: Stocks Set for Gains, Extending Friday's Rebound",
+      "url": "https://www.morningstar.com/news/dow-jones/202611302192/north-american-morning-briefing-stocks-set-for-gains-extending-fridays-rebound",
+      "summary": "美股期货周一指向高开，延续上周五AI交易反弹，亚欧股市走强；市场押注美联储12月加息25基点概率达99%、2027年3月前再加一次，油价料月跌19%、金价料月跌逾5%。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "Investopedia",
+      "title": "5 Things You Need to Know About Monday's Markets",
+      "url": "https://www.investopedia.com/5-things-to-know-stock-market-november-30-2026-12279377",
+      "summary": "美股周一有望高开收官11月：英伟达盘前跌约2%、特斯拉涨近3%，存储股领涨、Sandisk涨约7%；10年期美债收益率回落至4.923%，市场等待周五非农就业报告与下周美联储会议。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "MUFG Research",
+      "title": "Middle East Daily",
+      "url": "https://www.mufgresearch.com/macro/middle-east-daily-30-november-2026/",
+      "summary": "布伦特原油11月跌近20%、料创6月以来首个单月下跌，OPEC+将产量与产能评估关键决定推迟至2027年；黄金盘中一度涨1.4%至近3700美元/盎司，上周涨逾3%但年内仍跌约15%。"
+    },
+    {
+      "published_at": "2026-11-30",
       "source": "Swissinfo",
       "title": "Global Stocks Rise as AI Trade Recovery Builds: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/global-stocks-rise-as-ai-trade-recovery-builds%3A-markets-wrap/92458630",
@@ -111,38 +139,10 @@
       "title": "US Fed enters quiet period as policymakers see inflation broadening",
       "url": "https://www.thenationalnews.com/business/economy/2026/11/29/us-fed-enters-quiet-period-as-policymakers-see-inflation-broadening/",
       "summary": "美联储周末起进入12月8-9日议息会议前的静默期（11月28日至12月10日），交易员押注12月加息25基点；10月通胀同比3.8%、远高于2%目标，褐皮书显示物价普遍温和上涨，美联储主席沃什强调致力于价格稳定。"
-    },
-    {
-      "published_at": "2026-11-29",
-      "source": "Morningstar",
-      "title": "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed's December Rate Decision",
-      "url": "https://www.morningstar.com/news/dow-jones/20261129677/week-ahead-for-fx-bonds-key-labor-data-in-focus-ahead-of-feds-december-rate-decision",
-      "summary": "本周焦点为12月4日公布的美国11月非农就业报告，是美联储12月8-9日议息前的最后关键数据；日本央行行长植田和男周一在名古屋讲话，市场关注12月是否加息至1.5%；中国11月官方制造业PMI周一公布，高盛预计49.5、仍处收缩区间。"
-    },
-    {
-      "published_at": "2026-11-29",
-      "source": "979 WEVE",
-      "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
-      "url": "https://979weve.com/2026/11/29/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/",
-      "summary": "OPEC+周日会议未能就2027年关键产量决定达成一致，伊拉克阻挠产能评估；现行产量目标维持不变并延至2027年一季度，但会后声明未列明明年配额；伊朗战争扰乱海湾出口、成员国产能分歧加剧联盟裂痕。"
-    },
-    {
-      "published_at": "2026-11-29",
-      "source": "Stockbiz",
-      "title": "Markets last week, November 23-28: Oil regains upward momentum, gold and silver rebound from lows, coffee falls to a three-year low",
-      "url": "https://stockbiz.vn/en/news/markets-last-week-november-23-28-oil-regains-upward-momentum-gold-and-silver-rebound-from-lows-coffee-falls-to-a-three-year-low/42958733",
-      "summary": "上周布伦特原油周涨约3%至95.44美元，结束三周连跌，胡塞袭击沙特炼厂引发供应担忧；黄金自3426美元低点反弹、周涨近3%至约3640美元，白银周涨逾6%；咖啡跌至三年低点。"
-    },
-    {
-      "published_at": "2026-11-29",
-      "source": "Reuters",
-      "title": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high",
-      "url": "https://www.reuters.com/world/middle-east/most-gulf-equities-gain-global-rally-gold-rebound-houthi-threats-keep-caution-2026-11-29/",
-      "summary": "海湾股市周日跟随上周五全球反弹收高，黄金反弹提振矿业股；胡塞威胁、OPEC+产量决定与海湾航运中断仍令市场谨慎；OPEC+周日会议料维持2027年一季度产量目标不变。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-30 19:25"
+    "updated_at": "2026-11-30 21:25"
   }
 }
