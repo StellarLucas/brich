@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-11-30",
+      "source": "Morningstar",
+      "title": "EMEA Morning Briefing: Stock Futures Higher as Global Mood Improves",
+      "url": "https://www.morningstar.com/news/dow-jones/2026113032/emea-morning-briefing-stock-futures-higher-as-global-mood-improves",
+      "summary": "欧洲股指期货周一走高，亚股上涨、美元与美债收益率小幅上行，油金期货双双走高；市场预计美联储12月加息几成定局，周五非农就业报告将决定紧缩力度，德国CPI与英国信贷数据日内公布。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "Middle East News 247",
+      "title": "Gold, Silver and Oil Enter December at a Market Crossroads",
+      "url": "https://menews247.com/gold-silver-and-oil-enter-december-at-a-market-crossroads-elevate-financial-services-market-report/",
+      "summary": "金银油12月开局分化：金价上周反弹3.25%但11月仍跌约5.7%，收于3653美元；布伦特受霍尔木兹海峡风险溢价支撑在89–100美元区间；周五非农就业报告将决定美联储12月9日加息25基点（市场定价约99%）前的走势。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "Capital Street FX",
+      "title": "Asian Tech Rally Lifts Brent 1.2% To 91.88 And Metals Rise As The Dollar And US Yields Edge Higher",
+      "url": "https://www.capitalstreetfx.com/market-analysis/daily-commodity-report-30-nov-2026/",
+      "summary": "亚洲科技股反弹带动大宗商品：布伦特2月合约涨1.2%至91.88美元、WTI涨0.8%至83.99美元，金价涨0.34%至3665.91美元、白银涨1.29%；但三者11月均料录得月度下跌，OPEC+将2027年产量政策推迟至明年。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "TradingView",
+      "title": "Nasdaq rises as AI stocks recover, but Wall Street remains set for November losses",
+      "url": "https://www.tradingview.com/news/invezz:364db0942094b:0-nasdaq-rises-as-ai-stocks-recover-but-wall-street-remains-set-for-november-losses/",
+      "summary": "美股周一高开，纳指涨0.83%、标普500涨0.52%，AI股延续反弹；但三大指数11月仍料录得月度跌幅，纳指约跌5%、标普约跌4%、道指约跌2%，市场等待周五公布的非农就业报告。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "Zacks",
+      "title": "Stock Market News for Nov 30, 2026",
+      "url": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30-2026",
+      "summary": "美股上周强劲反弹收官感恩节短周，纳指周涨6.7%、标普涨5.6%、道指涨5.5%，VIX回落11.2%至22.81；但市场对AI支出规模与美联储下一步政策的担忧仍在。"
+    },
+    {
+      "published_at": "2026-11-30",
       "source": "The Straits Times",
       "title": "Asia shares rally as Nvidia and Fed loom",
       "url": "https://www.straitstimes.com/business/asia-shares-extend-rally-nvidia-remains-a-risk",
@@ -104,45 +139,10 @@
       "title": "Gold poised for third monthly decline as focus shifts to US jobs data",
       "url": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
       "summary": "现货金周一微涨0.6%至3673.99美元/盎司，但11月累计跌约5.4%、料连续第三个月下跌；美元逼近20个月高点、美联储鹰派预期压制金价；市场等待周三ADP与周五非农就业报告，以判断美联储12月加息路径。"
-    },
-    {
-      "published_at": "2026-11-30",
-      "source": "Reuters",
-      "title": "Gold's bullish outlook remains bright, but rebound likely to be slow",
-      "url": "https://www.reuters.com/world/india/golds-bullish-outlook-remains-bright-rebound-likely-be-slow-2026-11-30/",
-      "summary": "黄金长期前景仍被看好——央行购金、地缘紧张与货币担忧支撑，但反弹可能缓慢曲折；金价自1月5594.82美元纪录高点已跌逾34%、年内转负，上周触及2025年8月以来最低；黄金ETF上周净流出20.4吨，为6月底以来最大单周流出。"
-    },
-    {
-      "published_at": "2026-11-30",
-      "source": "Swissinfo",
-      "title": "Stocks Build on Best Week Since 2023, Gold Gains: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/stocks-build-on-best-week-since-2023,-gold-gains:-markets-wrap/92458630",
-      "summary": "全球股市延续三年来最佳单周涨势，MSCI全球指数周一再涨0.4%、上周涨4.8%，为2023年11月以来最强单周；AI交易反弹、韩国扩充股市稳定基金提振亚股；金价上涨，布伦特原油升破96美元，因OPEC+将产量配额难题推迟至明年。"
-    },
-    {
-      "published_at": "2026-11-30",
-      "source": "Wall Street Journal",
-      "title": "Asian Stocks Rise as Chips Fuel Tech Rally",
-      "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99",
-      "summary": "亚洲股市周一上涨，芯片股领涨科技反弹；WTI原油涨0.4%至83.38美元、布伦特涨0.2%至95.60美元，交易员权衡OPEC+将产量评估推迟至明年的决定；现货金微涨0.2%至3661.85美元/盎司。"
-    },
-    {
-      "published_at": "2026-11-30",
-      "source": "Reuters",
-      "title": "Oil heads for first monthly loss in five on Middle East exports",
-      "url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/",
-      "summary": "油价周一走低，布伦特跌至约94.94美元、月跌约20%，料创6月以来首个单月下跌；中东出口持续恢复引发供应过剩担忧，海湾出口量达约1500万桶/日；OPEC+周日会议未能就2027年产量与产能评估达成一致，产量目标维持不变延至2027年一季度。"
-    },
-    {
-      "published_at": "2026-11-30",
-      "source": "TradingView",
-      "title": "Commodity Corner: Oil heads for first monthly decline since June; gold extends gains ahead of US jobs data",
-      "url": "https://www.tradingview.com/news/moneycontrol:38944fc17094b:0-commodity-corner-oil-heads-for-first-monthly-decline-since-june-gold-extends-gains-ahead-of-us-jobs-data/",
-      "summary": "大宗商品周一分化：布伦特原油跌向95美元、月跌约20%，为6月以来首个单月下跌，WTI约83美元；黄金延续涨势、盘中一度涨至近3700美元/盎司，上周已涨逾3%，白银亦上涨；市场等待周五公布的美国11月非农就业报告，该数据将影响利率预期。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-11-30 23:25"
+    "updated_at": "2026-12-01 01:27"
   }
 }
