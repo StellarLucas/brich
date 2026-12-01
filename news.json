@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "published_at": "2026-12-01",
+      "source": "Reuters",
+      "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/",
+      "summary": "亚股周二走势分化：韩国KOSPI涨1.5%、台股涨0.3%，日经跌0.2%、恒生跌1.1%、沪深300跌1%；美元指数守在104.39、逼近20个月高点，10年期美债收益率升至4.9655%，金价跌0.6%至约3605美元/盎司，布伦特90.76美元、WTI 82.61美元；市场静待周五非农就业报告与12月9日美联储决议。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "Reuters",
+      "title": "TRADING DAY: AI trade ends bruising month on a high",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-11-30/",
+      "summary": "AI交易提振美股收官11月：纳指涨1.4%、标普500涨0.6%，费城半导体指数隔夜大涨2.7%；美元创19个月新高，比特币跌至5.8万美元、11月累计跌24%；日本+2.3%、中国+1.3%，印度创6年来最佳单月表现。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "Barchart",
+      "title": "Stocks Climb as AI Trade Extends Rebound",
+      "url": "https://www.barchart.com/story/news/9058385/stocks-climb-as-ai-trade-extends-rebound",
+      "summary": "美股周一延续上周五反弹：标普500涨0.52%、纳指100涨0.91%，均创一周新高；11月芝加哥PMI意外升至57.4；摩根士丹利建议买入美股，认为美联储加息幅度将低于市场预期；10年期美债收益率4.942%。"
+    },
+    {
+      "published_at": "2026-11-30",
+      "source": "Investopedia",
+      "title": "5 Things You Need to Know About Monday's Markets",
+      "url": "https://www.investopedia.com/5-things-to-know-stock-market-november-30-2026-12279377",
+      "summary": "11月收官日市场要点：股指期货高开迎接新一周；英伟达股价下跌，特斯拉与SpaceX传接近达成交易；存储芯片股领涨，闪迪涨约7%、西部数据涨逾6%；10年期美债收益率4.923%，市场聚焦周五非农就业报告与下周美联储会议。"
+    },
+    {
+      "published_at": "2026-12-01",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil prices edge higher; gold holds losses ahead of US jobs data",
+      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-prices-edge-higher-gold-holds-losses-ahead-of-us-jobs-data-14092224.html",
+      "summary": "12月1日大宗商品分化：霍尔木兹海峡航运遇袭推高油价，布伦特涨0.24%至90.66美元、WTI涨0.15%至82.52美元；金价守在约3620美元/盎司附近，11月创2016年以来最大单月跌幅，投资者等待周五非农就业数据以判断美联储利率路径。"
+    },
+    {
       "published_at": "2026-11-30",
       "source": "WSJ",
       "title": "Asian Stocks Rise as Chips Fuel Tech Rally",
@@ -104,45 +139,10 @@
       "title": "Stock Market Today: Nasdaq, S&P 500 Surge as Market Extends AI Rally; Anthropic Shares Jump More Than 10%",
       "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712",
       "summary": "纳指周一涨1.4%、标普500涨0.8%，AI股延续反弹，Anthropic涨超11%、Alphabet涨6%；但纳指11月仍跌约5%、标普跌近4%，市场等待周五非农就业报告。"
-    },
-    {
-      "published_at": "2026-11-30",
-      "source": "Morningstar",
-      "title": "European Midday Briefing: Shares Rise as Investors Regain Confidence, Risk Appetite",
-      "url": "https://www.morningstar.com/news/dow-jones/202611301664/european-midday-briefing-shares-rise-as-investors-regain-confidence-risk-appetite",
-      "summary": "欧洲股市周一走高，斯托克600上涨，西班牙保守党赢得大选后银行股上涨；标普将法国评级展望调为负面，本周德国与欧元区通胀数据将陆续公布。"
-    },
-    {
-      "published_at": "2026-11-30",
-      "source": "FXStreet",
-      "title": "Federal Reserve: Three further hikes expected - Deutsche Bank",
-      "url": "https://www.fxstreet.com/news/federal-reserve-three-further-hikes-expected-deutsche-bank-202611301351",
-      "summary": "德意志银行预计美联储12月加息25基点，并在2027年初再加息两次；10月核心PCE通胀3.3%、三季度GDP年化增长4.3%，但金融条件收紧令政策路径对市场变化高度敏感。"
-    },
-    {
-      "published_at": "2026-11-30",
-      "source": "TradingView",
-      "title": "Commodity Corner: Oil heads for first monthly decline since June; gold extends gains ahead of US jobs data",
-      "url": "https://www.tradingview.com/news/moneycontrol:38944fc17094b:0-commodity-corner-oil-heads-for-first-monthly-decline-since-june-gold-extends-gains-ahead-of-us-jobs-data/",
-      "summary": "布伦特原油11月料跌约20%、为6月以来首个单月下跌，WTI约83美元/桶；金价一度涨1.4%至近3700美元/盎司，上周涨逾3%，市场等待周五非农就业报告。"
-    },
-    {
-      "published_at": "2026-11-30",
-      "source": "Barchart",
-      "title": "Dollar Rallies on Crude Strength and Higher T-Note Yields",
-      "url": "https://www.barchart.com/story/news/9058952/dollar-rallies-on-crude-strength-and-higher-t-note-yields",
-      "summary": "美元指数周一涨0.42%，油价上涨与美债收益率走高提振美元；11月芝加哥PMI意外升至57.4，德国11月CPI放缓至2.7%，市场定价欧洲央行12月17日加息概率97%。"
-    },
-    {
-      "published_at": "2026-11-30",
-      "source": "Morningstar",
-      "title": "EMEA Morning Briefing: Stock Futures Higher as Global Mood Improves",
-      "url": "https://www.morningstar.com/news/dow-jones/2026113032/emea-morning-briefing-stock-futures-higher-as-global-mood-improves",
-      "summary": "欧洲股指期货周一走高，亚股上涨、美元与美债收益率小幅上行，油金期货双双走高；市场预计美联储12月加息几成定局，周五非农就业报告将决定紧缩力度，德国CPI与英国信贷数据日内公布。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-01 09:26"
+    "updated_at": "2026-12-01 11:25"
   }
 }
