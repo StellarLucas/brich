@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-02",
+      "source": "MarketWatch",
+      "summary": "布伦特原油期货周三早盘再涨1.5%、突破96美元，创11月6日以来最高，WTI涨1.4%至87.64美元；伊朗称又有两艘油轮在霍尔木兹海峡触雷起火，油价延续周二近5%的涨幅。",
+      "title": "Oil prices flirt with four-week highs as more ships are hit in Strait of Hormuz",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-winning-streak-tech-rally-bond-yields-marvell-results/card/oil-prices-flirt-with-four-week-highs-as-more-ships-attacked-in-strait-of-hormuz-Hsvciv1daGpIR0dSar5n"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "CNA",
+      "summary": "美元守在21个月高位附近，美元指数104.70；日元跌破161关口，市场警惕日本当局干预；强劲美国就业与制造业数据推高美联储加息押注，12月加息50基点概率升至8.8%。",
+      "title": "Dollar firm on Fed hike bets, yen at 161 puts Japan intervention in focus",
+      "url": "https://www.channelnewsasia.com/business/dollar-firm-fed-hike-bets-yen-161-puts-japan-intervention-in-focus-6597986"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "Baystreet",
+      "summary": "全球主要央行重回加息周期，摩根大通私人银行追踪的37家央行中有17家正在加息；美联储12月再加息25基点概率约98%，英国央行12月17日再加息概率约80%，欧洲央行料年内第三次加息，日本央行12月18日料加至1.50%。",
+      "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+      "url": "https://www.baystreet.ca/commodities/9133/global-central-banks-hike-interest-rates-amid-high-energy-prices"
+    },
+    {
+      "published_at": "2026-12-01",
+      "source": "SWI swissinfo",
+      "summary": "12月首个交易日亚股延续涨势，AI交易提振科技股，MSCI亚太指数四连涨；布伦特涨1.5%至约91.80美元，金价在3630美元附近波动，10年期美债收益率升至4.98%。",
+      "title": "Stocks Rise as AI Trade Builds, Brent Crude Climbs: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/stocks-rise-as-ai-trade-builds,-brent-crude-climbs:-markets-wrap/92464882"
+    },
+    {
+      "published_at": "2026-12-02",
       "source": "Reuters",
       "summary": "巴菲特去世后，路透评述其长期投资与直言风格在当下复杂市场与 AI 狂热中比以往更具现实意义；伯克希尔在其六十年掌舵下由一家挣扎的纺织公司成长为万亿美元集团，过去六个月股价涨约 21%，同期标普 500 跌约 2%。",
       "title": "Buffett's long-term investing style more relevant now than ever",
@@ -111,38 +139,10 @@
       "summary": "亚股连续第五日上涨，MSCI亚太指数涨1.1%，韩国和日本基准涨超2%，AI交易信心回升；10年期美债收益率守在5.07%，美元走强、日元跌至160.81、创7月以来最弱；金价跌破3590美元，布伦特原油守在95美元附近。",
       "title": "Asian Stocks Rise as Tech Rally Builds, Bonds Drop: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/asian-stocks-rise-as-tech-rally-builds,-bonds-drop:-markets-wrap/92471490"
-    },
-    {
-      "published_at": "2026-12-02",
-      "source": "Reuters",
-      "summary": "12月全球股市开局企稳，亚股反弹、美元因美联储加息预期走强；布伦特涨0.15%至94.93美元、WTI涨0.14%至86.53美元，现货金跌0.7%至3580.06美元；市场等待周五非农就业报告。",
-      "title": "Asian stocks bounce while dollar climbs on hawkish Fed bets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
-    },
-    {
-      "published_at": "2026-12-02",
-      "source": "TradingView",
-      "summary": "油价在两个多月最大涨幅后企稳，布伦特守在95美元附近、WTI高于86美元，波斯湾油轮遇袭推高地缘供应担忧；金价跌向3600美元，白银涨0.4%至43.17美元，因美国就业数据强劲强化美联储进一步加息预期。",
-      "title": "Commodity Corner: Oil steadies after sharp rally; gold slips on stronger US labour market signals",
-      "url": "https://www.tradingview.com/news/moneycontrol:75530d4c6094b:0-commodity-corner-oil-steadies-after-sharp-rally-gold-slips-on-stronger-us-labour-market-signals/"
-    },
-    {
-      "published_at": "2026-12-02",
-      "source": "FXStreet",
-      "summary": "金价周三亚洲早盘跌至约3605美元/盎司，因美国10月JOLTS职位空缺增至773.9万、创两年多最大月增，强化美联储加息预期并提振美元；市场等待周五11月非农就业报告以判断美联储利率路径。",
-      "title": "Gold declines to near $3,600 on stronger US jobs data",
-      "url": "https://www.fxstreet.com/news/gold-declines-to-near-3-600-on-stronger-us-jobs-data-202612012320"
-    },
-    {
-      "published_at": "2026-12-02",
-      "source": "Reuters",
-      "summary": "美股周二强劲上涨，AI反弹延续，芯片股大涨5%，纳指与标普500创两周新高；美国10月JOLTS职位空缺与11月ISM制造业数据均超预期，推高美债收益率与美元。",
-      "title": "TRADING DAY: A story of AI and economic resilience",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-01/"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-03 01:25"
+    "updated_at": "2026-12-03 03:25"
   }
 }
