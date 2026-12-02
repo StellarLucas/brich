@@ -3,6 +3,13 @@
     {
       "published_at": "2026-12-02",
       "source": "Reuters",
+      "summary": "ADP 数据显示美国 11 月私营部门新增就业 7.6 万人，略低于预期的 8 万人，10 月数据由 8.6 万下修至 6.7 万；教育医疗新增 4 万人领跑，制造业与专业服务各减 5 千人；市场等待周五 11 月非农就业报告。",
+      "title": "US private payrolls increase moderately in November, ADP says",
+      "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "Reuters",
       "summary": "伯克希尔宣布传奇投资人沃伦·巴菲特12月1日去世，享年96岁；他2025年底卸任CEO、2026年9月卸任董事长，由Greg Abel接任CEO、其子Howard接任董事长；伯克希尔盘后股价跌约1.1%。",
       "title": "Berkshire Hathaway says Warren Buffett has passed away at 96",
       "url": "https://www.reuters.com/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/"
@@ -132,17 +139,10 @@
       "summary": "全球多家央行转向加息：美联储12月加息25基点概率约98%、英国央行11月已加息至4.00%、韩国央行11月26日加息至3.25%、日本央行12月18日料加息至1.50%；中国人民银行则维持低利率支持经济。",
       "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
       "url": "http://www.baystreet.ca/commodities/9133/global-central-banks-hike-interest-rates-amid-high-energy-prices"
-    },
-    {
-      "published_at": "2026-12-01",
-      "source": "WSJ",
-      "summary": "亚股走势分化，有关放缓AI发展的呼声令科技股涨势降温；油价延续涨势，沙特联军称拦截两枚胡塞武装射向利雅得的导弹；现货金约3635美元。",
-      "title": "Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally",
-      "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-call-for-ai-development-slowdown-cools-tech-rally-ae693806"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-02 21:25"
+    "updated_at": "2026-12-02 23:25"
   }
 }
