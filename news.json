@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-02",
       "source": "Reuters",
+      "summary": "巴菲特去世后，路透评述其长期投资与直言风格在当下复杂市场与 AI 狂热中比以往更具现实意义；伯克希尔在其六十年掌舵下由一家挣扎的纺织公司成长为万亿美元集团，过去六个月股价涨约 21%，同期标普 500 跌约 2%。",
+      "title": "Buffett's long-term investing style more relevant now than ever",
+      "url": "https://www.reuters.com/business/retail-consumer/buffetts-long-term-investing-style-more-relevant-now-than-ever-2026-12-02/"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "Reuters",
+      "summary": "纳斯达克 100 期指周三跌 1%，AI 反弹动能减弱，市场重新评估美联储下周大幅加息的可能性；Rocket Companies 将于 12 月 4 日纳入标普 500，股价涨 6.5%。",
+      "title": "Nasdaq futures slip as AI rebound loses momentum",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "Reuters",
+      "summary": "巴菲特周二去世，享年 96 岁，金融界深切悼念；路透晨间专栏称，这也是投资者停下来思考炒作与长期价值之别的时刻——正是巴菲特职业生涯的写照。",
+      "title": "Morning Bid: Homage to Omaha",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-02/"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "Reuters",
       "summary": "ADP 数据显示美国 11 月私营部门新增就业 7.6 万人，略低于预期的 8 万人，10 月数据由 8.6 万下修至 6.7 万；教育医疗新增 4 万人领跑，制造业与专业服务各减 5 千人；市场等待周五 11 月非农就业报告。",
       "title": "US private payrolls increase moderately in November, ADP says",
       "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
@@ -118,31 +139,10 @@
       "summary": "美股周二强劲上涨，AI反弹延续，芯片股大涨5%，纳指与标普500创两周新高；美国10月JOLTS职位空缺与11月ISM制造业数据均超预期，推高美债收益率与美元。",
       "title": "TRADING DAY: A story of AI and economic resilience",
       "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-01/"
-    },
-    {
-      "published_at": "2026-12-01",
-      "source": "CNA",
-      "summary": "全球股市周二上涨，AI股延续反弹，纳指在创下2008年以来最差11月后回升；美债收益率随油价走高，10年期升至5.04%，市场笃定美联储12月9日加息，关注周五非农就业报告。",
-      "title": "AI stocks rebound, yields rise ahead of jobs data",
-      "url": "https://www.channelnewsasia.com/business/ai-stocks-rebound-yields-rise-ahead-jobs-data-6594806"
-    },
-    {
-      "published_at": "2026-12-01",
-      "source": "The Edge",
-      "summary": "12月1日WTI大涨4.87%至86.41美元/桶、布伦特涨4.81%至94.79美元，因波斯湾油轮遇袭推高供应担忧；12月期金收跌1.03%至3600.40美元/盎司。",
-      "title": "Commodities Wrap 1 December: WTI Jumps 4.87% While Gold Reverses Lower",
-      "url": "https://edgeconsultancykw.com/commodities-wrap-1-december-2026/"
-    },
-    {
-      "published_at": "2026-12-01",
-      "source": "Baystreet",
-      "summary": "全球多家央行转向加息：美联储12月加息25基点概率约98%、英国央行11月已加息至4.00%、韩国央行11月26日加息至3.25%、日本央行12月18日料加息至1.50%；中国人民银行则维持低利率支持经济。",
-      "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
-      "url": "http://www.baystreet.ca/commodities/9133/global-central-banks-hike-interest-rates-amid-high-energy-prices"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-02 23:25"
+    "updated_at": "2026-12-03 01:25"
   }
 }
