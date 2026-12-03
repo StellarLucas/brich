@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-03",
+      "source": "TradingView",
+      "title": "Gold Soars Amid Plunge In Cryptocurrency, Slump In Crude Oil",
+      "url": "https://www.tradingview.com/news/dpa_afx:5ca08e8cc2b57:0-gold-soars-amid-plunge-in-cryptocurrency-slump-in-crude-oil/",
+      "summary": "金价周四大涨，现货金涨2.4%至3754.20美元，COMEX白银涨3.71%至46.06美元；美国国家安全局要求科技巨头加快升级抗量子加密架构，引发加密资产抛售、资金涌向黄金避险；WTI原油跌2.46%至84.85美元，美国原油库存连续第四周增加。"
+    },
+    {
+      "published_at": "2026-12-03",
+      "source": "Barchart",
+      "title": "Dollar and Gold Rally on Risk Aversion",
+      "url": "https://www.barchart.com/story/news/9128065/dollar-and-gold-rally-on-risk-aversion",
+      "summary": "美元指数周四升至一年九个月新高，比特币跌至两年多低位与美股走弱推升避险需求；美国上周初请失业金意外降至18.1万人、57年来最低，11月ISM服务业指数升至55.8、九个月最快；COMEX黄金涨2.48%、白银涨3.71%，市场定价美联储12月9日加息25基点概率100%。"
+    },
+    {
+      "published_at": "2026-12-03",
+      "source": "TradingView",
+      "title": "Commodity Corner: Crude oil rises for third day on US-Iran tensions; gold gains on weak US jobs data",
+      "url": "https://www.tradingview.com/news/moneycontrol:5528c3668094b:0-commodity-corner-crude-oil-rises-for-third-day-on-us-iran-tensions-gold-gains-on-weak-us-jobs-data/",
+      "summary": "布伦特原油连涨第三天，2月合约逼近96美元，此前两日累计涨超5%，美伊在霍尔木兹海峡冲突升级；金价一度涨2%至3680美元附近，因ADP就业数据弱于预期缓解加息担忧；美元指数创21个月新高，欧元兑美元跌至1.0832。"
+    },
+    {
+      "published_at": "2026-12-03",
+      "source": "Devdiscourse",
+      "title": "GLOBAL MARKETS-Tech stocks lag as traders weigh AI trade, Fed path",
+      "url": "https://www.devdiscourse.com/article/international/4015543-global-markets-tech-stocks-lag-as-traders-weigh-ai-trade-fed-path?amp",
+      "summary": "标普500与纳指周三终结三连涨，科技股跑输大盘，道指涨0.63%、纳指跌0.45%，英伟达跌3%；ADP显示11月私营就业新增7.6万人，低于预期，市场等待周五非农；10年期美债收益率升至5.08%，12月9日美联储加息25基点概率近100%。"
+    },
+    {
+      "published_at": "2026-12-03",
       "source": "The Motley Fool",
       "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors.",
       "url": "https://www.fool.com/investing/2026/12/03/a-dec-9-fed-rate-hike-looks-almost-certain-heres-what-could-still-surprise-stock-investors/",
@@ -111,38 +139,10 @@
       "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large",
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
       "summary": "亚股周四早盘小幅上涨、六连涨在望，MSCI亚太（除日本）涨0.2%、韩股涨0.8%、日经涨0.5%；英伟达CEO黄仁勋国会作证后股价盘后跌1%，市场定价美联储12月9日加息25基点概率91.3%，美元指数守在21个月高位。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "Devdiscourse",
-      "title": "GLOBAL MARKETS-Stocks up for sixth day, but Nvidia and Fed concerns temper mood",
-      "url": "https://www.devdiscourse.com/article/international/4015710-global-markets-stocks-up-for-sixth-day-but-nvidia-and-fed-concerns-temper-mood",
-      "summary": "全球股市进入第六天反弹但动能减弱，MSCI亚太（除日本）涨1%、韩股涨3.1%、日经涨1.6%，标普500期指转涨0.1%；港股恒生跌0.9%、沪深300跌0.6%，中国服务业PMI显示11月扩张加快；美联储加息预期与英伟达听证持续压制信心。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "WSJ",
-      "title": "Asian Stocks Rise as Tech Rally Resumes",
-      "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85",
-      "summary": "亚股周四上涨，科技股反弹领涨：韩国KOSPI涨1.6%、日经涨0.9%、台股涨1.1%，软银涨6.0%；油价因中东紧张局势继续走高，布伦特95.53美元、WTI 87.14美元；金价约3650美元，仍受美联储加息预期压制。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "WSJ",
-      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
-      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b",
-      "summary": "美债与欧元区国债收益率齐升，反映股市乐观、经济数据韧性及美联储与欧洲央行12月各加息一次的预期；ADP显示美国11月私营就业新增7.6万人；市场定价美联储到明年6月累计加息81基点，周五非农报告是关键变量。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "Global Banking & Finance",
-      "title": "Asian Markets Rally for Sixth Day as Nvidia, Fed Actions Weigh",
-      "url": "https://www.globalbankingandfinance.com/asian-market-rebound-battles-sixth-day-nvidia-fed-loom-large/",
-      "summary": "亚股周四早盘小幅上涨，MSCI亚太（除日本）指数涨0.2%、韩股涨0.8%、日经涨0.5%，六连涨在望；但标普500期指跌0.5%，英伟达国会作证与美联储加息预期压制信心；市场定价美联储12月9日加息25基点概率91.3%，美元指数守在104.92的21个月高位。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-04 03:25"
+    "updated_at": "2026-12-04 05:25"
   }
 }
