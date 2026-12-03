@@ -2,6 +2,20 @@
   "items": [
     {
       "published_at": "2026-12-03",
+      "source": "Reuters",
+      "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
+      "summary": "亚股周四早盘小幅上涨、六连涨在望，MSCI亚太（除日本）涨0.2%、韩股涨0.8%、日经涨0.5%；英伟达CEO黄仁勋国会作证后股价盘后跌1%，市场定价美联储12月9日加息25基点概率91.3%，美元指数守在21个月高位。"
+    },
+    {
+      "published_at": "2026-12-03",
+      "source": "Devdiscourse",
+      "title": "GLOBAL MARKETS-Stocks up for sixth day, but Nvidia and Fed concerns temper mood",
+      "url": "https://www.devdiscourse.com/article/international/4015710-global-markets-stocks-up-for-sixth-day-but-nvidia-and-fed-concerns-temper-mood",
+      "summary": "全球股市进入第六天反弹但动能减弱，MSCI亚太（除日本）涨1%、韩股涨3.1%、日经涨1.6%，标普500期指转涨0.1%；港股恒生跌0.9%、沪深300跌0.6%，中国服务业PMI显示11月扩张加快；美联储加息预期与英伟达听证持续压制信心。"
+    },
+    {
+      "published_at": "2026-12-03",
       "source": "WSJ",
       "title": "Asian Stocks Rise as Tech Rally Resumes",
       "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85",
@@ -125,24 +139,10 @@
       "summary": "花旗预计美联储除12月加息25基点外，明年1月还会再加息25基点，因近期美国经济数据明显偏鹰；此前花旗认为12月加息将是本轮加息周期的最后一次。",
       "title": "Citigroup adds January Fed hike after run of hawkish data",
       "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/"
-    },
-    {
-      "published_at": "2026-12-02",
-      "source": "Reuters",
-      "summary": "路透调查的93位经济学家一致预计美联储12月9日加息25基点至4.00%–4.25%，近六成预计明年一季度还会再加息；通胀近两倍于2%目标，核心通胀处于约三年高位。",
-      "title": "Fed to raise interest rates this month and again early next year",
-      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
-    },
-    {
-      "published_at": "2026-12-02",
-      "source": "Reuters",
-      "summary": "英镑守在20个月低位附近，兑美元约1.3017；市场定价英国央行12月17日加息25基点概率超84%，美联储12月9日加息几成定局，美元指数升至21个月高位。",
-      "title": "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month",
-      "url": "https://www.reuters.com/world/uk/sterling-holds-near-20-month-low-ahead-of-boe-fed-rate-decisions-this-month-2026-12-02/"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-03 13:26"
+    "updated_at": "2026-12-03 15:26"
   }
 }
