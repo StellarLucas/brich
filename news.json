@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-03",
+      "source": "Reuters",
+      "title": "Key takeaways from Nvidia's testimony in Congress",
+      "url": "https://www.reuters.com/world/china/key-takeaways-nvidias-testimony-congress-2026-12-03/",
+      "summary": "英伟达CEO黄仁勋与总法律顾问在国会作证时说法不一，议员称公司出口管制合规无人真正负责；黄仁勋承认部分芯片被转运至中国，今日还将出席参议院公开听证。"
+    },
+    {
+      "published_at": "2026-12-03",
+      "source": "Reuters",
+      "title": "Euro zone services growth constrained by high costs and political uncertainty, PMI shows",
+      "url": "https://www.reuters.com/world/europe/euro-zone-services-growth-constrained-by-high-costs-political-uncertainty-pmi-2026-12-03/",
+      "summary": "欧元区11月通胀回落至3.7%，仍近目标两倍，服务业增长受高成本与政治不确定性拖累；多数经济学家预计欧洲央行12月17日完成本轮最后一次加息。"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "Reuters",
+      "title": "Fed to raise interest rates this month and again early next year",
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+      "summary": "路透调查93位经济学家一致预计美联储12月9日加息25基点至4.00%–4.25%，近六成预计明年一季度还会再加一次，较一个月前预期明显转鹰。"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "Reuters",
+      "title": "ECB chief economist tells Die Zeit he backs December rate hike",
+      "url": "https://www.reuters.com/business/finance/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-2026-12-02/",
+      "summary": "欧洲央行首席经济学家莱恩支持12月17日加息，市场已基本完全定价此次加息，并预期明年至少再加一次。"
+    },
+    {
+      "published_at": "2026-12-03",
       "source": "Anadolu Agency",
       "title": "Global markets trade mixed amid cautious optimism due to Middle East tensions, stronger dollar",
       "url": "https://aa.com.tr/en/economy/global-markets-trade-mixed-amid-cautious-optimism-due-to-middle-east-tensions-stronger-dollar/4146343",
@@ -111,38 +139,10 @@
       "summary": "道指涨0.6%、逾300点，标普500基本收平，纳指跌0.5%；英伟达因华盛顿调查跌超3%，Salesforce因业绩指引不及预期盘后跌近10%；Rocket Companies将纳入标普500，股价大涨。",
       "title": "Stock Market Today: Dow Jumps 300 Points As Nvidia Slides; Salesforce Slumps On Weak Outlook",
       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-ceo-huang-okta-credo-marvell-earnings/"
-    },
-    {
-      "published_at": "2026-12-02",
-      "source": "OilPrice",
-      "summary": "全球央行重回加息：摩根大通追踪的37家主要央行中有17家正在加息；美联储12月再加息25基点概率约98%，英国央行12月17日再加息概率约80%，欧洲央行料年内第三次加息，日本央行12月18日料加至1.50%。",
-      "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
-      "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html"
-    },
-    {
-      "published_at": "2026-12-02",
-      "source": "WSJ",
-      "summary": "亚洲股市因英伟达CEO黄仁勋国会作证回吐涨幅：韩国KOSPI收窄至涨1.3%，日经涨0.7%，台股转跌0.8%，恒生跌1.1%；布伦特约96美元、WTI约86.71美元；瑞银预计金价2027年均价4500美元、年底目标5000美元。",
-      "title": "Asian Equities Off Their Highs After Nvidia CEO's Testimony",
-      "url": "https://www.wsj.com/finance/stocks/asian-equities-climb-as-ai-optimism-persists-6458d996"
-    },
-    {
-      "published_at": "2026-12-02",
-      "source": "Reuters",
-      "summary": "花旗预计美联储除12月加息25基点外，明年1月还会再加息25基点，因近期美国经济数据明显偏鹰；此前花旗认为12月加息将是本轮加息周期的最后一次。",
-      "title": "Citigroup adds January Fed hike after run of hawkish data",
-      "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/"
-    },
-    {
-      "published_at": "2026-12-01",
-      "source": "Anadolu Agency",
-      "title": "Global central banks set for hawkish year-end rate decisions amid persistent inflation",
-      "url": "https://aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939",
-      "summary": "年底全球主要央行密集议息、整体偏鹰：美联储12月9日加息25基点几成定局，欧洲央行12月17日加息概率95%、英国央行85%、日本央行87%；澳洲央行料暂停、新西兰央行或降息25基点；全球央行同步收紧成年末主线。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-03 19:25"
+    "updated_at": "2026-12-03 21:25"
   }
 }
