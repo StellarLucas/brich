@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-04",
+      "source": "Bloomberg",
+      "title": "Stocks Tumble on Tech Worries, Weak Payrolls Data: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/stocks-tumble-on-tech-worries,-weak-payrolls-data:-markets-wrap/92485213",
+      "summary": "美股周五收跌，纳指100跌2.7%、标普500跌1.4%，AI盈利担忧与11月非农意外减少6000人叠加；10年期美债收益率回落至约4.99%，比特币跌4.7%至近三年低位，布伦特原油跌破91美元。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "The Business Times",
+      "title": "SK Hynix, Samsung Electronics gain over 4%; Asian stocks rise as Korea rallies, Bitcoin sinks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sk-hynix-samsung-electronics-gain-over-4-asian-stocks-rise-korea-rallies-bitcoin-sinks",
+      "summary": "亚洲股市周五上涨，芯片股提振MSCI亚太指数涨0.5%，韩国Kospi涨2.5%、较11月25日低点反弹超20%进入技术性牛市；SK海力士与三星电子各涨超4%，比特币徘徊在两年低位附近。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "ANI",
+      "title": "Indian Markets Open Higher Ahead Of The Crucial RBI Policy Decision",
+      "url": "https://newsable.asianetnews.com/business/indian-markets-open-higher-ahead-of-the-crucial-rbi-policy-decision-articleshow-oz8glk2",
+      "summary": "印度股市周五高开，市场聚焦印度央行货币政策决议，基准情形为加息25基点至5.75%，也不排除一次性加息50基点；布伦特原油约92.14美元，金价下跌。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "Equiti",
+      "title": "Week Ahead: Fed Decision, US CPI and Central Bank Outlook",
+      "url": "https://www.equiti-me.com/jo-en/news/trade-reviews/week-ahead-fed-rate-decision-us-inflation-central-banks/",
+      "summary": "下周全球央行密集议息：美联储12月9日几乎确定加息25基点，焦点转向2027年加息路径与点阵图；欧元区通胀回落至3.7%，加拿大三季度GDP超预期增长2.2%，市场关注各央行后续紧缩节奏。"
+    },
+    {
+      "published_at": "2026-12-03",
+      "source": "TradingView",
+      "title": "Gold Soars Amid Plunge In Cryptocurrency, Slump In Crude Oil",
+      "url": "https://www.tradingview.com/news/dpa_afx:5ca08e8cc2b57:0-gold-soars-amid-plunge-in-cryptocurrency-slump-in-crude-oil/",
+      "summary": "金价周四飙升，COMEX期金涨2.40%至3754.20美元，白银涨3.71%；加密货币抛售与原油下跌推升避险需求，路透调查93位经济学家一致预计美联储下周加息25基点，近六成预计12月后还会再加。"
+    },
+    {
+      "published_at": "2026-12-04",
       "source": "Barchart",
       "title": "Stocks Slump as the Rout in Tech and Bitcoin Deepens",
       "url": "https://www.barchart.com/story/news/9143231/stocks-slump-as-the-rout-in-tech-and-bitcoin-deepens",
@@ -104,45 +139,10 @@
       "summary": "比特币本周跌12%至约52000美元、接近两年低位，加密资产市值一日蒸发约2000亿美元；NSA与科技巨头警告AI与量子计算威胁现有加密体系，抗量子概念资产与网络安全股大涨，Palo Alto、CrowdStrike、Zscaler隔夜各涨约14%。",
       "title": "Fear AI could break encryption sends investors chasing quantum-safe assets",
       "url": "https://www.reuters.com/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Reuters",
-      "summary": "华尔街日报称OpenAI四季度收入未达内部目标，纳指期货跌近2%、欧股料低开；软银股价日内先涨15%后跌10.3%，为2000年3月以来最大单日震荡；比特币续跌3.5%至51835美元，创两年低位附近。",
-      "title": "From AI jitters to crypto nerves",
-      "url": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-12-04/"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "TradingView",
-      "summary": "现货金周五早盘涨约0.3%至3750美元附近，白银约46美元、近两周高位；周四COMEX金收涨2.52%至3743.80美元、白银涨3.82%；布伦特原油约93美元、WTI约84.38美元，基本持平。",
-      "title": "Gold and silver extend recovery after sharp rally; oil steady",
-      "url": "https://www.tradingview.com/news/cnbctv:af21cd536094b:0/"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "LGT",
-      "summary": "亚洲股市周五大跌，MSCI亚太指数跌2.1%，韩国Kospi跌5%、日经跌2.8%、台股跌2.6%，OpenAI收入不及预期重燃AI投资回报疑虑；印度央行意外加息50基点至6%；美元指数创20个月新高，现货金回落至约3652美元，市场等待今晚非农数据。",
-      "title": "Markets nervous before US nonfarm payrolls",
-      "url": "https://www.lgt.com/global-en/market-view/markets-nervous-before-us-nonfarm-payrolls-390088"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Reuters",
-      "summary": "亚洲股市周五反弹，MSCI亚太指数涨1.1%创三周新高、日经涨0.7%、韩国Kospi涨2.7%，有望连续第二周上涨；比特币再跌2.5%至52358美元，延续隔夜9%的跌势；市场等待今晚非农数据，预期新增9万人，强劲数据或推动美联储更激进加息。",
-      "title": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "TradingView",
-      "summary": "油价周五企稳，布伦特约93美元、WTI约84美元，周四曾跌2.5%，美伊在霍尔木兹海峡的冲突与供应充裕预期拉锯；金价守住涨幅、约3735美元，本周有望涨超2%、连续第二周上涨，加密资产抛售推升避险需求。",
-      "title": "Commodity Corner: Oil steadies on US-Iran tensions; gold holds gains on safe-haven demand",
-      "url": "https://www.tradingview.com/news/moneycontrol:67a060a20094b:0-commodity-corner-oil-steadies-on-us-iran-tensions-gold-holds-gains-on-safe-haven-demand/"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-05 01:25"
+    "updated_at": "2026-12-05 03:25"
   }
 }
