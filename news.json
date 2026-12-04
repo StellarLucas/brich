@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-04",
+      "source": "Barchart",
+      "title": "Stocks Slump as the Rout in Tech and Bitcoin Deepens",
+      "url": "https://www.barchart.com/story/news/9143231/stocks-slump-as-the-rout-in-tech-and-bitcoin-deepens",
+      "summary": "美股周五大跌，标普500跌1.16%、纳指100跌2.37%，AI盈利担忧与比特币跌至两年半低位加剧避险；11月非农意外减少6000人，10年期美债收益率回落至5.00%，市场仍完全定价下周加息25基点。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "CNBC TV18",
+      "title": "Economists see Fed hiking twice more over coming months",
+      "url": "https://www.cnbctv18.com/market/economists-see-fed-hiking-twice-more-over-coming-months-20048655.htm",
+      "summary": "彭博调查显示，经济学家预计美联储未来四个月至少再加息两次，12月8–9日会议几乎一致预期加息25基点至4%–4.25%；近八成受访者认为通胀风险偏上行，联储青睐的通胀指标10月同比升3.8%。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "Barchart",
+      "title": "Dollar and Gold Rally on Risk Aversion",
+      "url": "https://www.barchart.com/story/news/9128065/dollar-and-gold-rally-on-risk-aversion",
+      "summary": "美元指数周四升至一年半新高，周初请失业金降至57年低位、11月ISM服务业创9个月最快扩张，支撑加息预期；金价周四收涨2.48%至两年高位附近，白银涨3.71%，比特币暴跌与股市走弱推升避险需求。"
+    },
+    {
+      "published_at": "2026-12-04",
       "source": "Investor's Business Daily",
       "title": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears — Slightly (Live Coverage)",
       "url": "https://www.investors.com/news/jobs-report-nov-federal-reserve-dollar-sp-500/",
@@ -118,31 +139,10 @@
       "summary": "油价周五企稳，布伦特约93美元、WTI约84美元，周四曾跌2.5%，美伊在霍尔木兹海峡的冲突与供应充裕预期拉锯；金价守住涨幅、约3735美元，本周有望涨超2%、连续第二周上涨，加密资产抛售推升避险需求。",
       "title": "Commodity Corner: Oil steadies on US-Iran tensions; gold holds gains on safe-haven demand",
       "url": "https://www.tradingview.com/news/moneycontrol:67a060a20094b:0-commodity-corner-oil-steadies-on-us-iran-tensions-gold-holds-gains-on-safe-haven-demand/"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Tribune India",
-      "summary": "印度股市周五小幅高开，Nifty涨0.11%、Sensex涨0.38%，市场聚焦印度央行货币政策决议，在通胀压力与强劲增长背景下评估加息可能；布伦特原油跌0.86%至92.14美元，卢比企稳。",
-      "title": "Indian markets open marginally higher as investors await RBI policy decision amid inflation concerns",
-      "url": "https://www.tribuneindia.com/news/business/indian-markets-open-marginally-higher-as-investors-await-rbi-policy-decision-amid-inflation-concerns/"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Investopedia",
-      "summary": "美国11月非农就业报告将于北京时间今晚21:30公布，市场预期新增8.6万人、失业率维持4.1%，RSM预计受节日招聘提振可达12.5万人；这是美联储12月9日议息前最后一项关键就业数据，上周初请失业金已降至18.1万人、57年来最低。",
-      "title": "What To Expect From the November Jobs Report on Friday",
-      "url": "https://www.investopedia.com/november-2026-jobs-report-preview-employment-federal-reserve-interest-rates-12298052"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "Reuters",
-      "summary": "NSA于12月2日要求国家安全系统运营方立即加速迁移至抗量子加密，OpenAI、Anthropic、谷歌等科技巨头联署呼吁尽快行动；专家认为量子计算机或在2029–2031年间具备破解现有公钥加密的能力，而全面迁移需数年时间。",
-      "title": "Why the race is on to protect encryption from AI and quantum computers",
-      "url": "https://www.reuters.com/legal/litigation/why-race-is-protect-encryption-ai-quantum-computers-2026-12-03/"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-04 23:25"
+    "updated_at": "2026-12-05 01:25"
   }
 }
