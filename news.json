@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "published_at": "2026-12-04",
+      "source": "Investopedia",
+      "title": "What To Expect From the November Jobs Report on Friday",
+      "url": "https://www.investopedia.com/november-2026-jobs-report-preview-employment-federal-reserve-interest-rates-12298052",
+      "summary": "美国11月非农就业报告将于北京时间今晚21:30公布，市场预期新增8.6万人、失业率维持4.1%，RSM预计受节日招聘提振可达12.5万人；这是美联储12月9日议息前最后一项关键就业数据，上周初请失业金已降至18.1万人、57年来最低。"
+    },
+    {
+      "published_at": "2026-12-03",
+      "source": "FXStreet",
+      "title": "United States: Payrolls seen rising by 130k in November - Societe Generale",
+      "url": "https://www.fxstreet.com/news/united-states-payrolls-seen-rising-by-130k-in-november-societe-generale-202612031519",
+      "summary": "法国兴业银行预计11月非农新增约13万人、高于市场共识的9万人，失业率维持4.1%；依据是地区联储调查强劲、职位空缺与失业人数之比升至1.09，劳动力需求持续超过供给。"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "QUE.com",
+      "title": "December's Big Test: Markets Bet on a Fed Rate Hike as Treasury Yields Push Toward 5%",
+      "url": "https://que.com/decembers-big-test-markets-bet-on-a-fed-rate-hike-as-treasury-yields-push-toward-5/",
+      "summary": "12月开局市场已基本定价美联储12月9日加息25基点，CME FedWatch显示加息概率近100%、50基点概率约5.7%；10年期美债收益率逼近5%，2年期升至4.77%，市场同时关注12月会议公布的点阵图与2027年利率路径。"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "Kalkine",
+      "title": "Why a Global Wave of Rate Hikes Is in Focus",
+      "url": "https://kalkine.com/news/general-news/why-a-global-wave-of-rate-hikes-is-in-focus",
+      "summary": "全球掀起加息潮：美联储领衔，欧洲央行、英国央行、日本央行、加拿大央行与印度央行本月或近期均可能加息；美元兑日元约160.8，WTI原油约86.41美元、布伦特约94.79美元，金价约3600美元，货币市场预计到2027年中还有三次加息。"
+    },
+    {
       "published_at": "2026-12-03",
       "source": "Barron's",
       "title": "Strong November Jobs Report Could Nudge Fed Toward Back-to-Back Rate Increases",
@@ -111,38 +139,10 @@
       "title": "5 Things Investors Need to Know About Thursday's Markets",
       "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159",
       "summary": "美股期货周四开盘前走弱，标普500期指跌约1%，10年期美债收益率5.03%；金价接近3800美元，油价回落、WTI跌超2%至84.93美元；比特币约52000美元，处年内低位。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "PrimerIQ",
-      "title": "Nvidia probe splits Wall Street as Asian chipmakers rally ahead of Fed hike",
-      "url": "https://app.primeriq.com/market",
-      "summary": "华盛顿对英伟达的调查扩大，纳指承压而亚洲芯片股大涨，韩国KOSPI收涨3.17%、日经涨1.61%；市场预期美联储12月9日加息25基点概率约91%，10年期美债收益率守在5.08%上方。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "FXStreet",
-      "title": "Euro holds modest gains against British Pound despite stronger UK PMI data",
-      "url": "https://www.fxstreet.com/news/euro-holds-modest-gains-against-british-pound-despite-stronger-uk-pmi-data-202612031343",
-      "summary": "欧洲央行与英国央行均被预期12月17日加息；欧洲央行官员称12月加息25基点可能性很高，英国央行副行长称12月再加息“在考虑之中但未确定”；英国12月16日通胀数据是决议前最后一项关键变量。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "Reuters",
-      "title": "Key takeaways from Nvidia's testimony in Congress",
-      "url": "https://www.reuters.com/world/china/key-takeaways-nvidias-testimony-congress-2026-12-03/",
-      "summary": "英伟达CEO黄仁勋与总法律顾问在国会作证时说法不一，议员称公司出口管制合规无人真正负责；黄仁勋承认部分芯片被转运至中国，今日还将出席参议院公开听证。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "Reuters",
-      "title": "Euro zone services growth constrained by high costs and political uncertainty, PMI shows",
-      "url": "https://www.reuters.com/world/europe/euro-zone-services-growth-constrained-by-high-costs-political-uncertainty-pmi-2026-12-03/",
-      "summary": "欧元区11月通胀回落至3.7%，仍近目标两倍，服务业增长受高成本与政治不确定性拖累；多数经济学家预计欧洲央行12月17日完成本轮最后一次加息。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-04 09:25"
+    "updated_at": "2026-12-04 11:25"
   }
 }
