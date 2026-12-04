@@ -2,6 +2,20 @@
   "items": [
     {
       "published_at": "2026-12-04",
+      "source": "Reuters",
+      "title": "GLOBAL MARKETS-Stocks slip on Nvidia filing delay",
+      "url": "https://www.devdiscourse.com/article/international/4016759-global-markets-stocks-slip-on-nvidia-filing-delay?amp",
+      "summary": "美股周五收跌，英伟达推迟季报叠加11月非农意外减少6000人，道指跌0.13%、标普500跌1.04%、纳指跌2.19%；比特币逼近5万美元两年低位，布伦特原油跌至90.42美元，10年期美债收益率回落至5.01%。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "TradingView",
+      "title": "Commodity Corner: Oil steadies on US-Iran tensions; gold holds gains on safe-haven demand",
+      "url": "https://www.tradingview.com/news/moneycontrol:67a060a20094b:0-commodity-corner-oil-steadies-on-us-iran-tensions-gold-holds-gains-on-safe-haven-demand/",
+      "summary": "布伦特原油在93美元附近企稳，美伊紧张局势与全球供应充足预期交织，本周仍有望创10月以来最大周涨幅；金价守住涨幅在3735美元附近，避险需求推动本周涨超2%。"
+    },
+    {
+      "published_at": "2026-12-04",
       "source": "Bloomberg",
       "title": "Stocks Tumble on Tech Worries, Weak Payrolls Data: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/stocks-tumble-on-tech-worries,-weak-payrolls-data:-markets-wrap/92485213",
@@ -125,24 +139,10 @@
       "summary": "美国11月非农就业报告将于北京时间今晚21:30公布，市场预期新增9万人、较10月的16.5万人放缓，失业率维持4.1%、时薪环比升0.3%；这是美联储12月9日议息前最后一项关键就业数据。",
       "title": "November Jobs Report Expected to Show Slower, Steady Hiring",
       "url": "https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Africa.Forex",
-      "summary": "南非Gold Fields将对澳洲金矿商Northern Star的收购报价提高至约256亿美元、溢价约10.8%，董事会仍在审议；布伦特原油跌约2.2%至93美元附近，美国原油库存连续第四周增加；金价涨约2.9%至3765美元附近。",
-      "title": "Oil dips, gold jumps and Gold Fields raises its bid",
-      "url": "https://africa.forex/news/brief/2026-12-04"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Reuters",
-      "summary": "比特币本周跌12%至约52000美元、接近两年低位，加密资产市值一日蒸发约2000亿美元；NSA与科技巨头警告AI与量子计算威胁现有加密体系，抗量子概念资产与网络安全股大涨，Palo Alto、CrowdStrike、Zscaler隔夜各涨约14%。",
-      "title": "Fear AI could break encryption sends investors chasing quantum-safe assets",
-      "url": "https://www.reuters.com/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-05 03:25"
+    "updated_at": "2026-12-05 05:25"
   }
 }
