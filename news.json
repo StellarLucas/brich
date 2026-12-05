@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-05",
+      "source": "The Wall Street Journal",
+      "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
+      "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad",
+      "summary": "下周全球央行密集议息，美联储周三几乎确定加息25基点，焦点是2027年加息路径与最新经济预测；加拿大、巴西、瑞士、土耳其央行同周议息，中国11月贸易与通胀数据亦受关注。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "Reuters",
+      "title": "GRAPHIC-Take Five: A final rate reckoning",
+      "url": "https://www.lse.co.uk/news/graphic-take-five-a-final-rate-reckoning-ig9k5ris9hm2z9y.html",
+      "summary": "路透前瞻：美联储领衔下周全球央行年内最后一次议息潮，期货几乎完全定价加息25基点；澳大利亚、新西兰、加拿大、瑞士央行同周议息，中国11月贸易与物价数据将检验经济成色。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "TradingView",
+      "title": "US Stocks Sell Off on AI Earnings, Disclosure Fears; Nvidia Slides More Than 7%",
+      "url": "https://www.tradingview.com/news/bloomingbit:88e26f60c094b:0-us-stocks-sell-off-on-ai-earnings-disclosure-fears-nvidia-slides-more-than-7/",
+      "summary": "美股周五普跌，纳指跌2.37%、标普500跌1.47%，英伟达因季报推迟传闻跌超7%，OpenAI收入未达目标拖累甲骨文等AI基建股；比特币跌破5万美元，10年期美债收益率仍高于5%。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "The Wall Street Journal",
+      "title": "Fed Rate-Hike Expectations Little Changed After Report",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/fed-rate-expectations-little-changed-after-report-eKZIbmBz3zUuUL3VkuSf",
+      "summary": "11月非农意外减少6000人后，衍生品交易员仍预计美联储下周加息25基点，明年至少再加息两次，2027年11月联邦基金利率或升至4.5%–4.75%。"
+    },
+    {
+      "published_at": "2026-12-05",
       "source": "CNBC TV18",
       "title": "News by CNBC TV18 on TradingView, 2026-12-05",
       "url": "https://www.tradingview.com/news/cnbctv:f99ff2008094b:0/",
@@ -111,38 +139,10 @@
       "title": "Economists see Fed hiking twice more over coming months",
       "url": "https://www.cnbctv18.com/market/economists-see-fed-hiking-twice-more-over-coming-months-20048655.htm",
       "summary": "彭博调查显示，经济学家预计美联储未来四个月至少再加息两次，12月8–9日会议几乎一致预期加息25基点至4%–4.25%；近八成受访者认为通胀风险偏上行，联储青睐的通胀指标10月同比升3.8%。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Barchart",
-      "title": "Dollar and Gold Rally on Risk Aversion",
-      "url": "https://www.barchart.com/story/news/9128065/dollar-and-gold-rally-on-risk-aversion",
-      "summary": "美元指数周四升至一年半新高，周初请失业金降至57年低位、11月ISM服务业创9个月最快扩张，支撑加息预期；金价周四收涨2.48%至两年高位附近，白银涨3.71%，比特币暴跌与股市走弱推升避险需求。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Investor's Business Daily",
-      "title": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears — Slightly (Live Coverage)",
-      "url": "https://www.investors.com/news/jobs-report-nov-federal-reserve-dollar-sp-500/",
-      "summary": "美国11月非农意外减少6000人（预期增加约8.5万），失业率降至4.0%；市场仍几乎完全定价下周加息25基点，但对明年再加息的押注略有降温；标普500低开约0.7%，10年期美债收益率回落至5.04%附近。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "Seeking Alpha",
-      "title": "The Fed's December Hike May Be The First Of Several",
-      "url": "https://seekingalpha.com/article/4974436-fed-december-hike-may-be-first-of-several",
-      "summary": "美联储12月加息25基点几成定局，但这可能只是本轮紧缩的开始；修正版泰勒规则与名义GDP水平规则均指向政策利率约4.1%，通胀仍远高于2%目标，明年或继续加息。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "The Motley Fool",
-      "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors.",
-      "url": "http://www.fool.com/investing/2026/12/03/a-dec-9-fed-rate-hike-looks-almost-certain-heres-what-could-still-surprise-stock-investors/",
-      "summary": "期货市场100%定价12月9日加息25基点至4%–4.25%，真正的悬念在新经济预测与沃什的记者会——将透露明年1月是否继续加息，以及点阵图对2027年路径的信号。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-05 13:25"
+    "updated_at": "2026-12-05 15:25"
   }
 }
