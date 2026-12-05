@@ -3,6 +3,20 @@
     {
       "published_at": "2026-12-05",
       "source": "The Wall Street Journal",
+      "title": "NYSE and Nasdaq Are About to Open Overnight. It's Only the Beginning.",
+      "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1",
+      "summary": "纳斯达克与纽交所Arca自12月6日晚9点起新增隔夜交易时段，美股进入每周23小时交易时代；常规开收盘时间不变，隔夜仅接受限价单并设价格波动限制，被视为迈向全天候交易的中途站。"
+    },
+    {
+      "published_at": "2026-12-05",
+      "source": "Reuters",
+      "title": "FOREX-Dollar drops after jobs report but set for weekly gain",
+      "url": "https://www.devdiscourse.com/article/international/4016838-forex-dollar-drops-after-jobs-report-but-set-for-weekly-gain?amp",
+      "summary": "11月非农意外减少6000人后美元回落，但仍将连续第六周上涨、创近两年最长连涨；欧元兑美元回升至1.0828，日元守在160.68附近，比特币跌至49333美元、创近三年新低。"
+    },
+    {
+      "published_at": "2026-12-05",
+      "source": "The Wall Street Journal",
       "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6",
       "summary": "美股周五大跌，纳指跌2.37%、标普500跌1.47%，道指跌396点；英伟达跌7.8%至138.81美元，甲骨文跌9.4%；OpenAI四季度收入落后内部目标，比特币跌破5万美元，为2024年以来首次。"
@@ -125,24 +139,10 @@
       "title": "FTSE 100 hits all-time high as defensive stocks cushion AI-led global tech rout",
       "url": "https://www.reuters.com/world/uk/ftse-100-hits-all-time-high-defensive-stocks-cushion-ai-led-global-tech-rout-2026-12-04/",
       "summary": "伦敦富时100指数周五突破11000点创历史新高，医疗与消费必需品股对冲AI股抛售；英镑兑美元跌至20个月低位，铜价下跌拖累矿业股。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Reuters",
-      "title": "VIEW Soft November jobs report complicates Fed math",
-      "url": "https://www.reuters.com/business/view-soft-november-jobs-report-complicates-fed-math-2026-12-04/",
-      "summary": "美国11月非农意外减少6000人，但失业率降至4%，就业市场未急剧恶化，令美联储加息决策更复杂；美债收益率回落、美元走软，股指期货下跌。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Reuters",
-      "title": "Weekly inflows return to global equity funds, led by purchases in Europe",
-      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
-      "summary": "截至12月2日当周全球股票基金净流入171.4亿美元，欧洲基金占116.5亿美元；欧元区11月通胀3.7%低于预期，全球债基连续第四周净流出，货币基金吸金1153.7亿美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 03:25"
+    "updated_at": "2026-12-06 05:25"
   }
 }
