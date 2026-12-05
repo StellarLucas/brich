@@ -2,6 +2,13 @@
   "items": [
     {
       "published_at": "2026-12-05",
+      "source": "The Wall Street Journal",
+      "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6",
+      "summary": "美股周五大跌，纳指跌2.37%、标普500跌1.47%，道指跌396点；英伟达跌7.8%至138.81美元，甲骨文跌9.4%；OpenAI四季度收入落后内部目标，比特币跌破5万美元，为2024年以来首次。"
+    },
+    {
+      "published_at": "2026-12-05",
       "source": "The Economic Times",
       "title": "5 world market themes for the week ahead",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
@@ -132,17 +139,10 @@
       "title": "Gold and silver prices extend recovery after sharp rally",
       "url": "https://www.tradingview.com/news/cnbctv:af21cd536094b:0/",
       "summary": "金银价格周五延续反弹，现货金约3750美元、白银约46美元，COMEX期金周四收涨2.52%至3743.80美元；避险需求与下周美联储议息前的不确定性支撑贵金属，油价则在93美元附近窄幅波动。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Reuters",
-      "title": "Huang's hot seat, Wall St wishful thinking and the Oracle signs off: The financial week in five charts",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/huangs-hot-seat-wall-st-wishful-thinking-oracle-signs-off-financial-week-five-2026-12-04/",
-      "summary": "路透周度复盘：英伟达CEO黄仁勋赴国会听证、纳指创2008年以来最差11月、巴菲特以96岁辞世；市场仍预期标普500明年双位数上涨，但AI资本开支过度和美联储进一步紧缩是两大潜在变数。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-05 23:25"
+    "updated_at": "2026-12-06 01:25"
   }
 }
