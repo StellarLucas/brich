@@ -2,6 +2,20 @@
   "items": [
     {
       "published_at": "2026-12-05",
+      "source": "Reuters",
+      "title": "TSMC says it has not increased investment in Arizona factory",
+      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+      "summary": "台积电澄清并未新增对亚利桑那工厂的投资，董事长魏哲家宣布的1000亿美元是7月已披露的2650亿美元总投资的一部分；白宫则坚持总额为3650亿美元。"
+    },
+    {
+      "published_at": "2026-12-03",
+      "source": "Seeking Alpha",
+      "title": "The Fed's December Hike May Be The First Of Several",
+      "url": "https://seekingalpha.com/article/4974436-fed-december-hike-may-be-first-of-several",
+      "summary": "通胀居高不下、经济支出稳健，美联储下周料加息25基点至4.00%–4.25%，且12月加息可能只是新一轮紧缩的开端。"
+    },
+    {
+      "published_at": "2026-12-05",
       "source": "Investor's Business Daily",
       "title": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears — Slightly",
       "url": "https://www.investors.com/news/jobs-report-nov-federal-reserve-dollar-sp-500/",
@@ -125,24 +139,10 @@
       "title": "GLOBAL MARKETS-Stocks slip on Nvidia filing delay",
       "url": "https://www.devdiscourse.com/article/international/4016759-global-markets-stocks-slip-on-nvidia-filing-delay?amp",
       "summary": "美股周五收跌，英伟达推迟季报叠加11月非农意外减少6000人，道指跌0.13%、标普500跌1.04%、纳指跌2.19%；比特币逼近5万美元两年低位，布伦特原油跌至90.42美元，10年期美债收益率回落至5.01%。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "TradingView",
-      "title": "Commodity Corner: Oil steadies on US-Iran tensions; gold holds gains on safe-haven demand",
-      "url": "https://www.tradingview.com/news/moneycontrol:67a060a20094b:0-commodity-corner-oil-steadies-on-us-iran-tensions-gold-holds-gains-on-safe-haven-demand/",
-      "summary": "布伦特原油在93美元附近企稳，美伊紧张局势与全球供应充足预期交织，本周仍有望创10月以来最大周涨幅；金价守住涨幅在3735美元附近，避险需求推动本周涨超2%。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Bloomberg",
-      "title": "Stocks Tumble on Tech Worries, Weak Payrolls Data: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/stocks-tumble-on-tech-worries,-weak-payrolls-data:-markets-wrap/92485213",
-      "summary": "美股周五收跌，纳指100跌2.7%、标普500跌1.4%，AI盈利担忧与11月非农意外减少6000人叠加；10年期美债收益率回落至约4.99%，比特币跌4.7%至近三年低位，布伦特原油跌破91美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-05 17:25"
+    "updated_at": "2026-12-05 19:25"
   }
 }
