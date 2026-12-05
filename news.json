@@ -3,6 +3,20 @@
     {
       "published_at": "2026-12-05",
       "source": "The Wall Street Journal",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "summary": "英伟达周五确认无法按期向美国证交会提交季报，因CEO黄仁勋等高管行为暴露内部控制“重大缺陷”，此前管理层与普华永道的内控有效性结论均不再可信；股价周五跌7.8%、盘后再跌约3%，公司称历史财报无需重述、计划在5天宽限期内补交。"
+    },
+    {
+      "published_at": "2026-12-05",
+      "source": "Reuters",
+      "title": "GLOBAL MARKETS-Stocks slip on Nvidia filing delay",
+      "url": "https://www.devdiscourse.com/article/international/4016865-global-markets-stocks-slip-on-nvidia-filing-delay?amp",
+      "summary": "全球股市周五下跌，英伟达推迟季报文件拖累科技股，纳指跌2.37%、标普500跌1.47%，MSCI全球指数跌1.27%；11月非农意外减少6000人，10年期美债收益率回落至5.01%，市场仍预计美联储下周加息25基点。"
+    },
+    {
+      "published_at": "2026-12-05",
+      "source": "The Wall Street Journal",
       "title": "NYSE and Nasdaq Are About to Open Overnight. It's Only the Beginning.",
       "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1",
       "summary": "纳斯达克与纽交所Arca自12月6日晚9点起新增隔夜交易时段，美股进入每周23小时交易时代；常规开收盘时间不变，隔夜仅接受限价单并设价格波动限制，被视为迈向全天候交易的中途站。"
@@ -65,6 +79,13 @@
     },
     {
       "published_at": "2026-12-04",
+      "source": "OECD",
+      "title": "OECD Economic Outlook, Volume 2026 Issue 2",
+      "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/china_a4b3320c.html",
+      "summary": "经合组织预计中国经济增速将从2026年的4.6%放缓至2027年4.3%、2028年4.1%；三季度同比增长4.5%，出口受益于关税休战与高科技竞争力，消费受高预防性储蓄拖累，房地产投资继续收缩。"
+    },
+    {
+      "published_at": "2026-12-04",
       "source": "IMF",
       "title": "Yields, Dollar Fall After Weak NFP; Risk Assets Waver on Negative OpenAI Reporting",
       "url": "https://www.imfconnect.org/content/dam/imf/News%20and%20Generic%20Content/GMM/latest.pdf",
@@ -118,31 +139,10 @@
       "title": "US Stocks Sell Off on AI Earnings, Disclosure Fears; Nvidia Slides More Than 7%",
       "url": "https://www.tradingview.com/news/bloomingbit:88e26f60c094b:0-us-stocks-sell-off-on-ai-earnings-disclosure-fears-nvidia-slides-more-than-7/",
       "summary": "美股周五普跌，纳指跌2.37%、标普500跌1.47%，英伟达因季报推迟传闻跌超7%，OpenAI收入未达目标拖累甲骨文等AI基建股；比特币跌破5万美元，10年期美债收益率仍高于5%。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "The Wall Street Journal",
-      "title": "Fed Rate-Hike Expectations Little Changed After Report",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/fed-rate-expectations-little-changed-after-report-eKZIbmBz3zUuUL3VkuSf",
-      "summary": "11月非农意外减少6000人后，衍生品交易员仍预计美联储下周加息25基点，明年至少再加息两次，2027年11月联邦基金利率或升至4.5%–4.75%。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Reuters",
-      "title": "Morning Bid: Stocks stumble near the finish line",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-04/",
-      "summary": "12月首周美股在AI安全担忧与英伟达国会听证中踉跄，比特币跌向5万美元，美元创21个月新高、日元跌破161，油价继续回落；市场仍押注美联储下周加息25基点。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Reuters",
-      "title": "FTSE 100 hits all-time high as defensive stocks cushion AI-led global tech rout",
-      "url": "https://www.reuters.com/world/uk/ftse-100-hits-all-time-high-defensive-stocks-cushion-ai-led-global-tech-rout-2026-12-04/",
-      "summary": "伦敦富时100指数周五突破11000点创历史新高，医疗与消费必需品股对冲AI股抛售；英镑兑美元跌至20个月低位，铜价下跌拖累矿业股。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 05:25"
+    "updated_at": "2026-12-06 07:25"
   }
 }
