@@ -51,6 +51,20 @@
     },
     {
       "published_at": "2026-12-04",
+      "source": "IMF",
+      "title": "Yields, Dollar Fall After Weak NFP; Risk Assets Waver on Negative OpenAI Reporting",
+      "url": "https://www.imfconnect.org/content/dam/imf/News%20and%20Generic%20Content/GMM/latest.pdf",
+      "summary": "非农意外减少6000人后美债收益率与美元回落，但12月加息仍基本定价；OpenAI收入不及目标拖累亚洲科技股，韩国Kospi跌5%、日经跌约3%，日元逼近161、比特币一度跌7%。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "Bloomberg",
+      "title": "Stocks Tumble on Tech Worries, Weak Payrolls Data: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/stocks-tumble-on-tech-worries,-weak-payrolls-data:-markets-wrap/92485213",
+      "summary": "美股周五延续跌势，纳指100跌2.7%、标普500跌1.4%，OpenAI收入未达目标与英伟达推迟财报传闻加剧AI交易担忧；比特币跌4.7%创近三年新低，布伦特跌破91美元，欧洲Stoxx 600连涨七日。"
+    },
+    {
+      "published_at": "2026-12-04",
       "source": "TradingView",
       "title": "Wall Street mixed as OpenAI concerns hit tech; nonfarm payrolls unexpectedly dip",
       "url": "https://www.tradingview.com/news/seekingalpha:d0c35e377094b:0-wall-street-mixed-as-openai-concerns-hit-tech-nonfarm-payrolls-unexpected-dip/",
@@ -125,24 +139,10 @@
       "title": "Weekly inflows return to global equity funds, led by purchases in Europe",
       "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
       "summary": "截至12月2日当周全球股票基金净流入171.4亿美元，欧洲基金占116.5亿美元；欧元区11月通胀3.7%低于预期，全球债基连续第四周净流出，货币基金吸金1153.7亿美元。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Nikkei Asia",
-      "title": "India raises rates by 50 basis points to 6%, biggest hike in 4 years",
-      "url": "https://asia.nikkei.com/economy/central-banks/india-raises-rates-by-50-basis-points-to-6-biggest-hike-in-4-years",
-      "summary": "印度央行周五加息50基点至6%，为四年多来最大单次加息，以遏制突破6%容忍上限的通胀；同时将2026-27财年GDP增长预测上调至7.5%，为连续第二次加息，累计加息75基点。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "TradingView",
-      "title": "Gold and silver prices extend recovery after sharp rally",
-      "url": "https://www.tradingview.com/news/cnbctv:af21cd536094b:0/",
-      "summary": "金银价格周五延续反弹，现货金约3750美元、白银约46美元，COMEX期金周四收涨2.52%至3743.80美元；避险需求与下周美联储议息前的不确定性支撑贵金属，油价则在93美元附近窄幅波动。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 01:25"
+    "updated_at": "2026-12-06 03:25"
   }
 }
