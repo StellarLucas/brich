@@ -2,6 +2,13 @@
   "items": [
     {
       "published_at": "2026-12-05",
+      "source": "The Economic Times",
+      "title": "5 world market themes for the week ahead",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
+      "summary": "下周美联储领衔全球央行议息潮，加息25基点几成定局，焦点是2027年利率路径；美国科技巨头就数字加密发出罕见警告，AI板块再受冲击；中国11月贸易与通胀数据将检验经济成色。"
+    },
+    {
+      "published_at": "2026-12-05",
       "source": "Upstox",
       "title": "Crude oil prices drop below $92/bbl; COMEX gold rallies 5% over the week, silver also surges; key details",
       "url": "https://upstox.com/news/market-news/commodities/crude-oil-prices-drop-below-92-bbl-comex-gold-rallies-5-over-the-week-silver-also-surges-key-details/article-204530/",
@@ -34,6 +41,20 @@
       "title": "News by CNBC TV18 on TradingView, 2026-12-05",
       "url": "https://www.tradingview.com/news/cnbctv:f99ff2008094b:0/",
       "summary": "美股周五大跌，道指跌400点、标普500跌1.5%、纳指跌2.4%，英伟达暴跌8%拖累芯片股；OpenAI收入未达目标加剧AI盈利担忧，比特币跌破5万美元创两年新低；11月非农意外减少6000人，但市场仍预计美联储下周加息25基点。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "TradingView",
+      "title": "Wall Street mixed as OpenAI concerns hit tech; nonfarm payrolls unexpectedly dip",
+      "url": "https://www.tradingview.com/news/seekingalpha:d0c35e377094b:0-wall-street-mixed-as-openai-concerns-hit-tech-nonfarm-payrolls-unexpected-dip/",
+      "summary": "美股周五涨跌互现，OpenAI收入未达目标拖累科技股，纳指跌1.5%、标普500跌0.8%，道指微涨；11月非农意外减少6000人，10年期美债收益率回落至5.05%。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "Kiplinger",
+      "title": "November Jobs Report Disappoints, but a Rate Hike Is Still Expected",
+      "url": "https://digital.kiplinger.com/story/rc5EeQQjRPropAwsCoPtr6/content.html",
+      "summary": "美国11月非农意外减少6000人、失业率降至4%，9月与10月数据合计下修7.8万人；市场仍预计美联储下周加息25基点，期货定价概率升至95%。"
     },
     {
       "published_at": "2026-12-04",
@@ -118,31 +139,10 @@
       "title": "Huang's hot seat, Wall St wishful thinking and the Oracle signs off: The financial week in five charts",
       "url": "https://www.reuters.com/commentary/reuters-open-interest/huangs-hot-seat-wall-st-wishful-thinking-oracle-signs-off-financial-week-five-2026-12-04/",
       "summary": "路透周度复盘：英伟达CEO黄仁勋赴国会听证、纳指创2008年以来最差11月、巴菲特以96岁辞世；市场仍预期标普500明年双位数上涨，但AI资本开支过度和美联储进一步紧缩是两大潜在变数。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Reuters",
-      "title": "GLOBAL MARKETS-Stocks slip on Nvidia filing delay",
-      "url": "https://www.devdiscourse.com/article/international/4016759-global-markets-stocks-slip-on-nvidia-filing-delay?amp",
-      "summary": "美股周五收跌，英伟达推迟季报叠加11月非农意外减少6000人，道指跌0.13%、标普500跌1.04%、纳指跌2.19%；比特币逼近5万美元两年低位，布伦特原油跌至90.42美元，10年期美债收益率回落至5.01%。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "The Weekly Investor",
-      "title": "Five Central Banks, Ten Days: The December Rate Gauntlet",
-      "url": "https://the-weekly-investor.com/articles/five-central-banks-ten-days-the-december-rate-gauntlet-1796295863122",
-      "summary": "美联储、欧洲央行、英国央行、瑞士央行与日本央行将在12月9日至18日十天内相继议息；市场预计美联储加息25基点至4.00%–4.25%，欧洲央行存款利率升至2.75%，日本央行加息概率约八成。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "Seeking Alpha",
-      "title": "The Fed's December Hike May Be The First Of Several",
-      "url": "https://seekingalpha.com/article/4974436-fed-december-hike-may-be-first-of-several",
-      "summary": "通胀居高不下、经济支出稳健，美联储下周料加息25基点至4.00%–4.25%，且12月加息可能只是新一轮紧缩的开端。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-05 21:25"
+    "updated_at": "2026-12-05 23:25"
   }
 }
