@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-06",
+      "source": "Business Standard",
+      "title": "Wall Street sinks as Nvidia plunges 7.5% on delayed filing report",
+      "url": "https://www.business-standard.com/markets/news/wall-street-sinks-as-nvidia-plunges-7-5-on-delayed-filing-report-126120600072_1.html",
+      "summary": "英伟达推迟季报文件拖累美股周五走低，英伟达跌7.5%、市值蒸发约2700亿美元，标普500跌1.42%、纳指跌2.31%；11月非农意外减少但失业率降至4.0%，市场仍预计美联储下周加息25基点。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "TipRanks",
+      "title": "The Week That Was, The Week Ahead: Macro and Markets, December 6",
+      "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-6",
+      "summary": "美股回吐感恩节周涨幅，英伟达风波再燃AI板块担忧，11月非农减少6000人，比特币跌破5万美元；周五标普500跌1.47%、纳指100跌2.59%，VIX升至21.67，10年期美债收益率约5.02%。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "AInvest",
+      "title": "Three Promises, One 5% Discount Rate",
+      "url": "https://www.ainvest.com/news/three-promises-one-5-percent-discount-rate-2612/",
+      "summary": "英伟达周五收跌7.8%并确认季报延期，下周美联储议息、博通财报与英伟达补交文件将同受5%左右10年期美债收益率检验；市场已定价美联储加息25基点至4.00%–4.25%，焦点在2027年点阵图。"
+    },
+    {
+      "published_at": "2026-12-05",
+      "source": "Upstox",
+      "title": "Crude oil prices drop below $92/bbl; COMEX gold rallies 5% over the week, silver also surges; key details",
+      "url": "https://upstox.com/news/market-news/commodities/crude-oil-prices-drop-below-92-bbl-comex-gold-rallies-5-over-the-week-silver-also-surges-key-details/article-204530/",
+      "summary": "布伦特原油期货周五收于每桶91.63美元、本周跌3.99%，供应充裕压过地缘担忧；COMEX黄金本周涨约5%、白银涨7.7%，美国11月非农意外减少6000人。"
+    },
+    {
+      "published_at": "2026-12-06",
       "source": "CNBC TV18",
       "title": "Fed, Bank of Canada to kick off year-end round of rate hikes",
       "url": "https://www.cnbctv18.com/world/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes-20049025.htm",
@@ -111,38 +139,10 @@
       "title": "GLOBAL MARKETS-Stocks slip on Nvidia filing delay",
       "url": "https://www.devdiscourse.com/article/international/4016865-global-markets-stocks-slip-on-nvidia-filing-delay?amp",
       "summary": "全球股市周五下跌，英伟达推迟季报文件拖累科技股，纳指跌2.37%、标普500跌1.47%，MSCI全球指数跌1.27%；11月非农意外减少6000人，10年期美债收益率回落至5.01%，市场仍预计美联储下周加息25基点。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "The Wall Street Journal",
-      "title": "NYSE and Nasdaq Are About to Open Overnight. It's Only the Beginning.",
-      "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1",
-      "summary": "纳斯达克与纽交所Arca自12月6日晚9点起新增隔夜交易时段，美股进入每周23小时交易时代；常规开收盘时间不变，隔夜仅接受限价单并设价格波动限制，被视为迈向全天候交易的中途站。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "Reuters",
-      "title": "FOREX-Dollar drops after jobs report but set for weekly gain",
-      "url": "https://www.devdiscourse.com/article/international/4016838-forex-dollar-drops-after-jobs-report-but-set-for-weekly-gain?amp",
-      "summary": "11月非农意外减少6000人后美元回落，但仍将连续第六周上涨、创近两年最长连涨；欧元兑美元回升至1.0828，日元守在160.68附近，比特币跌至49333美元、创近三年新低。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "The Wall Street Journal",
-      "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6",
-      "summary": "美股周五大跌，纳指跌2.37%、标普500跌1.47%，道指跌396点；英伟达跌7.8%至138.81美元，甲骨文跌9.4%；OpenAI四季度收入落后内部目标，比特币跌破5万美元，为2024年以来首次。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "The Economic Times",
-      "title": "5 world market themes for the week ahead",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
-      "summary": "下周美联储领衔全球央行议息潮，加息25基点几成定局，焦点是2027年利率路径；美国科技巨头就数字加密发出罕见警告，AI板块再受冲击；中国11月贸易与通胀数据将检验经济成色。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 19:25"
+    "updated_at": "2026-12-06 21:25"
   }
 }
