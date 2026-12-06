@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-06",
+      "source": "MarketBeat",
+      "title": "Technology Stocks To Add to Your Watchlist - December 6th",
+      "url": "https://www.marketbeat.com/instant-alerts/list-technology-stocks-to-add-to-your-watchlist-december-6th-2026-12-06/",
+      "summary": "MarketBeat12月6日科技股观察名单包括英伟达、美光、闪迪、AMD、微软、苹果和博通；英伟达周五跌11.76美元至138.81美元，博通跌26.90美元至317.18美元。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "AInvest",
+      "title": "The Fed's December Hike Is a Bet on Its Own Forecast",
+      "url": "https://www.ainvest.com/news/the-feds-december-hike-is-a-bet-on-its-own-forecast-2612/",
+      "summary": "美联储预计周三加息25基点至4.00%–4.25%，文章认为关键不在加息本身，而在其2027年通胀降至2.5%、增长保持的预测假设能否成立。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "Business Recorder",
+      "title": "Gold prices higher as weak US jobs data eases higher-rate worries",
+      "url": "https://www.brecorder.com/news/40452279",
+      "summary": "美国11月非农意外减少缓解高利率担忧，现货黄金周五涨1%至每盎司3768.97美元、料连续第二周上涨，美国2月黄金期货涨0.6%至3792.80美元。"
+    },
+    {
+      "published_at": "2026-12-06",
       "source": "Reuters",
       "title": "Saudi-Houthi hostilities weigh on most Gulf markets",
       "url": "https://www.reuters.com/world/middle-east/saudi-houthi-hostilities-weigh-most-gulf-markets-2026-12-06/",
@@ -118,31 +139,10 @@
       "title": "Markets today: crypto, gold, oil, currencies and shares on 6 December 2026",
       "url": "https://exchanges.com/markets/today",
       "summary": "12月6日比特币跌3.0%至43690美元，金价涨0.9%至每盎司3695美元，布伦特原油约91.43美元、WTI约83.11美元，美元兑欧元变化不大。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "The Economic Times",
-      "title": "Wall Street Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms",
-      "summary": "美股脆弱反弹下周面临2026年最后一次美联储会议考验，市场预计周三加息25基点，鹰派的2027年政策信号可能重燃波动；标普500周五收盘较10月6日纪录高位低约7%、年内仍涨约7%。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "TalkMarkets",
-      "title": "Equity Bulls On Thin Ice: A Fragile Recovery Meets A Hawkish Fed",
-      "url": "https://talkmarkets.com/article/equity-bulls-on-thin-ice-a-fragile-recovery-meets-a-hawkish-fed",
-      "summary": "美股上周大体持平但周五回落，标普500跌1.47%至7297.07点、纳指跌2.37%；英伟达确认推迟季报、11月非农减少6000人，市场焦点转向下周美联储议息与经济预测及周四11月CPI。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "NDTV Profit",
-      "title": "Fed, Bank Of Canada To Kick Off Year-End Round Of Rate Hikes",
-      "url": "https://www.ndtvprofit.com/economy/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes-12423666",
-      "summary": "美联储与加拿大央行本周将率先启动全球主要央行年底加息潮，市场预计美联储周三加息25基点、加拿大央行同样加息；欧洲央行与英国央行定于12月17日议息，日本央行或在12月18日跟进；焦点是美联储最新经济预测与2027年利率路径。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-07 01:25"
+    "updated_at": "2026-12-07 03:25"
   }
 }
