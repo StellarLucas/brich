@@ -2,10 +2,31 @@
   "items": [
     {
       "published_at": "2026-12-06",
+      "source": "TalkMarkets",
+      "title": "Equity Bulls On Thin Ice: A Fragile Recovery Meets A Hawkish Fed",
+      "url": "https://talkmarkets.com/article/equity-bulls-on-thin-ice-a-fragile-recovery-meets-a-hawkish-fed",
+      "summary": "美股上周大体持平但周五回落，标普500跌1.47%至7297.07点、纳指跌2.37%；英伟达确认推迟季报、11月非农减少6000人，市场焦点转向下周美联储议息与经济预测及周四11月CPI。"
+    },
+    {
+      "published_at": "2026-12-06",
       "source": "NDTV Profit",
       "title": "Fed, Bank Of Canada To Kick Off Year-End Round Of Rate Hikes",
       "url": "https://www.ndtvprofit.com/economy/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes-12423666",
       "summary": "美联储与加拿大央行本周将率先启动全球主要央行年底加息潮，市场预计美联储周三加息25基点、加拿大央行同样加息；欧洲央行与英国央行定于12月17日议息，日本央行或在12月18日跟进；焦点是美联储最新经济预测与2027年利率路径。"
+    },
+    {
+      "published_at": "2026-12-05",
+      "source": "Yardeni Quick Takes",
+      "title": "ECONOMIC WEEK AHEAD: December 7-11",
+      "url": "https://www.yardeniquicktakes.com/economic-week-ahead-december-7-11/",
+      "summary": "下周美联储周三公布利率决定与经济预测，市场已定价加息25基点至4.00%–4.25%，周四公布11月CPI；澳大利亚、加拿大、瑞士等央行同周议息，博通、Adobe与Costco财报亦受关注。"
+    },
+    {
+      "published_at": "2026-12-05",
+      "source": "Reuters",
+      "title": "US STOCKS-Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+      "url": "https://www.devdiscourse.com/article/international/4016863-us-stocks-wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries?amp",
+      "summary": "英伟达推迟季报文件拖累美股周五大跌，标普500跌1.47%、纳指跌2.37%，费城半导体指数跌6.4%、甲骨文跌9.5%；11月非农意外减少6000人，失业率降至4.0%。"
     },
     {
       "published_at": "2026-12-05",
@@ -118,31 +139,10 @@
       "title": "OECD Economic Outlook, Volume 2026 Issue 2",
       "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/china_a4b3320c.html",
       "summary": "经合组织预计中国经济增速将从2026年的4.6%放缓至2027年4.3%、2028年4.1%；三季度同比增长4.5%，出口受益于关税休战与高科技竞争力，消费受高预防性储蓄拖累，房地产投资继续收缩。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "IMF",
-      "title": "Yields, Dollar Fall After Weak NFP; Risk Assets Waver on Negative OpenAI Reporting",
-      "url": "https://www.imfconnect.org/content/dam/imf/News%20and%20Generic%20Content/GMM/latest.pdf",
-      "summary": "非农意外减少6000人后美债收益率与美元回落，但12月加息仍基本定价；OpenAI收入不及目标拖累亚洲科技股，韩国Kospi跌5%、日经跌约3%，日元逼近161、比特币一度跌7%。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Bloomberg",
-      "title": "Stocks Tumble on Tech Worries, Weak Payrolls Data: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/stocks-tumble-on-tech-worries,-weak-payrolls-data:-markets-wrap/92485213",
-      "summary": "美股周五延续跌势，纳指100跌2.7%、标普500跌1.4%，OpenAI收入未达目标与英伟达推迟财报传闻加剧AI交易担忧；比特币跌4.7%创近三年新低，布伦特跌破91美元，欧洲Stoxx 600连涨七日。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "TradingView",
-      "title": "Wall Street mixed as OpenAI concerns hit tech; nonfarm payrolls unexpectedly dip",
-      "url": "https://www.tradingview.com/news/seekingalpha:d0c35e377094b:0-wall-street-mixed-as-openai-concerns-hit-tech-nonfarm-payrolls-unexpected-dip/",
-      "summary": "美股周五涨跌互现，OpenAI收入未达目标拖累科技股，纳指跌1.5%、标普500跌0.8%，道指微涨；11月非农意外减少6000人，10年期美债收益率回落至5.05%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 13:26"
+    "updated_at": "2026-12-06 15:26"
   }
 }
