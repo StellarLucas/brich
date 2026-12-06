@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-06",
+      "source": "Christophe Barraud",
+      "title": "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
+      "url": "https://www.christophe-barraud.com/week-ahead-fomc-boc-rba-rbnz-snb-and-bcb-rate-decisions-u-s-and-china-inflation-reports-u-s-federal-funding-deadline-adb-outlook-iea-montly-report/",
+      "summary": "下周多家央行议息，包括美联储、加拿大、澳大利亚、新西兰、瑞士和巴西央行，美国与中国通胀数据、美国联邦资金期限、亚洲开发银行展望及国际能源署月报也将陆续公布。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "Emirates News Agency",
+      "title": "Bitcoin falls below $42,000 for first time since 2024",
+      "url": "https://www.wam.ae/en/article/17k7t14-bitcoin-falls-below-42000-for-first-time-since",
+      "summary": "比特币跌破42000美元、为2024年1月以来首次，盘中最多跌22%至41958美元，超过20亿美元多头仓位被清算，市值自2024年以来首次跌破1万亿美元。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "FinanceFeeds",
+      "title": "Dow Jones 50,760: Futures Reopen Into Fed Hike Week",
+      "url": "https://financefeeds.com/dow-jones-50760-sunday-futures-reopen-into-fed-hike-week-bull-51257-bear-50183/",
+      "summary": "道琼斯指数周五收于50760.79点、周内基本持平，美股期货周日晚间重开；市场预计美联储周三加息25基点，周四公布11月CPI，博通周三盘后发布财报。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "Kuwait Times",
+      "title": "Dollar strength dominates FX markets",
+      "url": "https://kuwaittimes.com/article/55054/business/dollar-strength-dominates-fx-markets/",
+      "summary": "美元指数上周触及21个月高位105.09后约报104.89，强势美元持续压制日元、英镑和欧元；市场预计美联储下周至少加息25基点，欧元兑美元约1.0826。"
+    },
+    {
+      "published_at": "2026-12-06",
       "source": "Business Standard",
       "title": "Wall Street sinks as Nvidia plunges 7.5% on delayed filing report",
       "url": "https://www.business-standard.com/markets/news/wall-street-sinks-as-nvidia-plunges-7-5-on-delayed-filing-report-126120600072_1.html",
@@ -111,38 +139,10 @@
       "title": "The Fed’s Rate Hikes Could End Sooner Than Expected",
       "url": "https://www.barrons.com/articles/fed-december-interest-rate-hike-dot-plot-51f14dc1",
       "summary": "美联储周三几乎确定加息25基点至4%–4.25%，官员对何时停止加息的分歧可能扩大；9月点阵图中10名官员认为2027年利率不高于本次加息后水平，摩根士丹利预计本次中位数预测将上移至2027年再加息一次。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "Morningstar",
-      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-      "url": "https://www.morningstar.com/news/marketwatch/20261205117/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street",
-      "summary": "股市下跌与疲弱就业报告预计仍不会阻止美联储未来数月加息，包括下周会议；核心通胀10月同比升至3.3%，野村预计美联储将连续在12月、1月和3月各加息25基点后暂停。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "Barchart",
-      "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
-      "url": "https://arabigin.com/news/story/9142024/stocks-retreat-on-concerns-over-profitability-of-the-ai-trade",
-      "summary": "美股周五走低，标普500跌1.06%、纳指100跌1.90%，AI交易盈利能力担忧升温；11月非农意外减少6000人，10年期美债收益率回落至5.04%，比特币跌超3%创两年半新低。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "The Wall Street Journal",
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "summary": "英伟达周五确认无法按期向美国证交会提交季报，因CEO黄仁勋等高管行为暴露内部控制“重大缺陷”，此前管理层与普华永道的内控有效性结论均不再可信；股价周五跌7.8%、盘后再跌约3%，公司称历史财报无需重述、计划在5天宽限期内补交。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "Reuters",
-      "title": "GLOBAL MARKETS-Stocks slip on Nvidia filing delay",
-      "url": "https://www.devdiscourse.com/article/international/4016865-global-markets-stocks-slip-on-nvidia-filing-delay?amp",
-      "summary": "全球股市周五下跌，英伟达推迟季报文件拖累科技股，纳指跌2.37%、标普500跌1.47%，MSCI全球指数跌1.27%；11月非农意外减少6000人，10年期美债收益率回落至5.01%，市场仍预计美联储下周加息25基点。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 21:25"
+    "updated_at": "2026-12-06 23:25"
   }
 }
