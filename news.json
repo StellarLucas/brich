@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "published_at": "2026-12-06",
+      "source": "NDTV Profit",
+      "title": "Fed, Bank Of Canada To Kick Off Year-End Round Of Rate Hikes",
+      "url": "https://www.ndtvprofit.com/economy/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes-12423666",
+      "summary": "美联储与加拿大央行本周将率先启动全球主要央行年底加息潮，市场预计美联储周三加息25基点、加拿大央行同样加息；欧洲央行与英国央行定于12月17日议息，日本央行或在12月18日跟进；焦点是美联储最新经济预测与2027年利率路径。"
+    },
+    {
       "published_at": "2026-12-05",
       "source": "Barchart",
       "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
@@ -132,17 +139,10 @@
       "title": "Commodity Corner: Oil steadies on US-Iran tensions; gold holds gains on safe-haven demand",
       "url": "https://www.tradingview.com/news/moneycontrol:67a060a20094b:0-commodity-corner-oil-steadies-on-us-iran-tensions-gold-holds-gains-on-safe-haven-demand/",
       "summary": "美伊紧张局势升级之际油价企稳，布伦特约93美元；金价守住涨幅，比特币等加密货币抛售后避险需求上升，白银此前一日涨3.1%。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Morningstar",
-      "title": "Explosion at Russian Nuclear-Research Facility Kills Five — Commodities Roundup",
-      "url": "https://www.morningstar.com/news/dow-jones/202612044595/explosion-at-russian-nuclear-research-facility-kills-five-commodities-roundup",
-      "summary": "俄罗斯一核研究设施爆炸致5人死亡；布伦特原油跌2.7%至90.45美元，欧洲天然气跌2.6%，期金跌0.7%至3744.40美元，全球供应改善迹象令油价承压。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 09:25"
+    "updated_at": "2026-12-06 11:25"
   }
 }
