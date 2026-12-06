@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-06",
+      "source": "Reuters",
+      "title": "Saudi-Houthi hostilities weigh on most Gulf markets",
+      "url": "https://www.reuters.com/world/middle-east/saudi-houthi-hostilities-weigh-most-gulf-markets-2026-12-06/",
+      "summary": "沙特与胡塞武装冲突拖累周日多数海湾股市，沙特基准指数跌0.3%、沙特阿美跌0.3%，卡塔尔指数收平；布伦特原油周五收于每桶91.63美元、跌1.4%。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "Reuters",
+      "title": "Standard Chartered temporarily suspends digital banking services in some markets amid security upgrades",
+      "url": "https://www.reuters.com/business/finance/standard-chartered-temporarily-suspends-digital-banking-services-some-markets-2026-12-06/",
+      "summary": "渣打银行周日表示，作为预防措施，在升级安全措施期间暂时暂停多个市场的网上及手机银行服务，受影响市场包括香港、印度、巴基斯坦、新加坡、肯尼亚、尼日利亚和博茨瓦纳。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "Barron's",
+      "title": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs",
+      "url": "https://www.barrons.com/articles/broadcom-stock-nvidia-earnings-ai-68b9c030",
+      "summary": "英伟达陷入政治风波之际，博通12月9日的财季财报重要性上升，华尔街对其AI加速器业务期望较高；摩根士丹利已将博通列为半导体首选、取代英伟达。"
+    },
+    {
+      "published_at": "2026-12-06",
       "source": "Christophe Barraud",
       "title": "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
       "url": "https://www.christophe-barraud.com/week-ahead-fomc-boc-rba-rbnz-snb-and-bcb-rate-decisions-u-s-and-china-inflation-reports-u-s-federal-funding-deadline-adb-outlook-iea-montly-report/",
@@ -118,31 +139,10 @@
       "title": "Fed, Bank Of Canada To Kick Off Year-End Round Of Rate Hikes",
       "url": "https://www.ndtvprofit.com/economy/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes-12423666",
       "summary": "美联储与加拿大央行本周将率先启动全球主要央行年底加息潮，市场预计美联储周三加息25基点、加拿大央行同样加息；欧洲央行与英国央行定于12月17日议息，日本央行或在12月18日跟进；焦点是美联储最新经济预测与2027年利率路径。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "Yardeni Quick Takes",
-      "title": "ECONOMIC WEEK AHEAD: December 7-11",
-      "url": "https://www.yardeniquicktakes.com/economic-week-ahead-december-7-11/",
-      "summary": "下周美联储周三公布利率决定与经济预测，市场已定价加息25基点至4.00%–4.25%，周四公布11月CPI；澳大利亚、加拿大、瑞士等央行同周议息，博通、Adobe与Costco财报亦受关注。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "Reuters",
-      "title": "US STOCKS-Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-      "url": "https://www.devdiscourse.com/article/international/4016863-us-stocks-wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries?amp",
-      "summary": "英伟达推迟季报文件拖累美股周五大跌，标普500跌1.47%、纳指跌2.37%，费城半导体指数跌6.4%、甲骨文跌9.5%；11月非农意外减少6000人，失业率降至4.0%。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "Barron's",
-      "title": "The Fed’s Rate Hikes Could End Sooner Than Expected",
-      "url": "https://www.barrons.com/articles/fed-december-interest-rate-hike-dot-plot-51f14dc1",
-      "summary": "美联储周三几乎确定加息25基点至4%–4.25%，官员对何时停止加息的分歧可能扩大；9月点阵图中10名官员认为2027年利率不高于本次加息后水平，摩根士丹利预计本次中位数预测将上移至2027年再加息一次。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 23:25"
+    "updated_at": "2026-12-07 01:25"
   }
 }
