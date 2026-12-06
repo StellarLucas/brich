@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-06",
+      "source": "Al Bawaba",
+      "title": "What the Fed’s December interest rate decision could mean for investors in 2027",
+      "url": "https://www.albawaba.com/business/pr/what-fed%E2%80%99s-december-interest-rate-1642816?overridden_route_name=entity.node.canonical&base_route_name=entity.node.canonical&page_manager_page=node_view&page_manager_page_variant=node_view-panels_variant-0&page_manager_page_variant_weight=0",
+      "summary": "美联储预计12月9日加息25基点至4.00%–4.25%且已被市场定价，投资者焦点转向2027年利率展望及其对科技股、黄金、加密货币和美元的影响。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "Exchanges.com",
+      "title": "Markets today: crypto, gold, oil, currencies and shares on 6 December 2026",
+      "url": "https://exchanges.com/markets/today",
+      "summary": "12月6日比特币跌3.0%至43690美元，金价涨0.9%至每盎司3695美元，布伦特原油约91.43美元、WTI约83.11美元，美元兑欧元变化不大。"
+    },
+    {
+      "published_at": "2026-12-05",
+      "source": "The Economic Times",
+      "title": "Wall Street Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms",
+      "summary": "美股脆弱反弹下周面临2026年最后一次美联储会议考验，市场预计周三加息25基点，鹰派的2027年政策信号可能重燃波动；标普500周五收盘较10月6日纪录高位低约7%、年内仍涨约7%。"
+    },
+    {
+      "published_at": "2026-12-06",
       "source": "TalkMarkets",
       "title": "Equity Bulls On Thin Ice: A Fragile Recovery Meets A Hawkish Fed",
       "url": "https://talkmarkets.com/article/equity-bulls-on-thin-ice-a-fragile-recovery-meets-a-hawkish-fed",
@@ -118,31 +139,10 @@
       "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
       "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad",
       "summary": "下周全球央行密集议息，美联储周三几乎确定加息25基点，焦点是2027年加息路径与最新经济预测；加拿大、巴西、瑞士、土耳其央行同周议息，中国11月贸易与通胀数据亦受关注。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "CNBC TV18",
-      "title": "News by CNBC TV18 on TradingView, 2026-12-05",
-      "url": "https://www.tradingview.com/news/cnbctv:f99ff2008094b:0/",
-      "summary": "美股周五大跌，道指跌400点、标普500跌1.5%、纳指跌2.4%，英伟达暴跌8%拖累芯片股；OpenAI收入未达目标加剧AI盈利担忧，比特币跌破5万美元创两年新低；11月非农意外减少6000人，但市场仍预计美联储下周加息25基点。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "FXStreet",
-      "title": "Weekly focus – US heats, Europe cools",
-      "url": "https://www.fxstreet.com/analysis/weekly-focus-us-heats-europe-cools-202612041404",
-      "summary": "欧元区11月通胀放缓至3.7%、核心通胀降至2.4%，失业率升至6.6%；美国ISM服务业指数升至55.8，中国PMI显示制造业扩张放缓、出厂价格重回下行。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "OECD",
-      "title": "OECD Economic Outlook, Volume 2026 Issue 2",
-      "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/china_a4b3320c.html",
-      "summary": "经合组织预计中国经济增速将从2026年的4.6%放缓至2027年4.3%、2028年4.1%；三季度同比增长4.5%，出口受益于关税休战与高科技竞争力，消费受高预防性储蓄拖累，房地产投资继续收缩。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 15:26"
+    "updated_at": "2026-12-06 17:26"
   }
 }
