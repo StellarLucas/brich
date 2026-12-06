@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-06",
+      "source": "CNBC TV18",
+      "title": "Fed, Bank of Canada to kick off year-end round of rate hikes",
+      "url": "https://www.cnbctv18.com/world/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes-20049025.htm",
+      "summary": "美联储与加拿大央行本周将率先启动全球主要央行年底加息潮，投资者预计美联储12月加息25基点、到明年4月再加息两次；欧洲央行与英国央行预计12月17日加息，日本央行可能12月18日跟进。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "Coinstrooper",
+      "title": "Will Oil Prices Keep Rising In December 2026?",
+      "url": "https://coinstrooper.com/blog/will-oil-prices-keep-rising-in-december-2026",
+      "summary": "布伦特原油周三在每桶95美元附近震荡，美国商业原油库存截至11月27日当周增加330万桶至4.222亿桶；霍尔木兹海峡油轮袭击风险与2027年供应过剩预测相互拉扯，EIA预计布伦特12月均价99美元、2027年86美元。"
+    },
+    {
+      "published_at": "2026-12-03",
+      "source": "TMGM",
+      "title": "ECB’s Stournaras Puts High Odds on December Hike",
+      "url": "https://www.tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-12-02",
+      "summary": "欧洲央行决策者斯图纳拉斯称12月加息可能性很高，首席经济学家莱恩亦倾向再加息；欧元区11月通胀初值降至3.7%、核心通胀降至2.4%，仍高于目标。"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "Reuters",
+      "title": "Fed to raise interest rates this month and again early next year",
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+      "summary": "路透调查93名经济学家全部预计美联储12月9日加息25基点至4.00%–4.25%，近六成预计之后还会再加息、多数认为在明年3月底前；市场已完全定价到2027年年中累计三次加息。"
+    },
+    {
+      "published_at": "2026-12-06",
       "source": "Al Bawaba",
       "title": "What the Fed’s December interest rate decision could mean for investors in 2027",
       "url": "https://www.albawaba.com/business/pr/what-fed%E2%80%99s-december-interest-rate-1642816?overridden_route_name=entity.node.canonical&base_route_name=entity.node.canonical&page_manager_page=node_view&page_manager_page_variant=node_view-panels_variant-0&page_manager_page_variant_weight=0",
@@ -111,38 +139,10 @@
       "title": "5 world market themes for the week ahead",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
       "summary": "下周美联储领衔全球央行议息潮，加息25基点几成定局，焦点是2027年利率路径；美国科技巨头就数字加密发出罕见警告，AI板块再受冲击；中国11月贸易与通胀数据将检验经济成色。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "Upstox",
-      "title": "Crude oil prices drop below $92/bbl; COMEX gold rallies 5% over the week, silver also surges; key details",
-      "url": "https://upstox.com/news/market-news/commodities/crude-oil-prices-drop-below-92-bbl-comex-gold-rallies-5-over-the-week-silver-also-surges-key-details/article-204530/",
-      "summary": "布伦特原油本周跌近4%收于91.63美元，COMEX期金周涨约5%、白银周涨7.7%；疲弱非农削弱2027年进一步加息预期，印度央行同日加息50基点至6%。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "Reuters",
-      "title": "TSMC says it has not increased investment in Arizona factory",
-      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
-      "summary": "台积电澄清并未新增对亚利桑那工厂的投资，董事长魏哲家宣布的1000亿美元是7月已披露的2650亿美元总投资的一部分；白宫则坚持总额为3650亿美元。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "Investor's Business Daily",
-      "title": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears — Slightly",
-      "url": "https://www.investors.com/news/jobs-report-nov-federal-reserve-dollar-sp-500/",
-      "summary": "美国11月非农意外减少6000人，失业率降至4%；疲弱就业报告略微缓解加息担忧，但市场仍认为美联储下周加息25基点板上钉钉，1月再加息概率从77%降至69%。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "The Wall Street Journal",
-      "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
-      "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad",
-      "summary": "下周全球央行密集议息，美联储周三几乎确定加息25基点，焦点是2027年加息路径与最新经济预测；加拿大、巴西、瑞士、土耳其央行同周议息，中国11月贸易与通胀数据亦受关注。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 17:26"
+    "updated_at": "2026-12-06 19:25"
   }
 }
