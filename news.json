@@ -2,6 +2,13 @@
   "items": [
     {
       "published_at": "2026-12-05",
+      "source": "Barchart",
+      "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
+      "url": "https://arabigin.com/news/story/9142024/stocks-retreat-on-concerns-over-profitability-of-the-ai-trade",
+      "summary": "美股周五走低，标普500跌1.06%、纳指100跌1.90%，AI交易盈利能力担忧升温；11月非农意外减少6000人，10年期美债收益率回落至5.04%，比特币跌超3%创两年半新低。"
+    },
+    {
+      "published_at": "2026-12-05",
       "source": "The Wall Street Journal",
       "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
       "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
@@ -79,6 +86,13 @@
     },
     {
       "published_at": "2026-12-04",
+      "source": "FXStreet",
+      "title": "Weekly focus – US heats, Europe cools",
+      "url": "https://www.fxstreet.com/analysis/weekly-focus-us-heats-europe-cools-202612041404",
+      "summary": "欧元区11月通胀放缓至3.7%、核心通胀降至2.4%，失业率升至6.6%；美国ISM服务业指数升至55.8，中国PMI显示制造业扩张放缓、出厂价格重回下行。"
+    },
+    {
+      "published_at": "2026-12-04",
       "source": "OECD",
       "title": "OECD Economic Outlook, Volume 2026 Issue 2",
       "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/china_a4b3320c.html",
@@ -125,24 +139,10 @@
       "title": "Explosion at Russian Nuclear-Research Facility Kills Five — Commodities Roundup",
       "url": "https://www.morningstar.com/news/dow-jones/202612044595/explosion-at-russian-nuclear-research-facility-kills-five-commodities-roundup",
       "summary": "俄罗斯一核研究设施爆炸致5人死亡；布伦特原油跌2.7%至90.45美元，欧洲天然气跌2.6%，期金跌0.7%至3744.40美元，全球供应改善迹象令油价承压。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Reuters",
-      "title": "GRAPHIC-Take Five: A final rate reckoning",
-      "url": "https://www.lse.co.uk/news/graphic-take-five-a-final-rate-reckoning-ig9k5ris9hm2z9y.html",
-      "summary": "路透前瞻：美联储领衔下周全球央行年内最后一次议息潮，期货几乎完全定价加息25基点；澳大利亚、新西兰、加拿大、瑞士央行同周议息，中国11月贸易与物价数据将检验经济成色。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "TradingView",
-      "title": "US Stocks Sell Off on AI Earnings, Disclosure Fears; Nvidia Slides More Than 7%",
-      "url": "https://www.tradingview.com/news/bloomingbit:88e26f60c094b:0-us-stocks-sell-off-on-ai-earnings-disclosure-fears-nvidia-slides-more-than-7/",
-      "summary": "美股周五普跌，纳指跌2.37%、标普500跌1.47%，英伟达因季报推迟传闻跌超7%，OpenAI收入未达目标拖累甲骨文等AI基建股；比特币跌破5万美元，10年期美债收益率仍高于5%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 07:25"
+    "updated_at": "2026-12-06 09:25"
   }
 }
