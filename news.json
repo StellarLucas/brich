@@ -9,6 +9,20 @@
     },
     {
       "published_at": "2026-12-05",
+      "source": "Barron's",
+      "title": "The Fed’s Rate Hikes Could End Sooner Than Expected",
+      "url": "https://www.barrons.com/articles/fed-december-interest-rate-hike-dot-plot-51f14dc1",
+      "summary": "美联储周三几乎确定加息25基点至4%–4.25%，官员对何时停止加息的分歧可能扩大；9月点阵图中10名官员认为2027年利率不高于本次加息后水平，摩根士丹利预计本次中位数预测将上移至2027年再加息一次。"
+    },
+    {
+      "published_at": "2026-12-05",
+      "source": "Morningstar",
+      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "url": "https://www.morningstar.com/news/marketwatch/20261205117/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street",
+      "summary": "股市下跌与疲弱就业报告预计仍不会阻止美联储未来数月加息，包括下周会议；核心通胀10月同比升至3.3%，野村预计美联储将连续在12月、1月和3月各加息25基点后暂停。"
+    },
+    {
+      "published_at": "2026-12-05",
       "source": "Barchart",
       "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
       "url": "https://arabigin.com/news/story/9142024/stocks-retreat-on-concerns-over-profitability-of-the-ai-trade",
@@ -125,24 +139,10 @@
       "title": "Wall Street mixed as OpenAI concerns hit tech; nonfarm payrolls unexpectedly dip",
       "url": "https://www.tradingview.com/news/seekingalpha:d0c35e377094b:0-wall-street-mixed-as-openai-concerns-hit-tech-nonfarm-payrolls-unexpected-dip/",
       "summary": "美股周五涨跌互现，OpenAI收入未达目标拖累科技股，纳指跌1.5%、标普500跌0.8%，道指微涨；11月非农意外减少6000人，10年期美债收益率回落至5.05%。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Kiplinger",
-      "title": "November Jobs Report Disappoints, but a Rate Hike Is Still Expected",
-      "url": "https://digital.kiplinger.com/story/rc5EeQQjRPropAwsCoPtr6/content.html",
-      "summary": "美国11月非农意外减少6000人、失业率降至4%，9月与10月数据合计下修7.8万人；市场仍预计美联储下周加息25基点，期货定价概率升至95%。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "TradingView",
-      "title": "Commodity Corner: Oil steadies on US-Iran tensions; gold holds gains on safe-haven demand",
-      "url": "https://www.tradingview.com/news/moneycontrol:67a060a20094b:0-commodity-corner-oil-steadies-on-us-iran-tensions-gold-holds-gains-on-safe-haven-demand/",
-      "summary": "美伊紧张局势升级之际油价企稳，布伦特约93美元；金价守住涨幅，比特币等加密货币抛售后避险需求上升，白银此前一日涨3.1%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-06 11:25"
+    "updated_at": "2026-12-06 13:26"
   }
 }
