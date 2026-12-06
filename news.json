@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-06",
+      "source": "ETF.net",
+      "title": "Fed expected to raise rates Wednesday, with CPI and Broadcom right behind",
+      "url": "https://etf.net/news/fed-expected-to-raise-rates-2026-12-06",
+      "summary": "美联储预计周三加息25基点至4.00%–4.25%，路透调查93位经济学家一致预期加息；11月非农减少6000人未改变预期，周四CPI预计同比涨3.7%，博通周三盘后公布财报。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "TheStreet",
+      "title": "Fed rate hikes: November jobs report reshapes 2027 outlook",
+      "url": "https://www.thestreet.com/fed/december-fed-rate-hike-2027-forecast-november-jobs",
+      "summary": "美国11月非农意外减少6000人、失业率降至4.0%，疲软就业数据未动摇美联储12月加息预期，但可能影响2027年利率路径与借贷成本展望。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "AInvest",
+      "title": "Why a Weak Jobs Report Won't Stop the Fed's Rate Hike",
+      "url": "https://www.ainvest.com/news/why-a-weak-jobs-report-will-not-stop-the-feds-rate-hike-2612/",
+      "summary": "美国11月非农减少6000人远低于预期，但失业率降至4.0%，利率期货仍预计美联储12月9日加息25基点概率约94%，通胀仍是加息主因。"
+    },
+    {
+      "published_at": "2026-12-03",
+      "source": "The Motley Fool",
+      "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors.",
+      "url": "http://www.fool.com/investing/2026/12/03/a-dec-9-fed-rate-hike-looks-almost-certain-heres-what-could-still-surprise-stock-investors/",
+      "summary": "期货交易员预计美联储12月9日加息概率接近100%，加息25基点将使目标区间升至4.00%–4.25%；市场更关注美联储经济预测与主席记者会对1月路径的信号。"
+    },
+    {
+      "published_at": "2026-12-01",
+      "source": "Reuters",
+      "title": "World stocks kick off December with gains, dollar eases",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/",
+      "summary": "全球股市12月开局上涨，美元自20个月高位回落；市场预计美联储12月9日加息几乎确定，10年期美债收益率升至约5%，金价约每盎司3656美元，布伦特原油约92.06美元。"
+    },
+    {
+      "published_at": "2026-12-06",
       "source": "FinanceFeeds",
       "title": "Nasdaq 100 Week Ahead: Fed Wednesday, Nvidia's Late 10-Q and Broadcom's Results",
       "url": "https://financefeeds.com/nasdaq-100-week-ahead-fed-wednesday-nvidias-late-10-q-and-broadcoms-results/",
@@ -104,45 +139,10 @@
       "title": "Dollar strength dominates FX markets",
       "url": "https://kuwaittimes.com/article/55054/business/dollar-strength-dominates-fx-markets/",
       "summary": "美元指数上周触及21个月高位105.09后约报104.89，强势美元持续压制日元、英镑和欧元；市场预计美联储下周至少加息25基点，欧元兑美元约1.0826。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Business Standard",
-      "title": "Wall Street sinks as Nvidia plunges 7.5% on delayed filing report",
-      "url": "https://www.business-standard.com/markets/news/wall-street-sinks-as-nvidia-plunges-7-5-on-delayed-filing-report-126120600072_1.html",
-      "summary": "英伟达推迟季报文件拖累美股周五走低，英伟达跌7.5%、市值蒸发约2700亿美元，标普500跌1.42%、纳指跌2.31%；11月非农意外减少但失业率降至4.0%，市场仍预计美联储下周加息25基点。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "TipRanks",
-      "title": "The Week That Was, The Week Ahead: Macro and Markets, December 6",
-      "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-6",
-      "summary": "美股回吐感恩节周涨幅，英伟达风波再燃AI板块担忧，11月非农减少6000人，比特币跌破5万美元；周五标普500跌1.47%、纳指100跌2.59%，VIX升至21.67，10年期美债收益率约5.02%。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "AInvest",
-      "title": "Three Promises, One 5% Discount Rate",
-      "url": "https://www.ainvest.com/news/three-promises-one-5-percent-discount-rate-2612/",
-      "summary": "英伟达周五收跌7.8%并确认季报延期，下周美联储议息、博通财报与英伟达补交文件将同受5%左右10年期美债收益率检验；市场已定价美联储加息25基点至4.00%–4.25%，焦点在2027年点阵图。"
-    },
-    {
-      "published_at": "2026-12-05",
-      "source": "Upstox",
-      "title": "Crude oil prices drop below $92/bbl; COMEX gold rallies 5% over the week, silver also surges; key details",
-      "url": "https://upstox.com/news/market-news/commodities/crude-oil-prices-drop-below-92-bbl-comex-gold-rallies-5-over-the-week-silver-also-surges-key-details/article-204530/",
-      "summary": "布伦特原油期货周五收于每桶91.63美元、本周跌3.99%，供应充裕压过地缘担忧；COMEX黄金本周涨约5%、白银涨7.7%，美国11月非农意外减少6000人。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "CNBC TV18",
-      "title": "Fed, Bank of Canada to kick off year-end round of rate hikes",
-      "url": "https://www.cnbctv18.com/world/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes-20049025.htm",
-      "summary": "美联储与加拿大央行本周将率先启动全球主要央行年底加息潮，投资者预计美联储12月加息25基点、到明年4月再加息两次；欧洲央行与英国央行预计12月17日加息，日本央行可能12月18日跟进。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-07 05:25"
+    "updated_at": "2026-12-07 07:25"
   }
 }
