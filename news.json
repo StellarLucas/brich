@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-06",
+      "source": "FinanceFeeds",
+      "title": "Nasdaq 100 Week Ahead: Fed Wednesday, Nvidia's Late 10-Q and Broadcom's Results",
+      "url": "https://financefeeds.com/nasdaq-100-week-ahead-fed-wednesday-nvidias-late-10-q-and-broadcoms-results/",
+      "summary": "纳斯达克100周五收于26895.39点、单日跌2.59%；下周三同日迎来美联储议息、英伟达延期季报截止与博通财报，市场预计美联储加息25基点至4.00%–4.25%的概率约92.6%。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "Skyrexx",
+      "title": "Forex Forecast Dec 7–11, 2026: Fed, Major Pairs, Gold & Oil",
+      "url": "https://skyrexx.com/2026/12/06/forex-forecast-december-7-11-2026-fed-decision-inflation-major-currency-pairs/",
+      "summary": "下周五家主要央行将公布利率决定，美国通胀数据也将出炉；美国11月非农意外减少6000人，欧元兑美元周五约报1.0827，金价期货周五近每盎司3820美元。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "TipRanks",
+      "title": "Why Chip Stocks Nvidia, AMD, and Broadcom Are Tumbling in Pre-Market Today — and What to Watch Next",
+      "url": "https://www.tipranks.com/news/why-chip-stocks-nvidia-amd-and-broadcom-are-tumbling-in-pre-market-today-and-what-to-watch-next",
+      "summary": "英伟达、AMD与博通12月4日盘前下跌，纳斯达克100期货跌约2.1%；博通将于12月9日盘后公布财报，华尔街预计调整后每股收益3.83美元、营收349亿美元。"
+    },
+    {
+      "published_at": "2026-12-04",
+      "source": "Seeking Alpha",
+      "title": "Market Gets A One-Two Punch",
+      "url": "https://seekingalpha.com/article/4975028-market-gets-one-two-punch",
+      "summary": "英伟达推迟季报并披露财务报告内控重大缺陷，周五跌近8%；博通将于周三盘后公布财报，客户资本开支计划成为AI交易的关键前瞻指标。"
+    },
+    {
+      "published_at": "2026-12-03",
+      "source": "Reuters",
+      "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
+      "summary": "亚洲股市周四延续六日涨势但动能减弱，MSCI除日本外亚太指数涨0.2%、日经涨0.5%，标普500期货跌0.5%；市场预计美联储12月9日加息25基点概率91.3%，10年期美债收益率约5.068%。"
+    },
+    {
+      "published_at": "2026-12-06",
       "source": "MarketBeat",
       "title": "Technology Stocks To Add to Your Watchlist - December 6th",
       "url": "https://www.marketbeat.com/instant-alerts/list-technology-stocks-to-add-to-your-watchlist-december-6th-2026-12-06/",
@@ -104,45 +139,10 @@
       "title": "Fed, Bank of Canada to kick off year-end round of rate hikes",
       "url": "https://www.cnbctv18.com/world/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes-20049025.htm",
       "summary": "美联储与加拿大央行本周将率先启动全球主要央行年底加息潮，投资者预计美联储12月加息25基点、到明年4月再加息两次；欧洲央行与英国央行预计12月17日加息，日本央行可能12月18日跟进。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Coinstrooper",
-      "title": "Will Oil Prices Keep Rising In December 2026?",
-      "url": "https://coinstrooper.com/blog/will-oil-prices-keep-rising-in-december-2026",
-      "summary": "布伦特原油周三在每桶95美元附近震荡，美国商业原油库存截至11月27日当周增加330万桶至4.222亿桶；霍尔木兹海峡油轮袭击风险与2027年供应过剩预测相互拉扯，EIA预计布伦特12月均价99美元、2027年86美元。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "TMGM",
-      "title": "ECB’s Stournaras Puts High Odds on December Hike",
-      "url": "https://www.tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-12-02",
-      "summary": "欧洲央行决策者斯图纳拉斯称12月加息可能性很高，首席经济学家莱恩亦倾向再加息；欧元区11月通胀初值降至3.7%、核心通胀降至2.4%，仍高于目标。"
-    },
-    {
-      "published_at": "2026-12-02",
-      "source": "Reuters",
-      "title": "Fed to raise interest rates this month and again early next year",
-      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
-      "summary": "路透调查93名经济学家全部预计美联储12月9日加息25基点至4.00%–4.25%，近六成预计之后还会再加息、多数认为在明年3月底前；市场已完全定价到2027年年中累计三次加息。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Al Bawaba",
-      "title": "What the Fed’s December interest rate decision could mean for investors in 2027",
-      "url": "https://www.albawaba.com/business/pr/what-fed%E2%80%99s-december-interest-rate-1642816?overridden_route_name=entity.node.canonical&base_route_name=entity.node.canonical&page_manager_page=node_view&page_manager_page_variant=node_view-panels_variant-0&page_manager_page_variant_weight=0",
-      "summary": "美联储预计12月9日加息25基点至4.00%–4.25%且已被市场定价，投资者焦点转向2027年利率展望及其对科技股、黄金、加密货币和美元的影响。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Exchanges.com",
-      "title": "Markets today: crypto, gold, oil, currencies and shares on 6 December 2026",
-      "url": "https://exchanges.com/markets/today",
-      "summary": "12月6日比特币跌3.0%至43690美元，金价涨0.9%至每盎司3695美元，布伦特原油约91.43美元、WTI约83.11美元，美元兑欧元变化不大。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-07 03:25"
+    "updated_at": "2026-12-07 05:25"
   }
 }
