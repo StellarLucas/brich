@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "Trading Day: AI, Nvidia jitters set gloomy tone",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-07/",
+      "summary": "美股周一纳斯达克跌1.5%、标普500跌1%、道指跌0.7%，特斯拉跌10%、英伟达跌5.7%，美股期货指向周二低开；美元与美债收益率在美联储周三政策决定前小幅走低，3年期美债拍卖需求强劲。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "Morning Bid: Market that almost never sleeps",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-07/",
+      "summary": "华尔街23/5交易启动之际，英伟达困境冲击科技与AI市场、台湾股市受波及；美国11月就业下降但失业率降至4.0%，市场仍预计美联储周三加息25基点，本周加拿大、澳大利亚、新西兰与瑞士央行也将公布利率决定。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "Sterling steadies after trough as markets focus on Fed meeting",
+      "url": "https://www.reuters.com/world/uk/sterling-steadies-after-trough-markets-focus-fed-meeting-2026-12-07/",
+      "summary": "英镑周一大致持稳于1.2989美元，上周曾跌至20个月低点，对欧元跌0.3%至每欧元83.60便士；市场普遍预计美联储本周加息25基点，英国央行下周料同样加息25基点。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
+      "url": "https://www.reuters.com/markets/us/canadian-dollar-edges-lower-ahead-bank-canada-interest-rate-decision-this-week-2026-12-07/",
+      "summary": "加元周一跌0.1%至1.4250兑美元，投资者认为加拿大央行周三有95%概率加息25基点至2.75%；美国原油期货结算价跌1.9%至每桶81.59美元，加拿大2年期国债收益率降至3.361%。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Morningstar",
+      "title": "Glencore Lifts Earnings View for Trading Unit on Boost From Volatile Energy Market — Commodities Roundup",
+      "url": "https://www.morningstar.com/news/dow-jones/202612074783/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-commodities-roundup",
+      "summary": "嘉能可上调其贸易部门盈利展望；周一布伦特原油涨0.2%至每桶91.82美元，欧洲天然气基准跌7.1%至每兆瓦时74.51欧元，铜期货跌2.1%至每吨12127美元，黄金期货持平于每盎司3784.10美元。"
+    },
+    {
+      "published_at": "2026-12-07",
       "source": "Reuters via LSE",
       "title": "GLOBAL MARKETS-Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
       "url": "https://www.lse.co.uk/news/global-markets-stocks-drop-with-tesla-nvidia-yields-and-dollar-ease-ahead-of-fed-5i9uri0lk6q1jlq.html",
@@ -104,45 +139,10 @@
       "title": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
       "url": "https://www.reuters.com/business/boj-set-raise-rates-december-cautious-back-to-back-hike-sources-say-2026-12-07/",
       "summary": "知情人士称日本央行料在12月17日至18日会议将利率由1.25%上调至1.5%，除非市场剧烈动荡迫使美联储搁置加息，且对1月连续加息仍持谨慎。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Gold retreats from over two-week high; Fed decision in focus",
-      "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
-      "summary": "现货黄金周一在触及逾两周高点后回落0.8%至每盎司3759.57美元，市场计入美联储本周加息25基点概率95%、加息50基点概率5%。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Tata Sons IPO may include stake sales by group firms, Bloomberg News reports",
-      "url": "https://www.reuters.com/world/india/tata-sons-ipo-may-include-stake-sales-by-group-firms-bloomberg-news-reports-2026-12-07/",
-      "summary": "彭博报道，塔塔之子拟议首次公开募股预计包括新股与现有股份，部分塔塔集团公司可能出售其部分持股。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "USA Today",
-      "title": "Fed expected to raise rates in December with more hikes possibly ahead",
-      "url": "https://www.usatoday.com/story/money/economy/2026/12/07/fed-rate-hike-expected-in-december-2026/92841040007/",
-      "summary": "美国11月减少6000个就业岗位、失业率降至4%，10月PCE物价同比涨3.8%；市场预计美联储12月9日加息25基点，2027年初可能继续加息。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "ADNOC's XRG, MidOcean hold talks on approach for Australia's Santos, Bloomberg News reports",
-      "url": "https://www.reuters.com/business/energy/adnocs-xrg-midocean-hold-talks-approach-australias-santos-bloomberg-news-reports-2026-12-07/",
-      "summary": "阿布扎比国家石油公司海外投资部门XRG与MidOcean Energy就联合收购澳大利亚Santos进行早期谈判，Santos股价闻讯涨超7%、盘中涨8.2%至10.20澳元。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "TipRanks",
-      "title": "Why Nvidia, Micron and Sandisk Stocks Are Falling Monday — and What Wall Street Sees Next",
-      "url": "https://www.tipranks.com/news/why-nvidia-micron-and-sandisk-stocks-are-falling-monday-and-what-wall-street-sees-next",
-      "summary": "英伟达、美光与闪迪周一早盘分别跌约4.5%、4%和5%，受监管不确定性、AI基础设施融资担忧及中国内存厂商竞争拖累，花旗下调英伟达目标价、Bernstein下调美光评级。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-08 05:26"
+    "updated_at": "2026-12-08 07:26"
   }
 }
