@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-07",
       "source": "Reuters",
+      "title": "S&P, Dow futures drift as investors reassess AI trade before Fed meet",
+      "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+      "summary": "周一美股期货走势反复，道指期货涨0.24%、标普500期货涨0.02%、纳斯达克100期货跌0.33%，英伟达盘前跌3.5%，投资者在美联储年内最后一次会议前重新评估AI交易前景。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
+      "url": "https://www.reuters.com/business/jobs-report-may-resurface-fed-debate-over-health-us-labor-market-wont-stop-rate-2026-12-07/",
+      "summary": "美国11月意外减少6000个就业岗位、失业率降至4%，路透称这不太可能阻止美联储12月8日至9日会议加息25基点，但可能重启关于劳动力市场健康程度的争论。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "Great, now we have to watch Nvidia 23 hours a day",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-07/",
+      "summary": "路透称亚洲市场周初走势紧张，AI与英伟达相关消息持续扰动市场，美股23/5交易启动后英伟达股价在延长时段围绕137.50美元波动，上周五常规交易收于138.81美元。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
       "title": "European shares edge lower as tech weighs; GDP data, Fed in focus",
       "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/",
       "summary": "欧洲股市周一低开，泛欧STOXX 600指数跌0.17%至655.47点，科技股跌0.4%，投资者等待欧元区三季度GDP修正值与本周美联储利率决定。"
@@ -118,31 +139,10 @@
       "title": "Dollar stands tall as traders turn to the Fed",
       "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/",
       "summary": "美元周一守在年内高位附近，美联储本周预计加息25基点；欧元约报1.0824美元、英镑约1.2984美元，日元约160.75兑1美元，比特币亚洲交易时段约46501美元。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Oil slips for third session on concerns about rising supplies, US economy",
-      "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/",
-      "summary": "油价周一连续第三个交易日下跌，布伦特原油微跌3美分至每桶91.60美元，美国WTI原油跌5美分至83.10美元，投资者关注供应改善与美国经济增长担忧。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "The Business Times",
-      "title": "Gold steadies as traders assess Fed's appetite for rate hikes",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-steadies-traders-assess-feds-appetite-rate-hikes",
-      "summary": "金价在连涨三日后趋稳，现货黄金新加坡时间早盘涨0.2%至每盎司3804.34美元、上周涨近4%，白银涨1.3%至46.83美元，市场评估美联储加息意愿。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "CNBC TV18",
-      "title": "Fed, Bank of Canada to kick off year-end round of rate hikes",
-      "url": "https://www.cnbctv18.com/world/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes-20049025.htm",
-      "summary": "美联储与加拿大央行预计本周开启全球主要央行年末加息轮次，美联储周三预计加息25基点，加拿大央行同日预计再次加息，欧洲央行与英国央行预计12月17日加息。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-07 17:26"
+    "updated_at": "2026-12-07 19:26"
   }
 }
