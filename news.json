@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "China's exports seen extending solid momentum in November: Reuters poll",
+      "url": "https://www.reuters.com/markets/asia/chinas-exports-seen-extending-solid-momentum-november-2026-12-07/",
+      "summary": "路透调查预计中国11月出口同比增长30.5%（美元计），慢于10月的35.2%，进口预计增长40%，贸易顺差料由10月1052.8亿美元扩至1220亿美元，海关周二公布数据。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Swissinfo",
+      "title": "Stocks Slip as AI Trade Faces Scrutiny, Bonds Fall: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/stocks-slip-as-ai-trade-faces-scrutiny%2C-bonds-fall%3A-markets-wrap/92497430",
+      "summary": "彭博报道亚洲股市下跌，MSCI亚太指数跌0.8%、台湾基准指数跌3.6%，英伟达称正重新评估部分在台产品出货以符合美国法律，纳斯达克100期货跌0.4%，WTI原油涨1.5%至每桶84.38美元，现货黄金跌0.8%至每盎司3764.99美元。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "India supertanker among vessels attacked off UAE over the weekend",
+      "url": "https://www.reuters.com/world/india/india-supertanker-among-vessels-attacked-off-uae-over-weekend-2026-12-07/",
+      "summary": "路透报道阿联酋东海岸约48小时内可能发生六起油轮袭击，包括12月5日在富查伊拉锚地遭不明投射物袭击的印度籍原油油轮，富查伊拉、豪尔费坎和迪巴锚地区域海上安全显著恶化。"
+    },
+    {
+      "published_at": "2026-12-07",
       "source": "Wall Street Journal",
       "title": "Singapore Dollar Steady as Fed Decision in Focus",
       "url": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904",
@@ -118,31 +139,10 @@
       "title": "World stocks kick off December with gains, dollar eases",
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/",
       "summary": "全球股市12月开局上涨，美元自20个月高位回落；市场预计美联储12月9日加息几乎确定，10年期美债收益率升至约5%，金价约每盎司3656美元，布伦特原油约92.06美元。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "FinanceFeeds",
-      "title": "Nasdaq 100 Week Ahead: Fed Wednesday, Nvidia's Late 10-Q and Broadcom's Results",
-      "url": "https://financefeeds.com/nasdaq-100-week-ahead-fed-wednesday-nvidias-late-10-q-and-broadcoms-results/",
-      "summary": "纳斯达克100周五收于26895.39点、单日跌2.59%；下周三同日迎来美联储议息、英伟达延期季报截止与博通财报，市场预计美联储加息25基点至4.00%–4.25%的概率约92.6%。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Skyrexx",
-      "title": "Forex Forecast Dec 7–11, 2026: Fed, Major Pairs, Gold & Oil",
-      "url": "https://skyrexx.com/2026/12/06/forex-forecast-december-7-11-2026-fed-decision-inflation-major-currency-pairs/",
-      "summary": "下周五家主要央行将公布利率决定，美国通胀数据也将出炉；美国11月非农意外减少6000人，欧元兑美元周五约报1.0827，金价期货周五近每盎司3820美元。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "TipRanks",
-      "title": "Why Chip Stocks Nvidia, AMD, and Broadcom Are Tumbling in Pre-Market Today — and What to Watch Next",
-      "url": "https://www.tipranks.com/news/why-chip-stocks-nvidia-amd-and-broadcom-are-tumbling-in-pre-market-today-and-what-to-watch-next",
-      "summary": "英伟达、AMD与博通12月4日盘前下跌，纳斯达克100期货跌约2.1%；博通将于12月9日盘后公布财报，华尔街预计调整后每股收益3.83美元、营收349亿美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-07 13:25"
+    "updated_at": "2026-12-07 15:26"
   }
 }
