@@ -3,6 +3,48 @@
     {
       "published_at": "2026-12-07",
       "source": "Reuters",
+      "title": "Tata Sons IPO may include stake sales by group firms, Bloomberg News reports",
+      "url": "https://www.reuters.com/world/india/tata-sons-ipo-may-include-stake-sales-by-group-firms-bloomberg-news-reports-2026-12-07/",
+      "summary": "彭博报道，塔塔之子拟议首次公开募股预计包括新股与现有股份，部分塔塔集团公司可能出售其部分持股。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "USA Today",
+      "title": "Fed expected to raise rates in December with more hikes possibly ahead",
+      "url": "https://www.usatoday.com/story/money/economy/2026/12/07/fed-rate-hike-expected-in-december-2026/92841040007/",
+      "summary": "美国11月减少6000个就业岗位、失业率降至4%，10月PCE物价同比涨3.8%；市场预计美联储12月9日加息25基点，2027年初可能继续加息。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "ADNOC's XRG, MidOcean hold talks on approach for Australia's Santos, Bloomberg News reports",
+      "url": "https://www.reuters.com/business/energy/adnocs-xrg-midocean-hold-talks-approach-australias-santos-bloomberg-news-reports-2026-12-07/",
+      "summary": "阿布扎比国家石油公司海外投资部门XRG与MidOcean Energy就联合收购澳大利亚Santos进行早期谈判，Santos股价闻讯涨超7%、盘中涨8.2%至10.20澳元。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "TipRanks",
+      "title": "Why Nvidia, Micron and Sandisk Stocks Are Falling Monday — and What Wall Street Sees Next",
+      "url": "https://www.tipranks.com/news/why-nvidia-micron-and-sandisk-stocks-are-falling-monday-and-what-wall-street-sees-next",
+      "summary": "英伟达、美光与闪迪周一早盘分别跌约4.5%、4%和5%，受监管不确定性、AI基础设施融资担忧及中国内存厂商竞争拖累，花旗下调英伟达目标价、Bernstein下调美光评级。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Morningstar",
+      "title": "European Midday Briefing: Chip Stocks Fall on AI Doubts",
+      "url": "https://www.morningstar.com/news/dow-jones/202612071563/european-midday-briefing-chip-stocks-fall-on-ai-doubts",
+      "summary": "欧洲芯片股周一因AI疑虑下跌；油轮袭击重燃中东供应担忧，布伦特与WTI原油均涨1.5%，金价在疲软美国就业报告后升破每盎司3800美元。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "InvestingLive",
+      "title": "ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
+      "url": "https://investinglive.com/central-banks/ecb-hike-probably-necessary-in-december-with-inflation-at-3-7-says-moulin/",
+      "summary": "法国央行行长Moulin表示，欧元区11月通胀虽降至3.7%仍过高，欧洲央行12月17日会议可能有必要加息，市场已计入12月加息及2027年年中前再加息一次的可能。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
       "title": "S&P, Dow futures drift as investors reassess AI trade before Fed meet",
       "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
       "summary": "周一美股期货走势反复，道指期货涨0.24%、标普500期货涨0.02%、纳斯达克100期货跌0.33%，英伟达盘前跌3.5%，投资者在美联储年内最后一次会议前重新评估AI交易前景。"
@@ -97,52 +139,10 @@
       "title": "Commodity Corner: Oil extends losing streak, gold slips 0.5% ahead of Fed meeting",
       "url": "https://www.tradingview.com/news/moneycontrol:62d9ca067094b:0-commodity-corner-oil-extends-losing-streak-gold-slips-0-5-ahead-of-fed-meeting/",
       "summary": "12月7日大宗商品走低，布伦特原油微跌3美分至每桶91.60美元、WTI跌5美分至83.10美元连续第三日下跌，金价跌0.5%至每盎司3766美元。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Moneycontrol",
-      "title": "Fed decision, CPI data and dot plot in focus this week as weak jobs data clouds 2027 rate hike outlook",
-      "url": "https://www.moneycontrol.com/news/opinion/fed-decision-cpi-data-and-dot-plot-in-focus-this-week-as-weak-jobs-data-clouds-2027-rate-hike-outlook-14097269.html/amp",
-      "summary": "市场预计美联储12月9日加息25基点至4.00%–4.25%，焦点在点阵图与主席指引对2027年路径的信号，12月10日CPI为另一关键考验。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Indian shares set to open higher after policy day gains; Fed in focus",
-      "url": "https://www.reuters.com/world/india/indian-shares-set-open-higher-after-policy-day-gains-fed-focus-2026-12-07/",
-      "summary": "印度股市周一料高开，延续印度央行超预期加息后银行股领涨的势头；投资者仍关注本周美联储决定及疲软美国就业数据对新兴市场资金流的影响。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Asia shares edge down, with wary eye on Nvidia",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
-      "summary": "亚洲股市周一下跌，日经指数跌0.3%；欧元约报1.0821美元、美元约报160.80日元，比特币约46070美元、上周跌近22%，布伦特原油涨0.3%至每桶91.95美元，金价约每盎司3788美元持平。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Gold retreats from over two-week high; Fed decision in focus",
-      "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
-      "summary": "金价周一自两周多高位回落，现货黄金跌0.8%至每盎司3759.57美元，美国2月黄金期货约3784.50美元；市场预计美联储本周加息25基点概率95%、加息50基点概率5%。"
-    },
-    {
-      "published_at": "2026-12-02",
-      "source": "Reuters",
-      "title": "Fed to raise interest rates this month and again early next year",
-      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
-      "summary": "路透调查显示，93位经济学家一致预计美联储12月9日加息25基点至4.00%–4.25%，近六成预计明年一季度再加息一次；市场已计入到2027年年中三次25基点加息。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Dollar stands tall as traders turn to the Fed",
-      "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/",
-      "summary": "美元周一守在年内高位附近，美联储本周预计加息25基点；欧元约报1.0824美元、英镑约1.2984美元，日元约160.75兑1美元，比特币亚洲交易时段约46501美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-07 19:26"
+    "updated_at": "2026-12-07 21:26"
   }
 }
