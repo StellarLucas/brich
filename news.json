@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-07",
+      "source": "Wall Street Journal",
+      "title": "Singapore Dollar Steady as Fed Decision in Focus",
+      "url": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904",
+      "summary": "新加坡元趋稳，市场关注本周美联储决定，25基点加息已被充分计价，投资者聚焦主席Kevin Warsh讲话与更新的经济预测摘要及2027年利率路径。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Business Recorder",
+      "title": "Wall Street Week Ahead: Fed interest rate outlook set to test US stock market’s rebound",
+      "url": "https://www.brecorder.com/news/40452392",
+      "summary": "美股脆弱反弹本周将面临2026年最后一次美联储会议考验，市场预计周三加息25基点，点阵图料显示明年约两次加息，鹰派展望可能重燃波动。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "TradingView",
+      "title": "Commodity Corner: Oil extends losing streak, gold slips 0.5% ahead of Fed meeting",
+      "url": "https://www.tradingview.com/news/moneycontrol:62d9ca067094b:0-commodity-corner-oil-extends-losing-streak-gold-slips-0-5-ahead-of-fed-meeting/",
+      "summary": "12月7日大宗商品走低，布伦特原油微跌3美分至每桶91.60美元、WTI跌5美分至83.10美元连续第三日下跌，金价跌0.5%至每盎司3766美元。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Moneycontrol",
+      "title": "Fed decision, CPI data and dot plot in focus this week as weak jobs data clouds 2027 rate hike outlook",
+      "url": "https://www.moneycontrol.com/news/opinion/fed-decision-cpi-data-and-dot-plot-in-focus-this-week-as-weak-jobs-data-clouds-2027-rate-hike-outlook-14097269.html/amp",
+      "summary": "市场预计美联储12月9日加息25基点至4.00%–4.25%，焦点在点阵图与主席指引对2027年路径的信号，12月10日CPI为另一关键考验。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "Indian shares set to open higher after policy day gains; Fed in focus",
+      "url": "https://www.reuters.com/world/india/indian-shares-set-open-higher-after-policy-day-gains-fed-focus-2026-12-07/",
+      "summary": "印度股市周一料高开，延续印度央行超预期加息后银行股领涨的势头；投资者仍关注本周美联储决定及疲软美国就业数据对新兴市场资金流的影响。"
+    },
+    {
+      "published_at": "2026-12-07",
       "source": "Reuters",
       "title": "Asia shares edge down, with wary eye on Nvidia",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
@@ -104,45 +139,10 @@
       "title": "Why Chip Stocks Nvidia, AMD, and Broadcom Are Tumbling in Pre-Market Today — and What to Watch Next",
       "url": "https://www.tipranks.com/news/why-chip-stocks-nvidia-amd-and-broadcom-are-tumbling-in-pre-market-today-and-what-to-watch-next",
       "summary": "英伟达、AMD与博通12月4日盘前下跌，纳斯达克100期货跌约2.1%；博通将于12月9日盘后公布财报，华尔街预计调整后每股收益3.83美元、营收349亿美元。"
-    },
-    {
-      "published_at": "2026-12-04",
-      "source": "Seeking Alpha",
-      "title": "Market Gets A One-Two Punch",
-      "url": "https://seekingalpha.com/article/4975028-market-gets-one-two-punch",
-      "summary": "英伟达推迟季报并披露财务报告内控重大缺陷，周五跌近8%；博通将于周三盘后公布财报，客户资本开支计划成为AI交易的关键前瞻指标。"
-    },
-    {
-      "published_at": "2026-12-03",
-      "source": "Reuters",
-      "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
-      "summary": "亚洲股市周四延续六日涨势但动能减弱，MSCI除日本外亚太指数涨0.2%、日经涨0.5%，标普500期货跌0.5%；市场预计美联储12月9日加息25基点概率91.3%，10年期美债收益率约5.068%。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "MarketBeat",
-      "title": "Technology Stocks To Add to Your Watchlist - December 6th",
-      "url": "https://www.marketbeat.com/instant-alerts/list-technology-stocks-to-add-to-your-watchlist-december-6th-2026-12-06/",
-      "summary": "MarketBeat12月6日科技股观察名单包括英伟达、美光、闪迪、AMD、微软、苹果和博通；英伟达周五跌11.76美元至138.81美元，博通跌26.90美元至317.18美元。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "AInvest",
-      "title": "The Fed's December Hike Is a Bet on Its Own Forecast",
-      "url": "https://www.ainvest.com/news/the-feds-december-hike-is-a-bet-on-its-own-forecast-2612/",
-      "summary": "美联储预计周三加息25基点至4.00%–4.25%，文章认为关键不在加息本身，而在其2027年通胀降至2.5%、增长保持的预测假设能否成立。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Business Recorder",
-      "title": "Gold prices higher as weak US jobs data eases higher-rate worries",
-      "url": "https://www.brecorder.com/news/40452279",
-      "summary": "美国11月非农意外减少缓解高利率担忧，现货黄金周五涨1%至每盎司3768.97美元、料连续第二周上涨，美国2月黄金期货涨0.6%至3792.80美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-07 11:25"
+    "updated_at": "2026-12-07 13:25"
   }
 }
