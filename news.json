@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-07",
+      "source": "Reuters via LSE",
+      "title": "GLOBAL MARKETS-Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
+      "url": "https://www.lse.co.uk/news/global-markets-stocks-drop-with-tesla-nvidia-yields-and-dollar-ease-ahead-of-fed-5i9uri0lk6q1jlq.html",
+      "summary": "美股周一主要指数下跌，道指跌0.73%、标普500跌1.21%、纳斯达克综合指数跌1.74%，特斯拉因与SpaceX合并谈判失败跌超10%，英伟达跌超5%；市场普遍预计美联储周三加息25基点，美元指数跌0.26%至104.67，美国10年期国债收益率降至5.012%。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Times of India",
+      "title": "Asian markets turn cautious as AI stocks slide and five central banks prepare rate decisions",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/global-stocks-turn-cautious-as-ai-fears-grow-fed-rate-decision-and-nvidia-filing-in-focus/articleshow/136514607.cms",
+      "summary": "亚洲股市周一开局疲弱，MSCI亚太除日本指数跌0.7%、台湾股市跌3.9%、中国蓝筹股跌0.2%；本周五家央行将公布利率决定，至少三家料加息，英伟达须在周三前提交10-Q报告。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Moneycontrol",
+      "title": "Fed decision, CPI data and dot plot in focus this week as weak jobs data clouds 2027 rate hike outlook",
+      "url": "https://www.moneycontrol.com/news/opinion/fed-decision-cpi-data-and-dot-plot-in-focus-this-week-as-weak-jobs-data-clouds-2027-rate-hike-outlook-14097269.html",
+      "summary": "市场普遍预计美联储12月9日加息25基点至4.00%至4.25%，但美国就业意外收缩后，期货对2027年加息次数的定价由三次降至约两次；美元指数上周触及105.3的21个月高点，现货黄金升至每盎司约3792美元的两周高位附近。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "TradingView",
+      "title": "Asian stocks mostly lower as AI jitters linger; eyes on China trade and inflation data",
+      "url": "https://www.tradingview.com/news/seekingalpha:98b967ce3094b:0-asian-stocks-mostly-lower-as-ai-jitters-linger-eyes-on-china-trade-and-inflation-data/",
+      "summary": "亚洲股市周一大多走低，日经225跌0.6%、韩国KOSPI跌0.3%、上证综指跌0.6%、深证成指跌1.3%，恒生指数涨约0.6%；市场等待本周中国贸易与通胀数据，离岸人民币约6.66兑美元。"
+    },
+    {
+      "published_at": "2026-12-07",
       "source": "Reuters",
       "title": "Wall Street extends the day, faces test of overnight liquidity",
       "url": "https://www.reuters.com/business/wall-street-extends-day-faces-test-overnight-liquidity-2026-12-07/",
@@ -111,38 +139,10 @@
       "title": "Why Nvidia, Micron and Sandisk Stocks Are Falling Monday — and What Wall Street Sees Next",
       "url": "https://www.tipranks.com/news/why-nvidia-micron-and-sandisk-stocks-are-falling-monday-and-what-wall-street-sees-next",
       "summary": "英伟达、美光与闪迪周一早盘分别跌约4.5%、4%和5%，受监管不确定性、AI基础设施融资担忧及中国内存厂商竞争拖累，花旗下调英伟达目标价、Bernstein下调美光评级。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Morningstar",
-      "title": "European Midday Briefing: Chip Stocks Fall on AI Doubts",
-      "url": "https://www.morningstar.com/news/dow-jones/202612071563/european-midday-briefing-chip-stocks-fall-on-ai-doubts",
-      "summary": "欧洲芯片股周一因AI疑虑下跌；油轮袭击重燃中东供应担忧，布伦特与WTI原油均涨1.5%，金价在疲软美国就业报告后升破每盎司3800美元。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "InvestingLive",
-      "title": "ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
-      "url": "https://investinglive.com/central-banks/ecb-hike-probably-necessary-in-december-with-inflation-at-3-7-says-moulin/",
-      "summary": "法国央行行长Moulin表示，欧元区11月通胀虽降至3.7%仍过高，欧洲央行12月17日会议可能有必要加息，市场已计入12月加息及2027年年中前再加息一次的可能。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "S&P, Dow futures drift as investors reassess AI trade before Fed meet",
-      "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
-      "summary": "周一美股期货走势反复，道指期货涨0.24%、标普500期货涨0.02%、纳斯达克100期货跌0.33%，英伟达盘前跌3.5%，投资者在美联储年内最后一次会议前重新评估AI交易前景。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
-      "url": "https://www.reuters.com/business/jobs-report-may-resurface-fed-debate-over-health-us-labor-market-wont-stop-rate-2026-12-07/",
-      "summary": "美国11月意外减少6000个就业岗位、失业率降至4%，路透称这不太可能阻止美联储12月8日至9日会议加息25基点，但可能重启关于劳动力市场健康程度的争论。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-08 03:26"
+    "updated_at": "2026-12-08 05:26"
   }
 }
