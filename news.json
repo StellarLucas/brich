@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "Dollar stands tall as traders turn to the Fed",
+      "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/",
+      "summary": "美元周一守在年内高位附近，美联储本周预计加息25基点；欧元约报1.0824美元、英镑约1.2984美元，日元约160.75兑1美元，比特币亚洲交易时段约46501美元。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "Oil slips for third session on concerns about rising supplies, US economy",
+      "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/",
+      "summary": "油价周一连续第三个交易日下跌，布伦特原油微跌3美分至每桶91.60美元，美国WTI原油跌5美分至83.10美元，投资者关注供应改善与美国经济增长担忧。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "The Business Times",
+      "title": "Gold steadies as traders assess Fed's appetite for rate hikes",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-steadies-traders-assess-feds-appetite-rate-hikes",
+      "summary": "金价在连涨三日后趋稳，现货黄金新加坡时间早盘涨0.2%至每盎司3804.34美元、上周涨近4%，白银涨1.3%至46.83美元，市场评估美联储加息意愿。"
+    },
+    {
+      "published_at": "2026-12-06",
+      "source": "CNBC TV18",
+      "title": "Fed, Bank of Canada to kick off year-end round of rate hikes",
+      "url": "https://www.cnbctv18.com/world/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes-20049025.htm",
+      "summary": "美联储与加拿大央行预计本周开启全球主要央行年末加息轮次，美联储周三预计加息25基点，加拿大央行同日预计再次加息，欧洲央行与英国央行预计12月17日加息。"
+    },
+    {
       "published_at": "2026-12-06",
       "source": "ETF.net",
       "title": "Fed expected to raise rates Wednesday, with CPI and Broadcom right behind",
@@ -111,38 +139,10 @@
       "title": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs",
       "url": "https://www.barrons.com/articles/broadcom-stock-nvidia-earnings-ai-68b9c030",
       "summary": "英伟达陷入政治风波之际，博通12月9日的财季财报重要性上升，华尔街对其AI加速器业务期望较高；摩根士丹利已将博通列为半导体首选、取代英伟达。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Christophe Barraud",
-      "title": "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
-      "url": "https://www.christophe-barraud.com/week-ahead-fomc-boc-rba-rbnz-snb-and-bcb-rate-decisions-u-s-and-china-inflation-reports-u-s-federal-funding-deadline-adb-outlook-iea-montly-report/",
-      "summary": "下周多家央行议息，包括美联储、加拿大、澳大利亚、新西兰、瑞士和巴西央行，美国与中国通胀数据、美国联邦资金期限、亚洲开发银行展望及国际能源署月报也将陆续公布。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Emirates News Agency",
-      "title": "Bitcoin falls below $42,000 for first time since 2024",
-      "url": "https://www.wam.ae/en/article/17k7t14-bitcoin-falls-below-42000-for-first-time-since",
-      "summary": "比特币跌破42000美元、为2024年1月以来首次，盘中最多跌22%至41958美元，超过20亿美元多头仓位被清算，市值自2024年以来首次跌破1万亿美元。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "FinanceFeeds",
-      "title": "Dow Jones 50,760: Futures Reopen Into Fed Hike Week",
-      "url": "https://financefeeds.com/dow-jones-50760-sunday-futures-reopen-into-fed-hike-week-bull-51257-bear-50183/",
-      "summary": "道琼斯指数周五收于50760.79点、周内基本持平，美股期货周日晚间重开；市场预计美联储周三加息25基点，周四公布11月CPI，博通周三盘后发布财报。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Kuwait Times",
-      "title": "Dollar strength dominates FX markets",
-      "url": "https://kuwaittimes.com/article/55054/business/dollar-strength-dominates-fx-markets/",
-      "summary": "美元指数上周触及21个月高位105.09后约报104.89，强势美元持续压制日元、英镑和欧元；市场预计美联储下周至少加息25基点，欧元兑美元约1.0826。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-07 07:25"
+    "updated_at": "2026-12-07 09:25"
   }
 }
