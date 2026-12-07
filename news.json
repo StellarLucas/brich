@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-07",
       "source": "Reuters",
+      "title": "Asia shares edge down, with wary eye on Nvidia",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
+      "summary": "亚洲股市周一下跌，日经指数跌0.3%；欧元约报1.0821美元、美元约报160.80日元，比特币约46070美元、上周跌近22%，布伦特原油涨0.3%至每桶91.95美元，金价约每盎司3788美元持平。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "Gold retreats from over two-week high; Fed decision in focus",
+      "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
+      "summary": "金价周一自两周多高位回落，现货黄金跌0.8%至每盎司3759.57美元，美国2月黄金期货约3784.50美元；市场预计美联储本周加息25基点概率95%、加息50基点概率5%。"
+    },
+    {
+      "published_at": "2026-12-02",
+      "source": "Reuters",
+      "title": "Fed to raise interest rates this month and again early next year",
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+      "summary": "路透调查显示，93位经济学家一致预计美联储12月9日加息25基点至4.00%–4.25%，近六成预计明年一季度再加息一次；市场已计入到2027年年中三次25基点加息。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
       "title": "Dollar stands tall as traders turn to the Fed",
       "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/",
       "summary": "美元周一守在年内高位附近，美联储本周预计加息25基点；欧元约报1.0824美元、英镑约1.2984美元，日元约160.75兑1美元，比特币亚洲交易时段约46501美元。"
@@ -118,31 +139,10 @@
       "title": "Gold prices higher as weak US jobs data eases higher-rate worries",
       "url": "https://www.brecorder.com/news/40452279",
       "summary": "美国11月非农意外减少缓解高利率担忧，现货黄金周五涨1%至每盎司3768.97美元、料连续第二周上涨，美国2月黄金期货涨0.6%至3792.80美元。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Reuters",
-      "title": "Saudi-Houthi hostilities weigh on most Gulf markets",
-      "url": "https://www.reuters.com/world/middle-east/saudi-houthi-hostilities-weigh-most-gulf-markets-2026-12-06/",
-      "summary": "沙特与胡塞武装冲突拖累周日多数海湾股市，沙特基准指数跌0.3%、沙特阿美跌0.3%，卡塔尔指数收平；布伦特原油周五收于每桶91.63美元、跌1.4%。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Reuters",
-      "title": "Standard Chartered temporarily suspends digital banking services in some markets amid security upgrades",
-      "url": "https://www.reuters.com/business/finance/standard-chartered-temporarily-suspends-digital-banking-services-some-markets-2026-12-06/",
-      "summary": "渣打银行周日表示，作为预防措施，在升级安全措施期间暂时暂停多个市场的网上及手机银行服务，受影响市场包括香港、印度、巴基斯坦、新加坡、肯尼亚、尼日利亚和博茨瓦纳。"
-    },
-    {
-      "published_at": "2026-12-06",
-      "source": "Barron's",
-      "title": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs",
-      "url": "https://www.barrons.com/articles/broadcom-stock-nvidia-earnings-ai-68b9c030",
-      "summary": "英伟达陷入政治风波之际，博通12月9日的财季财报重要性上升，华尔街对其AI加速器业务期望较高；摩根士丹利已将博通列为半导体首选、取代英伟达。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-07 09:25"
+    "updated_at": "2026-12-07 11:25"
   }
 }
