@@ -3,6 +3,34 @@
     {
       "published_at": "2026-12-07",
       "source": "Reuters",
+      "title": "Wall Street extends the day, faces test of overnight liquidity",
+      "url": "https://www.reuters.com/business/wall-street-extends-day-faces-test-overnight-liquidity-2026-12-07/",
+      "summary": "华尔街首个隔夜交易时段顺利启动，亚洲与欧洲投资者可在传统时段外买卖美股；美股周一亚洲时段低开并延续弱势，Cboe称EDGX首个隔夜时段成交约3310万股。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
+      "title": "Bond investors brace for Fed hike, but some wonder if it's warranted",
+      "url": "https://www.reuters.com/business/bond-investors-brace-fed-hike-some-wonder-if-its-warranted-2026-12-07/",
+      "summary": "债券投资者为美联储本周加息做准备，利率期货已完全计入25基点加息，尽管美国11月意外减少就业；高盛金融条件指数年内已收紧约80基点，部分投资者担忧进一步紧缩可能把放缓的经济推向衰退。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "StockAnalysis",
+      "title": "Nasdaq 100 falls 1.7% as Tesla sinks 11% and Nvidia extends slide",
+      "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/",
+      "summary": "纳斯达克100指数周一下午跌1.7%、标普500跌1.1%、道指跌0.6%，费城半导体指数跌4.0%；特斯拉因与SpaceX终止合并谈判跌11%，英伟达在上周五跌7.8%后再跌6.4%。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Swissinfo",
+      "title": "Stocks Drop as Pressure on Nvidia Keeps Mounting: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/stocks-drop-as-pressure-on-nvidia-keeps-mounting:-markets-wrap/92497430",
+      "summary": "彭博报道，美股周一开局走低，标普500跌0.6%、纳斯达克100跌1.4%，英伟达跌约7%，市场对AI交易的担忧加剧；MSCI全球指数跌0.7%至11月27日以来低点。"
+    },
+    {
+      "published_at": "2026-12-07",
+      "source": "Reuters",
       "title": "Rupee, bonds to take cues from Fed rate call, portfolio flows",
       "url": "https://www.reuters.com/world/india/rupee-bonds-take-cues-fed-rate-call-portfolio-flows-2026-12-07/",
       "summary": "印度卢比上周收于92.97兑美元近乎持平，印度央行意外加息50基点；市场本周聚焦美联储利率决定、主席Warsh表态及美国通胀数据，印度10年期国债收益率上周五收于7.3105%。"
@@ -111,38 +139,10 @@
       "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
       "url": "https://www.reuters.com/business/jobs-report-may-resurface-fed-debate-over-health-us-labor-market-wont-stop-rate-2026-12-07/",
       "summary": "美国11月意外减少6000个就业岗位、失业率降至4%，路透称这不太可能阻止美联储12月8日至9日会议加息25基点，但可能重启关于劳动力市场健康程度的争论。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Great, now we have to watch Nvidia 23 hours a day",
-      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-07/",
-      "summary": "路透称亚洲市场周初走势紧张，AI与英伟达相关消息持续扰动市场，美股23/5交易启动后英伟达股价在延长时段围绕137.50美元波动，上周五常规交易收于138.81美元。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "European shares edge lower as tech weighs; GDP data, Fed in focus",
-      "url": "https://www.reuters.com/markets/europe/european-shares-edge-lower-tech-weighs-gdp-data-fed-focus-2026-12-07/",
-      "summary": "欧洲股市周一低开，泛欧STOXX 600指数跌0.17%至655.47点，科技股跌0.4%，投资者等待欧元区三季度GDP修正值与本周美联储利率决定。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Wall Street Journal",
-      "title": "Arrival of Extended U.S. Trading Lands to Much Fanfare, Little Action in Asia",
-      "url": "https://www.wsj.com/finance/stocks/arrival-of-extended-u-s-trading-lands-to-much-fanfare-little-action-in-asia-8cba6998",
-      "summary": "纳斯达克与纽约证券交易所Arca将美股及ETF交易延长至每周五天、每天23小时，周一亚洲时段首日交易清淡，英伟达早盘跌约1.1%。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "German industrial orders unexpectedly fell in October",
-      "url": "https://www.reuters.com/markets/europe/german-industrial-orders-fall-31-october-2026-12-07/",
-      "summary": "德国10月工业订单环比意外下降3.1%，远低于路透调查预期的增长1.0%，汽车与机械设备制造订单大幅下滑，剔除大额订单后降幅达5.9%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-08 01:26"
+    "updated_at": "2026-12-08 03:26"
   }
 }
