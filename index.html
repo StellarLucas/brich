@@ -760,6 +760,7 @@
       <div class="stat"><div class="num" id="hd-day">—</div><div class="lbl">今日平均涨跌</div></div>
       <div class="stat"><div class="num" id="hd-days">0 天</div><div class="lbl">持有天数 · 买入日 11-16</div></div>
     </div>
+    <p class="sec-sub" id="hd-totals" style="font-size:15px;font-weight:600"></p>
     <p class="sec-sub" id="hd-note">买入价为 2026 年 11 月 16 日收盘价（收盘后确认）。卡片只看图，文字点「文字详情」展开。</p>
     <div id="holdings-list"></div>
     <footer>
@@ -2565,6 +2566,13 @@
     el("hd-avgret").innerHTML = rets.length ? pct(rets.reduce(function(a,b){return a+b;},0)/rets.length) : "待收盘";
     el("hd-day").innerHTML = days.length ? pct(days.reduce(function(a,b){return a+b;},0)/days.length) : "—";
     el("hd-days").textContent = held.length ? Math.max.apply(null, held) + " 天" : "0 天";
+    var tt = data.totals || {};
+    if(tt.total_market_value_cny){
+      var sign = tt.pnl_cny >= 0 ? "+" : "";
+      el("hd-totals").textContent = "总市值 ¥" + tt.total_market_value_cny.toLocaleString() +
+        " · 总盈亏 " + sign + "¥" + tt.pnl_cny.toLocaleString() + "（" + sign + tt.pnl_pct + "%）" +
+        " · 成本 ¥" + tt.total_cost_cny.toLocaleString() + " · 美元/人民币 " + tt.fx_usdcny;
+    }
     el("hd-note").textContent = "买入价 2026-11-16 收盘价" + (rets.length ? "，已确认" : "（收盘后确认）") + "。卡片只看图，文字点「文字详情」展开。数据更新于 " + (meta.updated_at||"") + "。";
     el("holdings-list").innerHTML = list.map(function(h){
       var buyTxt = (h.buy_price===null||h.buy_price===undefined) ? "待今日收盘确认" : fmt(h.buy_price)+" 元";
