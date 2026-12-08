@@ -18,7 +18,8 @@
       "change_pct": -5.72,
       "dip_pct": 8.84,
       "drawdown52": 46.17,
-      "triggered": true
+      "triggered": true,
+      "pattern": "真恐慌抛售"
     },
     {
       "code": "AMD",
@@ -28,7 +29,8 @@
       "change_pct": -4.98,
       "dip_pct": 7.41,
       "drawdown52": 34.9,
-      "triggered": true
+      "triggered": true,
+      "pattern": "真恐慌抛售"
     },
     {
       "code": "AVGO",
@@ -38,7 +40,8 @@
       "change_pct": -2.19,
       "dip_pct": 5.18,
       "drawdown52": 37.16,
-      "triggered": true
+      "triggered": true,
+      "pattern": "下探回收"
     },
     {
       "code": "TSM",
@@ -48,7 +51,8 @@
       "change_pct": -4.91,
       "dip_pct": 5.79,
       "drawdown52": 30.09,
-      "triggered": true
+      "triggered": true,
+      "pattern": "真恐慌抛售"
     },
     {
       "code": "ASML",
@@ -58,7 +62,8 @@
       "change_pct": 0.77,
       "dip_pct": 1.37,
       "drawdown52": 33.18,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "QCOM",
@@ -68,7 +73,8 @@
       "change_pct": -3.73,
       "dip_pct": 4.62,
       "drawdown52": 39.36,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "INTC",
@@ -78,7 +84,8 @@
       "change_pct": -4.91,
       "dip_pct": 7.09,
       "drawdown52": 60.91,
-      "triggered": true
+      "triggered": true,
+      "pattern": "真恐慌抛售"
     },
     {
       "code": "MU",
@@ -88,7 +95,8 @@
       "change_pct": -6.73,
       "dip_pct": 10.07,
       "drawdown52": 45.95,
-      "triggered": true
+      "triggered": true,
+      "pattern": "真恐慌抛售"
     },
     {
       "code": "MSFT",
@@ -98,7 +106,8 @@
       "change_pct": 1.9,
       "dip_pct": 0.0,
       "drawdown52": 17.84,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "GOOGL",
@@ -108,7 +117,8 @@
       "change_pct": 0.9,
       "dip_pct": 0.0,
       "drawdown52": 29.5,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "CRM",
@@ -118,7 +128,8 @@
       "change_pct": -0.01,
       "dip_pct": 0.49,
       "drawdown52": 32.71,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "ADBE",
@@ -128,7 +139,8 @@
       "change_pct": -1.69,
       "dip_pct": 1.88,
       "drawdown52": 40.75,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "ORCL",
@@ -138,7 +150,8 @@
       "change_pct": -2.79,
       "dip_pct": 5.38,
       "drawdown52": 61.97,
-      "triggered": true
+      "triggered": true,
+      "pattern": "下探回收"
     },
     {
       "code": "NOW",
@@ -148,7 +161,8 @@
       "change_pct": -1.15,
       "dip_pct": 1.63,
       "drawdown52": 52.29,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "AMZN",
@@ -158,7 +172,8 @@
       "change_pct": 0.29,
       "dip_pct": 0.15,
       "drawdown52": 11.12,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "META",
@@ -168,7 +183,8 @@
       "change_pct": 3.98,
       "dip_pct": 0.0,
       "drawdown52": 16.57,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "NFLX",
@@ -178,7 +194,8 @@
       "change_pct": 1.72,
       "dip_pct": 0.0,
       "drawdown52": 45.86,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "AAPL",
@@ -188,7 +205,8 @@
       "change_pct": 1.04,
       "dip_pct": 0.16,
       "drawdown52": 3.15,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "TSLA",
@@ -198,7 +216,8 @@
       "change_pct": -10.36,
       "dip_pct": 12.9,
       "drawdown52": 26.2,
-      "triggered": true
+      "triggered": true,
+      "pattern": "真恐慌抛售"
     },
     {
       "code": "UNH",
@@ -208,7 +227,8 @@
       "change_pct": -0.34,
       "dip_pct": 0.76,
       "drawdown52": 21.92,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "JNJ",
@@ -218,7 +238,8 @@
       "change_pct": -0.14,
       "dip_pct": 0.53,
       "drawdown52": 7.27,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "LLY",
@@ -228,7 +249,8 @@
       "change_pct": 0.31,
       "dip_pct": 1.11,
       "drawdown52": 3.17,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "PFE",
@@ -238,7 +260,8 @@
       "change_pct": 0.21,
       "dip_pct": 0.74,
       "drawdown52": 6.74,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "MRK",
@@ -248,7 +271,8 @@
       "change_pct": -1.04,
       "dip_pct": 1.37,
       "drawdown52": 8.34,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "ABBV",
@@ -258,7 +282,8 @@
       "change_pct": -0.06,
       "dip_pct": 0.34,
       "drawdown52": 4.49,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "JPM",
@@ -268,7 +293,8 @@
       "change_pct": -0.97,
       "dip_pct": 1.37,
       "drawdown52": 13.72,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "BAC",
@@ -278,7 +304,8 @@
       "change_pct": -0.56,
       "dip_pct": 0.94,
       "drawdown52": 28.3,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "V",
@@ -288,7 +315,8 @@
       "change_pct": 0.6,
       "dip_pct": 0.0,
       "drawdown52": 1.79,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "MA",
@@ -298,7 +326,8 @@
       "change_pct": 0.97,
       "dip_pct": 0.0,
       "drawdown52": 1.12,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "AXP",
@@ -308,7 +337,8 @@
       "change_pct": -0.2,
       "dip_pct": 0.2,
       "drawdown52": 19.64,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "GS",
@@ -318,7 +348,8 @@
       "change_pct": -2.2,
       "dip_pct": 2.35,
       "drawdown52": 29.94,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "XOM",
@@ -328,7 +359,8 @@
       "change_pct": -0.09,
       "dip_pct": 0.21,
       "drawdown52": 13.49,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "CVX",
@@ -338,7 +370,8 @@
       "change_pct": -0.14,
       "dip_pct": 0.18,
       "drawdown52": 9.66,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "COP",
@@ -348,7 +381,8 @@
       "change_pct": -0.96,
       "dip_pct": 1.17,
       "drawdown52": 11.31,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "WMT",
@@ -358,7 +392,8 @@
       "change_pct": -0.82,
       "dip_pct": 1.01,
       "drawdown52": 6.81,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "COST",
@@ -368,7 +403,8 @@
       "change_pct": -0.75,
       "dip_pct": 0.94,
       "drawdown52": 1.9,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "HD",
@@ -378,7 +414,8 @@
       "change_pct": -1.29,
       "dip_pct": 1.53,
       "drawdown52": 9.3,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "MCD",
@@ -388,7 +425,8 @@
       "change_pct": -0.2,
       "dip_pct": 0.3,
       "drawdown52": 15.01,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "NKE",
@@ -398,7 +436,8 @@
       "change_pct": -1.58,
       "dip_pct": 1.81,
       "drawdown52": 49.65,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "SBUX",
@@ -408,7 +447,8 @@
       "change_pct": -0.12,
       "dip_pct": 0.31,
       "drawdown52": 2.57,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "CAT",
@@ -418,7 +458,8 @@
       "change_pct": -3.88,
       "dip_pct": 4.85,
       "drawdown52": 47.25,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "BA",
@@ -428,7 +469,8 @@
       "change_pct": -2.66,
       "dip_pct": 3.41,
       "drawdown52": 35.13,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "GE",
@@ -438,7 +480,8 @@
       "change_pct": -1.25,
       "dip_pct": 2.45,
       "drawdown52": 14.36,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "HON",
@@ -448,7 +491,8 @@
       "change_pct": -1.07,
       "dip_pct": 1.4,
       "drawdown52": 53.26,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "ROK",
@@ -458,7 +502,8 @@
       "change_pct": -2.93,
       "dip_pct": 3.39,
       "drawdown52": 20.97,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "DIS",
@@ -468,7 +513,8 @@
       "change_pct": 2.24,
       "dip_pct": 0.0,
       "drawdown52": 0.11,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "LIN",
@@ -478,7 +524,8 @@
       "change_pct": -1.28,
       "dip_pct": 1.59,
       "drawdown52": 4.19,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "NEE",
@@ -488,7 +535,8 @@
       "change_pct": -0.47,
       "dip_pct": 0.92,
       "drawdown52": 10.17,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "AMT",
@@ -498,7 +546,8 @@
       "change_pct": 0.56,
       "dip_pct": 0.0,
       "drawdown52": 6.75,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "PG",
@@ -508,7 +557,8 @@
       "change_pct": 0.51,
       "dip_pct": 0.0,
       "drawdown52": 0.62,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     },
     {
       "code": "KO",
@@ -518,7 +568,8 @@
       "change_pct": 0.65,
       "dip_pct": 0.0,
       "drawdown52": 3.69,
-      "triggered": false
+      "triggered": false,
+      "pattern": null
     }
   ]
 }
