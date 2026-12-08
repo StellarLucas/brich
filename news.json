@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-08",
+      "source": "Wall Street Journal",
+      "title": "Japan Economy Shrank More Than Initially Thought in Third Quarter",
+      "url": "https://www.wsj.com/economy/japan-economy-shrank-more-than-initially-thought-in-third-quarter-9277983b",
+      "summary": "日本三季度实际GDP修正后年化收缩0.8%，深于初值0.1%的收缩；环比收缩0.2%，而初值为基本持平。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "FXStreet",
+      "title": "Fed preview: Three things to watch beyond the rate decision",
+      "url": "https://www.fxstreet.com/analysis/fed-preview-three-things-to-watch-beyond-the-rate-decision-202612080536",
+      "summary": "市场普遍预计美联储在2026年最后一次政策会议上加息25基点至4.00%-4.25%，为9月以来第二次加息；联邦基金期货显示1月再加息25基点的概率为67%，焦点转向2027年紧缩节奏。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Barchart",
+      "title": "Stocks Erase Early Gains as Nvidia and Bitcoin Turn Lower",
+      "url": "https://www.barchart.com/story/news/9190353/stocks-erase-early-gains-as-nvidia-and-bitcoin-turn-lower",
+      "summary": "美股周二回吐早盘涨幅、走势分化，标普500跌0.11%、道指跌0.17%、纳指100涨0.15%，英伟达转跌、比特币跌逾2%；美国三季度非农生产率上修至增长4.9%，为六年最高。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "L'Orient Today",
+      "title": "Stocks stage modest recovery amid AI angst",
+      "url": "https://today.lorientlejour.com/article/1557058/stocks-stage-modest-recovery-amid-ai-angst.html",
+      "summary": "亚洲科技股周二从近期大跌中温和修复，首尔Kospi涨2.0%、日经225涨0.7%、上证综指涨1.1%，欧洲股市企稳；布伦特原油涨0.9%至每桶90.70美元，WTI涨1.1%至82.49美元。"
+    },
+    {
+      "published_at": "2026-12-08",
       "source": "Reuters",
       "title": "US trade deficit widens in October as imports surge to record high",
       "url": "https://www.reuters.com/business/us-trade-deficit-widens-october-imports-surge-record-high-2026-12-08/",
@@ -111,38 +139,10 @@
       "title": "Sterling mixed as investors assess BoE rate outlook",
       "url": "https://www.reuters.com/markets/europe/sterling-mixed-investors-assess-boe-rate-outlook-2026-12-08/",
       "summary": "英镑周二兑美元微跌0.05%至1.2990美元、兑欧元走高，投资者聚焦英国央行利率前景；英国央行11月初三年来首次加息并警告至少再加一次，市场定价隐含到2027年底三次紧缩，分析师对该定价保持谨慎。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "SRN News",
-      "title": "Wall St futures edge up as AI firms recover; Fed in focus",
-      "url": "https://srnnews.com/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/",
-      "summary": "美股期货周二小幅走高，道指期货涨0.12%、标普500期货涨0.30%、纳指100期货涨0.44%；英伟达盘前涨1.4%（此前四日跌超16%），特斯拉续跌1.8%，市场等待美联储周三预计的25基点加息。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "The Business Times",
-      "title": "European shares rise as lower oil supports sentiment; Thysenkrupp falls",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls",
-      "summary": "欧洲股市周二高开，泛欧Stoxx 600涨0.4%至657.58点，银行股涨1.1%领涨，油价连跌第四日支撑风险偏好；德国蒂森克虏伯因预计本财年现金流为负跌5%。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "China's December gasoline exports likely to rebound, diesel steady, sources say",
-      "url": "https://www.reuters.com/business/energy/chinas-december-gasoline-exports-likely-rebound-diesel-steady-sources-say-2026-12-08/",
-      "summary": "中国12月汽油出口料回升至约120万吨（11月约100万吨），柴油出口料维持11月水平约80万至90万吨；12月汽油、柴油与航煤出口合计料达450万吨以上，较11月估算增近5%，中国燃料出口恢复正改善亚洲供应并冷却炼油利润。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "China approves first US gallium shipment since 2023, sources say",
-      "url": "https://www.reuters.com/world/china/china-approves-first-us-gallium-shipment-since-2023-sources-say-2026-12-08/",
-      "summary": "知情人士称，中国已批准2023年实施出口管制以来首批输美镓货运，规模不足1吨，批准时间约在上月中美元首深圳会晤前后；中国生产全球约99%的原生镓，2024年12月对美禁运已于2025年11月暂停并延长至2027年1月27日。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-09 01:25"
+    "updated_at": "2026-12-09 03:26"
   }
 }
