@@ -3,6 +3,34 @@
     {
       "published_at": "2026-12-08",
       "source": "Reuters",
+      "title": "China's December gasoline exports likely to rebound, diesel steady, sources say",
+      "url": "https://www.reuters.com/business/energy/chinas-december-gasoline-exports-likely-rebound-diesel-steady-sources-say-2026-12-08/",
+      "summary": "中国12月汽油出口料回升至约120万吨（11月约100万吨），柴油出口料维持11月水平约80万至90万吨；12月汽油、柴油与航煤出口合计料达450万吨以上，较11月估算增近5%，中国燃料出口恢复正改善亚洲供应并冷却炼油利润。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
+      "title": "China approves first US gallium shipment since 2023, sources say",
+      "url": "https://www.reuters.com/world/china/china-approves-first-us-gallium-shipment-since-2023-sources-say-2026-12-08/",
+      "summary": "知情人士称，中国已批准2023年实施出口管制以来首批输美镓货运，规模不足1吨，批准时间约在上月中美元首深圳会晤前后；中国生产全球约99%的原生镓，2024年12月对美禁运已于2025年11月暂停并延长至2027年1月27日。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
+      "title": "German industrial output falls more than expected in October",
+      "url": "https://www.reuters.com/markets/europe/german-industrial-output-falls-more-than-expected-october-2026-12-08/",
+      "summary": "德国10月工业产出环比下降2.8%，远超路透调查分析师预期的下降0.1%，联邦统计局周二公布。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "TradingView",
+      "title": "European Stock Indexes All Higher as Tech, Banks Gain — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261208001153:0-european-stock-indexes-all-higher-as-tech-banks-gain-market-talk/",
+      "summary": "欧洲股指周二全线高开，泛欧Stoxx 600涨0.3%，伦敦富时100涨0.25%，矿业股走高、罗尔斯-罗伊斯涨1.4%，银行股与AI相关股票企稳，英美烟草在交易更新后跌3.4%。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
       "title": "Morning Bid: The Fed after 'peak Trump'",
       "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-08/",
       "summary": "市场认定美联储周三将逆总统意愿加息25基点，加拿大与新西兰央行同日料紧缩、日本央行料下周加息，澳洲联储则周二一致维持4.85%不变；AI板块仍脆弱，特斯拉与SpaceX合并谈判破裂、英伟达推迟季报，美国10月贸易逆差料扩至1193亿美元、周四公布CPI。"
@@ -111,38 +139,10 @@
       "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
       "url": "https://www.channelnewsasia.com/business/wall-street-us-stocks-nvidia-ai-tesla-6618636",
       "summary": "美股周一收跌至11月底以来低位，道指跌0.67%至50420.61点、标普500跌1.02%至7222.54点、纳斯达克综合指数跌1.49%至23826.04点，AI相关股票与特斯拉拖累大盘，投资者等待本周美联储政策更新。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Trading Day: AI, Nvidia jitters set gloomy tone",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-07/",
-      "summary": "美股周一纳斯达克跌1.5%、标普500跌1%、道指跌0.7%，特斯拉跌10%、英伟达跌5.7%，美股期货指向周二低开；美元与美债收益率在美联储周三政策决定前小幅走低，3年期美债拍卖需求强劲。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Morning Bid: Market that almost never sleeps",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-07/",
-      "summary": "华尔街23/5交易启动之际，英伟达困境冲击科技与AI市场、台湾股市受波及；美国11月就业下降但失业率降至4.0%，市场仍预计美联储周三加息25基点，本周加拿大、澳大利亚、新西兰与瑞士央行也将公布利率决定。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Sterling steadies after trough as markets focus on Fed meeting",
-      "url": "https://www.reuters.com/world/uk/sterling-steadies-after-trough-markets-focus-fed-meeting-2026-12-07/",
-      "summary": "英镑周一大致持稳于1.2989美元，上周曾跌至20个月低点，对欧元跌0.3%至每欧元83.60便士；市场普遍预计美联储本周加息25基点，英国央行下周料同样加息25基点。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
-      "url": "https://www.reuters.com/markets/us/canadian-dollar-edges-lower-ahead-bank-canada-interest-rate-decision-this-week-2026-12-07/",
-      "summary": "加元周一跌0.1%至1.4250兑美元，投资者认为加拿大央行周三有95%概率加息25基点至2.75%；美国原油期货结算价跌1.9%至每桶81.59美元，加拿大2年期国债收益率降至3.361%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-08 15:25"
+    "updated_at": "2026-12-08 17:26"
   }
 }
