@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-08",
+      "source": "Investor's Business Daily",
+      "title": "Stock Market Today: Dow Rises As Fed Meeting Starts; Tesla Continues To Sell Off (Live Coverage)",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/",
+      "summary": "美股周二开盘后走高，道指涨0.3%、标普500涨0.4%、纳指涨0.7%，美联储为期两天的政策会议同日开启、周三公布利率决定；特斯拉早盘跌逾3%，DoorDash跌5%。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "TradingView",
+      "title": "Fed Unlikely To Deliver Supersized Half-Point Hike As Latest Jobs Report 'Closes The Door,' Says Morningstar's Caldwell",
+      "url": "https://www.tradingview.com/news/stocktwits:2cf93c4d1094b:0-fed-unlikely-to-deliver-supersized-half-point-hike-as-latest-jobs-report-closes-the-door-says-morningstar-s-caldwell/",
+      "summary": "经济学家预计美联储周三加息25基点至4%-4.25%、不太可能加息50基点，美国11月就业减少6000人而预期为增加约9万人；CME FedWatch显示加息25基点概率94.9%。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Wall Street Journal",
+      "title": "U.S. Stocks Fall as Flight From Tech Continues",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942",
+      "summary": "纳斯达克综合指数周一下跌360.74点、跌1.49%至23826.04点，较10月高点跌逾13%；道指跌0.67%至50420.61点，标普500跌1.02%至7222.54点。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil falls for fourth straight session, gold steadies ahead of Fed policy meeting",
+      "url": "https://www.moneycontrol.com/news/business/stocks/commodity-corner-oil-falls-for-fourth-straight-session-gold-steadies-ahead-of-fed-policy-meeting-14098322.html",
+      "summary": "原油周二连跌第四日，布伦特原油跌向每桶89美元、此前三日累计跌近6%，WTI约81美元；金价在每盎司3790美元附近企稳，市场等待美联储年内最后一次政策会议。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
+      "title": "South African rand treads water as focus turns to Fed decision",
+      "url": "https://www.reuters.com/world/africa/south-african-rand-treads-water-focus-turns-fed-decision-2026-12-08/",
+      "summary": "南非兰特周二早盘兑美元报17.3650、基本持平，投资者等待美联储周三政策决定与周四美国CPI；市场定价隐含加息25基点概率95%。"
+    },
+    {
+      "published_at": "2026-12-08",
       "source": "AP via Barchart",
       "title": "World stocks advance after Nvidia and other AI stocks drag Wall St lower",
       "url": "https://www.barchart.com/story/news/9179346/world-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower",
@@ -104,45 +139,10 @@
       "title": "European Morning Briefing: Market Swings Continue",
       "url": "https://www.morningstar.com/news/dow-jones/2026120834/european-morning-briefing-market-swings-continue",
       "summary": "欧洲股指期货周二走高，美债收益率下跌、美元走强，金价上涨而油价下跌；特斯拉与SpaceX因估值等条款谈不拢解散合并特别委员会，特斯拉周一收跌10%、SpaceX跌约3%。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse",
-      "url": "https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/",
-      "summary": "特斯拉与SpaceX合并谈判意外破裂后，特斯拉须证明其无人出租车与人形机器人等高成本未验证技术的价值，股价周一下午跌10.2%、SpaceX跌约1.9%，摩根大通将其目标价由430美元下调至380美元。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "Australia's central bank holds rates, policy to stay restrictive",
-      "url": "https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/",
-      "summary": "澳洲联储周二维持现金利率4.85%不变，称今年已五次加息、政策已具限制性且须维持一段时间以抗击通胀。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "China's November exports grow 30.2% y/y, trade surplus hits $1.16 trillion",
-      "url": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/",
-      "summary": "中国11月出口同比增长30.2%、进口增长41.8%，前11个月贸易顺差扩大至创纪录的1.16万亿美元，路透称这在支撑增长的同时可能加剧与主要伙伴的贸易摩擦。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "China's November crude oil imports surge back to prewar levels",
-      "url": "https://www.reuters.com/markets/asia/chinas-november-crude-oil-imports-surge-back-prewar-levels-2026-12-08/",
-      "summary": "中国11月原油进口5031万吨、日均1224万桶，为2月以来最高日均水平并回到战前水平，日均量较10月激增24%；天然气进口1098万吨，同比下降8.1%。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "China November rare earth exports jump 17% from prior month",
-      "url": "https://www.reuters.com/markets/commodities/china-november-rare-earth-exports-jump-17-prior-month-2026-12-08/",
-      "summary": "中国11月稀土出口环比跳增16.9%至5129.4吨，为5月以来最高月度水平；前11个月累计出口53226.6吨，同比下降8.5%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-08 21:25"
+    "updated_at": "2026-12-08 23:25"
   }
 }
