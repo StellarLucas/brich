@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-08",
       "source": "Reuters",
+      "title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+      "summary": "亚洲股市周二延续全球跌势，MSCI亚太除日本指数跌0.5%、日经225早盘跌1.37%，AI信心仍脆弱；美联储周二开启两天会议、周三公布决定，市场普遍预计加息25基点，WTI原油跌0.81%至每桶80.94美元、布伦特跌0.76%至89.21美元，美国10年期国债收益率降至4.987%。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
+      "title": "Gold holds steady as markets await Fed decision",
+      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+      "summary": "金价周二持稳，现货金报每盎司3785.74美元，周一盘中曾触及3822.83美元为11月18日以来最高，美国2月黄金期货涨0.7%至3811.10美元；市场定价美联储本周有94%概率加息25基点，周四美国CPI将影响后续路径判断。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
+      "title": "Indian shares seen higher as oil slides; Fed in focus",
+      "url": "https://www.reuters.com/world/india/indian-shares-seen-higher-oil-slides-fed-focus-2026-12-08/",
+      "summary": "印度股市周二料高开，布伦特原油跌0.5%至每桶89.5美元、跌破90美元并料连跌第四个交易日，国际能源署预计全球油市本季重回过剩；外资11月流入印度股市达创纪录167亿美元，12月以来净买入13.6亿美元，市场同时等待美联储决定。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
       "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
       "url": "https://www.reuters.com/world/africa/aussie-dollar-slips-ahead-rba-decision-fed-meeting-looms-2026-12-08/",
       "summary": "澳元周二亚洲早盘跌0.2%至0.6572美元，连跌第四天，掉期定价显示澳洲联储今日有96.1%概率维持利率4.85%不变；美元指数持平于104.60，美联储周三加息25基点概率93.6%，美国10年期国债收益率降2.2基点至4.9794%，日元升0.1%至160.24兑美元。"
@@ -118,31 +139,10 @@
       "title": "Stocks Drop as Pressure on Nvidia Keeps Mounting: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/stocks-drop-as-pressure-on-nvidia-keeps-mounting:-markets-wrap/92497430",
       "summary": "彭博报道，美股周一开局走低，标普500跌0.6%、纳斯达克100跌1.4%，英伟达跌约7%，市场对AI交易的担忧加剧；MSCI全球指数跌0.7%至11月27日以来低点。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Reuters",
-      "title": "Rupee, bonds to take cues from Fed rate call, portfolio flows",
-      "url": "https://www.reuters.com/world/india/rupee-bonds-take-cues-fed-rate-call-portfolio-flows-2026-12-07/",
-      "summary": "印度卢比上周收于92.97兑美元近乎持平，印度央行意外加息50基点；市场本周聚焦美联储利率决定、主席Warsh表态及美国通胀数据，印度10年期国债收益率上周五收于7.3105%。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "Morningstar",
-      "title": "Asian Stocks Mixed as AI Jitters Linger, Fed Awaited — Update",
-      "url": "https://www.morningstar.com/news/dow-jones/20261207389/asian-stocks-mixed-as-ai-jitters-linger-fed-awaited-update",
-      "summary": "亚洲股市周一涨跌不一，投资者等待包括美联储在内的一系列央行决定；WTI原油涨1.4%至每桶84.36美元、布伦特涨1.5%至93.02美元，现货黄金跌0.65%至每盎司3770.21美元。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "TradingView",
-      "title": "Commodity Corner: Oil extends losing streak, gold slips 0.5% ahead of Fed meeting",
-      "url": "https://www.tradingview.com/news/moneycontrol:62d9ca067094b:0-commodity-corner-oil-extends-losing-streak-gold-slips-0-5-ahead-of-fed-meeting/",
-      "summary": "油价周一连跌第三个交易日，布伦特微跌3美分至每桶91.60美元、WTI跌5美分至83.10美元；金价跌0.5%至每盎司3766美元，美元维持在年内高位附近。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-08 09:26"
+    "updated_at": "2026-12-08 11:26"
   }
 }
