@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-08",
+      "source": "Bloomberg via SWI swissinfo.ch",
+      "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-face-ai-volatility%2c-fed-rate-test%3a-markets-wrap/92509541",
+      "summary": "亚洲股市周三料走低，日本、韩国与澳大利亚股指期货指向下行，科技股波动再起；美股纳指100周二涨0.9%、标普500涨0.5%，但半导体指数跌0.7%连跌第三日，英伟达跌0.7%连跌五日，布伦特原油结算涨0.9%至每桶近91美元，市场等待美联储利率决定与英伟达延迟的季报。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Wall Street Next",
+      "title": "Gold Drops Below $3,800 as Tech Rout Forces Investors to Raise Cash",
+      "url": "https://wsnext.com/gold-drops-below-3-800-as-tech-rout-forces-investors-to-raise-cash/",
+      "summary": "现货金周一跌0.44%至每盎司3777.30美元、跌破3800美元，白银跌2.22%至45.21美元，机构在美联储周三利率决定前卖出获利的贵金属仓位筹集现金；WTI原油连跌第三日、跌1.9%至每桶81.59美元。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "PSG Financial Services",
+      "title": "Technology sell-off weighs on global equity markets",
+      "url": "https://www.psg.co.za/research-and-insights/articles/08-december-2026",
+      "summary": "美股周一收低，标普500跌1%、纳指跌1.60%、道指跌340点，英伟达因延迟向SEC提交季报跌5.70%，美光跌6.80%、AMD跌5%；欧洲斯托克600跌0.10%至655点，德国DAX跌0.46%，英国富时100持平于10977点。"
+    },
+    {
+      "published_at": "2026-12-08",
       "source": "MarketWatch",
       "title": "Dow ends over 300 points up, snaps 3-day slide as cybersecurity stocks climb; S&P 500 and Nasdaq also close higher",
       "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates/card/dow-ends-over-300-points-up-snaps-3-day-slide-as-cybersecurity-stocks-climb-s-p-500-and-nasdaq-also-close-higher-vCFbD8G6se4K5g7Sg0pJ",
@@ -118,31 +139,10 @@
       "title": "U.S. Stocks Fall as Flight From Tech Continues",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942",
       "summary": "纳斯达克综合指数周一下跌360.74点、跌1.49%至23826.04点，较10月高点跌逾13%；道指跌0.67%至50420.61点，标普500跌1.02%至7222.54点。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil falls for fourth straight session, gold steadies ahead of Fed policy meeting",
-      "url": "https://www.moneycontrol.com/news/business/stocks/commodity-corner-oil-falls-for-fourth-straight-session-gold-steadies-ahead-of-fed-policy-meeting-14098322.html",
-      "summary": "原油周二连跌第四日，布伦特原油跌向每桶89美元、此前三日累计跌近6%，WTI约81美元；金价在每盎司3790美元附近企稳，市场等待美联储年内最后一次政策会议。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "South African rand treads water as focus turns to Fed decision",
-      "url": "https://www.reuters.com/world/africa/south-african-rand-treads-water-focus-turns-fed-decision-2026-12-08/",
-      "summary": "南非兰特周二早盘兑美元报17.3650、基本持平，投资者等待美联储周三政策决定与周四美国CPI；市场定价隐含加息25基点概率95%。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "AP via Barchart",
-      "title": "World stocks advance after Nvidia and other AI stocks drag Wall St lower",
-      "url": "https://www.barchart.com/story/news/9179346/world-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower",
-      "summary": "全球股市周二多走高，德国DAX涨0.5%、法国CAC 40涨0.6%、英国富时100涨0.2%，日经225涨0.7%、韩国Kospi跳涨2%、恒生指数涨1%、上证综指涨1.1%；此前英伟达跌5.7%、特斯拉跌10.4%拖累标普500周一下跌1%、纳指跌1.5%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-09 05:26"
+    "updated_at": "2026-12-09 07:26"
   }
 }
