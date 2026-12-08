@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-08",
+      "source": "MarketWatch",
+      "title": "Dow ends over 300 points up, snaps 3-day slide as cybersecurity stocks climb; S&P 500 and Nasdaq also close higher",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates/card/dow-ends-over-300-points-up-snaps-3-day-slide-as-cybersecurity-stocks-climb-s-p-500-and-nasdaq-also-close-higher-vCFbD8G6se4K5g7Sg0pJ",
+      "summary": "美股周二收高，道指涨318.19点、涨0.63%至50738.80点，结束三连跌；标普500涨0.48%至7257.08点，纳指涨0.84%至24026.11点，网络安全股领涨科技股反弹。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
+      "title": "European shares rise as lower oil supports sentiment; Thysenkrupp falls",
+      "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/",
+      "summary": "欧洲股市周二高开，油价延续跌势提振风险偏好，德国工业集团蒂森克虏伯在警告本财年现金流为负后走低；布伦特原油连跌第四日、跌0.3%，供应改善迹象盖过霍尔木兹海峡航运风险担忧。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
+      "title": "China's December gasoline exports likely to rebound, diesel steady, sources say",
+      "url": "https://www.reuters.com/business/energy/chinas-december-gasoline-exports-likely-rebound-diesel-steady-sources-say-2026-12-08/",
+      "summary": "知情人士称，中国12月汽油出口料随出口利润率修复而反弹至约120万吨，高于11月约100万吨的估计；柴油出口料维持在80万至90万吨，国内库存偏低。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Bloomberg via SWI swissinfo.ch",
+      "title": "Nasdaq Futures Rise as AI Trade Steadies, Oil Dips: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/nasdaq-futures-rise-as-ai-trade-steadies%2c-oil-dips%3a-markets-wrap/92503536",
+      "summary": "纳指期货走高，英伟达引发的两日AI交易抛售担忧有所缓和、其股价盘后反弹，原油与比特币则走低；布伦特原油跌至每桶89.60美元，金价在每盎司3775美元附近企稳。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Morningstar",
+      "title": "Asian Stocks Broadly Gain, Shrugging off Wall Street Losses — Update",
+      "url": "https://www.morningstar.com/news/dow-jones/20261208508/asian-stocks-broadly-gain-shrugging-off-wall-street-losses-update",
+      "summary": "亚洲股市周二多走高，摆脱特斯拉与SpaceX合并谈判破裂及英伟达持续受审视引发的华尔街科技抛售；上证综指涨0.8%、恒生指数涨0.9%、韩国Kospi涨1.4%、日经225涨0.5%。"
+    },
+    {
+      "published_at": "2026-12-08",
       "source": "Wall Street Journal",
       "title": "Japan Economy Shrank More Than Initially Thought in Third Quarter",
       "url": "https://www.wsj.com/economy/japan-economy-shrank-more-than-initially-thought-in-third-quarter-9277983b",
@@ -104,45 +139,10 @@
       "title": "World stocks advance after Nvidia and other AI stocks drag Wall St lower",
       "url": "https://www.barchart.com/story/news/9179346/world-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower",
       "summary": "全球股市周二多走高，德国DAX涨0.5%、法国CAC 40涨0.6%、英国富时100涨0.2%，日经225涨0.7%、韩国Kospi跳涨2%、恒生指数涨1%、上证综指涨1.1%；此前英伟达跌5.7%、特斯拉跌10.4%拖累标普500周一下跌1%、纳指跌1.5%。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "TipRanks",
-      "title": "Stock Market Today, Dec. 8: Markets Focus on Fed’s Interest Rate Decision",
-      "url": "https://www.tipranks.com/news/stock-market-today-dec-8-markets-focus-on-feds-interest-rate-decision",
-      "summary": "美股期货周二盘前走高，纳指100、标普500与道指期货分别涨0.50%、0.33%和0.16%，市场聚焦美联储为期两天的政策会议及周三公布的2026年最后一次利率决定；布伦特原油约每桶89.95美元、WTI约81.77美元。"
-    },
-    {
-      "published_at": "2026-12-07",
-      "source": "The Business Times",
-      "title": "US Federal Reserve, Bank of Canada to kick off year-end round of rate hikes",
-      "url": "https://www.businesstimes.com.sg/international/global/us-federal-reserve-bank-canada-kick-year-end-round-rate-hikes",
-      "summary": "美联储与加拿大央行料本周开启全球主要央行年末加息轮次，美联储周三料加息25基点；因加息已被市场定价，焦点转向其对2027年政策路径的展望及最新经济与利率预测。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "The Hindu BusinessLine",
-      "title": "Crude oil price today: Brent futures fall on signs of improving global supplies",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-on-signs-of-improving-global-supplies/article71789984.ece",
-      "summary": "原油期货周二早盘走低，全球供应改善迹象盖过霍尔木兹海峡油轮遇袭担忧；布伦特2月期货跌0.33%至每桶89.59美元，WTI 1月期货跌0.49%至81.19美元。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "China's imports from Russia gain pace in November, exports slow",
-      "url": "https://www.reuters.com/markets/europe/chinas-imports-russia-gain-pace-november-exports-slow-2026-12-08/",
-      "summary": "中国11月自俄罗斯进口以人民币计同比增长45.5%至1118.3亿元，增速高于10月的43.9%；对俄出口826.3亿元、同比增长22%，增速较10月的25.2%放缓，对俄贸易逆差收窄至292亿元。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "Sterling mixed as investors assess BoE rate outlook",
-      "url": "https://www.reuters.com/markets/europe/sterling-mixed-investors-assess-boe-rate-outlook-2026-12-08/",
-      "summary": "英镑周二兑美元微跌0.05%至1.2990美元、兑欧元走高，投资者聚焦英国央行利率前景；英国央行11月初三年来首次加息并警告至少再加一次，市场定价隐含到2027年底三次紧缩，分析师对该定价保持谨慎。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-09 03:26"
+    "updated_at": "2026-12-09 05:26"
   }
 }
