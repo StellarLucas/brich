@@ -772,7 +772,7 @@
     <footer>
       <p>股息率 = 过去 3 年平均每股股息 ÷ 现价，随现价实时变动；每股股息取自公司公告与新浪分红表，分红一变就更新。估值 PE（TTM）/ PB 取自腾讯行情。</p>
       <p>筛查结论（不买 / 关注等）是系统规则的输出，只作参考，不构成操作建议；持仓是你的长期复利标的，拿住不动是计划本身。</p>
-      <p>卖出预警规则：最近年度每股股息同比下降且实时股息率 &lt; 3.5% 时发出警告、择机清仓（不一定是基本面坏了，多是股价短期拉高后股息率被压下来，正好收获波段收益）。</p>
+      <p>卖出双轨规则（2026-12-08）：轨道A估值止盈——最近年度每股股息同比下降且实时股息率 &lt; 3.5% 时发出警告、择机清仓（多是股价拉高后股息率被压下来，正好收获波段收益）；轨道B基本面止损——每股股息同比削减 &gt; 25% 时无视股息率高低，发出红色清仓预警。</p>
       <p>数据口径：盘中价为定时快照（非逐笔实时），打开页面即是最近一次更新；收盘后 18:00 定格为当日收盘价。</p>
     </footer>
   </div><!-- /view-holdings -->
@@ -1950,7 +1950,7 @@
           '<div class="hit-head"><span class="hit-name">' + s.name + '</span>' +
           '<span class="hit-code">' + s.code + '</span>' +
           '<span class="hit-ind">' + s.industry + '</span>' +
-          '<span class="badges"><span class="badge vetoed">下探 ' + s.dip_pct.toFixed(1) + '%</span></span></div>' +
+          '<span class="badges"><span class="badge vetoed">下探 ' + s.dip_pct.toFixed(1) + '%</span>' + (s.pattern ? '<span class="badge">' + s.pattern + '</span>' : '') + '</span></div>' +
           '<div class="metrics">' +
             '<div class="metric"><div class="k">现价</div><div class="v">' + money(s.price) + '</div></div>' +
             '<div class="metric"><div class="k">涨跌幅</div><div class="v ' + cls(s.change_pct) + '">' + pct(s.change_pct, 2) + '</div></div>' +
@@ -1985,7 +1985,7 @@
         });
         html += '<h3 style="margin:1rem 0 .4rem">' + ind + '（' + group.length + ' 只）</h3><div class="tbl-wrap"><table><thead><tr><th>股票</th><th>现价</th><th>涨跌幅</th><th>盘中下探</th><th>52周回撤</th><th>状态</th></tr></thead><tbody>';
         group.forEach(function(s){
-          html += '<tr' + (s.triggered ? ' style="background:#fdf0ef"' : '') + '><td><b>' + s.name + '</b> ' + s.code + '</td><td>' + money(s.price) + '</td><td class="' + cls(s.change_pct) + '">' + pct(s.change_pct, 2) + '</td><td>' + (s.dip_pct!==null&&s.dip_pct!==undefined?s.dip_pct.toFixed(2)+"%":"—") + '</td><td>' + (s.drawdown52!==null&&s.drawdown52!==undefined?s.drawdown52.toFixed(1)+"%":"—") + '</td><td>' + (s.triggered ? '<span class="badge vetoed">下探 &gt; 5%</span>' : '—') + '</td></tr>';
+          html += '<tr' + (s.triggered ? ' style="background:#fdf0ef"' : '') + '><td><b>' + s.name + '</b> ' + s.code + '</td><td>' + money(s.price) + '</td><td class="' + cls(s.change_pct) + '">' + pct(s.change_pct, 2) + '</td><td>' + (s.dip_pct!==null&&s.dip_pct!==undefined?s.dip_pct.toFixed(2)+"%":"—") + '</td><td>' + (s.drawdown52!==null&&s.drawdown52!==undefined?s.drawdown52.toFixed(1)+"%":"—") + '</td><td>' + (s.triggered ? '<span class="badge vetoed">下探 &gt; 5%</span>' + (s.pattern ? ' ' + s.pattern : '') : '—') + '</td></tr>';
         });
         html += '</tbody></table></div>';
       });
