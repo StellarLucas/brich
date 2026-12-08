@@ -199,7 +199,7 @@
       "dps_3y_avg": 2.56,
       "shares": 200,
       "market_value": 11180.0,
-      "weight_pct": 17.3,
+      "weight_pct": 17.4,
       "pnl_amount": 456.0,
       "market_value_cny": 11180.0
     },
@@ -605,7 +605,7 @@
       "dps_3y_avg": 0.38,
       "shares": 500,
       "market_value": 7705.0,
-      "weight_pct": 11.9,
+      "weight_pct": 12.0,
       "pnl_amount": -1695.0,
       "market_value_cny": 7705.0
     },
@@ -821,9 +821,9 @@
       "buy_price": 284.0,
       "buy_price_status": "用户 2026-12-08 亲告成本（美元）",
       "buy_date": null,
-      "current_price": 286.8619,
+      "current_price": 284.55,
       "prev_close": 287.75,
-      "day_change_pct": -0.31,
+      "day_change_pct": -1.11,
       "high_52w": 407.95,
       "low_52w": 262.51,
       "drawdown_52w": 29.5,
@@ -864,11 +864,11 @@
       "in_q50": false,
       "verdict": "未筛查",
       "moat": "宽",
-      "return_pct": 1.01,
-      "market_value": 2294.9,
-      "market_value_cny": 15312.92,
-      "weight_pct": 23.7,
-      "pnl_amount": 22.9
+      "return_pct": 0.19,
+      "market_value": 2276.4,
+      "market_value_cny": 15190.42,
+      "weight_pct": 23.6,
+      "pnl_amount": 4.4
     },
     {
       "code": "NVDA",
@@ -879,15 +879,15 @@
       "buy_price": 160.0,
       "buy_price_status": "用户 2026-12-08 亲告成本（美元）",
       "buy_date": null,
-      "current_price": 130.9099,
+      "current_price": 129.86,
       "prev_close": 130.87,
-      "day_change_pct": 0.03,
+      "day_change_pct": -0.77,
       "high_52w": 243.12,
       "low_52w": 124.25,
       "drawdown_52w": 46.2,
       "dps_ttm": 1.0,
       "dps_3y_avg": 1.0,
-      "yield_live": 0.76,
+      "yield_live": 0.77,
       "dps_history": [
         {
           "year": 2024,
@@ -922,11 +922,11 @@
       "in_q50": false,
       "verdict": "未筛查",
       "moat": "宽",
-      "return_pct": -18.18,
-      "market_value": 1309.1,
-      "market_value_cny": 8735.09,
+      "return_pct": -18.84,
+      "market_value": 1298.6,
+      "market_value_cny": 8665.56,
       "weight_pct": 13.5,
-      "pnl_amount": -290.9
+      "pnl_amount": -301.4
     },
     {
       "code": "SNDK",
@@ -937,13 +937,13 @@
       "buy_price": 95.0,
       "buy_price_status": "用户 2026-12-08 亲告成本（美元）",
       "buy_date": null,
-      "current_price": 88.2735,
+      "current_price": 89.6,
       "prev_close": 90.83,
-      "day_change_pct": -2.81,
+      "day_change_pct": -1.35,
       "high_52w": 294.3,
       "low_52w": 24.94,
       "drawdown_52w": 69.1,
-      "return_pct": -7.08,
+      "return_pct": -5.68,
       "dps_ttm": 0,
       "dps_3y_avg": 0,
       "yield_live": 0,
@@ -968,10 +968,10 @@
       "in_q50": false,
       "verdict": "未筛查",
       "moat": "窄",
-      "market_value": 88.27,
-      "market_value_cny": 589.01,
+      "market_value": 89.6,
+      "market_value_cny": 597.9,
       "weight_pct": 0.9,
-      "pnl_amount": -6.73
+      "pnl_amount": -5.4
     },
     {
       "code": "03033",
@@ -1014,7 +1014,7 @@
       "verdict": "未筛查",
       "moat": "—",
       "market_value": 7651.6,
-      "market_value_cny": 6521.16,
+      "market_value_cny": 6521.38,
       "weight_pct": 10.1,
       "pnl_amount": -1808.4
     }
@@ -1026,15 +1026,15 @@
     "market_closed": false,
     "schema_version": 3,
     "update_note": "现价/实时股息率/浮盈亏/波段每天 06/12/18/00 + 10:00/14:00 盘中快照更新；DPS/估值/基本面体检每天 18:00 更新一次；price_30d 为最近 30 个交易日收盘价（601318/600036/600938 来自 prices.db 前复权，300622 来自新浪前复权 K 线），每天随更新滚动",
-    "updated_at": "2026-12-09 02:06"
+    "updated_at": "2026-12-09 06:06"
   },
   "totals": {
-    "fx_usdcny": 6.6726,
-    "fx_hkdcny": 0.8522606213,
-    "total_cost_cny": 69056.59,
-    "total_market_value_cny": 64503.18,
-    "pnl_cny": -4553.41,
-    "pnl_pct": -6.59,
+    "fx_usdcny": 6.673,
+    "fx_hkdcny": 0.8522896762,
+    "total_cost_cny": 69058.45,
+    "total_market_value_cny": 64320.26,
+    "pnl_cny": -4738.2,
+    "pnl_pct": -6.86,
     "note": "美股按实时美元/人民币汇率折算；成本为用户亲告成本价×股数"
   }
 }
