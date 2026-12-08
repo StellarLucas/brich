@@ -858,7 +858,7 @@
       "moat": "宽",
       "return_pct": 1.32,
       "market_value": 2302.0,
-      "market_value_cny": 15362.86,
+      "market_value_cny": 15362.17,
       "weight_pct": 26.5,
       "pnl_amount": 30.0
     },
@@ -916,7 +916,7 @@
       "moat": "宽",
       "return_pct": -18.21,
       "market_value": 1308.7,
-      "market_value_cny": 8733.87,
+      "market_value_cny": 8733.48,
       "weight_pct": 15.0,
       "pnl_amount": -291.3
     },
@@ -961,7 +961,7 @@
       "verdict": "未筛查",
       "moat": "窄",
       "market_value": 90.83,
-      "market_value_cny": 606.17,
+      "market_value_cny": 606.14,
       "weight_pct": 1.0,
       "pnl_amount": -4.17
     }
@@ -973,6 +973,14 @@
     "market_closed": false,
     "schema_version": 3,
     "update_note": "现价/实时股息率/浮盈亏/波段每天 06/12/18/00 + 10:00/14:00 盘中快照更新；DPS/估值/基本面体检每天 18:00 更新一次；price_30d 为最近 30 个交易日收盘价（601318/600036/600938 来自 prices.db 前复权，300622 来自新浪前复权 K 线），每天随更新滚动",
-    "updated_at": "2026-12-08 15:01"
+    "updated_at": "2026-12-08 15:02"
+  },
+  "totals": {
+    "fx_usdcny": 6.6734,
+    "total_cost_cny": 60997.38,
+    "total_market_value_cny": 58046.79,
+    "pnl_cny": -2950.59,
+    "pnl_pct": -4.84,
+    "note": "美股按实时美元/人民币汇率折算；成本为用户亲告成本价×股数"
   }
 }
