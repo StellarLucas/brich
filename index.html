@@ -754,6 +754,12 @@
   </div><!-- /view-map -->
 
   <div id="view-holdings" role="tabpanel" aria-labelledby="tab-holdings" hidden>
+    <div class="stats" id="hd-totals-block">
+      <div class="stat"><div class="num" id="hd-total-cost">—</div><div class="lbl">总投入（人民币）</div></div>
+      <div class="stat"><div class="num" id="hd-total-pnl">—</div><div class="lbl">总盈亏（人民币）</div></div>
+      <div class="stat"><div class="num" id="hd-total-pct">—</div><div class="lbl">总盈亏比例</div></div>
+      <div class="stat"><div class="num" id="hd-total-mv">—</div><div class="lbl">总市值（人民币）</div></div>
+    </div>
     <div class="stats">
       <div class="stat"><div class="num" id="hd-count">3</div><div class="lbl">持仓只数</div></div>
       <div class="stat"><div class="num" id="hd-avgret">—</div><div class="lbl">平均浮盈亏</div></div>
@@ -2569,9 +2575,11 @@
     var tt = data.totals || {};
     if(tt.total_market_value_cny){
       var sign = tt.pnl_cny >= 0 ? "+" : "";
-      el("hd-totals").textContent = "总市值 ¥" + tt.total_market_value_cny.toLocaleString() +
-        " · 总盈亏 " + sign + "¥" + tt.pnl_cny.toLocaleString() + "（" + sign + tt.pnl_pct + "%）" +
-        " · 成本 ¥" + tt.total_cost_cny.toLocaleString() + " · 美元/人民币 " + tt.fx_usdcny;
+      el("hd-totals").textContent = "美元/人民币 " + tt.fx_usdcny + " · 港元/人民币 " + (tt.fx_hkdcny||"—") + "（实时汇率折算）";
+      el("hd-total-cost").textContent = "¥" + Math.round(tt.total_cost_cny).toLocaleString();
+      el("hd-total-pnl").textContent = sign + "¥" + Math.round(tt.pnl_cny).toLocaleString();
+      el("hd-total-pct").textContent = sign + tt.pnl_pct + "%";
+      el("hd-total-mv").textContent = "¥" + Math.round(tt.total_market_value_cny).toLocaleString();
     }
     el("hd-note").textContent = "买入价 2026-11-16 收盘价" + (rets.length ? "，已确认" : "（收盘后确认）") + "。卡片只看图，文字点「文字详情」展开。数据更新于 " + (meta.updated_at||"") + "。";
     el("holdings-list").innerHTML = list.map(function(h){
