@@ -3,6 +3,13 @@
     {
       "published_at": "2026-12-09",
       "source": "Reuters",
+      "title": "Trump aide emails Fed board members seeking rate cuts, CNBC reports",
+      "url": "https://www.reuters.com/business/trump-aide-emails-fed-board-members-seeking-rate-cuts-cnbc-reports-2026-12-09/",
+      "summary": "CNBC周二援引两名知情人士报道，特朗普助手Natalie Harp致函美联储理事会成员，转达总统要求央行降息的信息；路透称尚无法立即核实该报道。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
       "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/",
       "summary": "亚洲股市周三走低，MSCI除日本外亚太指数跌0.7%，日经225与韩国Kospi均跌1%、台股跌0.4%；布伦特原油微涨0.1%至每桶90.8美元，美国原油报82.3美元，金价持平于每盎司3754美元。"
@@ -55,6 +62,20 @@
       "title": "Asian stocks face AI volatility, Fed rate test",
       "url": "https://theedgemalaysia.com/node/828995",
       "summary": "亚洲股市周三料走低，日本、韩国与澳大利亚股指期货指向下行；美股纳指100周二涨0.9%、标普500涨0.5%，但半导体指数跌0.7%连跌第三日，英伟达跌0.7%连跌五日。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
+      "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
+      "url": "https://www.reuters.com/business/global-debt-hits-record-372-trillion-ai-sovereigns-compete-cash-2026-12-08/",
+      "summary": "国际金融协会数据显示，全球债务三季度增加逾6万亿美元至创纪录的372万亿美元，今年截至9月增加逾16万亿美元，由中国和美国借贷领涨，政府与AI相关企业在利率结构性偏高之际争夺资本。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
+      "title": "Morning Bid: Failure to launch",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-08/",
+      "summary": "本周多家央行决议临近，美联储预计周三加息25基点，新西兰与加拿大央行亦料加息；特斯拉股价跌约12%，英伟达再跌5.7%，科技股抛售拖累大盘。"
     },
     {
       "published_at": "2026-12-08",
@@ -118,31 +139,10 @@
       "title": "Nasdaq Futures Rise as AI Trade Steadies, Oil Dips: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/nasdaq-futures-rise-as-ai-trade-steadies%2c-oil-dips%3a-markets-wrap/92503536",
       "summary": "纳指期货走高，英伟达引发的两日AI交易抛售担忧有所缓和、其股价盘后反弹，原油与比特币则走低；布伦特原油跌至每桶89.60美元，金价在每盎司3775美元附近企稳。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Morningstar",
-      "title": "Asian Stocks Broadly Gain, Shrugging off Wall Street Losses — Update",
-      "url": "https://www.morningstar.com/news/dow-jones/20261208508/asian-stocks-broadly-gain-shrugging-off-wall-street-losses-update",
-      "summary": "亚洲股市周二多走高，摆脱特斯拉与SpaceX合并谈判破裂及英伟达持续受审视引发的华尔街科技抛售；上证综指涨0.8%、恒生指数涨0.9%、韩国Kospi涨1.4%、日经225涨0.5%。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Wall Street Journal",
-      "title": "Japan Economy Shrank More Than Initially Thought in Third Quarter",
-      "url": "https://www.wsj.com/economy/japan-economy-shrank-more-than-initially-thought-in-third-quarter-9277983b",
-      "summary": "日本三季度实际GDP修正后年化收缩0.8%，深于初值0.1%的收缩；环比收缩0.2%，而初值为基本持平。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "FXStreet",
-      "title": "Fed preview: Three things to watch beyond the rate decision",
-      "url": "https://www.fxstreet.com/analysis/fed-preview-three-things-to-watch-beyond-the-rate-decision-202612080536",
-      "summary": "市场普遍预计美联储在2026年最后一次政策会议上加息25基点至4.00%-4.25%，为9月以来第二次加息；联邦基金期货显示1月再加息25基点的概率为67%，焦点转向2027年紧缩节奏。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-09 11:26"
+    "updated_at": "2026-12-09 13:26"
   }
 }
