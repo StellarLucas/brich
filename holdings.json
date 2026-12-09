@@ -865,8 +865,8 @@
       "moat": "宽",
       "return_pct": 0.19,
       "market_value": 2276.4,
-      "market_value_cny": 15192.69,
-      "weight_pct": 23.8,
+      "market_value_cny": 15191.1,
+      "weight_pct": 23.7,
       "pnl_amount": 4.4
     },
     {
@@ -923,7 +923,7 @@
       "moat": "宽",
       "return_pct": -18.84,
       "market_value": 1298.6,
-      "market_value_cny": 8666.86,
+      "market_value_cny": 8665.95,
       "weight_pct": 13.5,
       "pnl_amount": -301.4
     },
@@ -968,7 +968,7 @@
       "verdict": "未筛查",
       "moat": "窄",
       "market_value": 89.6,
-      "market_value_cny": 597.99,
+      "market_value_cny": 597.93,
       "weight_pct": 0.9,
       "pnl_amount": -5.4
     },
@@ -1013,7 +1013,7 @@
       "verdict": "未筛查",
       "moat": "—",
       "market_value": 7590.0,
-      "market_value_cny": 6471.31,
+      "market_value_cny": 6471.86,
       "weight_pct": 10.1,
       "pnl_amount": -1870.0
     }
@@ -1025,14 +1025,14 @@
     "market_closed": true,
     "schema_version": 3,
     "update_note": "现价/实时股息率/浮盈亏/波段每天 06/12/18/00 + 10:00/14:00 盘中快照更新；DPS/估值/基本面体检每天 18:00 更新一次；price_30d 为最近 30 个交易日收盘价（601318/600036/600938 来自 prices.db 前复权，300622 来自新浪前复权 K 线），每天随更新滚动",
-    "updated_at": "2026-12-09 18:08"
+    "updated_at": "2026-12-09 22:06"
   },
   "totals": {
-    "fx_usdcny": 6.674,
-    "fx_hkdcny": 0.8526094111,
-    "total_cost_cny": 69065.44,
-    "total_market_value_cny": 63965.85,
-    "pnl_cny": -5099.6,
+    "fx_usdcny": 6.6733,
+    "fx_hkdcny": 0.8526821116,
+    "total_cost_cny": 69063.35,
+    "total_market_value_cny": 63963.83,
+    "pnl_cny": -5099.52,
     "pnl_pct": -7.38,
     "note": "美股按实时美元/人民币汇率折算；成本为用户亲告成本价×股数"
   }
