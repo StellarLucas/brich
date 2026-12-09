@@ -2,6 +2,48 @@
   "items": [
     {
       "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/",
+      "summary": "亚洲股市周三走低，MSCI除日本外亚太指数跌0.7%，日经225与韩国Kospi均跌1%、台股跌0.4%；布伦特原油微涨0.1%至每桶90.8美元，美国原油报82.3美元，金价持平于每盎司3754美元。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
+      "url": "https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/",
+      "summary": "美元周三早盘徘徊在21个月高位附近，市场等待美联储利率决定及其更新预测；新西兰元在新西兰央行加息25基点至3%后涨0.5%至一周高位0.5445。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "New Zealand central bank raises cash rate 25 basis points to 3.0%, flags further hikes",
+      "url": "https://www.reuters.com/world/asia-pacific/new-zealand-central-bank-raises-cash-rate-25-basis-points-30-flags-further-hikes-2026-12-09/",
+      "summary": "新西兰央行周三将官方现金利率上调25基点至3.0%，以推动通胀回到目标区间，并表示可能需要进一步加息。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "The Business Times",
+      "title": "China’s producer price inflation eases in November amid lower oil prices, soft demand",
+      "url": "https://www.businesstimes.com.sg/international/global/chinas-producer-price-inflation-eases-november-amid-lower-oil-prices-soft-demand",
+      "summary": "中国11月PPI同比涨5.3%，低于10月的5.7%但略高于路透调查预期的5.2%；CPI同比涨0.6%，符合预期且低于10月的0.7%，环比跌0.2%，核心CPI同比涨0.8%。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Business Recorder",
+      "title": "Gold subdued as US Fed rate decision looms",
+      "url": "https://www.brecorder.com/news/amp/40452763",
+      "summary": "现货金周三基本持平，格林尼治时间01:20报每盎司3755.69美元，美国金期货跌0.5%至3779.70美元；现货白银跌1.1%至44.57美元，市场等待美联储今年最后一次政策决定与周四美国CPI。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Business Recorder",
+      "title": "European shares end lower ahead of Fed decision",
+      "url": "https://www.brecorder.com/news/40452695",
+      "summary": "欧洲股市周二收低，泛欧STOXX 600回吐早盘涨幅、连跌第三日，跌0.3%至653.23点；蒂森克虏伯在发布负现金流预测后跌11%，为该指数最大跌幅个股。"
+    },
+    {
+      "published_at": "2026-12-09",
       "source": "The Economic Times",
       "title": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
@@ -97,52 +139,10 @@
       "title": "Fed preview: Three things to watch beyond the rate decision",
       "url": "https://www.fxstreet.com/analysis/fed-preview-three-things-to-watch-beyond-the-rate-decision-202612080536",
       "summary": "市场普遍预计美联储在2026年最后一次政策会议上加息25基点至4.00%-4.25%，为9月以来第二次加息；联邦基金期货显示1月再加息25基点的概率为67%，焦点转向2027年紧缩节奏。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Barchart",
-      "title": "Stocks Erase Early Gains as Nvidia and Bitcoin Turn Lower",
-      "url": "https://www.barchart.com/story/news/9190353/stocks-erase-early-gains-as-nvidia-and-bitcoin-turn-lower",
-      "summary": "美股周二回吐早盘涨幅、走势分化，标普500跌0.11%、道指跌0.17%、纳指100涨0.15%，英伟达转跌、比特币跌逾2%；美国三季度非农生产率上修至增长4.9%，为六年最高。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "L'Orient Today",
-      "title": "Stocks stage modest recovery amid AI angst",
-      "url": "https://today.lorientlejour.com/article/1557058/stocks-stage-modest-recovery-amid-ai-angst.html",
-      "summary": "亚洲科技股周二从近期大跌中温和修复，首尔Kospi涨2.0%、日经225涨0.7%、上证综指涨1.1%，欧洲股市企稳；布伦特原油涨0.9%至每桶90.70美元，WTI涨1.1%至82.49美元。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "US trade deficit widens in October as imports surge to record high",
-      "url": "https://www.reuters.com/business/us-trade-deficit-widens-october-imports-surge-record-high-2026-12-08/",
-      "summary": "美国10月贸易逆差扩大15.0%至1203亿美元，高于路透调查预期的1194亿美元；进口跳增5.8%至4516亿美元，创纪录高位。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "AI meets its match. The rising cost of money",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/ai-meets-its-match-rising-cost-money-2026-12-08/",
-      "summary": "路透专栏指出，AI繁荣降温背后是资金成本上升：美联储9月已加息、本周料再加息至4.00%-4.25%，市场定价到2027年年中至少再紧缩50基点；英伟达市值较10月6日高点近乎腰斩。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "Morning Bid: Failure to launch",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-08/",
-      "summary": "美联储周二开启两天政策会议、周三料加息25基点，新西兰与加拿大央行同日料紧缩；特斯拉在相关公告后跌约12%、英伟达再跌5.7%，美股周二料高开、欧股反弹。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "The Edge Malaysia",
-      "title": "S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting",
-      "url": "https://theedgemalaysia.com/node/828985",
-      "summary": "标普500与纳指周二收复部分失地，大型云厂商领涨此前AI驱动的跌势；美东时间10:07道指涨0.15%至50494.79点，标普500涨0.18%至7235.49点，纳指涨0.37%至23914.91点，市场等待美联储2026年最后一次会议的政策线索。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-09 09:26"
+    "updated_at": "2026-12-09 11:26"
   }
 }
