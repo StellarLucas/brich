@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-09",
       "source": "Reuters",
+      "title": "Sterling eyes fourth straight day of gains ahead of Fed rate call",
+      "url": "https://www.reuters.com/world/uk/sterling-eyes-fourth-straight-day-gains-ahead-fed-rate-call-2026-12-09/",
+      "summary": "英镑周三有望连续第四个交易日上涨，涨0.15%至1.304美元，延续上周触及20个月低位后的反弹；交易员预计英国央行本月再加息的概率为87%，并定价到2027年底再加息三次，周五公布的10月GDP将提供英国央行利率路径线索。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "Morning Bid: Screws tighten",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-09/",
+      "summary": "美联储加息与AI、芯片和科技股的多重担忧构成周三交易背景；25基点加息已被市场消化，美联储2027和2028年季度预测与点阵图将检验市场对明年再加息两次的预期，美联储料将利率升至4.00%至4.25%，下周英国央行、欧洲央行和日本央行也料加息。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "AP via The Week",
+      "title": "World stocks are mixed after a rebound on Wall St ahead of the Fed's rate decision",
+      "url": "https://www.theweek.in/wire-updates/business/2026/12/09/world-stocks-are-mixed-after-a-rebound-on-wall-st-ahead-of-the-fed-s-rate-decision.html",
+      "summary": "全球股市周三涨跌不一，标普500期货跌0.5%、道指期货跌0.4%；欧洲早盘德国DAX涨0.7%、法国CAC 40涨0.6%、英国富时100涨0.5%，亚洲日经225跌1.1%、韩国Kospi跌1.3%、台股跌0.9%，投资者等待美联储利率决定。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
       "title": "Fed poised to unveil rate hike, updated policymaker projections",
       "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
       "summary": "美联储周三预计加息25基点，新的经济预测与主席Kevin Warsh会后记者会将显示官员预计明年还需收紧多少以抑制高通胀；投资者目前预计2027年再加息两次、每次25基点，决定将于美东时间下午2点公布。"
@@ -118,31 +139,10 @@
       "title": "New Zealand central bank raises cash rate 25 basis points to 3.0%, flags further hikes",
       "url": "https://www.reuters.com/world/asia-pacific/new-zealand-central-bank-raises-cash-rate-25-basis-points-30-flags-further-hikes-2026-12-09/",
       "summary": "新西兰央行周三将官方现金利率上调25基点至3.0%，以推动通胀回到目标区间，并表示可能需要进一步加息。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "The Business Times",
-      "title": "China’s producer price inflation eases in November amid lower oil prices, soft demand",
-      "url": "https://www.businesstimes.com.sg/international/global/chinas-producer-price-inflation-eases-november-amid-lower-oil-prices-soft-demand",
-      "summary": "中国11月PPI同比涨5.3%，低于10月的5.7%但略高于路透调查预期的5.2%；CPI同比涨0.6%，符合预期且低于10月的0.7%，环比跌0.2%，核心CPI同比涨0.8%。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Business Recorder",
-      "title": "Gold subdued as US Fed rate decision looms",
-      "url": "https://www.brecorder.com/news/amp/40452763",
-      "summary": "现货金周三基本持平，格林尼治时间01:20报每盎司3755.69美元，美国金期货跌0.5%至3779.70美元；现货白银跌1.1%至44.57美元，市场等待美联储今年最后一次政策决定与周四美国CPI。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Business Recorder",
-      "title": "European shares end lower ahead of Fed decision",
-      "url": "https://www.brecorder.com/news/40452695",
-      "summary": "欧洲股市周二收低，泛欧STOXX 600回吐早盘涨幅、连跌第三日，跌0.3%至653.23点；蒂森克虏伯在发布负现金流预测后跌11%，为该指数最大跌幅个股。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-09 19:25"
+    "updated_at": "2026-12-09 21:25"
   }
 }
