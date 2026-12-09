@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-09",
       "source": "Reuters",
+      "title": "VIEW Fed unanimously raises rates by a quarter-point",
+      "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
+      "summary": "美联储周三一致将利率上调25基点至4.00%至4.25%，并信号2027年借贷成本将进一步上升；决定公布后纳指与标普500均跌1%，美元指数涨0.4%至105.12，2年期美债收益率升2.7基点至4.85%、10年期跌1基点至5%。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "Gulf central banks follow Fed lead, hike key interest rates",
+      "url": "https://www.reuters.com/world/middle-east/gulf-central-banks-follow-fed-lead-hike-key-interest-rates-2026-12-09/",
+      "summary": "海湾合作委员会成员国央行周三跟随美联储上调关键利率；沙特将回购协议利率上调25基点至4.75%、逆回购利率上调至4.25%，科威特将贴现率上调50基点至4.00%。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "As BP slashes debt, analysts see room for buyback return",
+      "url": "https://www.reuters.com/business/energy/bp-slashes-debt-analysts-see-room-buyback-return-2026-12-09/",
+      "summary": "分析师称，BP今年大幅削减债务及其他负债后，2027年有望恢复股票回购；公司预计年底净债务、租赁与漏油负债合计330亿至350亿美元，将于12月15日公布长期资本框架，UBS预计其2027年回购10亿美元、2028年升至20亿美元。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
       "title": "Fed policymakers see two more rate hikes in 2027, forecasts show",
       "url": "https://www.reuters.com/business/fed-policymakers-see-two-more-rate-hikes-2027-forecasts-show-2026-12-09/",
       "summary": "美联储周三将政策利率升至4.00%至4.25%，为今年第二次加息；最新预测显示官员预计2027年底前再加息50基点，2028年底前再逆转，9位官员预计明年加息两次、8位预计三次，2027年整体通胀预测由9月的2.3%上调至2.4%。"
@@ -118,31 +139,10 @@
       "title": "Fed poised to unveil rate hike, updated policymaker projections",
       "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
       "summary": "美联储周三预计加息25基点，新的经济预测与主席Kevin Warsh会后记者会将显示官员预计明年还需收紧多少以抑制高通胀；投资者目前预计2027年再加息两次、每次25基点，决定将于美东时间下午2点公布。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "US stock futures edge down after recovery; Fed in focus",
-      "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/",
-      "summary": "美股指数期货周三在科技股带动前一交易日反弹后小幅走低，美东时间05:17道指期货跌228点或0.45%、标普500期货跌0.61%、纳指100期货跌1.11%；市场普遍预计美联储加息25基点，为今年第二次加息。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "TSX futures little changed ahead of Fed, BoC rate calls",
-      "url": "https://www.reuters.com/markets/europe/tsx-futures-little-changed-ahead-fed-boc-rate-calls-2026-12-09/",
-      "summary": "加拿大蓝筹股期货周三基本持平，标普/TSX指数12月期货在美东时间05:42跌0.08%；市场定价美联储加息25基点概率近95%，加拿大央行加息25基点概率为94%，现货金在连跌两日后涨0.6%。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "BOJ seen raising rates to 2% by September, ex-central bank executive says",
-      "url": "https://www.reuters.com/business/finance/boj-seen-raising-rates-2-by-september-ex-central-bank-executive-says-2026-12-09/",
-      "summary": "日本央行前高管Kazuo Momma周三表示，日本央行料在明年9月前将利率升至2%，下周先升至1.5%、明年3月再升至1.75%，最终一次加息至2%可能在6月、7月或9月；美国货币政策与国内工资前景是关键变量。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-10 03:26"
+    "updated_at": "2026-12-10 05:26"
   }
 }
