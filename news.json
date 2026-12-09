@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "Fed policymakers see two more rate hikes in 2027, forecasts show",
+      "url": "https://www.reuters.com/business/fed-policymakers-see-two-more-rate-hikes-2027-forecasts-show-2026-12-09/",
+      "summary": "美联储周三将政策利率升至4.00%至4.25%，为今年第二次加息；最新预测显示官员预计2027年底前再加息50基点，2028年底前再逆转，9位官员预计明年加息两次、8位预计三次，2027年整体通胀预测由9月的2.3%上调至2.4%。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "USA Today",
+      "title": "Fed hikes rates to fight inflation. Borrowing just got more expensive",
+      "url": "https://www.usatoday.com/story/money/economy/2026/12/09/federal-reserve-december-2026-interest-rate-decision--live/93126848007/",
+      "summary": "美联储决策者周三一致投票将短期利率目标区间上调25基点至4%至4.25%，无视总统特朗普要求降息的呼吁，试图抑制持续高于多数工人平均工资增速的通胀；主席Kevin Warsh随后举行记者会。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Investopedia",
+      "title": "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026",
+      "url": "https://www.investopedia.com/federal-reserve-raises-interest-rates-fomc-december-2026-12356848",
+      "summary": "美联储周三下午将基准利率上调25基点至4%至4.25%；决定公布后美股三大指数普遍回落、跌幅略有扩大，基准10年期美债收益率由4.979%升至4.994%，下次会议在明年1月和3月。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "Live: Fed expected to raise interest rates despite Trump urging cuts",
+      "url": "https://www.reuters.com/live/live-fed-expected-raise-interest-rates-despite-trump-urging-cuts-2026-12-09/",
+      "summary": "路透直播跟踪美联储12月9日利率决定，市场普遍预计加息25基点，尽管总统特朗普敦促降息；焦点在最新经济预测与主席Kevin Warsh记者会对后续利率路径的信号。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "Return of the 'black box'? Fed's next dot plot could be its last",
+      "url": "https://www.reuters.com/business/return-black-box-feds-next-dot-plot-could-be-its-last-2026-12-09/",
+      "summary": "分析人士称，美联储周三公布的官员利率路径预测可能是最后一次，主席Kevin Warsh正改革甚至可能终结这一自2012年延续的做法；他已拒绝提交自己的利率路径点，并组建工作组研究沟通改革。"
+    },
+    {
+      "published_at": "2026-12-09",
       "source": "MarketWatch",
       "title": "Earlier stock gains fade, but Russell 2000 still on pace for best Fed Day of 2026",
       "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/earlier-stock-gains-fade-but-russell-2000-still-on-pace-for-best-fed-day-of-2026-nxfO5id8ftl7Vhrrgqwz",
@@ -104,45 +139,10 @@
       "title": "BOJ seen raising rates to 2% by September, ex-central bank executive says",
       "url": "https://www.reuters.com/business/finance/boj-seen-raising-rates-2-by-september-ex-central-bank-executive-says-2026-12-09/",
       "summary": "日本央行前高管Kazuo Momma周三表示，日本央行料在明年9月前将利率升至2%，下周先升至1.5%、明年3月再升至1.75%，最终一次加息至2%可能在6月、7月或9月；美国货币政策与国内工资前景是关键变量。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "European shares open higher on strength in defence, banks; Fed in focus",
-      "url": "https://www.reuters.com/markets/europe/european-shares-open-higher-strength-defence-banks-fed-focus-2026-12-09/",
-      "summary": "欧洲股市周三高开，泛欧STOXX 600在格林尼治时间08:17涨0.38%至655.68点，防务股涨1.1%、银行股涨0.7%，科技股跌0.5%；市场普遍预计美联储当日加息25基点，欧洲央行下周也料加息25基点。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "MarketWatch",
-      "title": "Dow set to fall 200 points ahead of Fed interest-rate decision",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/dow-set-to-fall-200-points-ahead-of-fed-interest-rate-decision-ChTs6Rnm5c8xBBRyJ0GJ",
-      "summary": "美股周三开盘料下跌，投资者等待美联储利率决定与英伟达延迟季报提交截止日；市场定价美联储加息25基点至4%至4.25%的概率为95%，决定将于美东时间下午2点公布。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Channel News Asia",
-      "title": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
-      "url": "https://www.channelnewsasia.com/business/oil-prices-inch-up-amid-shipping-risks-even-us-crude-stocks-rise-6642226",
-      "summary": "油价周三小幅走高，布伦特原油期货在格林尼治时间04:29涨0.1%至每桶90.84美元，美国原油涨0.06%至82.35美元；霍尔木兹海峡航运风险与美国原油库存增幅超预期相互抵消，美国上周原油库存增加223万桶。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "TradingView",
-      "title": "NVDA: Nvidia Stock Slips Below $130 as Critical SEC Filing Deadline Arrives",
-      "url": "https://www.tradingview.com/news/tradingview:92c435a31094b:0-nvda-nvidia-stock-slips-below-130-as-critical-sec-filing-deadline-arrives/",
-      "summary": "英伟达股价周二跌0.8%收于129.86美元、连跌第五日，周三是其向美国证交会提交延迟季报五天宽限期的截止日；博通将于周三美股收盘后公布财报。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "Poised for 25 basis points",
-      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-09/",
-      "summary": "投资者等待美联储今年最后一次政策决定，市场普遍预计加息25基点，争论转向政策利率还需升多高，交易员预计到明年年中至少再收紧50基点；亚洲股市受科技股拖累走软，标普500期货跌0.6%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-10 01:25"
+    "updated_at": "2026-12-10 03:26"
   }
 }
