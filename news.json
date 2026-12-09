@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "published_at": "2026-12-09",
+      "source": "The Economic Times",
+      "title": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
+      "summary": "亚洲股市下跌，MSCI亚太指数跌0.7%，日本与韩国股市走低，纳指100期货早盘跌0.5%；美国半导体指数周二跌0.7%，英伟达连跌第五日，投资者等待美联储利率决定及其延迟季报的周三截止期限。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "The Edge Malaysia",
+      "title": "Asian stocks face AI volatility, Fed rate test",
+      "url": "https://theedgemalaysia.com/node/828995",
+      "summary": "亚洲股市周三料走低，日本、韩国与澳大利亚股指期货指向下行；美股纳指100周二涨0.9%、标普500涨0.5%，但半导体指数跌0.7%连跌第三日，英伟达跌0.7%连跌五日。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
+      "title": "TRADING DAY Tech rebound doesn't include Nvidia",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-08/",
+      "summary": "美股周二反弹，标普500涨0.5%、道指涨0.6%、纳指涨0.8%，科技板块涨1.4%，IBM涨7%、思科涨6%、微软涨4%，英伟达跌1%；油价涨1%，金价跌0.5%，美元指数走高。"
+    },
+    {
+      "published_at": "2026-12-08",
+      "source": "Reuters",
+      "title": "Canadian dollar steadies ahead of BoC rate decision, as trade surplus narrows",
+      "url": "https://www.reuters.com/markets/us/canadian-dollar-steadies-ahead-boc-rate-decision-trade-surplus-narrows-2026-12-08/",
+      "summary": "加元周二企稳，油价上涨，投资者等待加拿大央行与美联储本周利率决定；市场认为加拿大央行周三加息25基点至2.75%的概率为95%，并押注明年再加息两次。"
+    },
+    {
       "published_at": "2026-12-08",
       "source": "Bloomberg via SWI swissinfo.ch",
       "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
@@ -111,38 +139,10 @@
       "title": "S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting",
       "url": "https://theedgemalaysia.com/node/828985",
       "summary": "标普500与纳指周二收复部分失地，大型云厂商领涨此前AI驱动的跌势；美东时间10:07道指涨0.15%至50494.79点，标普500涨0.18%至7235.49点，纳指涨0.37%至23914.91点，市场等待美联储2026年最后一次会议的政策线索。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Reuters",
-      "title": "FTSE 100 flat as banks, miners offset consumer staples ahead of Fed decision",
-      "url": "https://www.reuters.com/world/uk/ftse-100-flat-banks-miners-offset-consumer-staples-ahead-fed-decision-2026-12-08/",
-      "summary": "伦敦富时100周二基本持平于10974.55点，金融与矿业股上涨抵消消费必需品走弱，富时250跌0.23%；交易员已完全定价美联储加息25基点，英国食品杂货价格通胀加速至3.2%。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Investor's Business Daily",
-      "title": "Stock Market Today: Dow Rises As Fed Meeting Starts; Tesla Continues To Sell Off (Live Coverage)",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/",
-      "summary": "美股周二开盘后走高，道指涨0.3%、标普500涨0.4%、纳指涨0.7%，美联储为期两天的政策会议同日开启、周三公布利率决定；特斯拉早盘跌逾3%，DoorDash跌5%。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "TradingView",
-      "title": "Fed Unlikely To Deliver Supersized Half-Point Hike As Latest Jobs Report 'Closes The Door,' Says Morningstar's Caldwell",
-      "url": "https://www.tradingview.com/news/stocktwits:2cf93c4d1094b:0-fed-unlikely-to-deliver-supersized-half-point-hike-as-latest-jobs-report-closes-the-door-says-morningstar-s-caldwell/",
-      "summary": "经济学家预计美联储周三加息25基点至4%-4.25%、不太可能加息50基点，美国11月就业减少6000人而预期为增加约9万人；CME FedWatch显示加息25基点概率94.9%。"
-    },
-    {
-      "published_at": "2026-12-08",
-      "source": "Wall Street Journal",
-      "title": "U.S. Stocks Fall as Flight From Tech Continues",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942",
-      "summary": "纳斯达克综合指数周一下跌360.74点、跌1.49%至23826.04点，较10月高点跌逾13%；道指跌0.67%至50420.61点，标普500跌1.02%至7222.54点。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-09 07:26"
+    "updated_at": "2026-12-09 09:26"
   }
 }
