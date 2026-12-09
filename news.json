@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-09",
+      "source": "MarketWatch",
+      "title": "Earlier stock gains fade, but Russell 2000 still on pace for best Fed Day of 2026",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/earlier-stock-gains-fade-but-russell-2000-still-on-pace-for-best-fed-day-of-2026-nxfO5id8ftl7Vhrrgqwz",
+      "summary": "美股周三早盘涨幅消退，四大主要指数中仅罗素2000指数仍涨0.4%，有望创2026年最佳美联储决议日表现；今年以来美股在美联储决议日多以下跌收场。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "TradingView",
+      "title": "AI, chip stocks gain, Micron jumps on buyback freedom",
+      "url": "https://www.tradingview.com/news/seekingalpha:57a7044d7094b:0-ai-chip-stocks-gain-micron-jumps-on-buyback-freedom/",
+      "summary": "AI与半导体股周三企稳，美光涨8%，费城半导体指数涨1.9%；英伟达涨1.8%至132美元，有望终结连跌五日，其财务团队通宵赶制季报，料赶在下午5点30分截止前提交。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "MarketWatch",
+      "title": "Stocks, yields set to fall as Fed decision looms",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/stocks-yields-set-to-fall-as-fed-decision-looms-O8bpsS327bBQjb1XbXgj",
+      "summary": "美股三大指数期货周三指向小幅回落，投资者为美联储加息做准备；市场定价常规加息至4%至4.25%为大概率，更大幅加息至4.25%至4.5%的概率仅5.4%，2年期美债收益率报4.78%、10年期跌破5%。"
+    },
+    {
+      "published_at": "2026-12-09",
       "source": "Reuters",
       "title": "Bank of Canada hikes rates, says it is well placed to manage risks",
       "url": "https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/",
@@ -118,31 +139,10 @@
       "title": "Poised for 25 basis points",
       "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-09/",
       "summary": "投资者等待美联储今年最后一次政策决定，市场普遍预计加息25基点，争论转向政策利率还需升多高，交易员预计到明年年中至少再收紧50基点；亚洲股市受科技股拖累走软，标普500期货跌0.6%。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "Wall Street sees the Fed walking a tightrope on rates after hikes",
-      "url": "https://www.reuters.com/business/wall-street-sees-fed-walking-tightrope-rates-after-hikes-2026-12-09/",
-      "summary": "交易员押注美联储在周三普遍预期的25基点加息后还会多次加息，联邦基金期货显示短期利率将在2027年9月附近见顶于4.71%左右，高于目前的3.89%，以压制顽固通胀。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "Samsung may burn toes on $15 bln AI cooling deal",
-      "url": "https://www.reuters.com/commentary/breakingviews/samsung-may-burn-toes-15-bln-ai-cooling-deal-2026-12-09/",
-      "summary": "三星电子12月9日表示已同意以145亿美元股权价值收购美国上市的Modexus Solutions，全现金交易较11月13日潜在交易消息泄露前股价溢价152%。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "Yen's quiet unraveling set to test Tokyo's nerve",
-      "url": "https://www.reuters.com/business/yens-quiet-unraveling-set-test-tokyos-nerve-2026-12-09/",
-      "summary": "日元再度漂向161兑美元，接近此前干预前的163水平；路透称更鹰派的美联储推动美元本月升至161.47日元的四个月高位，日本央行政策利率为1.25%，远低于美联储3.75%至4.0%的目标区间。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-09 23:26"
+    "updated_at": "2026-12-10 01:25"
   }
 }
