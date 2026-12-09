@@ -820,9 +820,9 @@
       "buy_price": 284.0,
       "buy_price_status": "用户 2026-12-08 亲告成本（美元）",
       "buy_date": null,
-      "current_price": 280.6,
+      "current_price": 282.54,
       "prev_close": 284.55,
-      "day_change_pct": -1.39,
+      "day_change_pct": -0.71,
       "high_52w": 407.95,
       "low_52w": 262.51,
       "drawdown_52w": 29.5,
@@ -863,11 +863,11 @@
       "in_q50": false,
       "verdict": "未筛查",
       "moat": "宽",
-      "return_pct": -1.2,
-      "market_value": 2244.8,
-      "market_value_cny": 14981.57,
-      "weight_pct": 23.4,
-      "pnl_amount": -27.2
+      "return_pct": -0.51,
+      "market_value": 2260.32,
+      "market_value_cny": 15085.15,
+      "weight_pct": 23.5,
+      "pnl_amount": -11.68
     },
     {
       "code": "NVDA",
@@ -878,15 +878,15 @@
       "buy_price": 160.0,
       "buy_price_status": "用户 2026-12-08 亲告成本（美元）",
       "buy_date": null,
-      "current_price": 132.165,
+      "current_price": 132.82,
       "prev_close": 129.86,
-      "day_change_pct": 1.77,
+      "day_change_pct": 2.28,
       "high_52w": 243.12,
       "low_52w": 124.25,
       "drawdown_52w": 46.2,
       "dps_ttm": 1.0,
       "dps_3y_avg": 1.0,
-      "yield_live": 0.76,
+      "yield_live": 0.75,
       "dps_history": [
         {
           "year": 2024,
@@ -921,11 +921,11 @@
       "in_q50": false,
       "verdict": "未筛查",
       "moat": "宽",
-      "return_pct": -17.4,
-      "market_value": 1321.65,
-      "market_value_cny": 8820.56,
+      "return_pct": -16.99,
+      "market_value": 1328.2,
+      "market_value_cny": 8864.27,
       "weight_pct": 13.8,
-      "pnl_amount": -278.35
+      "pnl_amount": -271.8
     },
     {
       "code": "SNDK",
@@ -936,13 +936,13 @@
       "buy_price": 95.0,
       "buy_price_status": "用户 2026-12-08 亲告成本（美元）",
       "buy_date": null,
-      "current_price": 91.1,
+      "current_price": 93.42,
       "prev_close": 89.6,
-      "day_change_pct": 1.67,
+      "day_change_pct": 4.26,
       "high_52w": 294.3,
       "low_52w": 24.94,
       "drawdown_52w": 69.1,
-      "return_pct": -4.11,
+      "return_pct": -1.66,
       "dps_ttm": 0,
       "dps_3y_avg": 0,
       "yield_live": 0,
@@ -967,10 +967,10 @@
       "in_q50": false,
       "verdict": "未筛查",
       "moat": "窄",
-      "market_value": 91.1,
-      "market_value_cny": 607.99,
+      "market_value": 93.42,
+      "market_value_cny": 623.48,
       "weight_pct": 1.0,
-      "pnl_amount": -3.9
+      "pnl_amount": -1.58
     },
     {
       "code": "03033",
@@ -1013,7 +1013,7 @@
       "verdict": "未筛查",
       "moat": "—",
       "market_value": 7590.0,
-      "market_value_cny": 6471.08,
+      "market_value_cny": 6471.97,
       "weight_pct": 10.1,
       "pnl_amount": -1870.0
     }
@@ -1025,15 +1025,15 @@
     "market_closed": false,
     "schema_version": 3,
     "update_note": "现价/实时股息率/浮盈亏/波段每天 06/12/18/00 + 10:00/14:00 盘中快照更新；DPS/估值/基本面体检每天 18:00 更新一次；price_30d 为最近 30 个交易日收盘价（601318/600036/600938 来自 prices.db 前复权，300622 来自新浪前复权 K 线），每天随更新滚动",
-    "updated_at": "2026-12-10 02:06"
+    "updated_at": "2026-12-10 06:06"
   },
   "totals": {
     "fx_usdcny": 6.6739,
-    "fx_hkdcny": 0.8525803344,
-    "total_cost_cny": 69064.77,
-    "total_market_value_cny": 63918.21,
-    "pnl_cny": -5146.56,
-    "pnl_pct": -7.45,
+    "fx_hkdcny": 0.8526966532,
+    "total_cost_cny": 69065.87,
+    "total_market_value_cny": 64081.87,
+    "pnl_cny": -4984.0,
+    "pnl_pct": -7.22,
     "note": "美股按实时美元/人民币汇率折算；成本为用户亲告成本价×股数"
   }
 }
