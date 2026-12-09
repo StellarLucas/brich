@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-09",
       "source": "Reuters",
+      "title": "Trading Day: Fed fires up the engines",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-09/",
+      "summary": "美联储周三加息25基点并信号明年再加息50基点后，华尔街震荡收盘基本持平，标普500与道指持平、纳指涨0.2%，英伟达涨2%、博通财报后涨2%；美债收益率回落，2年与10年期利差收窄至13基点，为2024年12月以来最平，油价下跌、金价涨2%至三周高点每盎司3843美元。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
+      "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+      "summary": "博通周三预计第一季度营收约387亿美元，高于分析师预期的372.1亿美元，显示谷歌等云厂商定制AI芯片需求稳固，股价盘后涨约1%；第四季度营收354.4亿美元，高于预期的348.8亿美元，调整后每股收益3.91美元，高于预期的3.81美元。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "Canadian dollar hits two-week low as investors bet on January rate hike pause",
+      "url": "https://www.reuters.com/markets/us/canadian-dollar-hits-two-week-low-investors-bet-january-rate-hike-pause-2026-12-09/",
+      "summary": "加拿大央行周三连续第二次加息至2.75%后，加元跌至两周低位，兑美元跌0.4%至1.4300，债券收益率回落；投资者押注该行1月暂停加息的概率为76%，其沟通基调较预期温和。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
       "title": "VIEW Fed unanimously raises rates by a quarter-point",
       "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
       "summary": "美联储周三一致将利率上调25基点至4.00%至4.25%，并信号2027年借贷成本将进一步上升；决定公布后纳指与标普500均跌1%，美元指数涨0.4%至105.12，2年期美债收益率升2.7基点至4.85%、10年期跌1基点至5%。"
@@ -118,31 +139,10 @@
       "title": "Sterling eyes fourth straight day of gains ahead of Fed rate call",
       "url": "https://www.reuters.com/world/uk/sterling-eyes-fourth-straight-day-gains-ahead-fed-rate-call-2026-12-09/",
       "summary": "英镑周三有望连续第四个交易日上涨，涨0.15%至1.304美元，延续上周触及20个月低位后的反弹；交易员预计英国央行本月再加息的概率为87%，并定价到2027年底再加息三次，周五公布的10月GDP将提供英国央行利率路径线索。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "Morning Bid: Screws tighten",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-09/",
-      "summary": "美联储加息与AI、芯片和科技股的多重担忧构成周三交易背景；25基点加息已被市场消化，美联储2027和2028年季度预测与点阵图将检验市场对明年再加息两次的预期，美联储料将利率升至4.00%至4.25%，下周英国央行、欧洲央行和日本央行也料加息。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "AP via The Week",
-      "title": "World stocks are mixed after a rebound on Wall St ahead of the Fed's rate decision",
-      "url": "https://www.theweek.in/wire-updates/business/2026/12/09/world-stocks-are-mixed-after-a-rebound-on-wall-st-ahead-of-the-fed-s-rate-decision.html",
-      "summary": "全球股市周三涨跌不一，标普500期货跌0.5%、道指期货跌0.4%；欧洲早盘德国DAX涨0.7%、法国CAC 40涨0.6%、英国富时100涨0.5%，亚洲日经225跌1.1%、韩国Kospi跌1.3%、台股跌0.9%，投资者等待美联储利率决定。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "Fed poised to unveil rate hike, updated policymaker projections",
-      "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
-      "summary": "美联储周三预计加息25基点，新的经济预测与主席Kevin Warsh会后记者会将显示官员预计明年还需收紧多少以抑制高通胀；投资者目前预计2027年再加息两次、每次25基点，决定将于美东时间下午2点公布。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-10 05:26"
+    "updated_at": "2026-12-10 07:26"
   }
 }
