@@ -3,6 +3,20 @@
     {
       "published_at": "2026-12-10",
       "source": "Reuters",
+      "title": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
+      "url": "https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/",
+      "summary": "美联储加息25个基点至4.00%至4.25%并信号2027年至少再加息50个基点后，美元周四走强、逼近21个月高点，美元指数报104.60；日元跌至161.10兑美元的四个月低位，欧元跌0.1%至1.0882，市场定价1月再加息25个基点的概率约75%。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "TradingView",
+      "title": "Commodity Corner: Oil holds losses on supply outlook; gold drops nearly 2% on Fed rate outlook",
+      "url": "https://www.tradingview.com/news/moneycontrol:3a7cb2b0b094b:0-commodity-corner-oil-holds-losses-on-supply-outlook-gold-drops-nearly-2-on-fed-rate-outlook/",
+      "summary": "12月10日大宗商品涨跌不一，供应充裕预期压过中东油轮袭击升级的影响，布伦特原油在每桶90美元附近、WTI约82美元；现货金价下跌1.9%至每盎司3763.08美元，从三周高点回落，投资者评估美联储加息及进一步紧缩信号。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
       "title": "Wall St futures drop as Nvidia warning, hawkish Fed sap sentiment",
       "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
       "summary": "美股股指期货周四下跌，投资者评估美联储加息信号与英伟达延迟季报，并等待美国消费者通胀报告；道指期货跌0.79%、标普500期货跌0.68%、纳指100期货跌1.11%，英伟达警告AI数据中心合作伙伴在融资、土地与电力方面承压。"
@@ -125,24 +139,10 @@
       "title": "ECB to hike rates on December 17 and again next quarter, economists say: Reuters poll",
       "url": "https://www.reuters.com/world/ecb-hike-rates-december-17-again-next-quarter-economists-say-2026-12-09/",
       "summary": "路透调查显示，73位经济学家全部预计欧洲央行12月17日将存款利率上调25基点至2.75%，38位预计下季度再加息至3.00%；战争推升的通胀约为2%目标的两倍，经济学家预计本季度与下季度通胀平均为3.8%。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "BOJ to raise rates in December and twice more to reach 2% next year",
-      "url": "https://www.reuters.com/world/boj-raise-rates-december-twice-more-reach-2-next-year-2026-12-09/",
-      "summary": "路透调查显示，70位经济学家全部预计日本央行12月17日至18日会议将政策利率上调25基点至1.5%，约四分之三预计明年3月底前再升至1.75%，中值预测2027年底前升至2%；日元已跌破160兑美元，日本当局今年已花费1680亿美元支撑日元。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
-      "summary": "美联储如预期加息、英伟达发布延迟的季报后，亚洲股市周四早盘走高，MSCI亚太（除日本）指数涨1%，韩国KOSPI一度涨3.5%、台湾股市涨2.4%、日经225涨1.8%；英伟达盘后涨2.7%，博通因一季度营收展望超预期盘后涨3.8%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-10 19:26"
+    "updated_at": "2026-12-10 21:26"
   }
 }
