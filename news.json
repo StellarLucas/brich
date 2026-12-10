@@ -3,6 +3,34 @@
     {
       "published_at": "2026-12-10",
       "source": "Reuters",
+      "title": "European shares slip as Fed signals more hikes; tech weighs",
+      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
+      "summary": "欧洲股市周四低开，美联储加息后释放明年继续加息的鹰派信号压制情绪，泛欧STOXX 600指数早盘跌0.27%至654.22点，科技股领跌1.1%，阿斯麦跌1.2%；市场现预计美联储明年底前再加息50个基点。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "German November inflation confirmed at 2.7%",
+      "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/",
+      "summary": "德国联邦统计局周四确认，德国11月通胀同比放缓至2.7%，低于10月的2.8%，为与欧盟其他国家可比的调和口径数据。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Channel News Asia",
+      "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+      "url": "https://www.channelnewsasia.com/business/broadcom-raises-fiscal-2027-ai-revenue-forecast-strong-chip-demand-6660076",
+      "summary": "博通将2027财年AI半导体营收预测从1150亿美元上调至1250亿美元，大型科技公司定制芯片需求持续超过其供应能力，股价盘后涨约3%；其季度AI半导体营收达223亿美元，高于217亿美元的自身预测。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "Bank of Canada hikes rates, says it is well placed to manage risks",
+      "url": "https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/",
+      "summary": "加拿大央行周三如预期加息25个基点至2.75%，为连续第二次加息，利率回到中性区间中点；央行称这应使货币政策处于较好位置，以应对能源价格上涨的外溢风险。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
       "title": "TSMC's November revenue jumps 63.5% y/y on AI demand",
       "url": "https://www.reuters.com/world/china/tsmcs-november-revenue-jumps-635-yy-ai-demand-2026-12-10/",
       "summary": "台积电周四公布11月营收同比大增63.5%至5619.1亿新台币（约170亿美元），显示AI客户需求持续强劲；台积电是英伟达的主要供应商。"
@@ -111,38 +139,10 @@
       "title": "Hong Kong Monetary Authority raises interest rate, tracking Fed move",
       "url": "https://www.reuters.com/markets/asia/hong-kong-monetary-authority-raises-interest-rate-tracking-fed-move-2026-12-10/",
       "summary": "香港金融管理局周四将经贴现窗收取的基准利率上调25基点至4.50%，跟随美联储加息；港元报7.8288兑美元，金管局称美联储决定符合市场预期，反映其对通胀前景的担忧。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Wall Street Journal",
-      "title": "Fed Hikes Rates Again and Signals More Increases Are Likely",
-      "url": "https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b",
-      "summary": "美联储周三加息25基点至4%至4.25%，为三个月内第二次加息，并暗示明年可能再加息两至三次；主席Kevin Warsh称华尔街想要便宜资金，但主街需要稳定的货币，抵押贷款利率已升至7%以上。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Channel News Asia",
-      "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
-      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121",
-      "summary": "美联储加息并暗示2027年再加息两次后，标普500周三收盘基本持平于7258.07点，道指跌0.01%、纳指涨0.16%；英伟达涨2.3%，投资者等待周四公布的美国消费者价格数据。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "AP",
-      "title": "THE CLOSING BELL: Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began",
-      "url": "https://www.wptf.com/2026/12/09/19829/",
-      "summary": "华尔街周三在美联储加息后大幅震荡，标普500一度跌1.4%后收复全部跌幅、收盘基本持平，道指基本持平、纳指涨0.2%，债券收益率先升后回落。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Morningstar",
-      "title": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply — Commodities Roundup",
-      "url": "https://www.morningstar.com/news/dow-jones/202612095446/rio-tinto-makes-29-billion-bet-to-bolster-us-copper-supply-commodities-roundup",
-      "summary": "力拓投资29亿美元延长其犹他州铜矿寿命；当日布伦特原油涨0.3%至每桶91.03美元，铜期货涨1.6%至每吨12366.50美元，金期货涨0.8%至每盎司3827.40美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-10 15:26"
+    "updated_at": "2026-12-10 17:26"
   }
 }
