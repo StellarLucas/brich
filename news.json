@@ -3,6 +3,34 @@
     {
       "published_at": "2026-12-10",
       "source": "Reuters",
+      "title": "Wall St futures drop as Nvidia warning, hawkish Fed sap sentiment",
+      "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
+      "summary": "美股股指期货周四下跌，投资者评估美联储加息信号与英伟达延迟季报，并等待美国消费者通胀报告；道指期货跌0.79%、标普500期货跌0.68%、纳指100期货跌1.11%，英伟达警告AI数据中心合作伙伴在融资、土地与电力方面承压。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Sterling slips after Fed rate hike, focus turns to data",
+      "url": "https://www.reuters.com/world/uk/sterling-slips-after-fed-rate-hike-focus-turns-data-2026-12-10/",
+      "summary": "英镑周四下跌，结束四连涨，兑美元跌0.15%至1.3034，投资者消化美联储加息并等待美国通胀与英国GDP数据；货币市场定价英国央行12月17日加息25个基点的概率超过90%。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Major Gulf markets mixed as rate hike, geopolitics weigh",
+      "url": "https://www.reuters.com/world/middle-east/major-gulf-markets-mixed-rate-hike-geopolitics-weigh-2026-12-10/",
+      "summary": "海湾主要股市周四早盘涨跌不一，交易员权衡美联储加息与中东紧张及航运风险；沙特基准指数涨0.4%、迪拜指数涨0.3%，阿布扎比跌0.1%、卡塔尔跌0.5%，海湾合作委员会央行周三跟随美联储加息。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "Reuters",
+      "title": "VIEW Fed unanimously raises rates by a quarter-point",
+      "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
+      "summary": "美联储周三一致决定加息25个基点至4.00%至4.25%，并信号2027年将进一步加息至少50个基点，18位官员中有8位预计明年第三次加息；决议后纳指与标普500一度跌1%，美元指数涨0.4%至105.12。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
       "title": "European shares slip as Fed signals more hikes; tech weighs",
       "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
       "summary": "欧洲股市周四低开，美联储加息后释放明年继续加息的鹰派信号压制情绪，泛欧STOXX 600指数早盘跌0.27%至654.22点，科技股领跌1.1%，阿斯麦跌1.2%；市场现预计美联储明年底前再加息50个基点。"
@@ -111,38 +139,10 @@
       "title": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q",
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
       "summary": "美联储如预期加息、英伟达发布延迟的季报后，亚洲股市周四早盘走高，MSCI亚太（除日本）指数涨1%，韩国KOSPI一度涨3.5%、台湾股市涨2.4%、日经225涨1.8%；英伟达盘后涨2.7%，博通因一季度营收展望超预期盘后涨3.8%。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
-      "url": "https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/",
-      "summary": "美联储鹰派加息并信号明年继续紧缩后，美元周四走强、逼近21个月高点，美元指数报104.60；日元跌至四个月低位161.10兑美元，进入交易员认为日本官方可能干预的区间，市场定价美联储1月再加息25基点的概率约75%。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Gold falls from 3-week high as markets assess Fed decision",
-      "url": "https://www.reuters.com/markets/europe/gold-falls-3-week-high-markets-assess-fed-decision-2026-12-10/",
-      "summary": "金价周四从三周高点回落近2%，现货金跌1.9%至每盎司3763.08美元，美国黄金期货跌0.4%至3786美元，投资者评估美联储加息及进一步紧缩信号，并等待周四公布的美国CPI数据。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Oil drifts down on supply outlook, stronger dollar",
-      "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/",
-      "summary": "油价周四早盘延续跌势，布伦特原油跌0.17%至每桶89.55美元、WTI跌0.33%至81.74美元，美国原油库存上周增加240万桶、超预期，供应充裕迹象与美元走强共同压制油价。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Hong Kong Monetary Authority raises interest rate, tracking Fed move",
-      "url": "https://www.reuters.com/markets/asia/hong-kong-monetary-authority-raises-interest-rate-tracking-fed-move-2026-12-10/",
-      "summary": "香港金融管理局周四将经贴现窗收取的基准利率上调25基点至4.50%，跟随美联储加息；港元报7.8288兑美元，金管局称美联储决定符合市场预期，反映其对通胀前景的担忧。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-10 17:26"
+    "updated_at": "2026-12-10 19:26"
   }
 }
