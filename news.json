@@ -3,6 +3,41 @@
     {
       "published_at": "2026-12-10",
       "source": "Reuters",
+      "title": "TSMC's November revenue jumps 63.5% y/y on AI demand",
+      "url": "https://www.reuters.com/world/china/tsmcs-november-revenue-jumps-635-yy-ai-demand-2026-12-10/",
+      "summary": "台积电周四公布11月营收同比大增63.5%至5619.1亿新台币（约170亿美元），显示AI客户需求持续强劲；台积电是英伟达的主要供应商。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!'",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-10/",
+      "summary": "英伟达延迟季报披露后股价盘后跌0.5%，首席执行官黄仁勋复职后同意将薪酬降至1美元并放弃约1.89亿美元未归属股票；周四欧洲股指期货走低，标普500期货跌0.6%，市场等待美国11月通胀数据。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Lower gasoline prices likely provided some relief from US inflation in November",
+      "url": "https://www.reuters.com/business/lower-gasoline-prices-likely-provided-some-relief-us-inflation-november-2026-12-10/",
+      "summary": "路透调查预计美国11月CPI环比下跌0.1%、同比上涨3.7%，汽油价格下跌约11%带来缓解，核心CPI预计环比涨0.2%、同比涨2.9%；通胀仍可能过高，难以阻止美联储2027年初再加息。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "China Evergrande unit Hengda receives $180 billion creditor claims, document shows",
+      "url": "https://www.reuters.com/markets/asia/china-evergrande-unit-hengda-receives-180-billion-creditor-claims-document-shows-2026-12-10/",
+      "summary": "文件显示，中国恒大内地旗舰恒大地产已收到总额1.2万亿元人民币（约1798亿美元）的债权申报，远超其3.84亿元现金存款，另有3710亿元应收款；恒大周二举行了首次债权人会议。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Iran war risks fracturing Saudi-Russia oil pact",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/iran-war-risks-fracturing-saudi-russia-oil-pact-2026-12-10/",
+      "summary": "路透评论称，伊朗战争使沙特与俄罗斯长达十年的石油联盟承压，双方在战争中立场对立，OPEC+成员去年占全球供应逾20%；联盟若破裂可能引发市场份额争夺并打压油价。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
       "title": "EU institutions reach agreement on legal framework for digital euro",
       "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/",
       "summary": "欧盟理事会周四称，欧盟机构已就数字欧元与现金保障立法达成协议，包括数字欧元钱包持有上限；欧洲央行希望自2029年起推出数字欧元，作为在线支付中替代美国Visa与Mastercard系统的选择。"
@@ -104,45 +139,10 @@
       "title": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply — Commodities Roundup",
       "url": "https://www.morningstar.com/news/dow-jones/202612095446/rio-tinto-makes-29-billion-bet-to-bolster-us-copper-supply-commodities-roundup",
       "summary": "力拓投资29亿美元延长其犹他州铜矿寿命；当日布伦特原油涨0.3%至每桶91.03美元，铜期货涨1.6%至每吨12366.50美元，金期货涨0.8%至每盎司3827.40美元。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "Trading Day: Fed fires up the engines",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-09/",
-      "summary": "美联储周三加息25基点并信号明年再加息50基点后，华尔街震荡收盘基本持平，标普500与道指持平、纳指涨0.2%，英伟达涨2%、博通财报后涨2%；美债收益率回落，2年与10年期利差收窄至13基点，为2024年12月以来最平，油价下跌、金价涨2%至三周高点每盎司3843美元。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
-      "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
-      "summary": "博通周三预计第一季度营收约387亿美元，高于分析师预期的372.1亿美元，显示谷歌等云厂商定制AI芯片需求稳固，股价盘后涨约1%；第四季度营收354.4亿美元，高于预期的348.8亿美元，调整后每股收益3.91美元，高于预期的3.81美元。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "Canadian dollar hits two-week low as investors bet on January rate hike pause",
-      "url": "https://www.reuters.com/markets/us/canadian-dollar-hits-two-week-low-investors-bet-january-rate-hike-pause-2026-12-09/",
-      "summary": "加拿大央行周三连续第二次加息至2.75%后，加元跌至两周低位，兑美元跌0.4%至1.4300，债券收益率回落；投资者押注该行1月暂停加息的概率为76%，其沟通基调较预期温和。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "VIEW Fed unanimously raises rates by a quarter-point",
-      "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
-      "summary": "美联储周三一致将利率上调25基点至4.00%至4.25%，并信号2027年借贷成本将进一步上升；决定公布后纳指与标普500均跌1%，美元指数涨0.4%至105.12，2年期美债收益率升2.7基点至4.85%、10年期跌1基点至5%。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "Gulf central banks follow Fed lead, hike key interest rates",
-      "url": "https://www.reuters.com/world/middle-east/gulf-central-banks-follow-fed-lead-hike-key-interest-rates-2026-12-09/",
-      "summary": "海湾合作委员会成员国央行周三跟随美联储上调关键利率；沙特将回购协议利率上调25基点至4.75%、逆回购利率上调至4.25%，科威特将贴现率上调50基点至4.00%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-10 13:26"
+    "updated_at": "2026-12-10 15:26"
   }
 }
