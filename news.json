@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-10",
+      "source": "TradingView",
+      "title": "Dow drops more than 2% as consumer inflation proves persistent",
+      "url": "https://www.tradingview.com/news/seekingalpha:3c17b276d094b:0-dow-drops-more-than-2-as-consumer-inflation-proves-persistent/",
+      "summary": "美股周四在CPI公布后大幅走低，道指盘中跌2.4%、标普500与纳指均跌2.1%；美国11月CPI环比跌0.1%、同比涨3.7%，核心CPI环比涨0.2%，上周初请失业金人数增1.2万至19.3万。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Nvidia filing calms investor fears over restatement, but worries linger",
+      "url": "https://www.reuters.com/business/nvidia-filing-calms-investor-fears-over-restatement-worries-linger-2026-12-10/",
+      "summary": "英伟达延迟提交的季报显示无需重述财报，缓解了投资者一大担忧，但分析师称多项联邦调查、诉讼及针对首席执行官黄仁勋事务的内部调查仍令这家AI芯片巨头前景蒙阴；其股价周四早盘跌约4%。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Canadian dollar hits 20-month low as US inflation data boosts greenback",
+      "url": "https://www.reuters.com/markets/us/canadian-dollar-hits-20-month-low-us-inflation-data-boosts-greenback-2026-12-10/",
+      "summary": "加元周四兑美元跌至20个月低点，美国通胀数据支撑美联储进一步加息预期并推动美元普涨；加元跌0.7%至1.4395兑1美元，盘中触及1.4402，为2025年4月以来最弱。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Fed's hawkish surprise isn't hawkish enough",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/feds-hawkish-surprise-isnt-hawkish-enough-2026-12-10/",
+      "summary": "美联储一致加息25个基点至4.00%至4.25%，新经济预测显示官员预计明年再紧缩50个基点，且上调2027年通胀预测；18位官员中8位预计明年加息75个基点，长期中性利率预测由3.2%升至3.4%。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Russian Vostok Oil cargoes switch from Arctic route to Suez voyage to Asia",
+      "url": "https://www.reuters.com/business/energy/russian-vostok-oil-cargoes-switch-arctic-route-suez-voyage-asia-2026-12-10/",
+      "summary": "交易商与航运数据显示，俄罗斯旗舰北极石油项目东方石油的原油运输已从北方海航道改走绕欧洲、经苏伊士运河的更长航线；一艘11月装载约10万吨原油的油轮正驶向苏伊士运河，两位交易商称其目的地很可能是中国。"
+    },
+    {
+      "published_at": "2026-12-10",
       "source": "Channel News Asia",
       "title": "Stocks fall, dollar rises as rate-hike outlook in focus",
       "url": "https://www.channelnewsasia.com/business/stocks-fall-dollar-rises-rate-hike-outlook-in-focus-6661716",
@@ -104,45 +139,10 @@
       "title": "VIEW Fed unanimously raises rates by a quarter-point",
       "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
       "summary": "美联储周三一致决定加息25个基点至4.00%至4.25%，并信号2027年将进一步加息至少50个基点，18位官员中有8位预计明年第三次加息；决议后纳指与标普500一度跌1%，美元指数涨0.4%至105.12。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "European shares slip as Fed signals more hikes; tech weighs",
-      "url": "https://www.reuters.com/markets/europe/european-shares-slip-fed-signals-more-hikes-tech-weighs-2026-12-10/",
-      "summary": "欧洲股市周四低开，美联储加息后释放明年继续加息的鹰派信号压制情绪，泛欧STOXX 600指数早盘跌0.27%至654.22点，科技股领跌1.1%，阿斯麦跌1.2%；市场现预计美联储明年底前再加息50个基点。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "German November inflation confirmed at 2.7%",
-      "url": "https://www.reuters.com/world/europe/german-november-inflation-confirmed-27-2026-12-10/",
-      "summary": "德国联邦统计局周四确认，德国11月通胀同比放缓至2.7%，低于10月的2.8%，为与欧盟其他国家可比的调和口径数据。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Channel News Asia",
-      "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
-      "url": "https://www.channelnewsasia.com/business/broadcom-raises-fiscal-2027-ai-revenue-forecast-strong-chip-demand-6660076",
-      "summary": "博通将2027财年AI半导体营收预测从1150亿美元上调至1250亿美元，大型科技公司定制芯片需求持续超过其供应能力，股价盘后涨约3%；其季度AI半导体营收达223亿美元，高于217亿美元的自身预测。"
-    },
-    {
-      "published_at": "2026-12-09",
-      "source": "Reuters",
-      "title": "Bank of Canada hikes rates, says it is well placed to manage risks",
-      "url": "https://www.reuters.com/markets/us/bank-canada-hikes-rates-says-it-is-well-placed-manage-risks-2026-12-09/",
-      "summary": "加拿大央行周三如预期加息25个基点至2.75%，为连续第二次加息，利率回到中性区间中点；央行称这应使货币政策处于较好位置，以应对能源价格上涨的外溢风险。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "TSMC's November revenue jumps 63.5% y/y on AI demand",
-      "url": "https://www.reuters.com/world/china/tsmcs-november-revenue-jumps-635-yy-ai-demand-2026-12-10/",
-      "summary": "台积电周四公布11月营收同比大增63.5%至5619.1亿新台币（约170亿美元），显示AI客户需求持续强劲；台积电是英伟达的主要供应商。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-11 01:26"
+    "updated_at": "2026-12-11 03:25"
   }
 }
