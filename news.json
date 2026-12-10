@@ -2,17 +2,38 @@
   "items": [
     {
       "published_at": "2026-12-10",
+      "source": "Channel News Asia",
+      "title": "Stocks fall, dollar rises as rate-hike outlook in focus",
+      "url": "https://www.channelnewsasia.com/business/stocks-fall-dollar-rises-rate-hike-outlook-in-focus-6661716",
+      "summary": "美股周四大幅收跌，道指跌2.07%至49683.74点、标普500跌1.64%至7138.72点、纳指跌1.53%，美国11月CPI环比跌0.1%但同比仍涨3.7%，市场定价美联储1月至少加息25个基点的概率升至78.1%，美元指数涨0.81%至105.44。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Investor's Business Daily",
+      "title": "Stock Market Today: Dow Drops 1,100 Points On Inflation Data; Caterpillar Sinks (Live Coverage)",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/",
+      "summary": "美国11月CPI同比涨3.7%、核心CPI同比涨2.9%，均远高于美联储2%目标，交易员将1月加息概率推高至80%；道指跌逾1100点或2.2%，标普500跌1.7%，纳指跌1.6%，卡特彼勒跌近6%。"
+    },
+    {
+      "published_at": "2026-12-10",
       "source": "Reuters",
-      "title": "VIEW Soft inflation report does little to reduce inflation concerns",
-      "url": "https://www.reuters.com/markets/us/view-soft-inflation-report-does-little-reduce-inflation-concerns-2026-12-10/",
-      "summary": "美国11月CPI环比下跌0.1%、此前10月上涨0.4%，汽油价格下跌约11%带来缓解；数据公布后纳指期货跌1.1%、标普500期货跌0.9%，美元指数涨0.5%至105.1，10年期美债收益率涨3个基点至4.97%。"
+      "title": "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
+      "url": "https://www.reuters.com/world/boe-hold-rates-400-december-17-says-narrow-majority-economists-2026-12-10/",
+      "summary": "路透12月8日至10日调查显示，56位经济学家中30位预计英国央行12月17日维持利率在4.00%不变，26位预计再加息25个基点；除3位外，57位受访者均预计英国央行在明年3月底前已加息。"
     },
     {
       "published_at": "2026-12-10",
       "source": "Channel News Asia",
-      "title": "US futures fall after hawkish Fed as inflation test looms",
-      "url": "https://www.channelnewsasia.com/business/us-futures-fall-after-hawkish-fed-inflation-test-looms-6661716",
-      "summary": "美联储释放鹰派信号后，美股期货周四下滑、美元走强，纳指期货跌约0.8%、标普500期货跌0.5%，欧洲STOXX 600指数跌0.6%，市场定价1月再加息25个基点的概率约74.6%。"
+      "title": "Major central banks keep hiking rates, but next year could see some cuts",
+      "url": "https://www.channelnewsasia.com/business/major-central-banks-keep-hiking-rates-next-year-could-see-some-cuts-6707066",
+      "summary": "主要央行以更多加息结束2026年，欧洲央行、日本央行和英国央行预计下周也将加息；市场预计欧洲央行下周加息25个基点至2.75%，并有约65%概率在明年3月前再加息一次，2027年各央行政策可能分化。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "VIEW Soft inflation report does little to reduce inflation concerns",
+      "url": "https://www.reuters.com/markets/us/view-soft-inflation-report-does-little-reduce-inflation-concerns-2026-12-10/",
+      "summary": "美国11月CPI环比下跌0.1%、此前10月上涨0.4%，汽油价格下跌约11%带来缓解；数据公布后纳指期货跌1.1%、标普500期货跌0.9%，美元指数涨0.5%至105.1，10年期美债收益率涨3个基点至4.97%。"
     },
     {
       "published_at": "2026-12-10",
@@ -118,31 +139,10 @@
       "title": "TSMC's November revenue jumps 63.5% y/y on AI demand",
       "url": "https://www.reuters.com/world/china/tsmcs-november-revenue-jumps-635-yy-ai-demand-2026-12-10/",
       "summary": "台积电周四公布11月营收同比大增63.5%至5619.1亿新台币（约170亿美元），显示AI客户需求持续强劲；台积电是英伟达的主要供应商。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!'",
-      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-10/",
-      "summary": "英伟达延迟季报披露后股价盘后跌0.5%，首席执行官黄仁勋复职后同意将薪酬降至1美元并放弃约1.89亿美元未归属股票；周四欧洲股指期货走低，标普500期货跌0.6%，市场等待美国11月通胀数据。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Lower gasoline prices likely provided some relief from US inflation in November",
-      "url": "https://www.reuters.com/business/lower-gasoline-prices-likely-provided-some-relief-us-inflation-november-2026-12-10/",
-      "summary": "路透调查预计美国11月CPI环比下跌0.1%、同比上涨3.7%，汽油价格下跌约11%带来缓解，核心CPI预计环比涨0.2%、同比涨2.9%；通胀仍可能过高，难以阻止美联储2027年初再加息。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "China Evergrande unit Hengda receives $180 billion creditor claims, document shows",
-      "url": "https://www.reuters.com/markets/asia/china-evergrande-unit-hengda-receives-180-billion-creditor-claims-document-shows-2026-12-10/",
-      "summary": "文件显示，中国恒大内地旗舰恒大地产已收到总额1.2万亿元人民币（约1798亿美元）的债权申报，远超其3.84亿元现金存款，另有3710亿元应收款；恒大周二举行了首次债权人会议。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-10 23:26"
+    "updated_at": "2026-12-11 01:26"
   }
 }
