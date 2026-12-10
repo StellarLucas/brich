@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "TRADING DAY Stocks sink, dollar in the pink",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-10/",
+      "summary": "全球股市周四下跌，AI股大幅抛售拖累标普500跌2.9%、道指跌3.1%、纳指跌3.3%，标普500全部11个板块收跌；美元创2025年年中以来最大涨幅，触及21个月新高，英伟达跌5.5%。"
+    },
+    {
+      "published_at": "2026-12-09",
+      "source": "USA Today",
+      "title": "Fed hikes rates to fight inflation. Borrowing just got more expensive",
+      "url": "https://www.usatoday.com/story/money/economy/2026/12/09/federal-reserve-december-2026-interest-rate-decision--live/93126848007/",
+      "summary": "美联储12月9日一致决定将基准利率上调25个基点至4%至4.25%，无视总统特朗普要求降息的呼吁，并信号2027年还将加息；美股当日收盘基本持平。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Cbonds",
+      "title": "Commodities: Oil Prices Fall Sharply, Gold Recovers",
+      "url": "https://cbonds.com/news/4225035/",
+      "summary": "布伦特原油10月曾达每桶117美元，周四早盘已跌至约90美元，海湾地区原油出口回升使供应自伊朗战争以来首次超过需求；金价自11月3520美元低点回升至约3765美元，但仍远低于1月5570美元的历史高点。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Major central banks keep hiking rates, but next year could see some cuts",
+      "url": "https://www.reuters.com/business/finance/global-markets-central-banks-graphic-2026-12-10/",
+      "summary": "主要央行以更多加息结束2026年，但部分先行者已结束或接近结束紧缩周期，2027年政策可能分化；日本央行预计下周加息25个基点至1.5%，澳大利亚央行则被市场定价明年开始降息。"
+    },
+    {
+      "published_at": "2026-12-10",
       "source": "Bloomberg",
       "title": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-bets,-ai-jitters-rattle-trading:-markets-wrap/92516573",
@@ -111,38 +139,10 @@
       "title": "Gold falls from 3-week high as markets assess Fed decision",
       "url": "https://www.reuters.com/markets/europe/gold-falls-3-week-high-markets-assess-fed-decision-2026-12-10/",
       "summary": "金价周四下跌近2%，从三周高点回落，投资者评估美联储加息及进一步紧缩信号，现货金跌1.9%至每盎司3763.08美元，现货银跌4.3%至45.01美元。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
-      "summary": "美联储加息后亚洲股市周四开盘走高，MSCI亚太（除日本）指数涨1%，韩国KOSPI一度涨3.5%、台湾股市涨2.4%、日经225指数涨1.8%，标普500期货则微跌0.1%。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Channel News Asia",
-      "title": "US Fed raises interest rates despite extraordinary Trump pressure",
-      "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911",
-      "summary": "美联储周三一致决定加息25个基点至4.00%至4.25%，并预计2027年至少再加息两次；其偏好的通胀指标10月升至3.84%的三年高点，美联储预计该指标2027年底降至2.4%。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
-      "url": "https://www.reuters.com/world/africa/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-2026-12-10/",
-      "summary": "美联储加息25个基点至4.00%至4.25%并信号2027年至少再加息50个基点后，美元周四走强、逼近21个月高点，美元指数报104.60；日元跌至161.10兑美元的四个月低位，欧元跌0.1%至1.0882，市场定价1月再加息25个基点的概率约75%。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "TradingView",
-      "title": "Commodity Corner: Oil holds losses on supply outlook; gold drops nearly 2% on Fed rate outlook",
-      "url": "https://www.tradingview.com/news/moneycontrol:3a7cb2b0b094b:0-commodity-corner-oil-holds-losses-on-supply-outlook-gold-drops-nearly-2-on-fed-rate-outlook/",
-      "summary": "12月10日大宗商品涨跌不一，供应充裕预期压过中东油轮袭击升级的影响，布伦特原油在每桶90美元附近、WTI约82美元；现货金价下跌1.9%至每盎司3763.08美元，从三周高点回落，投资者评估美联储加息及进一步紧缩信号。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-11 05:26"
+    "updated_at": "2026-12-11 07:26"
   }
 }
