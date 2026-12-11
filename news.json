@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "published_at": "2026-12-12",
+      "source": "Gramercy",
+      "title": "EM Weekly   December 12, 2026",
+      "url": "https://www.gramercy.com/2026/12/em-weekly-december-12-2026/",
+      "summary": "美联储本轮第二次加息25个基点至4.00%–4.25%，点阵图将2027年末利率中值由9月的4.1%上调至4.6%，暗示明年再加息两次；美国11月通胀同比3.7%，市场计价1月再加息概率约70%，中国11月消费通胀同比放缓至0.6%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters via Virginia Business",
+      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+      "url": "https://virginiabusiness.com/nasdaq-sp-500-rise-tech-stocks-oil-prices-fall/",
+      "summary": "科技股抛售暂停叠加油价下跌，美股周五收高，纳斯达克综合指数涨1.07%至23584.28点，标普500涨0.27%至7065.27点，道指跌0.31%至48994.68点。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Casterbridge Wealth",
+      "title": "What happened in investment markets this week",
+      "url": "https://casterbridgewealth.co.uk/markets-in-a-minute-11th-december-2026/",
+      "summary": "AI融资担忧与鹰派美联储引发全球抛售，布伦特原油本周跌8.17%至每桶84.14美元，金价本周跌1.69%至每盎司3719.50美元；英国10年期国债收益率本周跌15.16个基点至5.03%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "FXIFY",
+      "title": "The FXIFY Trading Desk Brief: Week of 14 December 2026",
+      "url": "https://fxify.com/blog/trading-desk-brief-14-december/",
+      "summary": "下周英国央行与欧洲央行将于12月17日、日本央行将于12月18日公布利率决议，路透调查显示73位经济学家一致预期欧洲央行加息25个基点至2.75%，70位经济学家一致预期日本央行加息至1.5%，英国央行预期则分歧明显。"
+    },
+    {
       "published_at": "2026-12-11",
       "source": "Seeking Alpha",
       "title": "Fed Raises Interest Rates As Inflation Persists; Wall Street Tumbles, Dollar Strengthens",
@@ -111,38 +139,10 @@
       "title": "World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5%",
       "url": "https://www.guardonline.com/news/world/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/article_d5532832-07b5-592d-8088-f6c0bfa987d5.html",
       "summary": "最新通胀数据令美股周四大幅下挫后，欧洲与亚洲股市周五下跌，油价跌5%；美国11月消费者价格同比上涨3.7%，符合预期但强化了美联储需进一步加息的预期，布伦特原油早盘跌5%至每桶85.71美元。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Major central banks keep hiking rates, but next year could see some cuts",
-      "url": "https://www.reuters.com/business/finance/global-markets-central-banks-graphic-2026-12-10/",
-      "summary": "主要央行以更多加息结束2026年，但部分先行者已完成或接近完成紧缩周期，2027年政策可能分化；美联储周三加息后暗示仍有进一步行动，欧洲央行、日本央行与英国央行料下周加息，澳大利亚央行则被市场计价明年降息。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
-      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/",
-      "summary": "截至12月9日当周全球股票基金再度净流出73.1亿美元，为三周内第二次周度流出，AI投资热潮担忧与美联储进一步加息预期打压情绪；美国股票基金流出209.2亿美元，欧洲基金则连续第23周获净买入104.4亿美元，货币市场基金吸纳335.6亿美元。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "2026's last act",
-      "url": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/",
-      "summary": "2026年最后一个完整交易周将迎来欧洲与亚洲多家央行会议、迈阿密G20峰会及美光与甲骨文财报；欧洲央行料周四年内第三次加息，英国央行料加息，日本央行下周五加息25个基点被交易员视为板上钉钉，日元约161兑美元。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "The Business Times",
-      "title": "Wall Street tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen",
-      "summary": "华尔街主要指数周四跌约3%，AI相关股票抛售加剧且最新通胀数据未能缓解进一步加息担忧；道指跌3.13%至49148.59点，标普500跌2.91%，纳指跌3.03%，英伟达跌5.5%，博通因上调2027财年AI半导体收入预期逆势涨2%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-12 03:26"
+    "updated_at": "2026-12-12 05:26"
   }
 }
