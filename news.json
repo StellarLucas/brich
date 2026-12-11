@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Stocks slide on AI financing worries; bonds and dollar gain",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+      "summary": "全球股市周五下跌，AI融资担忧再起引发科技股抛售，资金转入债券与美元；韩国KOSPI与日本日经指数均跌3%，台湾股市跌近4%，MSCI亚太指数跌逾2%，英伟达盘后跌1.5%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Bloomberg",
+      "title": "Asian Stocks Slide as AI Jitters Sink Tech Firms: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-slide-as-ai-jitters-sink-tech-firms:-markets-wrap/92524393",
+      "summary": "亚洲股市周五随美股期货走低，AI建设融资成本上升与美联储进一步紧缩前景引发科技股抛售；MSCI亚太指数跌1.3%，韩国KOSPI跌4.9%，SK海力士与三星电子大跌。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "King dollar reigns as AI trade turns sour",
+      "url": "https://www.reuters.com/world/africa/king-dollar-reigns-ai-trade-turns-sour-2026-12-11/",
+      "summary": "美元周五逼近21个月高点，有望连续第七周上涨，全球股市抛售推动资金涌入美元与美债；美元指数报105.63，本周涨近0.7%，欧元报1.0768美元，英镑报1.2909美元。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
+      "url": "https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/",
+      "summary": "金价周五连续第二日下跌并料录得周线跌幅，美元走强与美联储进一步紧缩预期施压；现货金跌0.9%至每盎司3648美元，为12月4日以来最低，本周累计跌3.7%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Channel News Asia",
+      "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+      "url": "https://www.channelnewsasia.com/business/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-6709321",
+      "summary": "油价周五早盘下跌，美国众议院投票限制伊朗战争及以色列总理内塔尼亚胡下台削弱了3月以来支撑油价的地缘风险溢价；布伦特原油跌1.29%至每桶89.02美元，WTI跌1.44%至80.73美元，两者本周均料跌近3%。"
+    },
+    {
       "published_at": "2026-12-10",
       "source": "Reuters",
       "title": "Trump says US will extend trade truce with China",
@@ -104,45 +139,10 @@
       "title": "Fed's hawkish surprise isn't hawkish enough",
       "url": "https://www.reuters.com/commentary/reuters-open-interest/feds-hawkish-surprise-isnt-hawkish-enough-2026-12-10/",
       "summary": "美联储一致加息25个基点至4.00%至4.25%，新经济预测显示官员预计明年再紧缩50个基点，且上调2027年通胀预测；18位官员中8位预计明年加息75个基点，长期中性利率预测由3.2%升至3.4%。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Russian Vostok Oil cargoes switch from Arctic route to Suez voyage to Asia",
-      "url": "https://www.reuters.com/business/energy/russian-vostok-oil-cargoes-switch-arctic-route-suez-voyage-asia-2026-12-10/",
-      "summary": "交易商与航运数据显示，俄罗斯旗舰北极石油项目东方石油的原油运输已从北方海航道改走绕欧洲、经苏伊士运河的更长航线；一艘11月装载约10万吨原油的油轮正驶向苏伊士运河，两位交易商称其目的地很可能是中国。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Channel News Asia",
-      "title": "Stocks fall, dollar rises as rate-hike outlook in focus",
-      "url": "https://www.channelnewsasia.com/business/stocks-fall-dollar-rises-rate-hike-outlook-in-focus-6661716",
-      "summary": "美股周四大幅收跌，道指跌2.07%至49683.74点、标普500跌1.64%至7138.72点、纳指跌1.53%，美国11月CPI环比跌0.1%但同比仍涨3.7%，市场定价美联储1月至少加息25个基点的概率升至78.1%，美元指数涨0.81%至105.44。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Investor's Business Daily",
-      "title": "Stock Market Today: Dow Drops 1,100 Points On Inflation Data; Caterpillar Sinks (Live Coverage)",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/",
-      "summary": "美国11月CPI同比涨3.7%、核心CPI同比涨2.9%，均远高于美联储2%目标，交易员将1月加息概率推高至80%；道指跌逾1100点或2.2%，标普500跌1.7%，纳指跌1.6%，卡特彼勒跌近6%。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
-      "url": "https://www.reuters.com/world/boe-hold-rates-400-december-17-says-narrow-majority-economists-2026-12-10/",
-      "summary": "路透12月8日至10日调查显示，56位经济学家中30位预计英国央行12月17日维持利率在4.00%不变，26位预计再加息25个基点；除3位外，57位受访者均预计英国央行在明年3月底前已加息。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Channel News Asia",
-      "title": "Major central banks keep hiking rates, but next year could see some cuts",
-      "url": "https://www.channelnewsasia.com/business/major-central-banks-keep-hiking-rates-next-year-could-see-some-cuts-6707066",
-      "summary": "主要央行以更多加息结束2026年，欧洲央行、日本央行和英国央行预计下周也将加息；市场预计欧洲央行下周加息25个基点至2.75%，并有约65%概率在明年3月前再加息一次，2027年各央行政策可能分化。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-11 09:26"
+    "updated_at": "2026-12-11 11:26"
   }
 }
