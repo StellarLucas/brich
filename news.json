@@ -9,6 +9,34 @@
     },
     {
       "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "NY Fed to restart reserve management purchases",
+      "url": "https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/",
+      "summary": "纽约联储表示将重启储备管理购买，12月14日至1月14日购买约100亿美元短期国债，另有124亿美元再投资购买；美联储总持仓目前约6.7万亿美元，此类购买可能令其增加1000亿至2000亿美元。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/",
+      "summary": "截至12月9日当周，全球股票基金净流出73.1亿美元，为三周内第二次周度流出，其中美国股票基金流出209.2亿美元；全球债券基金净流出20.4亿美元，连续第五周遭抛售，货币市场基金则流入335.6亿美元。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "China's stock exchanges release bond financing guidelines for home developers",
+      "url": "https://www.reuters.com/markets/asia/chinas-stock-exchanges-release-bond-financing-guidelines-home-developers-2026-12-11/",
+      "summary": "北京、上海和深圳证券交易所周五发布房企债券融资指引，明确募集资金可用于住宅项目建设或收购、偿还相关有息债务及补充营运资金（上限20%），期限超过三年的债券到期时未偿本金不得超过50%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Kitco",
+      "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
+      "summary": "油价大跌缓解通胀担忧，现货金周五美东时间下午报每盎司3727.10美元、涨1.22%，白银涨1.52%至43.67美元；WTI原油结算价跌约6%至每桶77.20美元，布伦特原油跌约6%至84.77美元，均为8月以来低位。"
+    },
+    {
+      "published_at": "2026-12-11",
       "source": "Reuters via Virginia Business",
       "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
       "url": "https://virginiabusiness.com/nasdaq-sp-500-rise-tech-stocks-oil-prices-fall/",
@@ -111,38 +139,10 @@
       "title": "Morning Bid: Don’t fight the Fed",
       "url": "https://mymixfm.com/2026/12/11/morning-bid-dont-fight-the-fed/",
       "summary": "美联储周三加息25个基点至4.00%–4.25%并暗示2027年至少再加息50个基点，美股周四跌约3%，英伟达跌5.5%；加拿大与新西兰央行亦加息，澳大利亚央行在2026年五次加息后按兵不动，布伦特原油周五早盘跌近5%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "The Business Times",
-      "title": "Treasuries extend gains as tech stock losses fuel haven bids",
-      "url": "https://www.businesstimes.com.sg/international/treasuries-extend-gains-tech-stock-losses-fuel-haven-bids",
-      "summary": "科技股下跌提振避险需求，基准美国国债料连续第三天上涨，收益率全线走低；10年期国债收益率跌4个基点至4.87%，5年期收益率跌4个基点至4.72%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Morningstar",
-      "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff — Update",
-      "url": "https://www.morningstar.com/news/dow-jones/202612111947/treasury-eurozone-bond-yields-fall-to-multiweek-lows-amid-equity-selloff-update",
-      "summary": "股市抛售中投资者寻求避险，长久期美国国债收益率周五跌至两周低点，德国国债收益率跌至数月低点；10年期与30年期美债收益率分别降至4.871%与5.256%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Wall Street futures edge higher as AI sector recovers ground",
-      "url": "https://wtbx.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/",
-      "summary": "美股股指期货周五扭转跌势小幅走高，科技股从前一交易日AI引发的抛售中反弹，但投资者仍对该行业融资担忧与更高利率保持谨慎；美东时间上午6:49，道指期货涨0.17%、标普500期货涨0.27%、纳斯达克100期货涨0.49%，油价周五跌逾5%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "AP",
-      "title": "World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5%",
-      "url": "https://www.guardonline.com/news/world/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/article_d5532832-07b5-592d-8088-f6c0bfa987d5.html",
-      "summary": "最新通胀数据令美股周四大幅下挫后，欧洲与亚洲股市周五下跌，油价跌5%；美国11月消费者价格同比上涨3.7%，符合预期但强化了美联储需进一步加息的预期，布伦特原油早盘跌5%至每桶85.71美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-12 05:26"
+    "updated_at": "2026-12-12 07:26"
   }
 }
