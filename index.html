@@ -446,6 +446,14 @@
     </details>
   </section>
 
+  <section id="sec-ma89w">
+    <details class="collapse" id="details-ma89w" open>
+      <summary><span>89 周线机会（跌破 89 周均价）</span><span class="sum-note" id="ma89w-sum"></span><span class="sum-chev">▾</span></summary>
+    <p class="sec-sub">高股息权重股周 K 跌破 89 周均价（前复权，含当周）= 重点考虑机会。每月攒的干火药等这种位置，无机会时现金等待。仍须过基本面否决，不是跌破就买。</p>
+    <div id="ma89w"></div>
+    </details>
+  </section>
+
   <section>
     <details class="collapse" id="details-news" open>
       <summary><span>今日要闻</span><span class="sum-note" id="news-sum"></span><span class="sum-chev">▾</span></summary>
@@ -2628,6 +2636,26 @@
     el("holdings-list").innerHTML = '<div class="err">持仓数据暂时无法读取，稍后再打开看看。</div>';
   });
 })();
+
+  /* ---- 89周线机会 ---- */
+  fetch("ma89w.json", {cache:"no-store"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(m){
+    var box = document.getElementById("ma89w");
+    var sum = document.getElementById("ma89w-sum");
+    if(!box) return;
+    if(!m || !m.stocks){ box.innerHTML = "<p class=\"sec-sub\">数据暂缺</p>"; return; }
+    var below = m.stocks.filter(function(x){ return x.below; });
+    var near = m.stocks.filter(function(x){ return !x.below; }).slice(0,5);
+    if(sum) sum.textContent = "跌破 " + below.length + " 只 · " + (m.meta.updated_at||"");
+    function row(x, hot){
+      return "<tr" + (hot ? " style=\"color:#b91c1c;font-weight:600\"" : "") + "><td>" + x.name + " " + x.code + "</td><td>" +
+        (x.yield!=null ? x.yield.toFixed(2)+"%" : "—") + "</td><td>" + x.dist_pct.toFixed(2) + "%</td></tr>";
+    }
+    var h = "<div class=\"tbl-wrap\"><table><thead><tr><th>股票</th><th>股息率</th><th>距89周均价</th></tr></thead><tbody>";
+    h += below.map(function(x){ return row(x,true); }).join("");
+    h += near.map(function(x){ return row(x,false); }).join("");
+    h += "</tbody></table></div><p class=\"sec-sub\">红字为已跌破；其下为最接近跌破的 5 只。</p>";
+    box.innerHTML = h;
+  }).catch(function(){});
 </script>
 </body>
 </html>
