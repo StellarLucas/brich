@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-11",
       "source": "Reuters",
+      "title": "Only one more to go? Five questions for the ECB",
+      "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/",
+      "summary": "欧洲央行下周四开会，市场普遍预计其将年内第三次加息25个基点至2.75%；欧元区整体通胀率为3.7%，焦点在于这是否会是本轮紧缩周期的最后一次加息。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Japan core inflation seen above BOJ price target for third month: Reuters poll",
+      "url": "https://www.reuters.com/markets/commodities/japan-core-inflation-seen-above-boj-price-target-third-month-2026-12-11/",
+      "summary": "路透对16位经济学家的调查显示，日本11月核心CPI同比预计上涨2.6%，连续第三个月高于日本央行2%的目标，日元走弱与能源成本上升持续推高物价。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Japan steps up currency warnings as officials flag excessive FX moves",
+      "url": "https://www.reuters.com/markets/asia/japan-steps-up-currency-warnings-officials-flag-excessive-fx-moves-2026-12-11/",
+      "summary": "日本周五加强汇市警告，首席外汇外交官三村淳暗示市场对早已充分预告的动向反应过度；此前美联储加息后投资者重估美国利率前景，推动美元兑主要货币走强。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
       "title": "Stocks slide on AI financing worries; bonds and dollar gain",
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
       "summary": "全球股市周五下跌，AI融资担忧再起引发科技股抛售，资金转入债券与美元；韩国KOSPI与日本日经指数均跌3%，台湾股市跌近4%，MSCI亚太指数跌逾2%，英伟达盘后跌1.5%。"
@@ -118,31 +139,10 @@
       "title": "Dow drops more than 2% as consumer inflation proves persistent",
       "url": "https://www.tradingview.com/news/seekingalpha:3c17b276d094b:0-dow-drops-more-than-2-as-consumer-inflation-proves-persistent/",
       "summary": "美股周四在CPI公布后大幅走低，道指盘中跌2.4%、标普500与纳指均跌2.1%；美国11月CPI环比跌0.1%、同比涨3.7%，核心CPI环比涨0.2%，上周初请失业金人数增1.2万至19.3万。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Nvidia filing calms investor fears over restatement, but worries linger",
-      "url": "https://www.reuters.com/business/nvidia-filing-calms-investor-fears-over-restatement-worries-linger-2026-12-10/",
-      "summary": "英伟达延迟提交的季报显示无需重述财报，缓解了投资者一大担忧，但分析师称多项联邦调查、诉讼及针对首席执行官黄仁勋事务的内部调查仍令这家AI芯片巨头前景蒙阴；其股价周四早盘跌约4%。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Canadian dollar hits 20-month low as US inflation data boosts greenback",
-      "url": "https://www.reuters.com/markets/us/canadian-dollar-hits-20-month-low-us-inflation-data-boosts-greenback-2026-12-10/",
-      "summary": "加元周四兑美元跌至20个月低点，美国通胀数据支撑美联储进一步加息预期并推动美元普涨；加元跌0.7%至1.4395兑1美元，盘中触及1.4402，为2025年4月以来最弱。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Fed's hawkish surprise isn't hawkish enough",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/feds-hawkish-surprise-isnt-hawkish-enough-2026-12-10/",
-      "summary": "美联储一致加息25个基点至4.00%至4.25%，新经济预测显示官员预计明年再紧缩50个基点，且上调2027年通胀预测；18位官员中8位预计明年加息75个基点，长期中性利率预测由3.2%升至3.4%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-11 11:26"
+    "updated_at": "2026-12-11 13:26"
   }
 }
