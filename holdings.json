@@ -821,14 +821,14 @@
       "cashflow_flag": "unknown",
       "code": "GOOGL",
       "currency": "USD",
-      "current_price": 268.165,
+      "current_price": 268.85,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "下次派息：季度股息每股 0.22 美元，12 月 14 日派发",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": -1.4,
+      "day_change_pct": -1.15,
       "dps_3y_avg": 0.88,
       "dps_history": [
         {
@@ -850,16 +850,16 @@
       "in_q50": false,
       "industry": "美股 · 互联网",
       "low_52w": 262.51,
-      "market_value": 2145.32,
-      "market_value_cny": 14332.67,
+      "market_value": 2150.8,
+      "market_value_cny": 14370.57,
       "moat": "宽",
       "name": "谷歌 Alphabet",
       "next_dividend": "下次派息：季度股息每股 0.22 美元，2026 年 12 月 7 日已除息、12 月 14 日派发；下一季预计 2027 年 3 月除息",
       "next_event": "下次派息：季度股息每股 0.22 美元，2026 年 12 月 7 日已除息、12 月 14 日派发",
-      "pnl_amount": -126.68,
+      "pnl_amount": -121.2,
       "prev_close": 271.98,
       "price_30d": [],
-      "return_pct": -5.58,
+      "return_pct": -5.33,
       "sell_warning": {
         "reason": "",
         "triggered": false
@@ -879,14 +879,14 @@
       "cashflow_flag": "unknown",
       "code": "NVDA",
       "currency": "USD",
-      "current_price": 127.6416,
+      "current_price": 127.53,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "下次派息：季度股息每股 0.25 美元，12 月 23 日派发",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": 1.65,
+      "day_change_pct": 1.56,
       "dps_3y_avg": 1.0,
       "dps_history": [
         {
@@ -908,23 +908,23 @@
       "in_q50": false,
       "industry": "美股 · 芯片",
       "low_52w": 124.25,
-      "market_value": 1276.42,
-      "market_value_cny": 8527.61,
+      "market_value": 1275.3,
+      "market_value_cny": 8520.92,
       "moat": "宽",
       "name": "英伟达 NVIDIA",
       "next_dividend": "下次派息：季度股息每股 0.25 美元，2026 年 12 月 2 日已除息、12 月 23 日派发；下一季预计 2027 年 3 月除息",
       "next_event": "下次派息：季度股息每股 0.25 美元，2026 年 12 月 2 日已除息、12 月 23 日派发",
-      "pnl_amount": -323.58,
+      "pnl_amount": -324.7,
       "prev_close": 125.57,
       "price_30d": [],
-      "return_pct": -20.22,
+      "return_pct": -20.29,
       "sell_warning": {
         "reason": "",
         "triggered": false
       },
       "shares": 10,
       "verdict": "未筛查",
-      "weight_pct": 13.6,
+      "weight_pct": 13.5,
       "yield_live": 0.78
     },
     {
@@ -937,14 +937,14 @@
       "cashflow_flag": "unknown",
       "code": "SNDK",
       "currency": "USD",
-      "current_price": 86.055,
+      "current_price": 85.59,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "暂无派息",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": 0.73,
+      "day_change_pct": 0.19,
       "dps_3y_avg": 0,
       "dps_history": [],
       "dps_ttm": 0,
@@ -953,16 +953,16 @@
       "in_q50": false,
       "industry": "美股 · 存储芯片",
       "low_52w": 24.94,
-      "market_value": 86.06,
-      "market_value_cny": 574.92,
+      "market_value": 85.59,
+      "market_value_cny": 571.87,
       "moat": "窄",
       "name": "闪迪 SanDisk",
       "next_dividend": "下次派息：暂无派息记录（未实施分红）",
       "next_event": "下次派息：暂无派息记录（未实施分红）",
-      "pnl_amount": -8.94,
+      "pnl_amount": -9.41,
       "prev_close": 85.43,
       "price_30d": [],
-      "return_pct": -9.42,
+      "return_pct": -9.91,
       "sell_warning": {
         "reason": "",
         "triggered": false
@@ -1025,15 +1025,15 @@
     "market_closed": false,
     "schema_version": 3,
     "update_note": "现价/实时股息率/浮盈亏/波段每天 06/12/18/00 + 10:00/14:00 盘中快照更新；DPS/估值/基本面体检每天 18:00 更新一次；price_30d 为最近 30 个交易日收盘价（601318/600036/600938 来自 prices.db 前复权，300622 来自新浪前复权 K 线），每天随更新滚动",
-    "updated_at": "2026-12-12 02:06"
+    "updated_at": "2026-12-12 06:06"
   },
   "totals": {
-    "fx_usdcny": 6.6809,
+    "fx_usdcny": 6.6815,
     "fx_hkdcny": 0.8533879502,
-    "total_cost_cny": 69100.18,
-    "total_market_value_cny": 62928.25,
-    "pnl_cny": -6171.93,
-    "pnl_pct": -8.93,
+    "total_cost_cny": 69102.56,
+    "total_market_value_cny": 62956.4,
+    "pnl_cny": -6146.16,
+    "pnl_pct": -8.89,
     "note": "美股按实时美元/人民币汇率折算；成本为用户亲告成本价×股数"
   },
   "alerts": [
@@ -1047,7 +1047,7 @@
       "level": "关注",
       "name": "英伟达 NVIDIA",
       "code": "NVDA",
-      "text": "浮亏 -20.2%，改主意条款未触发，继续持有观察。"
+      "text": "浮亏 -20.3%，改主意条款未触发，继续持有观察。"
     },
     {
       "level": "进",
