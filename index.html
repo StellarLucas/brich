@@ -762,6 +762,7 @@
   </div><!-- /view-map -->
 
   <div id="view-holdings" role="tabpanel" aria-labelledby="tab-holdings" hidden>
+    <div id="hd-alerts"></div>
     <div class="stats" id="hd-totals-block">
       <div class="stat"><div class="num" id="hd-total-cost">—</div><div class="lbl">总投入（人民币）</div></div>
       <div class="stat"><div class="num" id="hd-total-pnl">—</div><div class="lbl">总盈亏（人民币）</div></div>
@@ -2664,6 +2665,26 @@
     h += below.map(function(x){ return row(x,true); }).join("");
     h += near.map(function(x){ return row(x,false); }).join("");
     h += "</tbody></table></div><p class=\"sec-sub\">红字为已跌破；其下为最接近跌破的 5 只。</p>";
+    box.innerHTML = h;
+  }).catch(function(){});
+
+  /* ---- 持仓顶部提醒：进/出/关注/持有 ---- */
+  fetch("holdings.json", {cache:"no-store"}).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
+    var box = document.getElementById("hd-alerts");
+    if(!box || !d || !d.alerts) return;
+    var colors = {"出":"#b91c1c","关注":"#b45309","进":"#15803d","持有":"#6b7280"};
+    var icons = {"出":"🔴 出","关注":"🟠 关注","进":"🟢 进","持有":"⚪ 持有"};
+    var main = d.alerts.filter(function(a){ return a.level !== "持有"; });
+    var hold = d.alerts.filter(function(a){ return a.level === "持有"; });
+    var h = "<div style=\"border:1px solid #e5e7eb;border-radius:10px;padding:10px 12px;margin:10px 0\">";
+    h += "<div style=\"font-weight:700;margin-bottom:6px\">📌 今日提醒（进 / 出 / 关注）</div>";
+    if(!main.length) h += "<div class=\"sec-sub\">无进出信号，全部持有。</div>";
+    h += main.map(function(a){
+      return "<div style=\"margin:6px 0\"><span style=\"color:" + colors[a.level] + ";font-weight:700\">" + icons[a.level] +
+        "</span> <b>" + a.name + "</b> <span class=\"sec-sub\">" + a.text + "</span></div>";
+    }).join("");
+    if(hold.length) h += "<div class=\"sec-sub\" style=\"margin-top:6px\">⚪ 持有不动：" + hold.map(function(a){return a.name;}).join("、") + "</div>";
+    h += "</div>";
     box.innerHTML = h;
   }).catch(function(){});
 </script>
