@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-11",
+      "source": "Seeking Alpha",
+      "title": "Fed Raises Interest Rates As Inflation Persists; Wall Street Tumbles, Dollar Strengthens",
+      "url": "https://seekingalpha.com/article/4977156-fed-raises-interest-rates-as-inflation-persists-wall-street-tumbles-us-dollar-strengthens",
+      "summary": "美联储加息25个基点至4.00%–4.25%并暗示2027年可能再加息两次，美国11月通胀同比仍达3.7%；华尔街重挫，标普500跌2.9%、纳斯达克跌3.0%，美元指数升至105.71的21个月高点。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Bloomberg via SWI swissinfo.ch",
+      "title": "Nasdaq 100 Leads Gains as Oil Tumble Lifts Bonds: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/nasdaq-100-leads-gains-as-oil-tumble-lifts-bonds%3a-markets-wrap/92524393",
+      "summary": "AI股反弹、油价大跌，美股与美债周五在动荡一周后收涨，纳斯达克100涨约1.5%、标普500盘中涨0.8%；布伦特原油跌至85美元附近，WTI跌5.8%至77.15美元，现货金涨1%至每盎司3721.72美元。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters via Euronext",
+      "title": "US stocks bounce back as oil prices tumble",
+      "url": "https://live.euronext.com/en/financial-news/us-stocks-bounce-back-oil-prices-tumble",
+      "summary": "油价暴跌提振风险偏好，美股与美债周五反弹，周五上午晚些时候纳斯达克涨0.8%、标普500涨0.5%，但主要指数本周仍料下跌；布伦特原油跌逾5%至每桶84.72美元，为8月以来最低，10年期美债收益率跌5个基点至4.88%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Saxo",
+      "title": "Market Quick Take - Nosedive in global risk sentiment continues - 11 December 2026",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026",
+      "summary": "AI融资担忧与美联储鹰派立场令全球避险情绪加剧，资金涌入美元与债券；美股周四全面抛售，标普500跌2.9%、纳斯达克100跌3.2%、道指跌3.1%，近95%的标普500成分股下跌，英伟达跌5.5%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Zacks",
+      "title": "Stock Market News for Dec 11, 2026",
+      "url": "https://www.zacks.com/stock/news/3044569/stock-market-news-for-dec-11-2026",
+      "summary": "道琼斯工业平均指数暴跌1586.58点或3.1%至49148.59点，30只成分股中29只下跌；纳斯达克综合指数跌729.04点或3%至23334.34点，标普500跌211.50点或2.91%至7046.57点。"
+    },
+    {
+      "published_at": "2026-12-11",
       "source": "Reuters",
       "title": "Israel's shakeup, junk bond jitters and higher-for-longer Fed: The financial week in five charts",
       "url": "https://www.reuters.com/commentary/reuters-open-interest/israels-shakeup-junk-bond-jitters-higher-for-longer-fed-financial-week-five-2026-12-11/",
@@ -104,45 +139,10 @@
       "title": "Wall Street tumbles around 3% as AI fears jolt tech, more rate hikes seen",
       "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen",
       "summary": "华尔街主要指数周四跌约3%，AI相关股票抛售加剧且最新通胀数据未能缓解进一步加息担忧；道指跌3.13%至49148.59点，标普500跌2.91%，纳指跌3.03%，英伟达跌5.5%，博通因上调2027财年AI半导体收入预期逆势涨2%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "European shares head for weekly loss as hawkish Fed outlook, AI concerns weigh",
-      "url": "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
-      "summary": "欧洲股市周五下跌并料录得三周来首个周线跌幅，美联储鹰派政策前景与AI行业增长疑虑打压全球风险偏好；泛欧STOXX 600指数跌1.6%至637.56点，本周料跌近3%，能源股跌2.6%领跌，油价跌至8月以来最低。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "World oil market to see smaller surplus in 2027, IEA says",
-      "url": "https://www.reuters.com/business/energy/world-oil-market-see-smaller-surplus-2027-iea-says-2026-12-11/",
-      "summary": "国际能源署周五在月报中表示，2027年全球油市盈余将小于此前预期，伊朗战争与俄乌冲突扰乱供应前景而需求扩张；预计2027年全球供应超出需求250万桶/日，低于此前预期的380万桶/日。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Russia's oil output plunges almost 9% in November on Ukrainian strikes, IEA says",
-      "url": "https://www.reuters.com/business/energy/russias-oil-output-plunges-almost-9-november-ukrainian-strikes-iea-says-2026-12-11/",
-      "summary": "国际能源署周五表示，受乌克兰袭击影响，俄罗斯11月石油产量较10月骤降近9%，减少约76万桶/日至806万桶/日；但俄罗斯原油出口增至约540万桶/日，同比增加57万桶/日。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "The days of BOJ's 'magic' guidance for markets may be numbered",
-      "url": "https://www.reuters.com/markets/currencies/days-bojs-magic-guidance-markets-may-be-numbered-2026-12-11/",
-      "summary": "过去两年日本央行行长植田和男以异常明确的信号预告加息时点，但随着政策收紧，这种坦率沟通可能让位于更含糊的表述；经济学家一致预计日本央行下周将加息25个基点至1.50%，2027年决策路径则更不确定。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Sharp decline in China's oil consumption cements last year as demand peak, think tank says",
-      "url": "https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/",
-      "summary": "中石化经济技术研究院周四表示，中国石油消费2026年料下降8%至7.16亿吨，2027年仅小幅回升至约7.2亿吨，永远不会回到去年峰值；今年前11个月中国原油进口下降14%，伊朗战争加速了向电动车的转型。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-12 01:26"
+    "updated_at": "2026-12-12 03:26"
   }
 }
