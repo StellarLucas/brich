@@ -3,6 +3,34 @@
     {
       "published_at": "2026-12-11",
       "source": "Reuters",
+      "title": "Israel's shakeup, junk bond jitters and higher-for-longer Fed: The financial week in five charts",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/israels-shakeup-junk-bond-jitters-higher-for-longer-fed-financial-week-five-2026-12-11/",
+      "summary": "路透周评指出，美联储本周一致加息25个基点至4.00%–4.25%，新预测显示官员预计2027年再加息50个基点、较9月预测上调，且2027年通胀预测同步上修；CCC级公司债与10年期美债利差今年扩大近500个基点、近期突破1400个基点。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Stocks slide on AI financing worries; bonds and dollar gain",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+      "summary": "AI融资担忧再起触发科技股抛售，全球股市周五下挫，资金涌入债券与美元避险；韩国KOSPI与日本日经跌3%、台湾股市跌近4%，MSCI亚太指数跌逾2%，欧元跌至1.0769美元、日元约161.49兑美元，10年期美债收益率跌2.1个基点至4.907%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+      "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
+      "summary": "美国众议院投票限制伊朗战争后，油价周五早盘下跌，布伦特原油期货跌1.16美元或1.29%至每桶89.02美元，美国WTI原油期货跌1.18美元或1.44%至80.73美元，两大基准均料周跌近3%；美联储鹰派利率前景、美元走强与2027年全球需求担忧亦压制油价。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Kitco",
+      "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets",
+      "summary": "油价与美债收益率回落，金价周五自一周低点反弹逾1%，现货金格林尼治时间11:50涨1.5%至每盎司3738.19美元，此前触及12月4日以来最低的3640.99美元；受美联储进一步紧缩预期影响，金价本周仍料下跌1.4%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
       "title": "Wall St Week Ahead Investors seek balm in tech earnings after rocky week",
       "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/",
       "summary": "美股动荡一周后，投资者下周将关注甲骨文与美光财报、零售销售和生产者通胀数据，以及美国商务部长卢特尼克就英伟达芯片出口管制的国会证词；标普500周四收盘较10月6日历史高点跌近10%，年内涨幅收窄至2.9%。"
@@ -111,38 +139,10 @@
       "title": "Sharp decline in China's oil consumption cements last year as demand peak, think tank says",
       "url": "https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/",
       "summary": "中石化经济技术研究院周四表示，中国石油消费2026年料下降8%至7.16亿吨，2027年仅小幅回升至约7.2亿吨，永远不会回到去年峰值；今年前11个月中国原油进口下降14%，伊朗战争加速了向电动车的转型。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Morning Bid: AI, AI, AI... so who pays for it?",
-      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-11/",
-      "summary": "欧洲开盘前全球科技股抛售加深，韩国KOSPI与台湾股市跌近5%、日本日经跌逾3%，欧洲股指期货与美股期货均走低；市场当日关注英国10月GDP、贸易数据与法国11月CPI。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "AI debt binge is starting to rattle credit markets",
-      "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/",
-      "summary": "AI借贷热潮开始冲击企业信贷市场，德意志银行估计大型科技公司今年已发行约3200亿美元债券为AI扩张融资、2027年还将再筹同等规模；美国垃圾债平均利差11月末升至377个基点，为2025年4月以来最高。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Standard Chartered says Bank of England to raise interest rates next week",
-      "url": "https://www.reuters.com/markets/europe/standard-chartered-says-bank-england-raise-interest-rates-next-week-2026-12-11/",
-      "summary": "渣打银行预计英国央行下周将加息，将此前2027年2月的加息预测提前，理由是市场已计价本月加息且国内经济活动具韧性；金融市场计价本月加息概率近90%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "UK economy shows no growth in October",
-      "url": "https://www.reuters.com/world/uk/uk-economy-shows-no-growth-october-2026-12-11/",
-      "summary": "英国10月GDP环比零增长，低于路透调查经济学家普遍预期的增长0.1%，9月为增长0.2%；尽管伊朗战争推高能源价格与通胀，英国经济2026年仍表现出超预期韧性。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-11 23:26"
+    "updated_at": "2026-12-12 01:26"
   }
 }
