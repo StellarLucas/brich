@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-11",
       "source": "Reuters",
+      "title": "Wall Street futures edge higher as AI sector recovers ground",
+      "url": "https://wtbx.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/",
+      "summary": "美股股指期货周五扭转跌势小幅走高，科技股从前一交易日AI引发的抛售中反弹，但投资者仍对该行业融资担忧与更高利率保持谨慎；美东时间上午6:49，道指期货涨0.17%、标普500期货涨0.27%、纳斯达克100期货涨0.49%，油价周五跌逾5%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "AP",
+      "title": "World shares sink after inflation report sends US stocks tumbling, while Brent crude falls 5%",
+      "url": "https://www.guardonline.com/news/world/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/article_d5532832-07b5-592d-8088-f6c0bfa987d5.html",
+      "summary": "最新通胀数据令美股周四大幅下挫后，欧洲与亚洲股市周五下跌，油价跌5%；美国11月消费者价格同比上涨3.7%，符合预期但强化了美联储需进一步加息的预期，布伦特原油早盘跌5%至每桶85.71美元。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Major central banks keep hiking rates, but next year could see some cuts",
+      "url": "https://www.reuters.com/business/finance/global-markets-central-banks-graphic-2026-12-10/",
+      "summary": "主要央行以更多加息结束2026年，但部分先行者已完成或接近完成紧缩周期，2027年政策可能分化；美联储周三加息后暗示仍有进一步行动，欧洲央行、日本央行与英国央行料下周加息，澳大利亚央行则被市场计价明年降息。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
       "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
       "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/",
       "summary": "截至12月9日当周全球股票基金再度净流出73.1亿美元，为三周内第二次周度流出，AI投资热潮担忧与美联储进一步加息预期打压情绪；美国股票基金流出209.2亿美元，欧洲基金则连续第23周获净买入104.4亿美元，货币市场基金吸纳335.6亿美元。"
@@ -118,31 +139,10 @@
       "title": "Asian Stocks Slide as AI Jitters Sink Tech Firms: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/asian-stocks-slide-as-ai-jitters-sink-tech-firms:-markets-wrap/92524393",
       "summary": "亚洲股市周五随美股期货走低，AI建设融资成本上升与美联储进一步紧缩前景引发科技股抛售；MSCI亚太指数跌1.3%，韩国KOSPI跌4.9%，SK海力士与三星电子大跌。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "King dollar reigns as AI trade turns sour",
-      "url": "https://www.reuters.com/world/africa/king-dollar-reigns-ai-trade-turns-sour-2026-12-11/",
-      "summary": "美元周五逼近21个月高点，有望连续第七周上涨，全球股市抛售推动资金涌入美元与美债；美元指数报105.63，本周涨近0.7%，欧元报1.0768美元，英镑报1.2909美元。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
-      "url": "https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/",
-      "summary": "金价周五连续第二日下跌并料录得周线跌幅，美元走强与美联储进一步紧缩预期施压；现货金跌0.9%至每盎司3648美元，为12月4日以来最低，本周累计跌3.7%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Channel News Asia",
-      "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-      "url": "https://www.channelnewsasia.com/business/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-6709321",
-      "summary": "油价周五早盘下跌，美国众议院投票限制伊朗战争及以色列总理内塔尼亚胡下台削弱了3月以来支撑油价的地缘风险溢价；布伦特原油跌1.29%至每桶89.02美元，WTI跌1.44%至80.73美元，两者本周均料跌近3%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-11 19:26"
+    "updated_at": "2026-12-11 21:26"
   }
 }
