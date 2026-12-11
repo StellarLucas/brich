@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-10",
       "source": "Reuters",
+      "title": "Trump says US will extend trade truce with China",
+      "url": "https://www.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-2026-12-10/",
+      "summary": "特朗普表示美国将延长与中国的贸易休战，该休战原定1月10日到期；美方计划将对华新关税水平升至20%（叠加第一任期25%关税），若协议破裂，第二任期关税可能升至40%。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "US and Canada made no progress in trade talks since last month, says Carney",
+      "url": "https://www.reuters.com/world/americas/us-canada-made-no-progress-trade-talks-since-last-month-says-carney-2026-12-10/",
+      "summary": "加拿大总理卡尼周四表示，自上月两国领导人会面以来，美加潜在贸易协议谈判未取得进展；加拿大正寻求达成削减美国对钢铁、铝等重要产品关税的协议。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
+      "title": "Taiwan says it is in contact with Nvidia over review of deliveries",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwan-says-it-is-contact-with-nvidia-over-review-deliveries-2026-12-10/",
+      "summary": "台湾经济部门周四表示，正就英伟达审查交付事宜与该公司保持联系；英伟达在延迟提交的季报中宣布审查但未点名台湾企业，初步评估认为可能与台湾企业AI服务器涉嫌经第三地转运至中国有关。"
+    },
+    {
+      "published_at": "2026-12-10",
+      "source": "Reuters",
       "title": "TRADING DAY Stocks sink, dollar in the pink",
       "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-10/",
       "summary": "全球股市周四下跌，AI股大幅抛售拖累标普500跌2.9%、道指跌3.1%、纳指跌3.3%，标普500全部11个板块收跌；美元创2025年年中以来最大涨幅，触及21个月新高，英伟达跌5.5%。"
@@ -118,31 +139,10 @@
       "title": "Major central banks keep hiking rates, but next year could see some cuts",
       "url": "https://www.channelnewsasia.com/business/major-central-banks-keep-hiking-rates-next-year-could-see-some-cuts-6707066",
       "summary": "主要央行以更多加息结束2026年，欧洲央行、日本央行和英国央行预计下周也将加息；市场预计欧洲央行下周加息25个基点至2.75%，并有约65%概率在明年3月前再加息一次，2027年各央行政策可能分化。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "VIEW Soft inflation report does little to reduce inflation concerns",
-      "url": "https://www.reuters.com/markets/us/view-soft-inflation-report-does-little-reduce-inflation-concerns-2026-12-10/",
-      "summary": "美国11月CPI环比下跌0.1%、此前10月上涨0.4%，汽油价格下跌约11%带来缓解；数据公布后纳指期货跌1.1%、标普500期货跌0.9%，美元指数涨0.5%至105.1，10年期美债收益率涨3个基点至4.97%。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Oil drifts down on supply outlook, stronger dollar",
-      "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/",
-      "summary": "油价周四早盘延续跌势，美国供应充裕迹象与美元走强共同施压，布伦特原油跌0.17%至每桶89.55美元、WTI跌0.33%至81.74美元；美国原油库存上周增加240万桶至4.246亿桶，高于预期的130万桶。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Gold falls from 3-week high as markets assess Fed decision",
-      "url": "https://www.reuters.com/markets/europe/gold-falls-3-week-high-markets-assess-fed-decision-2026-12-10/",
-      "summary": "金价周四下跌近2%，从三周高点回落，投资者评估美联储加息及进一步紧缩信号，现货金跌1.9%至每盎司3763.08美元，现货银跌4.3%至45.01美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-11 07:26"
+    "updated_at": "2026-12-11 09:26"
   }
 }
