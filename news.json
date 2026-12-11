@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-11",
       "source": "Reuters",
+      "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/",
+      "summary": "截至12月9日当周全球股票基金再度净流出73.1亿美元，为三周内第二次周度流出，AI投资热潮担忧与美联储进一步加息预期打压情绪；美国股票基金流出209.2亿美元，欧洲基金则连续第23周获净买入104.4亿美元，货币市场基金吸纳335.6亿美元。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "2026's last act",
+      "url": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-11/",
+      "summary": "2026年最后一个完整交易周将迎来欧洲与亚洲多家央行会议、迈阿密G20峰会及美光与甲骨文财报；欧洲央行料周四年内第三次加息，英国央行料加息，日本央行下周五加息25个基点被交易员视为板上钉钉，日元约161兑美元。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "The Business Times",
+      "title": "Wall Street tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen",
+      "summary": "华尔街主要指数周四跌约3%，AI相关股票抛售加剧且最新通胀数据未能缓解进一步加息担忧；道指跌3.13%至49148.59点，标普500跌2.91%，纳指跌3.03%，英伟达跌5.5%，博通因上调2027财年AI半导体收入预期逆势涨2%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
       "title": "European shares head for weekly loss as hawkish Fed outlook, AI concerns weigh",
       "url": "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/",
       "summary": "欧洲股市周五下跌并料录得三周来首个周线跌幅，美联储鹰派政策前景与AI行业增长疑虑打压全球风险偏好；泛欧STOXX 600指数跌1.6%至637.56点，本周料跌近3%，能源股跌2.6%领跌，油价跌至8月以来最低。"
@@ -118,31 +139,10 @@
       "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
       "url": "https://www.channelnewsasia.com/business/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-6709321",
       "summary": "油价周五早盘下跌，美国众议院投票限制伊朗战争及以色列总理内塔尼亚胡下台削弱了3月以来支撑油价的地缘风险溢价；布伦特原油跌1.29%至每桶89.02美元，WTI跌1.44%至80.73美元，两者本周均料跌近3%。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Trump says US will extend trade truce with China",
-      "url": "https://www.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-2026-12-10/",
-      "summary": "特朗普表示美国将延长与中国的贸易休战，该休战原定1月10日到期；美方计划将对华新关税水平升至20%（叠加第一任期25%关税），若协议破裂，第二任期关税可能升至40%。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "US and Canada made no progress in trade talks since last month, says Carney",
-      "url": "https://www.reuters.com/world/americas/us-canada-made-no-progress-trade-talks-since-last-month-says-carney-2026-12-10/",
-      "summary": "加拿大总理卡尼周四表示，自上月两国领导人会面以来，美加潜在贸易协议谈判未取得进展；加拿大正寻求达成削减美国对钢铁、铝等重要产品关税的协议。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "Reuters",
-      "title": "Taiwan says it is in contact with Nvidia over review of deliveries",
-      "url": "https://www.reuters.com/world/asia-pacific/taiwan-says-it-is-contact-with-nvidia-over-review-deliveries-2026-12-10/",
-      "summary": "台湾经济部门周四表示，正就英伟达审查交付事宜与该公司保持联系；英伟达在延迟提交的季报中宣布审查但未点名台湾企业，初步评估认为可能与台湾企业AI服务器涉嫌经第三地转运至中国有关。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-11 17:26"
+    "updated_at": "2026-12-11 19:26"
   }
 }
