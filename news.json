@@ -3,6 +3,41 @@
     {
       "published_at": "2026-12-11",
       "source": "Reuters",
+      "title": "Wall St Week Ahead Investors seek balm in tech earnings after rocky week",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/",
+      "summary": "美股动荡一周后，投资者下周将关注甲骨文与美光财报、零售销售和生产者通胀数据，以及美国商务部长卢特尼克就英伟达芯片出口管制的国会证词；标普500周四收盘较10月6日历史高点跌近10%，年内涨幅收窄至2.9%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "King dollar reigns as AI trade turns sour",
+      "url": "https://www.reuters.com/world/africa/king-dollar-reigns-ai-trade-turns-sour-2026-12-11/",
+      "summary": "美元周五逼近21个月高点并料录得连续第七周上涨，全球股市暴跌推动资金涌入美元与美国国债避险；美元指数报105.63、本周涨约0.7%，今年以来涨逾7%为G10货币中表现最佳。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Morning Bid: Don’t fight the Fed",
+      "url": "https://mymixfm.com/2026/12/11/morning-bid-dont-fight-the-fed/",
+      "summary": "美联储周三加息25个基点至4.00%–4.25%并暗示2027年至少再加息50个基点，美股周四跌约3%，英伟达跌5.5%；加拿大与新西兰央行亦加息，澳大利亚央行在2026年五次加息后按兵不动，布伦特原油周五早盘跌近5%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "The Business Times",
+      "title": "Treasuries extend gains as tech stock losses fuel haven bids",
+      "url": "https://www.businesstimes.com.sg/international/treasuries-extend-gains-tech-stock-losses-fuel-haven-bids",
+      "summary": "科技股下跌提振避险需求，基准美国国债料连续第三天上涨，收益率全线走低；10年期国债收益率跌4个基点至4.87%，5年期收益率跌4个基点至4.72%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Morningstar",
+      "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff — Update",
+      "url": "https://www.morningstar.com/news/dow-jones/202612111947/treasury-eurozone-bond-yields-fall-to-multiweek-lows-amid-equity-selloff-update",
+      "summary": "股市抛售中投资者寻求避险，长久期美国国债收益率周五跌至两周低点，德国国债收益率跌至数月低点；10年期与30年期美债收益率分别降至4.871%与5.256%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
       "title": "Wall Street futures edge higher as AI sector recovers ground",
       "url": "https://wtbx.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/",
       "summary": "美股股指期货周五扭转跌势小幅走高，科技股从前一交易日AI引发的抛售中反弹，但投资者仍对该行业融资担忧与更高利率保持谨慎；美东时间上午6:49，道指期货涨0.17%、标普500期货涨0.27%、纳斯达克100期货涨0.49%，油价周五跌逾5%。"
@@ -104,45 +139,10 @@
       "title": "UK economy shows no growth in October",
       "url": "https://www.reuters.com/world/uk/uk-economy-shows-no-growth-october-2026-12-11/",
       "summary": "英国10月GDP环比零增长，低于路透调查经济学家普遍预期的增长0.1%，9月为增长0.2%；尽管伊朗战争推高能源价格与通胀，英国经济2026年仍表现出超预期韧性。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Only one more to go? Five questions for the ECB",
-      "url": "https://www.reuters.com/business/finance/only-one-more-go-five-questions-ecb-2026-12-11/",
-      "summary": "欧洲央行下周四开会，市场普遍预计其将年内第三次加息25个基点至2.75%；欧元区整体通胀率为3.7%，焦点在于这是否会是本轮紧缩周期的最后一次加息。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Japan core inflation seen above BOJ price target for third month: Reuters poll",
-      "url": "https://www.reuters.com/markets/commodities/japan-core-inflation-seen-above-boj-price-target-third-month-2026-12-11/",
-      "summary": "路透对16位经济学家的调查显示，日本11月核心CPI同比预计上涨2.6%，连续第三个月高于日本央行2%的目标，日元走弱与能源成本上升持续推高物价。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Japan steps up currency warnings as officials flag excessive FX moves",
-      "url": "https://www.reuters.com/markets/asia/japan-steps-up-currency-warnings-officials-flag-excessive-fx-moves-2026-12-11/",
-      "summary": "日本周五加强汇市警告，首席外汇外交官三村淳暗示市场对早已充分预告的动向反应过度；此前美联储加息后投资者重估美国利率前景，推动美元兑主要货币走强。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Stocks slide on AI financing worries; bonds and dollar gain",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
-      "summary": "全球股市周五下跌，AI融资担忧再起引发科技股抛售，资金转入债券与美元；韩国KOSPI与日本日经指数均跌3%，台湾股市跌近4%，MSCI亚太指数跌逾2%，英伟达盘后跌1.5%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Bloomberg",
-      "title": "Asian Stocks Slide as AI Jitters Sink Tech Firms: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/asian-stocks-slide-as-ai-jitters-sink-tech-firms:-markets-wrap/92524393",
-      "summary": "亚洲股市周五随美股期货走低，AI建设融资成本上升与美联储进一步紧缩前景引发科技股抛售；MSCI亚太指数跌1.3%，韩国KOSPI跌4.9%，SK海力士与三星电子大跌。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-11 21:26"
+    "updated_at": "2026-12-11 23:26"
   }
 }
