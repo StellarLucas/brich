@@ -2,6 +2,13 @@
   "items": [
     {
       "published_at": "2026-12-12",
+      "source": "Reuters",
+      "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
+      "url": "https://www.reuters.com/legal/litigation/gold-reserve-alleges-us-pressure-12-billion-suit-over-venezuela-mining-deal-2026-12-12/",
+      "summary": "Gold Reserve周五起诉阿布扎比的International Resources Holding，索赔至少12亿美元，指控其借白宫关系施压、迫使其接受委内瑞拉金铜项目的不利交易；诉讼称美国国际开发金融公司曾告知该提议获白宫最高层支持，不接受可能被排除在外，Siembra Minera被称是全球最大的未开发金铜矿项目之一。"
+    },
+    {
+      "published_at": "2026-12-12",
       "source": "Seeking Alpha",
       "title": "Chip Stocks Bounce But Week’s Damage Is Done",
       "url": "https://seekingalpha.com/article/4977273-chip-stocks-bounce-week-damage-is-done",
@@ -65,6 +72,13 @@
     },
     {
       "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/",
+      "summary": "LSEG Lipper数据显示，截至12月9日一周全球股票基金净流出73.1亿美元，为三周内第二次周度流出，其中美国股票基金流出209.2亿美元，欧洲基金流入104.4亿美元、连续第23周净买入，亚洲基金流入12.2亿美元；全球债券基金流出20.4亿美元、连续第五周卖出，货币市场基金流入335.6亿美元，黄金及贵金属基金流入7.58亿美元。"
+    },
+    {
+      "published_at": "2026-12-11",
       "source": "Channel NewsAsia",
       "title": "Trump says will extend China trade truce",
       "url": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
@@ -125,24 +139,10 @@
       "title": "Anthropic headlines slimmed-down Russell indexes reshuffle",
       "url": "https://www.reuters.com/markets/europe/anthropic-headlines-slimmed-down-russell-indexes-reshuffle-2026-12-11/",
       "summary": "AI公司Anthropic将于周五收盘后纳入富时罗素指数，这是逾三十年来罗素指数首次在一年内重构两次；罗素指数基准资产约12.5万亿美元，分析师估计此次调仓交易约880亿美元，Anthropic风格分类为100%成长型。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Morning Bid: Don't fight the Fed",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-11/",
-      "summary": "美联储本周加息25个基点至4.00%–4.25%并暗示进一步紧缩，美国11月核心CPI同比升2.9%，美股周四跌约3%、英伟达跌5.5%；加拿大央行与新西兰联储亦加息，下周欧洲央行、日本央行与英国央行将公布决议且料进一步紧缩，布伦特原油跌近5%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "TSX futures slip as oil retreats, Fed tightening concerns linger",
-      "url": "https://www.reuters.com/markets/europe/tsx-futures-slip-oil-retreats-fed-tightening-concerns-linger-2026-12-11/",
-      "summary": "油价回落拖累资源股，加拿大蓝筹股期货周五延续跌势，标普/多伦多证券交易所指数12月期货美东时间清晨跌0.5%；布伦特原油跌5.5%至8月以来低位，现货金涨1.3%，市场计价美联储1月再加息概率逾71%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-12 19:26"
+    "updated_at": "2026-12-12 21:26"
   }
 }
