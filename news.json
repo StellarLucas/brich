@@ -2,10 +2,66 @@
   "items": [
     {
       "published_at": "2026-12-12",
+      "source": "Reuters via Devdiscourse",
+      "title": "GLOBAL MARKETS-US stocks end mostly higher and bonds gain as oil drops",
+      "url": "https://www.devdiscourse.com/article/international/4020304-global-markets-us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops?amp",
+      "summary": "油价大跌带动美股周五多数收高、债券上涨，纳斯达克综合指数涨1.09%至23587.96点，标普500涨0.28%至7066.17点，道指跌0.31%至48993.88点；本周标普500跌约3.2%、纳斯达克跌2.5%、道指跌3.5%，布伦特原油结算价跌6%至每桶84.77美元，现货金涨1.31%至每盎司3729.54美元。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "Reuters via Haaretz",
+      "title": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack",
+      "url": "https://www.haaretz.com/middle-east-news/2026-12-12/ty-article/oil-prices-fall-as-new-israeli-government-eases-risk-of-unilateral-iran-attack/000001a2-68a0-d54c-aff7-efb02daf0000",
+      "summary": "库存上升、美国经济放缓担忧及以色列与华盛顿政治变化令伊朗局势缓和预期升温，原油期货周五跌至8月以来低位，布伦特原油结算价跌6%至每桶84.77美元；美国众议院周四通过决议，要求未经国会授权停止对伊朗的战争，以色列前军队参谋长加迪·艾森科特接替内塔尼亚胡出任总理。"
+    },
+    {
+      "published_at": "2026-12-12",
       "source": "Reuters",
       "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
       "url": "https://www.reuters.com/business/media-telecom/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-2026-12-12/",
       "summary": "据《华尔街日报》周五援引知情人士报道，软银集团买下数据中心公司SkyVault后，因担忧其与前Megaspeed高管Alice Huang可能存在关联而迅速将其出售；路透表示暂无法核实该报道。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "Reuters",
+      "title": "IMF clears $1.2 billion for Pakistan",
+      "url": "https://www.reuters.com/world/asia-pacific/imf-clears-12-billion-pakistan-2026-12-12/",
+      "summary": "国际货币基金组织周五表示，已批准向巴基斯坦拨付约12亿美元，完成两项贷款计划的审查，同时警告该国经济前景风险仍高；加上此次批准，累计拨款约60亿美元。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "Reuters",
+      "title": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+      "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/",
+      "summary": "据《财富》周五报道，OpenAI不会按原计划在2026年展示其消费级硬件设备，展示时间推迟至2027年；OpenAI未立即回应路透的置评请求。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "NDTV Profit",
+      "title": "Tech Stocks Drive Wall Street Gains As Oil Tumbles: Markets Wrap",
+      "url": "https://www.ndtvprofit.com/markets/tech-stocks-drive-wall-street-gains-as-oil-tumbles-markets-wrap-12452676/amp/1",
+      "summary": "AI股反弹叠加油价跌至8月以来低位，华尔街在动荡一周后收涨，通胀担忧缓解带动10年期美债收益率下行；WTI原油跌5.9%至每桶77.06美元，现货金涨1.1%至每盎司3723.02美元。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "Gramercy",
+      "title": "EM Weekly   December 12, 2026",
+      "url": "https://www.gramercy.com/2026/12/em-weekly-december-12-2026/",
+      "summary": "美联储本轮第二次加息25个基点至4.00%–4.25%，点阵图将2027年末利率中值由9月的4.1%上调至4.6%，暗示明年再加息两次；美国11月通胀同比3.7%，市场计价1月再加息概率约70%，中国11月消费通胀同比放缓至0.6%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Fed policymakers express concerns about inflation path",
+      "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/",
+      "summary": "两名将成为2027年票委的美联储官员周五表示，强劲需求与企业转嫁广泛成本压力的计划可能令通胀进一步上升；里士满联储主席巴尔金与芝加哥联储主席古尔斯比均未因周四美股大跌动摇，美联储本周公布的预测显示明年可能再加息两至三次。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "TalkMarkets",
+      "title": "Week Ahead: Central Banks Set The Tone For 2027",
+      "url": "https://talkmarkets.com/article/week-ahead-central-banks-set-the-tone-for-2027",
+      "summary": "下周欧洲央行、英国央行与日本央行将公布年内最后一次重大利率决议，通胀持续令紧缩信号受关注；英国央行现行利率为4.00%，欧洲央行存款利率为2.50%、主要再融资利率为2.65%，日本央行现行利率为1.25%，市场将评估进一步紧缩信号及其对全球资金流的影响。"
     },
     {
       "published_at": "2026-12-11",
@@ -29,27 +85,6 @@
       "summary": "AI融资担忧引发华尔街抛售后，美股指数期货周五小幅走低，道指期货跌0.42%、标普500期货跌0.43%、纳斯达克100期货跌0.48%；三大指数周四均跌约3%，油价周五跌4%。"
     },
     {
-      "published_at": "2026-12-10",
-      "source": "InvestingLive",
-      "title": "Japan wholesale prices jump 7.7%, matching the year's high as power and fuel costs surge",
-      "url": "https://investinglive.com/central-banks/japan-wholesale-prices-jump-7-7-matching-the-year-s-high-as-power-and-fuel-costs-surge/",
-      "summary": "日本11月企业商品价格指数同比升7.7%，高于7.2%的预期并追平年内高点，日元计价进口价格同比升28%；路透调查中70位经济学家一致预期日本央行12月17–18日会议加息至1.5%。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Reuters",
-      "title": "IMF clears $1.2 billion for Pakistan",
-      "url": "https://www.reuters.com/world/asia-pacific/imf-clears-12-billion-pakistan-2026-12-12/",
-      "summary": "国际货币基金组织周五表示，已批准向巴基斯坦拨付约12亿美元，完成两项贷款计划的审查，同时警告该国经济前景风险仍高；加上此次批准，累计拨款约60亿美元。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Reuters",
-      "title": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
-      "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/",
-      "summary": "据《财富》周五报道，OpenAI不会按原计划在2026年展示其消费级硬件设备，展示时间推迟至2027年；OpenAI未立即回应路透的置评请求。"
-    },
-    {
       "published_at": "2026-12-11",
       "source": "Reuters",
       "title": "Anthropic headlines slimmed-down Russell indexes reshuffle",
@@ -64,13 +99,6 @@
       "summary": "美联储本周加息25个基点至4.00%–4.25%并暗示进一步紧缩，美国11月核心CPI同比升2.9%，美股周四跌约3%、英伟达跌5.5%；加拿大央行与新西兰联储亦加息，下周欧洲央行、日本央行与英国央行将公布决议且料进一步紧缩，布伦特原油跌近5%。"
     },
     {
-      "published_at": "2026-12-12",
-      "source": "NDTV Profit",
-      "title": "Tech Stocks Drive Wall Street Gains As Oil Tumbles: Markets Wrap",
-      "url": "https://www.ndtvprofit.com/markets/tech-stocks-drive-wall-street-gains-as-oil-tumbles-markets-wrap-12452676/amp/1",
-      "summary": "AI股反弹叠加油价跌至8月以来低位，华尔街在动荡一周后收涨，通胀担忧缓解带动10年期美债收益率下行；WTI原油跌5.9%至每桶77.06美元，现货金涨1.1%至每盎司3723.02美元。"
-    },
-    {
       "published_at": "2026-12-11",
       "source": "Reuters",
       "title": "TSX futures slip as oil retreats, Fed tightening concerns linger",
@@ -83,13 +111,6 @@
       "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat",
       "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
       "summary": "原油暴跌、美元自21个月高点回落且美债收益率走低，金银周五早盘收复周四部分跌幅，现货金美东时间8:32涨1.21%至每盎司3726.70美元，白银涨1.97%至43.87美元；WTI原油跌近5%至78美元下方，布伦特原油跌逾4%至86美元附近。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Gramercy",
-      "title": "EM Weekly   December 12, 2026",
-      "url": "https://www.gramercy.com/2026/12/em-weekly-december-12-2026/",
-      "summary": "美联储本轮第二次加息25个基点至4.00%–4.25%，点阵图将2027年末利率中值由9月的4.1%上调至4.6%，暗示明年再加息两次；美国11月通胀同比3.7%，市场计价1月再加息概率约70%，中国11月消费通胀同比放缓至0.6%。"
     },
     {
       "published_at": "2026-12-11",
@@ -118,31 +139,10 @@
       "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns",
       "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
       "summary": "油价大跌缓解通胀担忧，现货金周五美东时间下午报每盎司3727.10美元、涨1.22%，白银涨1.52%至43.67美元；WTI原油结算价跌约6%至每桶77.20美元，布伦特原油跌约6%至84.77美元，均为8月以来低位。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters via Virginia Business",
-      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-      "url": "https://virginiabusiness.com/nasdaq-sp-500-rise-tech-stocks-oil-prices-fall/",
-      "summary": "科技股抛售暂停叠加油价下跌，美股周五收高，纳斯达克综合指数涨1.07%至23584.28点，标普500涨0.27%至7065.27点，道指跌0.31%至48994.68点。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Casterbridge Wealth",
-      "title": "What happened in investment markets this week",
-      "url": "https://casterbridgewealth.co.uk/markets-in-a-minute-11th-december-2026/",
-      "summary": "AI融资担忧与鹰派美联储引发全球抛售，布伦特原油本周跌8.17%至每桶84.14美元，金价本周跌1.69%至每盎司3719.50美元；英国10年期国债收益率本周跌15.16个基点至5.03%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "FXIFY",
-      "title": "The FXIFY Trading Desk Brief: Week of 14 December 2026",
-      "url": "https://fxify.com/blog/trading-desk-brief-14-december/",
-      "summary": "下周英国央行与欧洲央行将于12月17日、日本央行将于12月18日公布利率决议，路透调查显示73位经济学家一致预期欧洲央行加息25个基点至2.75%，70位经济学家一致预期日本央行加息至1.5%，英国央行预期则分歧明显。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-12 13:26"
+    "updated_at": "2026-12-12 15:26"
   }
 }
