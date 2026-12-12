@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-12",
       "source": "Reuters",
+      "title": "Trump to host Xi for dinner at end of G20 summit",
+      "url": "https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/",
+      "summary": "白宫官员周六表示，特朗普将于周二晚在迈阿密G20峰会结束时宴请习近平，峰会将于周一至周二在特朗普国家多拉尔迈阿密举行；两人预计讨论延长1月10日到期的中美贸易休战，官员称两国领导人将继续为公平互惠的经济关系定调，包括供应链中的稀土。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "Reuters",
+      "title": "China summons GM, other US automakers over connected-vehicle security bill",
+      "url": "https://www.reuters.com/business/autos-transportation/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-2026-12-12/",
+      "summary": "中国商务部周六表示，已就美国限制中国联网汽车的拟议立法约谈通用汽车及其他美国车企，警告相关行动可能损害双边贸易关系；商务部称强烈反对该法案，敦促华盛顿停止以国家安全为由实施贸易限制、不要将经济关系政治化，并呼吁车企协助维护全球汽车供应链。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Brazil leading opposition to US energy, trade proposals at G20",
+      "url": "https://www.reuters.com/world/americas/brazil-leading-opposition-us-energy-trade-proposals-g20-2026-12-11/",
+      "summary": "据两名知情人士透露，巴西正领头反对美国在迈阿密G20峰会上的能源与贸易提案，美国关于能源充裕与经济增长、贸易去监管的两项倡议在筹备会议上未获一致同意，峰会可能再次无法发表最终公报；巴西外交官称美国提案未纳入替代能源与能源转型，且与美国自身征收关税的做法相矛盾。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "Reuters",
       "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
       "url": "https://www.reuters.com/legal/litigation/gold-reserve-alleges-us-pressure-12-billion-suit-over-venezuela-mining-deal-2026-12-12/",
       "summary": "Gold Reserve周五起诉阿布扎比的International Resources Holding，索赔至少12亿美元，指控其借白宫关系施压、迫使其接受委内瑞拉金铜项目的不利交易；诉讼称美国国际开发金融公司曾告知该提议获白宫最高层支持，不接受可能被排除在外，Siembra Minera被称是全球最大的未开发金铜矿项目之一。"
@@ -118,31 +139,10 @@
       "title": "China's cabinet calls for early action to keep growth stable next year",
       "url": "https://www.reuters.com/world/chinas-cabinet-calls-early-action-keep-growth-stable-next-year-2026-12-11/",
       "summary": "中国国务院周五表示将靠前发力实施政策支持以保持明年经济稳定运行，会议由李强总理主持；中国经济有望实现今年4.5%–5.0%的增长目标，但出口强劲令年贸易顺差远超1万亿美元，引发美国、欧洲等贸易伙伴不满。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "US FDA approves Lilly's Foundayo pill for adults with type 2 diabetes",
-      "url": "https://www.reuters.com/legal/litigation/us-fda-approves-lillys-foundayo-pill-adults-with-type-2-diabetes-2026-12-11/",
-      "summary": "美国食品药品监督管理局周五批准礼来Foundayo口服药用于帮助2型糖尿病成年患者降低血糖，将该药用途扩展至另一种代谢疾病。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "US stock futures inch lower after AI, rate-hike bets drive selloff",
-      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
-      "summary": "AI融资担忧引发华尔街抛售后，美股指数期货周五小幅走低，道指期货跌0.42%、标普500期货跌0.43%、纳斯达克100期货跌0.48%；三大指数周四均跌约3%，油价周五跌4%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Anthropic headlines slimmed-down Russell indexes reshuffle",
-      "url": "https://www.reuters.com/markets/europe/anthropic-headlines-slimmed-down-russell-indexes-reshuffle-2026-12-11/",
-      "summary": "AI公司Anthropic将于周五收盘后纳入富时罗素指数，这是逾三十年来罗素指数首次在一年内重构两次；罗素指数基准资产约12.5万亿美元，分析师估计此次调仓交易约880亿美元，Anthropic风格分类为100%成长型。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-12 21:26"
+    "updated_at": "2026-12-12 23:26"
   }
 }
