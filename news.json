@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-12",
+      "source": "Reuters",
+      "title": "Engie fails to clinch deal with Belgium over nuclear assets, talks to continue",
+      "url": "https://www.reuters.com/business/energy/engie-fails-clinch-deal-with-belgium-over-nuclear-assets-talks-continue-2026-12-12/",
+      "summary": "法国能源公司Engie周六表示，未能按计划完成向比利时政府出售其在比利时核电资产的交易，原因是当前政治环境，双方谈判将继续；双方此前将12月12日定为这项最初由布鲁塞尔宣布的交易的截止期限。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "KenMacro",
+      "title": "Central Bank Super Week December 2026",
+      "url": "https://kenmacro.com/central-bank-super-week-december-2026/",
+      "summary": "下周三天内将迎来四项重大事件：英国11月通胀数据于12月16日公布，英国央行与欧洲央行12月17日先后公布利率决议，日本央行12月18日跟进；当前英国央行基准利率为4.00%、欧洲央行存款利率为2.50%、日本央行政策利率约为1.25%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "MarketPulse",
+      "title": "Fed raises interest rates as inflation persists",
+      "url": "https://www.marketpulse.com/markets/fed-raises-interest-rates-as-inflation-persists/",
+      "summary": "美联储12月9日以12比0投票加息25个基点至4.00%–4.25%，点阵图显示2027年末利率中值升至4.6%、暗示明年再加息两次；美国11月通胀同比仍达3.7%，标普500周四跌2.9%、纳斯达克跌3.0%，美元指数升至105.71的21个月高点。"
+    },
+    {
+      "published_at": "2026-12-12",
       "source": "FX Recap",
       "title": "ECB, BoE and BoJ Rate Decisions Lead the Week Ahead",
       "url": "https://fxrecap.com/forex-news/top-stories/week-ahead-ecb-boe-boj-decisions-uk-cpi",
@@ -118,31 +139,10 @@
       "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
       "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/",
       "summary": "LSEG Lipper数据显示，截至12月9日一周全球股票基金净流出73.1亿美元，为三周内第二次周度流出，其中美国股票基金流出209.2亿美元，欧洲基金流入104.4亿美元、连续第23周净买入，亚洲基金流入12.2亿美元；全球债券基金流出20.4亿美元、连续第五周卖出，货币市场基金流入335.6亿美元，黄金及贵金属基金流入7.58亿美元。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Channel NewsAsia",
-      "title": "Trump says will extend China trade truce",
-      "url": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
-      "summary": "特朗普12月10日表示美国将延长与中国的贸易休战，该休战原定1月10日到期；他预计下周在佛罗里达州G20峰会期间与习近平会面，并称中国将购买更多美国大豆等商品。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "The AI debt question",
-      "url": "https://www.reuters.com/podcasts/reuters-morning-bid/ai-debt-question-2026-12-11/",
-      "summary": "路透指出，投资者对AI建设背后的债务担忧令全球市场抛售加深，英伟达在黄仁勋闭门听证后面临议员质疑，美元则升至21个月高点，投资者撤离风险资产。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "BoE to hike rates to 4.25% on December 17, majority view flips from hold",
-      "url": "https://www.reuters.com/world/boe-hike-rates-425-december-17-majority-view-flips-hold-2026-12-11/",
-      "summary": "路透调查显示，60名经济学家中34人预计英国央行将于12月17日连续第二次加息至4.25%，主流观点由此前预计按兵不动逆转；英国通胀上月升至3.7%，市场计价加息概率逾80%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-13 01:25"
+    "updated_at": "2026-12-13 03:25"
   }
 }
