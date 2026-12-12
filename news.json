@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-12",
+      "source": "Reuters",
+      "title": "IMF clears $1.2 billion for Pakistan",
+      "url": "https://www.reuters.com/world/asia-pacific/imf-clears-12-billion-pakistan-2026-12-12/",
+      "summary": "国际货币基金组织周五表示，已批准向巴基斯坦拨付约12亿美元，完成两项贷款计划的审查，同时警告该国经济前景风险仍高；加上此次批准，累计拨款约60亿美元。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "Reuters",
+      "title": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+      "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/",
+      "summary": "据《财富》周五报道，OpenAI不会按原计划在2026年展示其消费级硬件设备，展示时间推迟至2027年；OpenAI未立即回应路透的置评请求。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Anthropic headlines slimmed-down Russell indexes reshuffle",
+      "url": "https://www.reuters.com/markets/europe/anthropic-headlines-slimmed-down-russell-indexes-reshuffle-2026-12-11/",
+      "summary": "AI公司Anthropic将于周五收盘后纳入富时罗素指数，这是逾三十年来罗素指数首次在一年内重构两次；罗素指数基准资产约12.5万亿美元，分析师估计此次调仓交易约880亿美元，Anthropic风格分类为100%成长型。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "Morning Bid: Don't fight the Fed",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-11/",
+      "summary": "美联储本周加息25个基点至4.00%–4.25%并暗示进一步紧缩，美国11月核心CPI同比升2.9%，美股周四跌约3%、英伟达跌5.5%；加拿大央行与新西兰联储亦加息，下周欧洲央行、日本央行与英国央行将公布决议且料进一步紧缩，布伦特原油跌近5%。"
+    },
+    {
+      "published_at": "2026-12-12",
       "source": "NDTV Profit",
       "title": "Tech Stocks Drive Wall Street Gains As Oil Tumbles: Markets Wrap",
       "url": "https://www.ndtvprofit.com/markets/tech-stocks-drive-wall-street-gains-as-oil-tumbles-markets-wrap-12452676/amp/1",
@@ -111,38 +139,10 @@
       "title": "Stock Market News for Dec 11, 2026",
       "url": "https://www.zacks.com/stock/news/3044569/stock-market-news-for-dec-11-2026",
       "summary": "道琼斯工业平均指数暴跌1586.58点或3.1%至49148.59点，30只成分股中29只下跌；纳斯达克综合指数跌729.04点或3%至23334.34点，标普500跌211.50点或2.91%至7046.57点。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Israel's shakeup, junk bond jitters and higher-for-longer Fed: The financial week in five charts",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/israels-shakeup-junk-bond-jitters-higher-for-longer-fed-financial-week-five-2026-12-11/",
-      "summary": "路透周评指出，美联储本周一致加息25个基点至4.00%–4.25%，新预测显示官员预计2027年再加息50个基点、较9月预测上调，且2027年通胀预测同步上修；CCC级公司债与10年期美债利差今年扩大近500个基点、近期突破1400个基点。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Stocks slide on AI financing worries; bonds and dollar gain",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
-      "summary": "AI融资担忧再起触发科技股抛售，全球股市周五下挫，资金涌入债券与美元避险；韩国KOSPI与日本日经跌3%、台湾股市跌近4%，MSCI亚太指数跌逾2%，欧元跌至1.0769美元、日元约161.49兑美元，10年期美债收益率跌2.1个基点至4.907%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-      "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/",
-      "summary": "美国众议院投票限制伊朗战争后，油价周五早盘下跌，布伦特原油期货跌1.16美元或1.29%至每桶89.02美元，美国WTI原油期货跌1.18美元或1.44%至80.73美元，两大基准均料周跌近3%；美联储鹰派利率前景、美元走强与2027年全球需求担忧亦压制油价。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Kitco",
-      "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets",
-      "summary": "油价与美债收益率回落，金价周五自一周低点反弹逾1%，现货金格林尼治时间11:50涨1.5%至每盎司3738.19美元，此前触及12月4日以来最低的3640.99美元；受美联储进一步紧缩预期影响，金价本周仍料下跌1.4%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-12 09:26"
+    "updated_at": "2026-12-12 11:26"
   }
 }
