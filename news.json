@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-12",
+      "source": "NDTV Profit",
+      "title": "Tech Stocks Drive Wall Street Gains As Oil Tumbles: Markets Wrap",
+      "url": "https://www.ndtvprofit.com/markets/tech-stocks-drive-wall-street-gains-as-oil-tumbles-markets-wrap-12452676/amp/1",
+      "summary": "AI股反弹叠加油价跌至8月以来低位，华尔街在动荡一周后收涨，通胀担忧缓解带动10年期美债收益率下行；WTI原油跌5.9%至每桶77.06美元，现货金涨1.1%至每盎司3723.02美元。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "TSX futures slip as oil retreats, Fed tightening concerns linger",
+      "url": "https://www.reuters.com/markets/europe/tsx-futures-slip-oil-retreats-fed-tightening-concerns-linger-2026-12-11/",
+      "summary": "油价回落拖累资源股，加拿大蓝筹股期货周五延续跌势，标普/多伦多证券交易所指数12月期货美东时间清晨跌0.5%；布伦特原油跌5.5%至8月以来低位，现货金涨1.3%，市场计价美联储1月再加息概率逾71%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Kitco",
+      "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
+      "summary": "原油暴跌、美元自21个月高点回落且美债收益率走低，金银周五早盘收复周四部分跌幅，现货金美东时间8:32涨1.21%至每盎司3726.70美元，白银涨1.97%至43.87美元；WTI原油跌近5%至78美元下方，布伦特原油跌逾4%至86美元附近。"
+    },
+    {
+      "published_at": "2026-12-12",
       "source": "Gramercy",
       "title": "EM Weekly   December 12, 2026",
       "url": "https://www.gramercy.com/2026/12/em-weekly-december-12-2026/",
@@ -118,31 +139,10 @@
       "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
       "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets",
       "summary": "油价与美债收益率回落，金价周五自一周低点反弹逾1%，现货金格林尼治时间11:50涨1.5%至每盎司3738.19美元，此前触及12月4日以来最低的3640.99美元；受美联储进一步紧缩预期影响，金价本周仍料下跌1.4%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Wall St Week Ahead Investors seek balm in tech earnings after rocky week",
-      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/",
-      "summary": "美股动荡一周后，投资者下周将关注甲骨文与美光财报、零售销售和生产者通胀数据，以及美国商务部长卢特尼克就英伟达芯片出口管制的国会证词；标普500周四收盘较10月6日历史高点跌近10%，年内涨幅收窄至2.9%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "King dollar reigns as AI trade turns sour",
-      "url": "https://www.reuters.com/world/africa/king-dollar-reigns-ai-trade-turns-sour-2026-12-11/",
-      "summary": "美元周五逼近21个月高点并料录得连续第七周上涨，全球股市暴跌推动资金涌入美元与美国国债避险；美元指数报105.63、本周涨约0.7%，今年以来涨逾7%为G10货币中表现最佳。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Morning Bid: Don’t fight the Fed",
-      "url": "https://mymixfm.com/2026/12/11/morning-bid-dont-fight-the-fed/",
-      "summary": "美联储周三加息25个基点至4.00%–4.25%并暗示2027年至少再加息50个基点，美股周四跌约3%，英伟达跌5.5%；加拿大与新西兰央行亦加息，澳大利亚央行在2026年五次加息后按兵不动，布伦特原油周五早盘跌近5%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-12 07:26"
+    "updated_at": "2026-12-12 09:26"
   }
 }
