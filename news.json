@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-12",
+      "source": "Reuters",
+      "title": "Peruvian Senate votes to end informal mining scheme despite protests",
+      "url": "https://www.reuters.com/world/americas/peruvian-senate-votes-end-informal-mining-scheme-despite-protests-2026-12-12/",
+      "summary": "秘鲁参议院周六投票决定终止一项已运行十年的非正规采矿计划，该计划曾允许数万名非正规矿工在有限监管下作业，决定是在小规模矿工抗议并封路要求延长期限的背景下作出的；秘鲁是全球主要铜和黄金生产国之一。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "Reuters",
+      "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+      "url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/",
+      "summary": "美国官员周六表示，特朗普将在下周G20领导人峰会期间与越南签署贸易协议，与印度的类似协议谈判也在推进，但预计不会就中美关系发布公告；白宫称特朗普还将与土耳其总统埃尔多安和中国国家主席习近平举行双边会晤，并表示若中国增加农产品采购并保障关键矿产流通，延长对华关税休战没有理由不做。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "CommodityTrader",
+      "title": "Weekly Commodity Update: Crude Sheds the War Premium, Gas Rallies, Metals Slip",
+      "url": "https://www.commoditytrader.com/weekly-commodity-update-crude-sheds-the-war-premium-gas-rallies-metals-slip/",
+      "summary": "截至12月11日一周，布伦特原油结算价每桶84.77美元、周跌7.49%，WTI每桶77.20美元、周跌7.16%，美国天然气期货涨10.8%至每百万英热单位3.971美元，COMEX黄金结算价每盎司3720.60美元、周跌0.95%，白银周跌5.23%、铜周跌3.39%；下周关注12月14日欧佩克月报与12月17至18日欧洲央行、英国央行和日本央行决议。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "J.P. Morgan",
+      "title": "Fed Raises Rates 25 Basis Points at December Meeting, Projects Two or More Hikes in 2027. Warsh Says ‘We’re on the Right Track’",
+      "url": "https://www.jpmorgan.com/insights/markets-and-economy/economy/december-2026-federal-reserve-raises-rates-25-basis-points",
+      "summary": "美联储12月以12比0投票加息25个基点至4.00%–4.25%，为2026年第二次加息，点阵图2027年末利率中值升至4.6%、暗示明年再加息两次，17位官员中至少预计两次以上加息；10月PCE同比涨3.8%、核心PCE涨3.3%，11月非农就业意外减少6000人，下一次会议为2027年1月26至27日。"
+    },
+    {
+      "published_at": "2026-12-12",
       "source": "Wall Street Journal",
       "title": "Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus",
       "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus-6753bfae",
@@ -111,38 +139,10 @@
       "title": "Anthropic to join tech heavyweights in Nasdaq 100 on December 21",
       "url": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
       "summary": "纳斯达克周五表示，AI公司Anthropic将于12月21日开盘前纳入纳斯达克100指数，同时纳入的还有通用汽车、希尔顿、金佰利与Medline，CoreWeave、Alnylam、DexCom、Microchip与Old Dominion将被移出。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Reuters via Devdiscourse",
-      "title": "GLOBAL MARKETS-US stocks end mostly higher and bonds gain as oil drops",
-      "url": "https://www.devdiscourse.com/article/international/4020304-global-markets-us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops?amp",
-      "summary": "油价大跌带动美股周五多数收高、债券上涨，纳斯达克综合指数涨1.09%至23587.96点，标普500涨0.28%至7066.17点，道指跌0.31%至48993.88点；本周标普500跌约3.2%、纳斯达克跌2.5%、道指跌3.5%，布伦特原油结算价跌6%至每桶84.77美元，现货金涨1.31%至每盎司3729.54美元。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Reuters via Haaretz",
-      "title": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack",
-      "url": "https://www.haaretz.com/middle-east-news/2026-12-12/ty-article/oil-prices-fall-as-new-israeli-government-eases-risk-of-unilateral-iran-attack/000001a2-68a0-d54c-aff7-efb02daf0000",
-      "summary": "库存上升、美国经济放缓担忧及以色列与华盛顿政治变化令伊朗局势缓和预期升温，原油期货周五跌至8月以来低位，布伦特原油结算价跌6%至每桶84.77美元；美国众议院周四通过决议，要求未经国会授权停止对伊朗的战争，以色列前军队参谋长加迪·艾森科特接替内塔尼亚胡出任总理。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Reuters",
-      "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
-      "url": "https://www.reuters.com/business/media-telecom/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-2026-12-12/",
-      "summary": "据《华尔街日报》周五援引知情人士报道，软银集团买下数据中心公司SkyVault后，因担忧其与前Megaspeed高管Alice Huang可能存在关联而迅速将其出售；路透表示暂无法核实该报道。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Reuters",
-      "title": "IMF clears $1.2 billion for Pakistan",
-      "url": "https://www.reuters.com/world/asia-pacific/imf-clears-12-billion-pakistan-2026-12-12/",
-      "summary": "国际货币基金组织周五表示，已批准向巴基斯坦拨付约12亿美元，完成两项贷款计划的审查，同时警告该国经济前景风险仍高；加上此次批准，累计拨款约60亿美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-13 05:25"
+    "updated_at": "2026-12-13 07:27"
   }
 }
