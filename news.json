@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-12",
+      "source": "Wall Street Journal",
+      "title": "Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus",
+      "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus-6753bfae",
+      "summary": "下周英国央行、欧洲央行与日本央行将先后公布利率决议，三者普遍预计加息，此前美联储本月已加息25个基点；市场还将关注英国、欧元区与美国12月PMI初值、英国通胀与就业数据，G20领导人将于周一至周二在迈阿密举行峰会。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Channel News Asia",
+      "title": "Major central banks keep hiking rates, but next year could see some cuts",
+      "url": "https://www.channelnewsasia.com/business/major-central-banks-keep-hiking-rates-next-year-could-see-some-cuts-6707066",
+      "summary": "美联储周三加息25个基点并暗示2027年再加息至少50个基点，欧洲央行预计下周加息25个基点至2.75%、日本央行预计加息25个基点至1.5%、英国央行12月17日也有高概率再加息25个基点；澳洲联储则被认为已结束本轮周期、市场计价明年降息。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Spreadex",
+      "title": "Trading Week Ahead",
+      "url": "https://www.spreadex.com/financials/news-analysis/weekly-trading-update/11122026/?page=3",
+      "summary": "英国10月GDP持平、低于0.1%的预期，交易员将英国央行下周加息概率由89%下调至约80%；路透调查显示73位经济学家一致预计欧洲央行12月17日将存款利率升至2.75%，日本央行预计12月18日将政策利率由1.25%升至1.5%、为1995年以来最高。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "Borearis",
+      "title": "Weekly Market Recap: WTI Crude Oil Leads Losses as Gold, Dollar and Central Bank Events Take Focus",
+      "url": "https://borearis.com/en/analysis/articles/weekly-market-review-2026-w50/",
+      "summary": "12月7日至13日一周全球市场多数下跌，WTI原油收于76.27美元、周跌7.36%为主要市场最大跌幅，白银跌5.48%、标普500跌2.92%、纳斯达克100跌2.07%，黄金收于每盎司3731.31美元、周跌1.68%，美元指数收于103.859、周涨0.13%。"
+    },
+    {
+      "published_at": "2026-12-12",
       "source": "Reuters",
       "title": "Engie fails to clinch deal with Belgium over nuclear assets, talks to continue",
       "url": "https://www.reuters.com/business/energy/engie-fails-clinch-deal-with-belgium-over-nuclear-assets-talks-continue-2026-12-12/",
@@ -111,38 +139,10 @@
       "title": "IMF clears $1.2 billion for Pakistan",
       "url": "https://www.reuters.com/world/asia-pacific/imf-clears-12-billion-pakistan-2026-12-12/",
       "summary": "国际货币基金组织周五表示，已批准向巴基斯坦拨付约12亿美元，完成两项贷款计划的审查，同时警告该国经济前景风险仍高；加上此次批准，累计拨款约60亿美元。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Reuters",
-      "title": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
-      "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/",
-      "summary": "据《财富》周五报道，OpenAI不会按原计划在2026年展示其消费级硬件设备，展示时间推迟至2027年；OpenAI未立即回应路透的置评请求。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "NDTV Profit",
-      "title": "Tech Stocks Drive Wall Street Gains As Oil Tumbles: Markets Wrap",
-      "url": "https://www.ndtvprofit.com/markets/tech-stocks-drive-wall-street-gains-as-oil-tumbles-markets-wrap-12452676/amp/1",
-      "summary": "AI股反弹叠加油价跌至8月以来低位，华尔街在动荡一周后收涨，通胀担忧缓解带动10年期美债收益率下行；WTI原油跌5.9%至每桶77.06美元，现货金涨1.1%至每盎司3723.02美元。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Gramercy",
-      "title": "EM Weekly   December 12, 2026",
-      "url": "https://www.gramercy.com/2026/12/em-weekly-december-12-2026/",
-      "summary": "美联储本轮第二次加息25个基点至4.00%–4.25%，点阵图将2027年末利率中值由9月的4.1%上调至4.6%，暗示明年再加息两次；美国11月通胀同比3.7%，市场计价1月再加息概率约70%，中国11月消费通胀同比放缓至0.6%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
-      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/",
-      "summary": "LSEG Lipper数据显示，截至12月9日一周全球股票基金净流出73.1亿美元，为三周内第二次周度流出，其中美国股票基金流出209.2亿美元，欧洲基金流入104.4亿美元、连续第23周净买入，亚洲基金流入12.2亿美元；全球债券基金流出20.4亿美元、连续第五周卖出，货币市场基金流入335.6亿美元，黄金及贵金属基金流入7.58亿美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-13 03:25"
+    "updated_at": "2026-12-13 05:25"
   }
 }
