@@ -2,6 +2,13 @@
   "items": [
     {
       "published_at": "2026-12-12",
+      "source": "Seeking Alpha",
+      "title": "Chip Stocks Bounce But Week’s Damage Is Done",
+      "url": "https://seekingalpha.com/article/4977273-chip-stocks-bounce-week-damage-is-done",
+      "summary": "博通因AI驱动的强劲业绩与指引周五涨近9%领涨芯片股，美光涨6.6%、AMD涨3.6%、英特尔涨2.5%，英伟达触及52周新低后收涨1.45%并完全回吐11月23日以来的约32%涨幅；纳斯达克综合指数收涨1%、标普500涨0.28%、道指跌0.31%，但本周市场损伤未修复。"
+    },
+    {
+      "published_at": "2026-12-12",
       "source": "Reuters",
       "title": "Anthropic to join tech heavyweights in Nasdaq 100 on December 21",
       "url": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
@@ -55,6 +62,20 @@
       "title": "EM Weekly   December 12, 2026",
       "url": "https://www.gramercy.com/2026/12/em-weekly-december-12-2026/",
       "summary": "美联储本轮第二次加息25个基点至4.00%–4.25%，点阵图将2027年末利率中值由9月的4.1%上调至4.6%，暗示明年再加息两次；美国11月通胀同比3.7%，市场计价1月再加息概率约70%，中国11月消费通胀同比放缓至0.6%。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Channel NewsAsia",
+      "title": "Trump says will extend China trade truce",
+      "url": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686",
+      "summary": "特朗普12月10日表示美国将延长与中国的贸易休战，该休战原定1月10日到期；他预计下周在佛罗里达州G20峰会期间与习近平会面，并称中国将购买更多美国大豆等商品。"
+    },
+    {
+      "published_at": "2026-12-11",
+      "source": "Reuters",
+      "title": "The AI debt question",
+      "url": "https://www.reuters.com/podcasts/reuters-morning-bid/ai-debt-question-2026-12-11/",
+      "summary": "路透指出，投资者对AI建设背后的债务担忧令全球市场抛售加深，英伟达在黄仁勋闭门听证后面临议员质疑，美元则升至21个月高点，投资者撤离风险资产。"
     },
     {
       "published_at": "2026-12-11",
@@ -118,31 +139,10 @@
       "title": "TSX futures slip as oil retreats, Fed tightening concerns linger",
       "url": "https://www.reuters.com/markets/europe/tsx-futures-slip-oil-retreats-fed-tightening-concerns-linger-2026-12-11/",
       "summary": "油价回落拖累资源股，加拿大蓝筹股期货周五延续跌势，标普/多伦多证券交易所指数12月期货美东时间清晨跌0.5%；布伦特原油跌5.5%至8月以来低位，现货金涨1.3%，市场计价美联储1月再加息概率逾71%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Kitco",
-      "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat",
-      "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
-      "summary": "原油暴跌、美元自21个月高点回落且美债收益率走低，金银周五早盘收复周四部分跌幅，现货金美东时间8:32涨1.21%至每盎司3726.70美元，白银涨1.97%至43.87美元；WTI原油跌近5%至78美元下方，布伦特原油跌逾4%至86美元附近。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "NY Fed to restart reserve management purchases",
-      "url": "https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/",
-      "summary": "纽约联储表示将重启储备管理购买，12月14日至1月14日购买约100亿美元短期国债，另有124亿美元再投资购买；美联储总持仓目前约6.7万亿美元，此类购买可能令其增加1000亿至2000亿美元。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
-      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/",
-      "summary": "截至12月9日当周，全球股票基金净流出73.1亿美元，为三周内第二次周度流出，其中美国股票基金流出209.2亿美元；全球债券基金净流出20.4亿美元，连续第五周遭抛售，货币市场基金则流入335.6亿美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-12 17:26"
+    "updated_at": "2026-12-12 19:26"
   }
 }
