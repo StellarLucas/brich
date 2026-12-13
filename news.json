@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "published_at": "2026-12-13",
+      "source": "How the World Works",
+      "title": "The Fed raised rates, oil fell 7%: now Europe and Japan decide",
+      "url": "https://howtheworldworks.news/newsletter/2026-12-13",
+      "summary": "美联储上周以12比0投票加息25个基点至4.00%–4.25%，为今年第二次加息，美国11月CPI环比跌0.1%、同比仍涨3.7%、核心通胀升至2.9%；布伦特原油周五跌6%至每桶84.77美元、周跌7.5%，标普500周跌约3.2%、纳斯达克跌约2.5%，下周欧洲央行预计加息至2.75%、英国央行预计加息至4.25%、日本央行预计加息至1.5%。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "InvestingLive",
+      "title": "What’s on tap next week? US retail sales and three big central bank decisions",
+      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
+      "summary": "12月14日至18日一周，英国央行预计12月17日将基准利率由4.00%升至4.25%，欧洲央行预计同日将主要再融资利率由2.65%升至2.90%，日本央行预计12月18日将政策利率由1.25%升至1.50%；美国零售销售等数据也将在当周公布。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "PolicyQuant",
+      "title": "Week Ahead: Miami G20 Tariff Clash, ECB-BoE-BOJ Votes, Lutnick Hearing",
+      "url": "https://policyquant.com/news/week-ahead-dec-14-18-miami-g20-ecb-boe-boj-rate-hikes-lutnick-2026/",
+      "summary": "12月14日至18日一周将迎来迈阿密G20领导人峰会，以及欧洲央行、英国央行与日本央行在36小时内相继公布2026年最后一次利率决议；欧洲央行预计加息25个基点至2.75%，英国央行加息至4.25%的市场概率约80%至90%，日本央行预计加息至1.50%、为1995年以来最高。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "Arcyto",
+      "title": "Fed hikes and signals more as AI financing fears sink stocks",
+      "url": "https://arcyto.com/brief/2026-12-12",
+      "summary": "美联储加息25个基点至4.00%–4.25%并暗示2027年再紧缩，AI融资担忧冲击科技股，油价跌至8月以来低位；本周标普500跌3.16%至7066.17点，纳斯达克综合指数跌2.48%，道指跌3.48%，欧洲STOXX 600跌1.97%。"
+    },
+    {
       "published_at": "2026-12-12",
       "source": "Reuters",
       "title": "Peruvian Senate votes to end informal mining scheme despite protests",
@@ -111,38 +139,10 @@
       "title": "China summons GM, other US automakers over connected-vehicle security bill",
       "url": "https://www.reuters.com/business/autos-transportation/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill-2026-12-12/",
       "summary": "中国商务部周六表示，已就美国限制中国联网汽车的拟议立法约谈通用汽车及其他美国车企，警告相关行动可能损害双边贸易关系；商务部称强烈反对该法案，敦促华盛顿停止以国家安全为由实施贸易限制、不要将经济关系政治化，并呼吁车企协助维护全球汽车供应链。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Reuters",
-      "title": "Brazil leading opposition to US energy, trade proposals at G20",
-      "url": "https://www.reuters.com/world/americas/brazil-leading-opposition-us-energy-trade-proposals-g20-2026-12-11/",
-      "summary": "据两名知情人士透露，巴西正领头反对美国在迈阿密G20峰会上的能源与贸易提案，美国关于能源充裕与经济增长、贸易去监管的两项倡议在筹备会议上未获一致同意，峰会可能再次无法发表最终公报；巴西外交官称美国提案未纳入替代能源与能源转型，且与美国自身征收关税的做法相矛盾。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Reuters",
-      "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
-      "url": "https://www.reuters.com/legal/litigation/gold-reserve-alleges-us-pressure-12-billion-suit-over-venezuela-mining-deal-2026-12-12/",
-      "summary": "Gold Reserve周五起诉阿布扎比的International Resources Holding，索赔至少12亿美元，指控其借白宫关系施压、迫使其接受委内瑞拉金铜项目的不利交易；诉讼称美国国际开发金融公司曾告知该提议获白宫最高层支持，不接受可能被排除在外，Siembra Minera被称是全球最大的未开发金铜矿项目之一。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Seeking Alpha",
-      "title": "Chip Stocks Bounce But Week’s Damage Is Done",
-      "url": "https://seekingalpha.com/article/4977273-chip-stocks-bounce-week-damage-is-done",
-      "summary": "博通因AI驱动的强劲业绩与指引周五涨近9%领涨芯片股，美光涨6.6%、AMD涨3.6%、英特尔涨2.5%，英伟达触及52周新低后收涨1.45%并完全回吐11月23日以来的约32%涨幅；纳斯达克综合指数收涨1%、标普500涨0.28%、道指跌0.31%，但本周市场损伤未修复。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Reuters",
-      "title": "Anthropic to join tech heavyweights in Nasdaq 100 on December 21",
-      "url": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
-      "summary": "纳斯达克周五表示，AI公司Anthropic将于12月21日开盘前纳入纳斯达克100指数，同时纳入的还有通用汽车、希尔顿、金佰利与Medline，CoreWeave、Alnylam、DexCom、Microchip与Old Dominion将被移出。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-13 07:27"
+    "updated_at": "2026-12-13 09:26"
   }
 }
