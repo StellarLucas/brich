@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-13",
       "source": "Reuters",
+      "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute",
+      "url": "https://www.reuters.com/business/retail-consumer/uk-says-around-1-million-litres-scotch-whisky-released-after-india-tariff-2026-12-13/",
+      "summary": "英国表示，英印贸易协议关税解释争议达成临时解决方案后，印度过去两天已放行约100万升苏格兰威士忌。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "CNBC TV18",
+      "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+      "url": "https://www.cnbctv18.com/world/trump-and-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-a-rockier-path-for-us-china-relations-20053611.htm",
+      "summary": "特朗普与习近平将在佛罗里达G20峰会后周二晚宴举行第四次会晤，1月10日到期的贸易休战与英伟达争议引发的芯片管制收紧是主要议题，白宫称预计不会有重大宣布。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Reuters",
+      "title": "Dubai ruler says he approved record $110 billion budget for 2027-2029",
+      "url": "https://www.reuters.com/world/middle-east/dubai-ruler-says-he-approved-record-110-billion-budget-2027-2029-2026-12-13/",
+      "summary": "迪拜统治者周日表示已批准2027至2029年创纪录的4035亿迪拉姆（约1100亿美元）预算，称其为迪拜历史上最大的预算。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Reuters",
       "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports",
       "url": "https://www.reuters.com/business/energy/exxon-approve-major-lng-plants-mozambique-papua-new-guinea-ft-reports-2026-12-13/",
       "summary": "据英国《金融时报》周日报道，埃克森美孚将在数周内批准在莫桑比克和巴布亚新几内亚建设两座大型液化天然气工厂，两项目投资预计接近450亿美元，其中莫桑比克Rovuma项目约300亿美元、巴布亚LNG约145亿美元。"
@@ -118,31 +139,10 @@
       "title": "Central Bank Decisions, AI Impact & Market Highlights: December 2026",
       "url": "https://www.globalbankingandfinance.com/take-five-2026s-last-act/",
       "summary": "2026年最后一个完整交易周将迎来欧洲与亚洲多家央行决议、迈阿密G20峰会及美光与甲骨文财报；欧洲央行预计12月17日年内第三次加息至2.75%，英国央行预计加息，日本央行预计12月18日加息25个基点至1.50%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Kitco",
-      "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat – Kitco AM Report",
-      "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
-      "summary": "周五早盘现货金涨1.21%至每盎司3726.70美元、现货银涨1.97%至43.870美元，收复周四部分跌幅；同期WTI原油跌近5%至每桶78美元下方、布伦特跌逾4%至约86美元，美元自21个月高点回落、美债收益率走低。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "The Business Times",
-      "title": "US Fed raises interest rates by a quarter-point",
-      "url": "https://www.businesstimes.com.sg/international/us-federal-reserve-raises-rates-quarter-percentage-point-sees-more-hikes-2027",
-      "summary": "美联储12月9日以12比0加息25个基点至4.00%–4.25%，新预测显示2027年末利率至少再升50个基点、18位官员中8位预计出现第三次加息，长期中性利率估计由3.2%上调至3.4%。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Reuters",
-      "title": "Britain's Burnham heads to G20 with ambitious AI aims",
-      "url": "https://www.reuters.com/world/europe/britains-burnham-heads-g20-with-ambitious-ai-aims-2026-12-13/",
-      "summary": "英国首相伯纳姆周日前往迈阿密参加G20峰会，希望推动各国就更好管控前沿AI达成规则，并计划把AI风险作为英国明年担任G20主席国期间的重点，同时需争取对监管较谨慎的美国总统特朗普支持。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-13 21:25"
+    "updated_at": "2026-12-13 23:25"
   }
 }
