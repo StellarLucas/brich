@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-13",
+      "source": "Barron's",
+      "title": "Inflation, Home Sales, Oracle, Micron, Nike, and More to Watch This Week",
+      "url": "https://www.barrons.com/articles/inflation-home-sales-oracle-micron-stock-market-cea1cf92",
+      "summary": "本周欧洲央行与英国央行周四公布利率决议、日本央行周五跟进，市场普遍预计三家均加息；美国生产者物价周二、零售销售周三公布，甲骨文周一、美光与耐克周四发布财报，此前标普500周跌3.2%、纳斯达克综合指数跌2.5%。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Reuters",
+      "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+      "url": "https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/",
+      "summary": "美国贸易代表格里尔周日表示，越南将把美国工业品关税降至零并取消几乎全部农产品关税，作为两国贸易协议的一部分；协议将于周一G20峰会期间由特朗普与越南国家主席苏林签署，越南对美关税上限为20%。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "The Edge Malaysia",
+      "title": "ECB, BOE, BOJ rate hikes to complete G7 sweep in finale of 2026",
+      "url": "https://theedgemalaysia.com/node/829506",
+      "summary": "英国央行与欧洲央行预计周四加息、日本央行周五跟进，日本央行预计加息25个基点至1.5%；本周全球约有两打央行公布利率决议，为2026年最后一轮，彭博经济学家预计英国与欧洲央行均加息但英国决议分歧较大。"
+    },
+    {
+      "published_at": "2026-12-13",
       "source": "Reuters",
       "title": "Boeing signs deals with Vietnamese carriers, Bloomberg News reports",
       "url": "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/",
@@ -118,31 +139,10 @@
       "title": "Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus",
       "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus-6753bfae",
       "summary": "下周英国央行、欧洲央行与日本央行均预计加息，延续美联储本月早些时候加息25个基点后的全球紧缩；市场还将关注英国、欧元区与美国12月采购经理人指数初值，以及英国通胀与就业数据，日本央行预计将政策利率升至1.50%、为三十年来最高。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Telegraph India",
-      "title": "Xi, Trump set for Miami G20 talks as fragile US-China tariff truce nears January expiry",
-      "url": "https://www.telegraphindia.com/amp/world/xi-trump-set-for-miami-g20-talks-as-fragile-us-china-tariff-truce-nears-january-expiry/cid/2193884",
-      "summary": "中国国家主席习近平与美国总统特朗普将在12月14日至15日迈阿密G20峰会期间会晤，1月到期的中美关税休战将是议题之一；中方已确认习近平应特朗普邀请出席第21届G20峰会。"
-    },
-    {
-      "published_at": "2026-12-10",
-      "source": "AsiaOne",
-      "title": "Trump says US will extend trade truce with China",
-      "url": "https://www.asiaone.com/world/trump-says-us-will-extend-trade-truce-china",
-      "summary": "特朗普12月10日表示美国将延长与中国的贸易休战，双方领导人下周将在佛罗里达G20峰会期间今年第四次会晤，讨论延长将于1月10日到期的休战；美方计划把对华新关税控制在既有25%关税之上再加20%的上限内。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "OverWise",
-      "title": "Market regime scorecard — CAUTION 46/100 — December 13, 2026",
-      "url": "https://overwi.se/daily/regime-2026-12-13.html",
-      "summary": "周六胡塞武装称袭击沙特石油目标、伊朗革命卫队称一艘超级油轮周五晚在霍尔木兹海峡南部触雷起火；周末市场休市，布伦特原油周五收于每桶84.77美元、单日跌6%，WTI收于77.20美元、跌5.75%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-14 03:25"
+    "updated_at": "2026-12-14 05:25"
   }
 }
