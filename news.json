@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-13",
       "source": "Reuters",
+      "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports",
+      "url": "https://www.reuters.com/business/energy/exxon-approve-major-lng-plants-mozambique-papua-new-guinea-ft-reports-2026-12-13/",
+      "summary": "据英国《金融时报》周日报道，埃克森美孚将在数周内批准在莫桑比克和巴布亚新几内亚建设两座大型液化天然气工厂，两项目投资预计接近450亿美元，其中莫桑比克Rovuma项目约300亿美元、巴布亚LNG约145亿美元。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Alt Mountain",
+      "title": "Week ahead: ECB, BoE and BoJ decisions, U.S. retail sales",
+      "url": "https://altmountain.com/news/week-ahead-dec-14-2026/",
+      "summary": "英国央行、欧洲央行与日本央行将于12月17日至18日相继公布利率决议，交易员预计三家均加息25个基点，分别至4.25%、2.75%和1.50%；美国零售销售与生产者物价将于周中公布，此前美联储已一致加息至4.00%–4.25%。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Shortstop Media",
+      "title": "Market Movers — December 13, 2026",
+      "url": "https://www.shortstopmedia.com/market-movers-december-13-2026/",
+      "summary": "油价是本周跨资产主线：布伦特原油收于每桶84.77美元、跌6%，WTI跌约6%至每桶约77美元，均为8月以来低位；COMEX 12月黄金期货收于每盎司3720.60美元、周跌约1%，强势美元与美联储加息预期抵消避险需求。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Reuters",
       "title": "What to expect from this week's G20 summit",
       "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/",
       "summary": "各国领导人周一将在佛罗里达特朗普的Doral高尔夫度假村出席G20会议；看点包括中美关税休战延期、英伟达相关争议对中美关系的影响、可能的贸易协议、乌克兰进展与AI威胁。"
@@ -118,31 +139,10 @@
       "title": "Britain's Burnham heads to G20 with ambitious AI aims",
       "url": "https://www.reuters.com/world/europe/britains-burnham-heads-g20-with-ambitious-ai-aims-2026-12-13/",
       "summary": "英国首相伯纳姆周日前往迈阿密参加G20峰会，希望推动各国就更好管控前沿AI达成规则，并计划把AI风险作为英国明年担任G20主席国期间的重点，同时需争取对监管较谨慎的美国总统特朗普支持。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "FinanceKeeda",
-      "title": "Crude oil plunges 7% in a week alongside sharp sell-off in gold and silver",
-      "url": "https://www.financekeeda.com/commodities/news-crude-oil-plunges-7-week-alongside-sharp-sell-off-gold-silver",
-      "summary": "布伦特原油周五结算价每桶84.77美元、单日跌6%、周跌7.5%，WTI每桶77.20美元、周跌7.2%，均为8月以来低位；现货金周五反弹1.31%至每盎司3731.52美元，现货银涨1.61%至43.836美元。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "The National",
-      "title": "Oil prices fall below $85 for the first time since August as Netanyahu departs as Israeli PM",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slide-4-after-netanyahu-departs-as-israeli-pm/",
-      "summary": "美国众议院投票限制对伊朗战争、内塔尼亚胡被取代为以色列总理后，油价周五跌至8月以来低位，布伦特跌6%收于每桶84.77美元、WTI跌5.75%收于77.20美元，两大基准周跌约7%；金价涨0.21%至每盎司3731.24美元、周跌约1.71%。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "FXIFY",
-      "title": "The FXIFY Trading Desk Brief: Week of 14 December 2026",
-      "url": "https://fxify.com/blog/trading-desk-brief-14-december/",
-      "summary": "美联储12月9日以12比0加息25个基点至4.00%–4.25%后，英国央行与欧洲央行将于12月17日公布决议、日本央行12月18日跟进；路透调查显示73位经济学家一致预计欧洲央行加息至2.75%，70位经济学家一致预计日本央行加息至1.5%，英国央行决议则分歧较大。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-13 19:25"
+    "updated_at": "2026-12-13 21:25"
   }
 }
