@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-13",
+      "source": "OverWise",
+      "title": "Market regime scorecard — CAUTION 46/100 — December 13, 2026",
+      "url": "https://overwi.se/daily/regime-2026-12-13.html",
+      "summary": "周六胡塞武装称袭击沙特石油目标、伊朗革命卫队称一艘超级油轮周五晚在霍尔木兹海峡南部触雷起火；周末市场休市，布伦特原油周五收于每桶84.77美元、单日跌6%，WTI收于77.20美元、跌5.75%。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Moneycontrol",
+      "title": "Hawkish Fed clouds commodity recovery as BoJ decision and Iran risks loom next week",
+      "url": "https://www.moneycontrol.com/news/opinion/hawkish-fed-clouds-commodity-recovery-as-boj-decision-and-iran-risks-loom-next-week-14102489.html",
+      "summary": "截至12月11日一周，鹰派美联储、持续的潜在通胀与AI投资融资担忧主导市场，美元升至21个月高点压制金属；现货金一度跌至每盎司约3641美元后回升至约3730美元，布伦特原油周跌约7.5%至每桶84.8美元、WTI跌7%至77.2美元，均为8月以来最低结算价。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Gold Tally International",
+      "title": "Gold market report, 13 December 2026",
+      "url": "https://www.goldtallyinternational.com/gold-market-report/2026-12-13/",
+      "summary": "现货金周五收于每盎司3727.10美元、单日涨1.22%，因美元与美债收益率回落、油价跌至8月以来低位；市场下周等待美国生产者物价及欧洲央行、英国央行与日本央行三家央行决议。"
+    },
+    {
+      "published_at": "2026-12-12",
+      "source": "FX Recap",
+      "title": "ECB, BoE and BoJ Rate Decisions Lead the Week Ahead",
+      "url": "https://fxrecap.com/forex-news/top-stories/week-ahead-ecb-boe-boj-decisions-uk-cpi",
+      "summary": "2026年最后一个重要央行周周一开启：欧洲央行与英国央行均于12月17日公布利率决议，日本央行12月18日跟进；此前一周美联储以12比0投票将目标区间升至4.00%–4.25%，欧洲央行存款利率现为2.50%、英国央行基准利率4.00%、日本央行政策利率1.25%。"
+    },
+    {
+      "published_at": "2026-12-13",
       "source": "Insight Brief",
       "title": "A 3.16% week for the S&P 500 and a 17% bond at CoreWeave — the industry dozen for Dec 13",
       "url": "https://insightbriefnews.com/en/a/industry-daily-12-20261213.html",
@@ -111,38 +139,10 @@
       "title": "Weekly Commodity Update: Crude Sheds the War Premium, Gas Rallies, Metals Slip",
       "url": "https://www.commoditytrader.com/weekly-commodity-update-crude-sheds-the-war-premium-gas-rallies-metals-slip/",
       "summary": "截至12月11日一周，布伦特原油结算价每桶84.77美元、周跌7.49%，WTI每桶77.20美元、周跌7.16%，美国天然气期货涨10.8%至每百万英热单位3.971美元，COMEX黄金结算价每盎司3720.60美元、周跌0.95%，白银周跌5.23%、铜周跌3.39%；下周关注12月14日欧佩克月报与12月17至18日欧洲央行、英国央行和日本央行决议。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "J.P. Morgan",
-      "title": "Fed Raises Rates 25 Basis Points at December Meeting, Projects Two or More Hikes in 2027. Warsh Says ‘We’re on the Right Track’",
-      "url": "https://www.jpmorgan.com/insights/markets-and-economy/economy/december-2026-federal-reserve-raises-rates-25-basis-points",
-      "summary": "美联储12月以12比0投票加息25个基点至4.00%–4.25%，为2026年第二次加息，点阵图2027年末利率中值升至4.6%、暗示明年再加息两次，17位官员中至少预计两次以上加息；10月PCE同比涨3.8%、核心PCE涨3.3%，11月非农就业意外减少6000人，下一次会议为2027年1月26至27日。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Wall Street Journal",
-      "title": "Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus",
-      "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus-6753bfae",
-      "summary": "下周英国央行、欧洲央行与日本央行将先后公布利率决议，三者普遍预计加息，此前美联储本月已加息25个基点；市场还将关注英国、欧元区与美国12月PMI初值、英国通胀与就业数据，G20领导人将于周一至周二在迈阿密举行峰会。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Channel News Asia",
-      "title": "Major central banks keep hiking rates, but next year could see some cuts",
-      "url": "https://www.channelnewsasia.com/business/major-central-banks-keep-hiking-rates-next-year-could-see-some-cuts-6707066",
-      "summary": "美联储周三加息25个基点并暗示2027年再加息至少50个基点，欧洲央行预计下周加息25个基点至2.75%、日本央行预计加息25个基点至1.5%、英国央行12月17日也有高概率再加息25个基点；澳洲联储则被认为已结束本轮周期、市场计价明年降息。"
-    },
-    {
-      "published_at": "2026-12-11",
-      "source": "Spreadex",
-      "title": "Trading Week Ahead",
-      "url": "https://www.spreadex.com/financials/news-analysis/weekly-trading-update/11122026/?page=3",
-      "summary": "英国10月GDP持平、低于0.1%的预期，交易员将英国央行下周加息概率由89%下调至约80%；路透调查显示73位经济学家一致预计欧洲央行12月17日将存款利率升至2.75%，日本央行预计12月18日将政策利率由1.25%升至1.5%、为1995年以来最高。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-13 13:26"
+    "updated_at": "2026-12-13 15:26"
   }
 }
