@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "published_at": "2026-12-14",
+      "source": "Chosun",
+      "title": "U.S. and Chinese Leaders Meet Again as Trade Truce Nears Expiry",
+      "url": "https://www.chosun.com/english/world-en/2026/12/14/YGXDKSFTDNALJFDH277U7ZTPRA/",
+      "summary": "G20峰会12月14日至15日在佛罗里达迈阿密举行，特朗普与习近平将举行七个月内第四次会晤；中美贸易休战将于1月10日到期，特朗普10日表示休战将延长，但半导体与汽车领域的摩擦再度升温，美国贸易代表办公室正审查基于301调查对中国产能过剩加征关税。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Reuters",
+      "title": "Don't rule out Asian chipmakers just yet: Manishi Raychaudhuri",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/dont-rule-out-asian-chipmakers-just-yet-manishi-raychaudhuri-2026-12-13/",
+      "summary": "路透专栏指出，亚洲科技股10至11月下跌后，三星电子与SK海力士12个月远期市盈率已降至2.5倍和2.3倍的历史低位；与此同时，微软、Meta、亚马逊与Alphabet四家超大规模云厂商2026年资本开支一致预期较2025年12月上调50%、2027年上调96%，数据中心资本开支仍在攀升。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "CNBC TV18",
+      "title": "G20 Summit 2026: Trump-Xi meeting, India-US trade deal, Nvidia controversy and Ukraine war among key issues",
+      "url": "https://www.cnbctv18.com/world/g20-summit-2026-trump-xi-india-us-trade-deal-nvidia-ukraine-ai-agenda-20053683.htm",
+      "summary": "各国领导人周一齐聚佛罗里达Doral出席G20会议，特朗普与习近平今年第四次会晤，首要议程是延长1月10日到期的贸易休战；双方曾讨论对彼此300亿美元出口削减关税但9月以来进展甚微，印度与越南可能与美国签署将关税上限分别定为17%和20%的贸易协议。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Moneycontrol",
+      "title": "Hawkish Fed clouds commodity recovery as BoJ decision and Iran risks loom next week",
+      "url": "https://www.moneycontrol.com/news/opinion/hawkish-fed-clouds-commodity-recovery-as-boj-decision-and-iran-risks-loom-next-week-14102489.html",
+      "summary": "鹰派美联储与持续的潜在通胀主导了截至12月11日的动荡一周，美元指数升至105.76的21个月高点；现货金一度跌至每盎司约3641美元的一周低位后回升至约3730美元，布伦特原油周跌约7.5%至每桶84.8美元、WTI跌7%至77.2美元，均为8月以来最低结算价，下周将迎来美国PPI、零售销售及英欧日央行决议。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "The Economic Times",
+      "title": "India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-agreement-highlights-tariff-cuts-100-billion-investment-plan-and-more/articleshow/136692481.cms",
+      "summary": "印度与加拿大宣布完成全面经济伙伴关系协定谈判，18个章节于12月12日达成一致，协议预计2027年签署实施；加拿大将取消97.77%税目关税、覆盖99.64%贸易额，印度劳动密集型产品自生效首日起零关税准入，加拿大还承诺推动超过1000亿美元对印直接投资。"
+    },
+    {
       "published_at": "2026-12-13",
       "source": "Barron's",
       "title": "Inflation, Home Sales, Oracle, Micron, Nike, and More to Watch This Week",
@@ -104,45 +139,10 @@
       "title": "Market Movers — December 13, 2026",
       "url": "https://www.shortstopmedia.com/market-movers-december-13-2026/",
       "summary": "油价是本周跨资产主线：布伦特原油收于每桶84.77美元、跌6%，WTI跌约6%至每桶约77美元，均为8月以来低位；COMEX 12月黄金期货收于每盎司3720.60美元、周跌约1%，强势美元与美联储加息预期抵消避险需求。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Reuters",
-      "title": "What to expect from this week's G20 summit",
-      "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/",
-      "summary": "各国领导人周一将在佛罗里达特朗普的Doral高尔夫度假村出席G20会议；看点包括中美关税休战延期、英伟达相关争议对中美关系的影响、可能的贸易协议、乌克兰进展与AI威胁。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Reuters",
-      "title": "AstraZeneca nears deal to buy rare disease biotech Rhythm for $10 billion, FT reports",
-      "url": "https://www.reuters.com/legal/transactional/astrazeneca-nears-deal-buy-rare-disease-biotech-rhythm-10-billion-ft-reports-2026-12-13/",
-      "summary": "据英国《金融时报》周日援引知情人士报道，阿斯利康接近达成约100亿美元收购罕见病生物技术公司Rhythm Pharmaceuticals的交易。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Reuters",
-      "title": "Saudi firm Kingdom Holding plans to buy 17% stake in Riyad Bank for $3.8 billion",
-      "url": "https://www.reuters.com/world/middle-east/saudi-firm-kingdom-holding-plans-buy-17-stake-riyad-bank-38-billion-2026-12-13/",
-      "summary": "沙特Kingdom Holding周日表示，计划以143亿里亚尔（约38亿美元）从沙特主权财富基金PIF收购利雅得银行17%股份，即6.8亿股，拟议价格为每股21里亚尔，相关谅解备忘录不具约束力。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Swiss Financial Time",
-      "title": "ECB, Bank of England and Bank of Japan Face Hike Decisions as SNB's Zero Rate Tests Franc",
-      "url": "https://www.swissfinancialtime.ch/2026/12/ecb-bank-of-england-and-bank-of-japan.html",
-      "summary": "欧洲央行与英国央行12月17日公布决议、日本央行12月18日跟进；瑞士央行12月10日连续第六个季度维持0%利率。路透调查73位经济学家一致预计欧洲央行将存款利率升至2.75%，日本央行预计升至1.5%、为1995年以来最高，英国央行决议分歧较大。"
-    },
-    {
-      "published_at": "2026-12-12",
-      "source": "Wall Street Journal",
-      "title": "Week Ahead for FX, Bonds: Deluge of Rate Decisions, Key Data in Focus",
-      "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-deluge-of-rate-decisions-key-data-in-focus-6753bfae",
-      "summary": "下周英国央行、欧洲央行与日本央行均预计加息，延续美联储本月早些时候加息25个基点后的全球紧缩；市场还将关注英国、欧元区与美国12月采购经理人指数初值，以及英国通胀与就业数据，日本央行预计将政策利率升至1.50%、为三十年来最高。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-14 05:25"
+    "updated_at": "2026-12-14 07:27"
   }
 }
