@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-14",
+      "source": "Barron's",
+      "title": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today’s Market",
+      "url": "https://www.barrons.com/articles/stock-movers-4b141823",
+      "summary": "美股周一在2026年最后一个完整交易周开局下跌，投资者等待甲骨文盘后财报以判断AI基建需求及周二通胀数据；甲骨文涨3%、英伟达跌1.9%至125.20美元、美光涨2.1%，百时美施贵宝跌8.4%为标普500表现最差成分股。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Economies.com",
+      "title": "Gold falls below $3,700 as rising oil prices reignite inflation concerns",
+      "url": "https://www.economies.com/commodities/gold-news/gold-falls-below-3-700-as-rising-oil-prices-reignite-inflation-concerns-51140",
+      "summary": "金价周一欧洲交易时段跌破每盎司3700美元，现货金跌1.25%至3684.66美元，现货银跌3.04%至42.512美元；油价回升重燃通胀担忧，美联储上周已加息25个基点至4.00%–4.25%并预计2027年再加息两次，美国年通胀率3.7%、核心通胀2.9%。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Global Banking & Finance",
+      "title": "Asia Stocks Rally as Central Banks, Nvidia Take Center Stage",
+      "url": "https://www.globalbankingandfinance.com/asia-stocks-bounce-eyes-central-banks-nvidia/",
+      "summary": "亚洲股市周一反弹，日经涨2.0%、韩国主要指数涨1.9%、MSCI除日本外亚太指数涨0.5%；欧洲央行、日本央行与英国央行本周预计各加息25个基点，布伦特原油期货涨0.3%至每桶85.01美元，10年期美债收益率报4.903%。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "The Business Times",
+      "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/global-markets-asia-stocks-bounce-eyes-central-banks-and-nvidia",
+      "summary": "亚洲股市周一在华尔街反弹后走高，市场关注本周多家央行决议与英伟达相关听证；欧洲央行、日本央行与英国央行预计加息25个基点，现货金涨0.4%至每盎司3744美元。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "AInvest",
+      "title": "The AI Trade Has Split in Two. This Week Will Show Which Half You Own.",
+      "url": "https://www.ainvest.com/news/the-ai-trade-has-split-in-two-this-week-will-show-which-half-you-own-2612/",
+      "summary": "本周甲骨文周一盘后、美光周四公布财报，美国11月生产者价格周二、零售销售周三公布，欧洲央行与英国央行周四、日本央行周五决议；美联储12月9日加息至4.00%–4.25%，10年期美债收益率12月10日报4.92%。"
+    },
+    {
+      "published_at": "2026-12-14",
       "source": "Bloomberg",
       "title": "Tech Propels Stocks Higher to Kick Off Busy Week: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/tech-propels-stocks-higher-to-kick-off-busy-week%3a-markets-wrap/92535621",
@@ -104,45 +139,10 @@
       "title": "Inflation, Home Sales, Oracle, Micron, Nike, and More to Watch This Week",
       "url": "https://www.barrons.com/articles/inflation-home-sales-oracle-micron-stock-market-cea1cf92",
       "summary": "美股上周因美联储加息25个基点至4%–4.25%且2027年利率展望偏鹰而下跌；本周欧洲央行与英国央行周四公布决议，欧洲央行预计将存款利率升至2.75%，日本央行周五预计将短期利率由1.25%升至1.5%，为1995年以来最高。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "The Wall Street Journal",
-      "title": "U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions",
-      "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38",
-      "summary": "美股期货周一走高，道指期货涨0.55%（上周跌3.5%为11月20日当周以来最大跌幅），欧洲股指多收涨而富时100跌0.1%；布伦特原油涨0.6%至每桶85.27美元，纽约黄金期货跌0.5%至每盎司3725.90美元，市场等待本周多家央行决议。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "European shares open higher on strength in banks, autos; Puma falls",
-      "url": "https://www.reuters.com/markets/europe/european-shares-open-higher-strength-banks-autos-puma-falls-2026-12-14/",
-      "summary": "欧洲股市周一开盘走高，银行与汽车股领涨，彪马因预警经营亏损将大于此前预期而大跌；市场普遍预计欧洲央行周四加息25个基点，跟随美联储上周同等幅度加息。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Bank of England set to raise rates again to tackle Iran war inflation risks",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/bank-england-set-raise-rates-again-tackle-iran-war-inflation-risks-2026-12-14/",
-      "summary": "英国央行本周料将再次加息，为一个多月内第二次，以应对伊朗战争带来的通胀风险；其11月已加息25个基点至4%，周四决议预计与欧洲央行同日加息。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Global watchdog calls for more oversight of hedge funds",
-      "url": "https://www.reuters.com/business/finance/global-watchdog-calls-more-oversight-hedge-funds-2026-12-14/",
-      "summary": "全球金融稳定理事会周一提议建立监管框架，识别与监测对冲基金在政府债券市场中日益增长角色所带来的风险，建议美国、英国、欧元区与日本等主要国债市场辖区在两至三年内具备收集相关数据的能力。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "The Wall Street Journal",
-      "title": "Asian Equities Rise as Tech Stocks Rebound",
-      "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd",
-      "summary": "亚洲股市周一普遍上涨，科技股自上周跌势反弹，日经指数涨1.9%、韩国KOSPI收涨1.3%、台湾加权指数涨0.6%、恒生指数涨0.4%；布伦特原油期货涨0.9%至每桶85.56美元，现货金跌0.6%至每盎司3706.79美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-15 01:26"
+    "updated_at": "2026-12-15 03:25"
   }
 }
