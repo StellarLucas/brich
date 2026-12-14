@@ -2,6 +2,48 @@
   "items": [
     {
       "published_at": "2026-12-14",
+      "source": "The Wall Street Journal",
+      "title": "U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions",
+      "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38",
+      "summary": "美股期货周一走高，道指期货涨0.55%（上周跌3.5%为11月20日当周以来最大跌幅），欧洲股指多收涨而富时100跌0.1%；布伦特原油涨0.6%至每桶85.27美元，纽约黄金期货跌0.5%至每盎司3725.90美元，市场等待本周多家央行决议。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "European shares open higher on strength in banks, autos; Puma falls",
+      "url": "https://www.reuters.com/markets/europe/european-shares-open-higher-strength-banks-autos-puma-falls-2026-12-14/",
+      "summary": "欧洲股市周一开盘走高，银行与汽车股领涨，彪马因预警经营亏损将大于此前预期而大跌；市场普遍预计欧洲央行周四加息25个基点，跟随美联储上周同等幅度加息。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Bank of England set to raise rates again to tackle Iran war inflation risks",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/bank-england-set-raise-rates-again-tackle-iran-war-inflation-risks-2026-12-14/",
+      "summary": "英国央行本周料将再次加息，为一个多月内第二次，以应对伊朗战争带来的通胀风险；其11月已加息25个基点至4%，周四决议预计与欧洲央行同日加息。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Global watchdog calls for more oversight of hedge funds",
+      "url": "https://www.reuters.com/business/finance/global-watchdog-calls-more-oversight-hedge-funds-2026-12-14/",
+      "summary": "全球金融稳定理事会周一提议建立监管框架，识别与监测对冲基金在政府债券市场中日益增长角色所带来的风险，建议美国、英国、欧元区与日本等主要国债市场辖区在两至三年内具备收集相关数据的能力。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "The Wall Street Journal",
+      "title": "Asian Equities Rise as Tech Stocks Rebound",
+      "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd",
+      "summary": "亚洲股市周一普遍上涨，科技股自上周跌势反弹，日经指数涨1.9%、韩国KOSPI收涨1.3%、台湾加权指数涨0.6%、恒生指数涨0.4%；布伦特原油期货涨0.9%至每桶85.56美元，现货金跌0.6%至每盎司3706.79美元。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "TradingView",
+      "title": "Fed Could Pause Or Even Cut Rates In 2027, Says Gary Black As Neel Kashkari Warns Inflation Is ‘Way Too High’",
+      "url": "https://www.tradingview.com/news/stocktwits:ac4ce00fb094b:0-fed-could-pause-or-even-cut-rates-in-2027-says-gary-black-as-neel-kashkari-warns-inflation-is-way-too-high/",
+      "summary": "明尼阿波利斯联储主席卡什卡里周日表示美国通胀仍远高于2%目标、美联储致力于压低通胀；美联储上周已加息25个基点至4.00%–4.25%为年内第二次，11月CPI同比涨3.7%、核心CPI同比涨2.9%，市场普遍预计2027年至少再加息两次。"
+    },
+    {
+      "published_at": "2026-12-14",
       "source": "Reuters",
       "title": "Trump gathers world leaders in south Florida for G20 summit",
       "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/",
@@ -97,52 +139,10 @@
       "title": "Japan business mood improves, BOJ tankan shows",
       "url": "https://www.reuters.com/markets/europe/japan-business-mood-improves-boj-tankan-shows-2026-12-14/",
       "summary": "日本央行短观调查显示，大型制造企业景气判断指数12月升至+27（9月为+24），为1991年以来最高，大型非制造企业升至+36；数据是日本央行周五会议的参考因素之一，市场预计其将加息至1.5%的三十年高位。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "The Wall Street Journal",
-      "title": "Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1",
-      "summary": "金价亚洲时段小幅走高0.2%至每盎司3736美元，油价回落缓解通胀担忧、美元与收益率走软提供支撑，但利率逆风仍在；道明证券将黄金列为2027年首选大宗商品，预计下半年表现改善。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Chosun",
-      "title": "U.S. and Chinese Leaders Meet Again as Trade Truce Nears Expiry",
-      "url": "https://www.chosun.com/english/world-en/2026/12/14/YGXDKSFTDNALJFDH277U7ZTPRA/",
-      "summary": "G20峰会12月14日至15日在佛罗里达迈阿密举行，特朗普与习近平将举行七个月内第四次会晤；中美贸易休战将于1月10日到期，特朗普10日表示休战将延长，但半导体与汽车领域的摩擦再度升温，美国贸易代表办公室正审查基于301调查对中国产能过剩加征关税。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Business Standard",
-      "title": "Wall St week ahead: Investors look to tech earnings after bruising week",
-      "url": "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html",
-      "summary": "美股经历重挫一周后，投资者本周关注甲骨文与美光财报、美国零售销售和生产者物价，以及商务部长卢特尼克周四就出口管制的国会证词；标普500周五收盘较10月6日历史高点低9.6%，年内涨幅收窄至3.2%。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "FXStreet",
-      "title": "Economics week ahead",
-      "url": "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515",
-      "summary": "本周展望预计欧洲央行加息25个基点至2.75%、日本央行加息25个基点至1.50%，英国央行是否维持4.00%仍是接近的抉择，墨西哥央行预计维持6.25%。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Barron's",
-      "title": "Trump and Xi Meet at the G20 With Their Trade Truce—and AI Tensions—on the Line",
-      "url": "https://www.barrons.com/articles/trump-xi-g20-meeting-china-trade-truce-96c25309",
-      "summary": "特朗普与习近平将在佛罗里达G20会议期间举行今年第四次会晤，距1月10日贸易休战到期仅数周；特朗普周四称美方将延长休战，但北京尚未确认，英伟达芯片经新加坡转运的指控正推动国会收紧对华先进技术限制。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "The Business Times",
-      "title": "Trump to host Xi for G20 dinner, with US-China trade truce extension likely on the agenda",
-      "url": "https://www.businesstimes.com.sg/international/trump-host-xi-g20-dinner-us-china-trade-truce-extension-likely-agenda",
-      "summary": "白宫周六表示，特朗普将于周二（12月15日）晚在迈阿密G20峰会结束时宴请习近平，预计讨论延长2027年1月10日到期的中美贸易休战，包括供应链中的稀土议题；这将是两人今年第四次会晤。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-14 17:25"
+    "updated_at": "2026-12-14 19:26"
   }
 }
