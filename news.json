@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-14",
+      "source": "Bloomberg",
+      "title": "Tech Propels Stocks Higher to Kick Off Busy Week: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/tech-propels-stocks-higher-to-kick-off-busy-week%3a-markets-wrap/92535621",
+      "summary": "科技股周一推动美股走高，标普500指数纽约时间上午9:57涨0.6%、纳斯达克100指数涨逾1%，投资者等待甲骨文盘后财报与本周更多通胀数据；圣路易斯联储主席穆萨莱姆表示需要进一步加息以使通胀回到央行目标。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+      "summary": "亚洲股市周一反弹，日经指数涨2.0%、韩国主要指数涨1.9%、MSCI除日本外亚太指数涨0.5%，华尔街反弹令AI驱动抛售有望暂歇；本周多家央行开会，至少三家预计加息，布伦特原油期货涨0.3%至每桶85.01美元，现货金涨0.4%至每盎司3744美元。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Gold holds steady with inflation data in focus",
+      "url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/",
+      "summary": "金价周一持稳，现货金在格林尼治时间01:19报每盎司3725.79美元，此前周五触及12月4日以来低点，美国黄金期货涨0.1%至3748.10美元；投资者等待美国通胀数据以判断美联储利率路径，美国生产者价格指数报告定于周二公布。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Gulf oil exports stall as Iran expands tanker strike range",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/gulf-oil-exports-stall-iran-expands-tanker-strike-range-2026-12-14/",
+      "summary": "伊朗对油轮的袭击扩大至阿曼湾更深处及阿联酋富查伊拉港附近水域，中东石油出口似已停滞；经霍尔木兹海峡的原油流量本月迄今平均约1050万桶/日，低于11月的1180万桶/日，海湾运费自年初以来涨至每桶逾30美元。"
+    },
+    {
+      "published_at": "2026-12-14",
       "source": "Investopedia",
       "title": "Stock Market Today: Nasdaq, S&P 500 Jump in Early Trading as AI Stocks Soar; Micron, Oracle, Tesla Lead Tech Rally",
       "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605",
@@ -111,38 +139,10 @@
       "title": "Asian Equities Rise as Tech Stocks Rebound",
       "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd",
       "summary": "亚洲股市周一普遍上涨，科技股自上周跌势反弹，日经指数涨1.9%、韩国KOSPI收涨1.3%、台湾加权指数涨0.6%、恒生指数涨0.4%；布伦特原油期货涨0.9%至每桶85.56美元，现货金跌0.6%至每盎司3706.79美元。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "TradingView",
-      "title": "Fed Could Pause Or Even Cut Rates In 2027, Says Gary Black As Neel Kashkari Warns Inflation Is ‘Way Too High’",
-      "url": "https://www.tradingview.com/news/stocktwits:ac4ce00fb094b:0-fed-could-pause-or-even-cut-rates-in-2027-says-gary-black-as-neel-kashkari-warns-inflation-is-way-too-high/",
-      "summary": "明尼阿波利斯联储主席卡什卡里周日表示美国通胀仍远高于2%目标、美联储致力于压低通胀；美联储上周已加息25个基点至4.00%–4.25%为年内第二次，11月CPI同比涨3.7%、核心CPI同比涨2.9%，市场普遍预计2027年至少再加息两次。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Trump gathers world leaders in south Florida for G20 summit",
-      "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/",
-      "summary": "特朗普周一起在佛罗里达州南部高尔夫俱乐部主持为期两天的G20峰会，议题聚焦贸易与关系建设；他周一将与越南签署贸易协议并会见多国领导人，周二晚与习近平举行今年第四次会晤晚宴，特朗普表示预计延长将对华关税限制在20%的贸易休战。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "TradingView",
-      "title": "ES: S&P 500 Futures Rise as Wall Street Seeks Recovery in Final Full Trading Week of 2026",
-      "url": "https://www.tradingview.com/news/tradingview:113b7f9c0094b:0-es-s-p-500-futures-rise-as-wall-street-seeks-recovery-in-final-full-trading-week-of-2026/",
-      "summary": "标普500期货周一早盘涨0.5%、纳斯达克100期货涨0.3%，投资者试图延续周五的温和反弹；标普500上周收于7066点、周跌3.2%且较10月高点低近10%，本周甲骨文与美光财报、AI融资担忧及三大央行决议将考验市场。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "FXStreet",
-      "title": "How much tightening can markets still absorb?",
-      "url": "https://www.fxstreet.com/analysis/how-much-tightening-can-markets-still-absorb-202612140706",
-      "summary": "美联储已加息25个基点至4.00%–4.25%，欧洲央行、英国央行与日本央行本周相继公布决议；市场预计欧洲央行将存款利率由2.50%升至2.75%、日本央行由1.25%升至1.50%，英国央行是否由4.00%升至4.25%仍存分歧。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-14 23:26"
+    "updated_at": "2026-12-15 01:26"
   }
 }
