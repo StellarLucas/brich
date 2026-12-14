@@ -3,6 +3,34 @@
     {
       "published_at": "2026-12-14",
       "source": "Reuters",
+      "title": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+      "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/",
+      "summary": "甲骨文周一盘后公布截至11月30日的第二财季营收增长38%至221亿美元，高于分析师预期的213.2亿美元，并预计第三财季营收增长36%–40%至233.8亿–240.7亿美元、亦高于预期的233.5亿美元；公司称本季完成200亿美元股票与高级票据融资，资金已覆盖至2030财年（不含现有债务再融资），盘后股价涨约6%。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Trading Day: AI gloom thickens",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-14/",
+      "summary": "2026年最后一个完整交易周以阴郁开局：周一美股道指跌1%、标普500与纳斯达克各跌1.2%，标普500八个板块下跌，科技板块跌2%、公用事业涨0.8%；英伟达跌3%至去年5月以来最低，甲骨文财报后盘后涨6%。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Wall Street Journal",
+      "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa",
+      "summary": "美股周一收跌，道琼斯工业平均指数跌494.33点（1.01%）至48499.55点，标普500指数跌81.59点（1.15%）至6984.58点、跌破7000点，纳斯达克综合指数跌279.21点（1.18%）至23308.75点。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Economic Times",
+      "title": "The Fed just raised rates instead of cutting them. Why this week's retail sales and wholesale inflation data matter more for your money",
+      "url": "https://economictimes.indiatimes.com/world/us/the-fed-just-raised-rates-instead-of-cutting-them-why-this-weeks-retail-sales-and-wholesale-inflation-data-matter-more-for-your-money/articleshow/136729498.cms",
+      "summary": "美联储12月9日一致决定加息25个基点至4.00%–4.25%后，市场关注周二公布的美国11月生产者价格指数与周三零售销售；10月PPI同比涨6.5%，市场预计11月同比涨幅回落至5.8%、环比降0.2%，核心PPI预计环比涨0.2%、同比涨5%。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
       "title": "Aluminium market has sleepwalked into current LME crisis",
       "url": "https://www.reuters.com/commentary/reuters-open-interest/aluminium-market-has-sleepwalked-into-current-lme-crisis-2026-12-14/",
       "summary": "伦敦金属交易所正全力遏制历史性的铝挤仓，周一再次出手缓解空头压力；LME注册库存仅208675吨、勉强够全球原铝一天需求，现货较三个月期周一上午仍有每吨290美元溢价，海湾产量今年前10个月较2025年减少160万吨。"
@@ -111,38 +139,10 @@
       "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
       "url": "https://www.reuters.com/business/with-markets-reeling-investors-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-2026-12-14/",
       "summary": "AI基建仍在推进，六大科技公司今年预计投入7670亿美元、明年超1.3万亿美元（巴克莱估算）；但英伟达退守与融资难题令投资者陷入观望，CoreWeave股价已自10月纳斯达克高点近乎腰斩，市值降至250亿美元。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Final push for 2026",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-14/",
-      "summary": "2026年最后一个完整交易周开启，高负债的甲骨文（股价自6月跌60%）周一盘后公布财报，美光本周稍后跟进；美国生产者价格、工业产出与零售销售数据为本周经济日历重点，G20峰会在迈阿密开幕，特朗普与习近平周二会晤受关注。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "US stock futures muted as AI stocks steady after selloff",
-      "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/",
-      "summary": "美股期货周一涨跌互现，道指期货涨0.29%、标普500期货涨0.19%、纳斯达克100期货跌0.08%，芯片与AI股在上周暴跌后企稳；英特尔盘前跌0.8%、美光跌0.4%、AMD跌1%，市场等待甲骨文与美光财报。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Oppenheimer sees S&P 500 index hitting 8,550 by end of 2027",
-      "url": "https://www.reuters.com/business/oppenheimer-sees-sp-500-index-hitting-8550-by-end-2027-2026-12-14/",
-      "summary": "奥本海默周一将标普500指数2027年底目标定为8550点，理由是经济基本面韧性与企业盈利持续增长；该目标较上周五收盘7066点有约21%上行空间。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
-      "url": "https://www.reuters.com/business/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo-2026-12-14/",
-      "summary": "Anthropic IPO后静默期结束，券商周一开始覆盖该股，分析师普遍看好其增长前景、企业采用与技术能力；该股盘前跌2.6%至118.45美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-15 05:26"
+    "updated_at": "2026-12-15 07:26"
   }
 }
