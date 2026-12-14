@@ -2,6 +2,13 @@
   "items": [
     {
       "published_at": "2026-12-14",
+      "source": "The Economic Times",
+      "title": "Wall Street banks see more gains ahead for emerging-market bonds",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms",
+      "summary": "华尔街大行预计新兴市场本币债券2027年继续跑赢发达市场，高盛预计回报约10%、美国银行预计11%；截至上周五，新兴市场债券2026年涨3.6%，发达市场债务跌3.4%。"
+    },
+    {
+      "published_at": "2026-12-14",
       "source": "Reuters",
       "title": "Asia stocks bounce, eyes on central banks and Nvidia",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
@@ -29,13 +36,6 @@
       "summary": "12月14日大宗商品涨跌互现：油价在周五大跌后小幅走高，布伦特站上每桶85美元、WTI约78美元，供过于求担忧仍在；金价企稳，现货金约每盎司3725.79美元，市场等待美国通胀数据。"
     },
     {
-      "published_at": "2026-12-13",
-      "source": "FXStreet",
-      "title": "Economics week ahead",
-      "url": "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515",
-      "summary": "本周展望预计欧洲央行加息25个基点至2.75%、日本央行加息25个基点至1.50%，英国央行是否维持4.00%仍是接近的抉择，墨西哥央行预计维持6.25%。"
-    },
-    {
       "published_at": "2026-12-14",
       "source": "Reuters",
       "title": "Japan business mood improves, BOJ tankan shows",
@@ -50,6 +50,27 @@
       "summary": "金价亚洲时段小幅走高0.2%至每盎司3736美元，油价回落缓解通胀担忧、美元与收益率走软提供支撑，但利率逆风仍在；道明证券将黄金列为2027年首选大宗商品，预计下半年表现改善。"
     },
     {
+      "published_at": "2026-12-14",
+      "source": "Chosun",
+      "title": "U.S. and Chinese Leaders Meet Again as Trade Truce Nears Expiry",
+      "url": "https://www.chosun.com/english/world-en/2026/12/14/YGXDKSFTDNALJFDH277U7ZTPRA/",
+      "summary": "G20峰会12月14日至15日在佛罗里达迈阿密举行，特朗普与习近平将举行七个月内第四次会晤；中美贸易休战将于1月10日到期，特朗普10日表示休战将延长，但半导体与汽车领域的摩擦再度升温，美国贸易代表办公室正审查基于301调查对中国产能过剩加征关税。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Business Standard",
+      "title": "Wall St week ahead: Investors look to tech earnings after bruising week",
+      "url": "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html",
+      "summary": "美股经历重挫一周后，投资者本周关注甲骨文与美光财报、美国零售销售和生产者物价，以及商务部长卢特尼克周四就出口管制的国会证词；标普500周五收盘较10月6日历史高点低9.6%，年内涨幅收窄至3.2%。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "FXStreet",
+      "title": "Economics week ahead",
+      "url": "https://www.fxstreet.com/analysis/economics-week-ahead-202612131515",
+      "summary": "本周展望预计欧洲央行加息25个基点至2.75%、日本央行加息25个基点至1.50%，英国央行是否维持4.00%仍是接近的抉择，墨西哥央行预计维持6.25%。"
+    },
+    {
       "published_at": "2026-12-13",
       "source": "Barron's",
       "title": "Trump and Xi Meet at the G20 With Their Trade Truce—and AI Tensions—on the Line",
@@ -62,13 +83,6 @@
       "title": "Trump to host Xi for G20 dinner, with US-China trade truce extension likely on the agenda",
       "url": "https://www.businesstimes.com.sg/international/trump-host-xi-g20-dinner-us-china-trade-truce-extension-likely-agenda",
       "summary": "白宫周六表示，特朗普将于周二（12月15日）晚在迈阿密G20峰会结束时宴请习近平，预计讨论延长2027年1月10日到期的中美贸易休战，包括供应链中的稀土议题；这将是两人今年第四次会晤。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Chosun",
-      "title": "U.S. and Chinese Leaders Meet Again as Trade Truce Nears Expiry",
-      "url": "https://www.chosun.com/english/world-en/2026/12/14/YGXDKSFTDNALJFDH277U7ZTPRA/",
-      "summary": "G20峰会12月14日至15日在佛罗里达迈阿密举行，特朗普与习近平将举行七个月内第四次会晤；中美贸易休战将于1月10日到期，特朗普10日表示休战将延长，但半导体与汽车领域的摩擦再度升温，美国贸易代表办公室正审查基于301调查对中国产能过剩加征关税。"
     },
     {
       "published_at": "2026-12-13",
@@ -125,24 +139,10 @@
       "title": "Boeing signs deals with Vietnamese carriers, Bloomberg News reports",
       "url": "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/",
       "summary": "据彭博周日报道，波音与越南Sun PhuQuoc Airways达成至多20架777X飞机采购协议，订单价值195亿美元；越南航空还签约租赁19架737 MAX 8，交易约33亿美元，时值越南领导人赴佛罗里达出席G20峰会。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "TipRanks",
-      "title": "Market Currents: Warsh and Peace",
-      "url": "https://www.tipranks.com/news/market-currents-warsh-and-peace",
-      "summary": "美股连续第二周下跌：道指周跌3.48%、标普500周跌3.16%、纳斯达克100周跌2.17%，为11月中旬抛售以来最差一周；美联储加息、特斯拉与SpaceX合并谈判破裂及英伟达法律与政治风波共同施压。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Reuters",
-      "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
-      "url": "https://www.reuters.com/business/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-bubble-2026-12-13/",
-      "summary": "明尼阿波利斯联储主席卡什卡里周日表示，他目前未看到人工智能行业是泡沫的迹象，企业正在从AI技术中获得有意义的用途和生产率收益。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-14 11:26"
+    "updated_at": "2026-12-14 13:26"
   }
 }
