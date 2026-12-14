@@ -2,6 +2,62 @@
   "items": [
     {
       "published_at": "2026-12-14",
+      "source": "Investopedia",
+      "title": "Stock Market Today: Nasdaq, S&P 500 Jump in Early Trading as AI Stocks Soar; Micron, Oracle, Tesla Lead Tech Rally",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605",
+      "summary": "美股周一早盘走高，纳斯达克综合指数涨1.3%、标普500涨0.8%、道指涨0.2%，试图收复上周跌幅；英伟达涨约1%、特斯拉涨5%，10年期美债收益率报4.87%，低于上周五收盘的4.90%。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
+      "url": "https://www.reuters.com/business/with-markets-reeling-investors-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-2026-12-14/",
+      "summary": "AI基建仍在推进，六大科技公司今年预计投入7670亿美元、明年超1.3万亿美元（巴克莱估算）；但英伟达退守与融资难题令投资者陷入观望，CoreWeave股价已自10月纳斯达克高点近乎腰斩，市值降至250亿美元。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Final push for 2026",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-14/",
+      "summary": "2026年最后一个完整交易周开启，高负债的甲骨文（股价自6月跌60%）周一盘后公布财报，美光本周稍后跟进；美国生产者价格、工业产出与零售销售数据为本周经济日历重点，G20峰会在迈阿密开幕，特朗普与习近平周二会晤受关注。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "US stock futures muted as AI stocks steady after selloff",
+      "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/",
+      "summary": "美股期货周一涨跌互现，道指期货涨0.29%、标普500期货涨0.19%、纳斯达克100期货跌0.08%，芯片与AI股在上周暴跌后企稳；英特尔盘前跌0.8%、美光跌0.4%、AMD跌1%，市场等待甲骨文与美光财报。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Oppenheimer sees S&P 500 index hitting 8,550 by end of 2027",
+      "url": "https://www.reuters.com/business/oppenheimer-sees-sp-500-index-hitting-8550-by-end-2027-2026-12-14/",
+      "summary": "奥本海默周一将标普500指数2027年底目标定为8550点，理由是经济基本面韧性与企业盈利持续增长；该目标较上周五收盘7066点有约21%上行空间。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
+      "url": "https://www.reuters.com/business/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo-2026-12-14/",
+      "summary": "Anthropic IPO后静默期结束，券商周一开始覆盖该股，分析师普遍看好其增长前景、企业采用与技术能力；该股盘前跌2.6%至118.45美元。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "AI needs public trust to make a profit, Bank of England's Bailey says",
+      "url": "https://www.reuters.com/business/ai-needs-public-trust-make-profit-bank-englands-bailey-says-2026-12-14/",
+      "summary": "英国央行行长贝利周一表示，人工智能需要赢得公众信任才能实现支持者预期的经济回报，这很可能需要某种形式的政府监管；此时各国领导人正齐聚迈阿密参加G20会议。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "UK stocks edge higher with financials and energy lift",
+      "url": "https://www.reuters.com/world/uk/uk-stocks-edge-higher-with-financials-energy-lift-2026-12-14/",
+      "summary": "英国股市周一小幅走高，金融与能源股提供支撑，富时100指数涨0.1%至10801.43点、富时250指数涨0.21%；投资者权衡英国央行再次加息前景与通胀担忧。"
+    },
+    {
+      "published_at": "2026-12-14",
       "source": "Bloomberg",
       "title": "Stocks Rise at Start of Event-Packed Week, Oil Up: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/stocks-rise-at-start-of-event-packed-week%2c-oil-up%3a-markets-wrap/92535621",
@@ -83,66 +139,10 @@
       "title": "How much tightening can markets still absorb?",
       "url": "https://www.fxstreet.com/analysis/how-much-tightening-can-markets-still-absorb-202612140706",
       "summary": "美联储已加息25个基点至4.00%–4.25%，欧洲央行、英国央行与日本央行本周相继公布决议；市场预计欧洲央行将存款利率由2.50%升至2.75%、日本央行由1.25%升至1.50%，英国央行是否由4.00%升至4.25%仍存分歧。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Barron's",
-      "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
-      "url": "https://www.barrons.com/articles/stock-futures-sunday-trading-4ad67214",
-      "summary": "美股期货周日晚间走高，标普500期货涨0.4%、纳斯达克100期货涨0.3%、道指期货涨0.3%，市场等待甲骨文周一与美光、耐克周四财报及周三美国11月零售销售；标普500上周跌3.2%至7066.17点，连续第二周下跌。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Reuters",
-      "title": "What to expect from this week's G20 summit",
-      "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/",
-      "summary": "G20领导人周一起齐聚佛罗里达，特朗普与习近平今年第四次会晤的首要议程是延长1月10日到期的贸易休战，期限与条件仍不确定；双方曾讨论对彼此300亿美元出口削减关税但9月以来进展甚微，英伟达芯片事件亦为中美关系增添变数。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Morning Bid: Fistful of central banks shoot it out with Nvidia",
-      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-14/",
-      "summary": "本周五家央行会议与英伟达事件争夺市场关注，欧洲央行、日本央行与英国央行预计各加息25个基点，瑞典与挪威央行预计按兵不动；甲骨文与美光财报、美国商务部长卢特尼克周四国会证词将考验科技股情绪，英伟达市值已自10月高点近乎腰斩、蒸发2.8万亿美元。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Dollar firms as traders await slew of key central bank decisions",
-      "url": "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/",
-      "summary": "美元周一守在21个月高位附近，美元指数报105.49，上周涨0.5%录得连续第七周上涨，年内涨超7%为G10最佳；欧元在1.0783美元的20个月低位附近，英镑跌0.1%至1.2916美元，日元报161.39兑1美元，市场等待欧洲央行、英国央行与日本央行本周决议。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Reuters",
-      "title": "Doubt abounds in Asia's once-hot AI trade as governments step in",
-      "url": "https://www.reuters.com/business/finance/doubt-abounds-asias-once-hot-ai-trade-governments-step-2026-12-13/",
-      "summary": "亚洲AI交易降温，投资者质疑2027年后芯片盈利与AI基建债务融资，台湾、韩国与中国当局已推出稳定措施；三星电子与SK海力士合计占韩国KOSPI近半市值，台积电占台湾基准指数逾40%，集中度风险突出，韩国拟扩充80亿美元稳定基金、台湾已启用150亿美元稳定基金。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "The Economic Times",
-      "title": "Wall Street banks see more gains ahead for emerging-market bonds",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms",
-      "summary": "华尔街大行预计新兴市场本币债券2027年继续跑赢发达市场，高盛预计回报约10%、美国银行预计11%；截至上周五，新兴市场债券2026年涨3.6%，发达市场债务跌3.4%。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Asia stocks bounce, eyes on central banks and Nvidia",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
-      "summary": "亚洲股市周一反弹，市场关注本周央行决议与英伟达相关消息；布伦特原油期货涨0.3%至每桶85.01美元（上周跌7.5%），美国原油涨0.2%至77.34美元，现货金涨0.4%至每盎司3744美元（上周跌1.6%）。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
-      "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
-      "summary": "油价周一自四个月低位反弹，市场担忧胡塞武装进一步袭击；布伦特原油期货涨0.8%至每桶85.42美元（周五跌6%），WTI涨0.7%至77.71美元（上一交易日跌5.8%）。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-14 21:26"
+    "updated_at": "2026-12-14 23:26"
   }
 }
