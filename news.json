@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Morning Bid: Fistful of central banks shoot it out with Nvidia",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-14/",
+      "summary": "本周五家央行会议与英伟达事件争夺市场关注，欧洲央行、日本央行与英国央行预计各加息25个基点，瑞典与挪威央行预计按兵不动；甲骨文与美光财报、美国商务部长卢特尼克周四国会证词将考验科技股情绪，英伟达市值已自10月高点近乎腰斩、蒸发2.8万亿美元。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Dollar firms as traders await slew of key central bank decisions",
+      "url": "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/",
+      "summary": "美元周一守在21个月高位附近，美元指数报105.49，上周涨0.5%录得连续第七周上涨，年内涨超7%为G10最佳；欧元在1.0783美元的20个月低位附近，英镑跌0.1%至1.2916美元，日元报161.39兑1美元，市场等待欧洲央行、英国央行与日本央行本周决议。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Reuters",
+      "title": "Doubt abounds in Asia's once-hot AI trade as governments step in",
+      "url": "https://www.reuters.com/business/finance/doubt-abounds-asias-once-hot-ai-trade-governments-step-2026-12-13/",
+      "summary": "亚洲AI交易降温，投资者质疑2027年后芯片盈利与AI基建债务融资，台湾、韩国与中国当局已推出稳定措施；三星电子与SK海力士合计占韩国KOSPI近半市值，台积电占台湾基准指数逾40%，集中度风险突出，韩国拟扩充80亿美元稳定基金、台湾已启用150亿美元稳定基金。"
+    },
+    {
+      "published_at": "2026-12-14",
       "source": "The Economic Times",
       "title": "Wall Street banks see more gains ahead for emerging-market bonds",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms",
@@ -118,31 +139,10 @@
       "title": "Inflation, Home Sales, Oracle, Micron, Nike, and More to Watch This Week",
       "url": "https://www.barrons.com/articles/inflation-home-sales-oracle-micron-stock-market-cea1cf92",
       "summary": "本周欧洲央行与英国央行周四公布利率决议、日本央行周五跟进，市场普遍预计三家均加息；美国生产者物价周二、零售销售周三公布，甲骨文周一、美光与耐克周四发布财报，此前标普500周跌3.2%、纳斯达克综合指数跌2.5%。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Reuters",
-      "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
-      "url": "https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/",
-      "summary": "美国贸易代表格里尔周日表示，越南将把美国工业品关税降至零并取消几乎全部农产品关税，作为两国贸易协议的一部分；协议将于周一G20峰会期间由特朗普与越南国家主席苏林签署，越南对美关税上限为20%。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "The Edge Malaysia",
-      "title": "ECB, BOE, BOJ rate hikes to complete G7 sweep in finale of 2026",
-      "url": "https://theedgemalaysia.com/node/829506",
-      "summary": "英国央行与欧洲央行预计周四加息、日本央行周五跟进，日本央行预计加息25个基点至1.5%；本周全球约有两打央行公布利率决议，为2026年最后一轮，彭博经济学家预计英国与欧洲央行均加息但英国决议分歧较大。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Reuters",
-      "title": "Boeing signs deals with Vietnamese carriers, Bloomberg News reports",
-      "url": "https://www.reuters.com/business/aerospace-defense/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-2026-12-13/",
-      "summary": "据彭博周日报道，波音与越南Sun PhuQuoc Airways达成至多20架777X飞机采购协议，订单价值195亿美元；越南航空还签约租赁19架737 MAX 8，交易约33亿美元，时值越南领导人赴佛罗里达出席G20峰会。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-14 13:26"
+    "updated_at": "2026-12-14 16:25"
   }
 }
