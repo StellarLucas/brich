@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-14",
+      "source": "Bloomberg",
+      "title": "Stocks Rise at Start of Event-Packed Week, Oil Up: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/stocks-rise-at-start-of-event-packed-week%2c-oil-up%3a-markets-wrap/92535621",
+      "summary": "全球股市周一谨慎走高，标普500期货涨0.7%、纳斯达克100期货涨0.5%，亚洲股指涨0.7%，台积电与SK海力士领涨芯片股；布伦特原油涨约1%至每桶近86美元，市场等待甲骨文、美光财报及欧洲央行、英国央行、日本央行本周决议，三家央行预计均加息。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Spreadex",
+      "title": "Central Banks Take Centre Stage",
+      "url": "https://www.spreadex.com/financials/news-analysis/spreadex-market-update/14-12-2026/",
+      "summary": "本周五家央行公布决议，欧洲央行、日本央行与英国央行预计周四起相继加息；上周五标普500涨0.28%至7066.17点、纳斯达克涨1.09%，但三大指数仍连续第三周下跌，标普500周跌3.2%，BP周一同意以最高36亿美元出售英国北海油气业务。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Barron's",
+      "title": "Inflation, Home Sales, Oracle, Micron, Nike, and More to Watch This Week",
+      "url": "https://www.barrons.com/articles/inflation-home-sales-oracle-micron-stock-market-cea1cf92",
+      "summary": "美股上周因美联储加息25个基点至4%–4.25%且2027年利率展望偏鹰而下跌；本周欧洲央行与英国央行周四公布决议，欧洲央行预计将存款利率升至2.75%，日本央行周五预计将短期利率由1.25%升至1.5%，为1995年以来最高。"
+    },
+    {
+      "published_at": "2026-12-14",
       "source": "The Wall Street Journal",
       "title": "U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions",
       "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38",
@@ -118,31 +139,10 @@
       "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
       "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
       "summary": "油价周一自四个月低位反弹，市场担忧胡塞武装进一步袭击；布伦特原油期货涨0.8%至每桶85.42美元（周五跌6%），WTI涨0.7%至77.71美元（上一交易日跌5.8%）。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Gold holds steady with inflation data in focus",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/",
-      "summary": "金价周一在触及一周低位后企稳，投资者等待美国通胀数据以判断美联储利率路径；现货金基本持平于每盎司3725.79美元，美国黄金期货涨0.1%至3748.10美元，美国11月PPI将于周二公布。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil edges higher, gold steady ahead of US inflation data",
-      "url": "https://www.moneycontrol.com/news/business/markets/commodity-corner-oil-edges-higher-gold-steady-ahead-of-us-inflation-data-14102144.html",
-      "summary": "12月14日大宗商品涨跌互现：油价在周五大跌后小幅走高，布伦特站上每桶85美元、WTI约78美元，供过于求担忧仍在；金价企稳，现货金约每盎司3725.79美元，市场等待美国通胀数据。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Japan business mood improves, BOJ tankan shows",
-      "url": "https://www.reuters.com/markets/europe/japan-business-mood-improves-boj-tankan-shows-2026-12-14/",
-      "summary": "日本央行短观调查显示，大型制造企业景气判断指数12月升至+27（9月为+24），为1991年以来最高，大型非制造企业升至+36；数据是日本央行周五会议的参考因素之一，市场预计其将加息至1.5%的三十年高位。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-14 19:26"
+    "updated_at": "2026-12-14 21:26"
   }
 }
