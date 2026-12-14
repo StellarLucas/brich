@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Japan business mood improves, BOJ tankan shows",
+      "url": "https://www.reuters.com/markets/europe/japan-business-mood-improves-boj-tankan-shows-2026-12-14/",
+      "summary": "日本央行短观调查显示，大型制造企业景气判断指数12月升至+27（9月为+24），为1991年以来最高，大型非制造企业升至+36；数据是日本央行周五会议的参考因素之一，市场预计其将加息至1.5%的三十年高位。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "The Wall Street Journal",
+      "title": "Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1",
+      "summary": "金价亚洲时段小幅走高0.2%至每盎司3736美元，油价回落缓解通胀担忧、美元与收益率走软提供支撑，但利率逆风仍在；道明证券将黄金列为2027年首选大宗商品，预计下半年表现改善。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "Barron's",
+      "title": "Trump and Xi Meet at the G20 With Their Trade Truce—and AI Tensions—on the Line",
+      "url": "https://www.barrons.com/articles/trump-xi-g20-meeting-china-trade-truce-96c25309",
+      "summary": "特朗普与习近平将在佛罗里达G20会议期间举行今年第四次会晤，距1月10日贸易休战到期仅数周；特朗普周四称美方将延长休战，但北京尚未确认，英伟达芯片经新加坡转运的指控正推动国会收紧对华先进技术限制。"
+    },
+    {
+      "published_at": "2026-12-13",
+      "source": "The Business Times",
+      "title": "Trump to host Xi for G20 dinner, with US-China trade truce extension likely on the agenda",
+      "url": "https://www.businesstimes.com.sg/international/trump-host-xi-g20-dinner-us-china-trade-truce-extension-likely-agenda",
+      "summary": "白宫周六表示，特朗普将于周二（12月15日）晚在迈阿密G20峰会结束时宴请习近平，预计讨论延长2027年1月10日到期的中美贸易休战，包括供应链中的稀土议题；这将是两人今年第四次会晤。"
+    },
+    {
+      "published_at": "2026-12-14",
       "source": "Chosun",
       "title": "U.S. and Chinese Leaders Meet Again as Trade Truce Nears Expiry",
       "url": "https://www.chosun.com/english/world-en/2026/12/14/YGXDKSFTDNALJFDH277U7ZTPRA/",
@@ -111,38 +139,10 @@
       "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
       "url": "https://www.cnbctv18.com/world/trump-and-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-a-rockier-path-for-us-china-relations-20053611.htm",
       "summary": "特朗普与习近平将在佛罗里达G20峰会后周二晚宴举行第四次会晤，1月10日到期的贸易休战与英伟达争议引发的芯片管制收紧是主要议题，白宫称预计不会有重大宣布。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Reuters",
-      "title": "Dubai ruler says he approved record $110 billion budget for 2027-2029",
-      "url": "https://www.reuters.com/world/middle-east/dubai-ruler-says-he-approved-record-110-billion-budget-2027-2029-2026-12-13/",
-      "summary": "迪拜统治者周日表示已批准2027至2029年创纪录的4035亿迪拉姆（约1100亿美元）预算，称其为迪拜历史上最大的预算。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Reuters",
-      "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports",
-      "url": "https://www.reuters.com/business/energy/exxon-approve-major-lng-plants-mozambique-papua-new-guinea-ft-reports-2026-12-13/",
-      "summary": "据英国《金融时报》周日报道，埃克森美孚将在数周内批准在莫桑比克和巴布亚新几内亚建设两座大型液化天然气工厂，两项目投资预计接近450亿美元，其中莫桑比克Rovuma项目约300亿美元、巴布亚LNG约145亿美元。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Alt Mountain",
-      "title": "Week ahead: ECB, BoE and BoJ decisions, U.S. retail sales",
-      "url": "https://altmountain.com/news/week-ahead-dec-14-2026/",
-      "summary": "英国央行、欧洲央行与日本央行将于12月17日至18日相继公布利率决议，交易员预计三家均加息25个基点，分别至4.25%、2.75%和1.50%；美国零售销售与生产者物价将于周中公布，此前美联储已一致加息至4.00%–4.25%。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "Shortstop Media",
-      "title": "Market Movers — December 13, 2026",
-      "url": "https://www.shortstopmedia.com/market-movers-december-13-2026/",
-      "summary": "油价是本周跨资产主线：布伦特原油收于每桶84.77美元、跌6%，WTI跌约6%至每桶约77美元，均为8月以来低位；COMEX 12月黄金期货收于每盎司3720.60美元、周跌约1%，强势美元与美联储加息预期抵消避险需求。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-14 07:27"
+    "updated_at": "2026-12-14 09:26"
   }
 }
