@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "published_at": "2026-12-15",
+      "source": "Chosun",
+      "title": "Global Re-Tightening Domino: U.S. Followed by Japan, U.K., Eurozone Rate Hikes Expected",
+      "url": "https://www.chosun.com/english/market-money-en/2026/12/15/IWH6MIUJINA23KHDKLCSMXTAHQ/",
+      "summary": "欧洲央行、英国央行与日本央行将于12月17–18日相继公布今年最后一次利率决议，在美国、加拿大与新西兰上周加息后，市场普遍预计欧洲央行与日本央行也将加息；若三家均加息，六大央行将在十天内连续加息，路透调查显示70位专家均预计日本央行18日将基准利率由1.25%上调至1.5%。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Straits Times",
+      "title": "Wall Street indexes fall 1% as AI concerns persist",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
+      "summary": "美股三大指数12月14日均跌逾1%，科技与AI相关股领跌，芯片股指数跌3.1%、科技板块跌2%，英伟达跌3.1%为标普500最大拖累；道指跌494.33点至48499.55点，标普500跌81.59点至6984.58点，纳指跌279.21点至23308.75点，甲骨文盘后公布业绩后涨2.6%。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Reuters",
+      "title": "Chinese sovereign wealth fund CIC says 10-year return on overseas investment exceeds target",
+      "url": "https://www.reuters.com/markets/asia/chinese-sovereign-wealth-fund-cic-says-10-year-return-overseas-investment-2026-12-14/",
+      "summary": "中国投资有限责任公司周一发布2025年年报称，截至2025年末海外投资过去十年累计年化净收益率为8.6%（美元计），高于业绩目标223个基点；总资产由上年末的1.57万亿美元增至1.81万亿美元。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Kitco",
+      "title": "Gold and silver slide as renewed Middle East attacks boost oil, fuel inflation concerns – Kitco AM Report",
+      "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-slide-renewed-middle-east-attacks-boost-oil-fuel-inflation",
+      "summary": "中东商业航运再遭袭击推高原油并加剧通胀担忧，美股周一早盘现货金报每盎司3703.70美元、跌0.70%，现货银报43.090美元、跌1.37%；WTI原油期货在每桶78美元附近，布伦特原油高于85美元，美元指数在105.5附近。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil edges higher, gold steady ahead of US inflation data",
+      "url": "https://www.moneycontrol.com/news/business/markets/commodity-corner-oil-edges-higher-gold-steady-ahead-of-us-inflation-data-14102144.html/amp",
+      "summary": "12月14日大宗商品走势分化，油价在上周五大跌后小幅回升，布伦特原油守在每桶85美元上方、WTI在78美元附近；金价持稳，现货金报每盎司3725.79美元，美国黄金期货涨0.1%至3748.10美元，投资者等待美国通胀数据以判断美联储利率路径。"
+    },
+    {
       "published_at": "2026-12-14",
       "source": "Reuters",
       "title": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
@@ -104,45 +139,10 @@
       "title": "Tech Propels Stocks Higher to Kick Off Busy Week: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/tech-propels-stocks-higher-to-kick-off-busy-week%3a-markets-wrap/92535621",
       "summary": "科技股周一推动美股走高，标普500指数纽约时间上午9:57涨0.6%、纳斯达克100指数涨逾1%，投资者等待甲骨文盘后财报与本周更多通胀数据；圣路易斯联储主席穆萨莱姆表示需要进一步加息以使通胀回到央行目标。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Asia stocks bounce, eyes on central banks and Nvidia",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
-      "summary": "亚洲股市周一反弹，日经指数涨2.0%、韩国主要指数涨1.9%、MSCI除日本外亚太指数涨0.5%，华尔街反弹令AI驱动抛售有望暂歇；本周多家央行开会，至少三家预计加息，布伦特原油期货涨0.3%至每桶85.01美元，现货金涨0.4%至每盎司3744美元。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Gold holds steady with inflation data in focus",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/",
-      "summary": "金价周一持稳，现货金在格林尼治时间01:19报每盎司3725.79美元，此前周五触及12月4日以来低点，美国黄金期货涨0.1%至3748.10美元；投资者等待美国通胀数据以判断美联储利率路径，美国生产者价格指数报告定于周二公布。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Gulf oil exports stall as Iran expands tanker strike range",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/gulf-oil-exports-stall-iran-expands-tanker-strike-range-2026-12-14/",
-      "summary": "伊朗对油轮的袭击扩大至阿曼湾更深处及阿联酋富查伊拉港附近水域，中东石油出口似已停滞；经霍尔木兹海峡的原油流量本月迄今平均约1050万桶/日，低于11月的1180万桶/日，海湾运费自年初以来涨至每桶逾30美元。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Investopedia",
-      "title": "Stock Market Today: Nasdaq, S&P 500 Jump in Early Trading as AI Stocks Soar; Micron, Oracle, Tesla Lead Tech Rally",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605",
-      "summary": "美股周一早盘走高，纳斯达克综合指数涨1.3%、标普500涨0.8%、道指涨0.2%，试图收复上周跌幅；英伟达涨约1%、特斯拉涨5%，10年期美债收益率报4.87%，低于上周五收盘的4.90%。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
-      "url": "https://www.reuters.com/business/with-markets-reeling-investors-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-2026-12-14/",
-      "summary": "AI基建仍在推进，六大科技公司今年预计投入7670亿美元、明年超1.3万亿美元（巴克莱估算）；但英伟达退守与融资难题令投资者陷入观望，CoreWeave股价已自10月纳斯达克高点近乎腰斩，市值降至250亿美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-15 07:26"
+    "updated_at": "2026-12-15 09:25"
   }
 }
