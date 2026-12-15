@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-15",
+      "source": "Reuters",
+      "title": "Asia stocks near 3-week low as Oracle offers little relief to AI worries",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/",
+      "summary": "甲骨文财报未能缓解AI繁荣可持续性担忧，亚洲股市周二走低，MSCI除日本外亚太指数跌1.4%至11月25日以来最低，日经跌0.8%、台湾股市跌1.3%、韩国KOSPI跌2.4%，美元与美债因避险需求走强，现货金持平于每盎司3682美元。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Reuters",
+      "title": "Dollar at one-year high; pressure ahead from central bank rate moves",
+      "url": "https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/",
+      "summary": "美元指数周二亚洲交易时段报105.93、为去年3月以来最高，周一已涨0.4%，美元兑日元报161.84、欧元报1.0740美元、英镑报1.28405美元，市场预计欧洲央行、英国央行与日本央行本周加息，联邦基金期货显示美联储1月27日会议加息25个基点的概率为82.7%。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Reuters",
+      "title": "Bank of Japan set to hike rates to 31-year high, signal more to come",
+      "url": "https://www.reuters.com/markets/asia/bank-japan-set-hike-rates-31-year-high-signal-more-come-2026-12-15/",
+      "summary": "日本央行预计周五将政策利率由1.25%上调至1.5%、升至1995年以来最高，并强调金融条件仍宽松、为明年进一步加息留出空间，此次加息紧随今年6月与9月的加息，间隔短于2024与2025年约每半年一次的节奏。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Reuters",
+      "title": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+      "url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/",
+      "summary": "全球供应过剩预期盖过沙特大幅减产与中东新袭击的影响，油价周二小幅下跌，布伦特原油期货截至格林尼治时间01:05跌0.81%至每桶84.09美元，WTI原油期货跌0.71%至每桶76.97美元。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil near four-month low; gold trades higher",
+      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-near-four-month-low-gold-trades-higher-14103666.html",
+      "summary": "12月15日大宗商品走势分化，油价在供应过剩担忧下徘徊于四个月低点附近，布伦特原油跌向每桶84美元、WTI在77美元附近，金价在前一交易日跌近2%后报每盎司3660美元附近，现货银在周一跌逾4%后微跌0.1%至41.91美元。"
+    },
+    {
+      "published_at": "2026-12-15",
       "source": "Chosun",
       "title": "Global Re-Tightening Domino: U.S. Followed by Japan, U.K., Eurozone Rate Hikes Expected",
       "url": "https://www.chosun.com/english/market-money-en/2026/12/15/IWH6MIUJINA23KHDKLCSMXTAHQ/",
@@ -104,45 +139,10 @@
       "title": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today’s Market",
       "url": "https://www.barrons.com/articles/stock-movers-4b141823",
       "summary": "美股周一在2026年最后一个完整交易周开局下跌，投资者等待甲骨文盘后财报以判断AI基建需求及周二通胀数据；甲骨文涨3%、英伟达跌1.9%至125.20美元、美光涨2.1%，百时美施贵宝跌8.4%为标普500表现最差成分股。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Economies.com",
-      "title": "Gold falls below $3,700 as rising oil prices reignite inflation concerns",
-      "url": "https://www.economies.com/commodities/gold-news/gold-falls-below-3-700-as-rising-oil-prices-reignite-inflation-concerns-51140",
-      "summary": "金价周一欧洲交易时段跌破每盎司3700美元，现货金跌1.25%至3684.66美元，现货银跌3.04%至42.512美元；油价回升重燃通胀担忧，美联储上周已加息25个基点至4.00%–4.25%并预计2027年再加息两次，美国年通胀率3.7%、核心通胀2.9%。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Global Banking & Finance",
-      "title": "Asia Stocks Rally as Central Banks, Nvidia Take Center Stage",
-      "url": "https://www.globalbankingandfinance.com/asia-stocks-bounce-eyes-central-banks-nvidia/",
-      "summary": "亚洲股市周一反弹，日经涨2.0%、韩国主要指数涨1.9%、MSCI除日本外亚太指数涨0.5%；欧洲央行、日本央行与英国央行本周预计各加息25个基点，布伦特原油期货涨0.3%至每桶85.01美元，10年期美债收益率报4.903%。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "The Business Times",
-      "title": "Asia stocks bounce, eyes on central banks and Nvidia",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/global-markets-asia-stocks-bounce-eyes-central-banks-and-nvidia",
-      "summary": "亚洲股市周一在华尔街反弹后走高，市场关注本周多家央行决议与英伟达相关听证；欧洲央行、日本央行与英国央行预计加息25个基点，现货金涨0.4%至每盎司3744美元。"
-    },
-    {
-      "published_at": "2026-12-13",
-      "source": "AInvest",
-      "title": "The AI Trade Has Split in Two. This Week Will Show Which Half You Own.",
-      "url": "https://www.ainvest.com/news/the-ai-trade-has-split-in-two-this-week-will-show-which-half-you-own-2612/",
-      "summary": "本周甲骨文周一盘后、美光周四公布财报，美国11月生产者价格周二、零售销售周三公布，欧洲央行与英国央行周四、日本央行周五决议；美联储12月9日加息至4.00%–4.25%，10年期美债收益率12月10日报4.92%。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Bloomberg",
-      "title": "Tech Propels Stocks Higher to Kick Off Busy Week: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/tech-propels-stocks-higher-to-kick-off-busy-week%3a-markets-wrap/92535621",
-      "summary": "科技股周一推动美股走高，标普500指数纽约时间上午9:57涨0.6%、纳斯达克100指数涨逾1%，投资者等待甲骨文盘后财报与本周更多通胀数据；圣路易斯联储主席穆萨莱姆表示需要进一步加息以使通胀回到央行目标。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-15 09:25"
+    "updated_at": "2026-12-15 11:26"
   }
 }
