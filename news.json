@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-15",
       "source": "Reuters",
+      "title": "Trading Day: S&P 500 posts lowest close since April",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-15/",
+      "summary": "美股周二全线下跌，纳指跌0.9%、标普500跌1.3%创4月以来最低收盘、道指跌1.6%，标普500全部11个板块收跌（能源跌2.4%、工业跌1.8%）；油价跌2%，布伦特与WTI创8月初以来最低收盘，金价涨1%，美元回落、美元兑日元在162.00阻力位停滞。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Bloomberg",
+      "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-set-to-drop-as-fed-hike-bets-firm:-markets-wrap/92549032",
+      "summary": "美国通胀持续的最新数据强化美联储进一步加息预期，亚洲股市周三料走低，日韩澳股指期货均指向下跌，此前标普500跌1.3%、纳斯达克100跌0.9%；英伟达周二跌3.6%至119.22美元、较10月6日纪录高点239.24美元回落50%，美国10年期国债收益率约4.83%，比特币盘中一度跌5.8%至44000美元下方。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "AP",
+      "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
+      "url": "https://www.wptf.com/2026/12/15/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady/",
+      "summary": "美股周二连续第二日下跌，标普500跌91.12点（1.3%）至6893.46点，道指跌786.04点（1.6%）至47713.51点，纳指跌0.9%至23106.43点，标普500逾80%成分股收跌；英伟达跌3.6%、市值较10月历史高点已腰斩，苹果跌1.5%、微软跌1.4%，甲骨文涨9.9%，美国10年期国债收益率降至4.83%。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Reuters",
       "title": "Fed's Williams says 'flow of data' will drive future policy decisions",
       "url": "https://www.reuters.com/business/feds-williams-says-flow-data-will-drive-future-policy-decisions-2026-12-15/",
       "summary": "纽约联储主席John Williams周二提醒，尽管他预计还会加息，但加息的幅度和时点将完全由经济走势决定，美联储行动将由数据流驱动、而非会议日历；他称上周加息25个基点的数据信号“非常明确”。"
@@ -118,31 +139,10 @@
       "title": "Dollar at one-year high; pressure ahead from central bank rate moves",
       "url": "https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/",
       "summary": "美元周二亚洲早盘守在一年高位，美元指数报105.93、为去年3月以来最高（周一涨0.4%），兑日元161.84、欧元报1.0740美元、英镑报1.28405美元；美国10年期国债收益率微跌0.4个基点至4.8512%，市场定价美联储1月27日会议加息25个基点概率82.7%。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Fed's Musalem tells CNBC that interest rates need to rise",
-      "url": "https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/",
-      "summary": "圣路易斯联储主席Alberto Musalem周一接受CNBC采访时称，美联储需在春季前继续加息以抑制通胀，金融条件尚不具限制性，预计还有几次加息；他称通胀距2%目标约1.5个百分点、持续且广泛，投资者目前预计美联储1月与3月各加息25个基点。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "US producer prices ease in November amid lower energy prices",
-      "url": "https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/",
-      "summary": "美国11月生产者价格指数环比下降0.1%（10月下修为上涨0.1%，路透调查预期下降0.2%），同比上涨5.7%、低于10月的6.3%；能源价格下跌拉低PPI，但服务成本上升显示通胀可能仍将维持高位，美联储上周已加息25个基点至4.00%–4.25%。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Investopedia",
-      "title": "5 Things Investors Need to Know About Tuesday’s Markets",
-      "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-15-2026-12377675",
-      "summary": "周二市场要点：贵金属价格上涨，金价约每盎司3723美元；油价下跌，布伦特原油跌约0.8%至每桶82.66美元；路透报道英伟达已暂停向中国交付数款AI芯片，比特币约45800美元附近交易。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-16 05:26"
+    "updated_at": "2026-12-16 07:26"
   }
 }
