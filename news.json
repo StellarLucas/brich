@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-15",
       "source": "Reuters",
+      "title": "Gold drifts higher, US inflation data on radar",
+      "url": "https://www.reuters.com/world/india/gold-drifts-higher-us-inflation-data-radar-2026-12-15/",
+      "summary": "金价周二在前一交易日跌近2%后小幅走高，现货金截至格林尼治时间03:12涨0.9%至每盎司3695.95美元，美国黄金期货涨0.8%至3717.20美元，投资者等待当日稍晚公布的美国11月生产者价格指数；现货银涨1.3%至42.47美元，铂金涨1%至1295.62美元。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Reuters",
+      "title": "China's factory output slows in November, retail sales pick up slightly",
+      "url": "https://www.reuters.com/world/chinas-factory-output-slows-november-retail-sales-pick-up-slightly-2026-12-15/",
+      "summary": "中国11月工业增加值同比增长4.6%，低于路透调查预期的5%及10月的4.8%；零售销售同比增长0.5%，略高于10月的0.4%但低于预期的0.7%；1–11月固定资产投资同比下降8.9%，降幅较1–10月的8.1%扩大，亦弱于预期的下降8.3%。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Business Times",
+      "title": "Asia stocks hit 3-week low, Oracle fails to soothe AI worries",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asia-stocks-hit-3-week-low-oracle-fails-soothe-ai-worries",
+      "summary": "甲骨文财报未能缓解AI繁荣可持续性担忧，亚洲股市周二走低，MSCI除日本外亚太指数跌2%至11月25日以来最低，日经跌0.7%、台湾股市跌2.2%、韩国KOSPI跌3.7%且SK海力士跌近5%，欧洲Stoxx 50期货跌0.7%，现货金持平于每盎司3694美元。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Reuters",
       "title": "Asia stocks near 3-week low as Oracle offers little relief to AI worries",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/",
       "summary": "甲骨文财报未能缓解AI繁荣可持续性担忧，亚洲股市周二走低，MSCI除日本外亚太指数跌1.4%至11月25日以来最低，日经跌0.8%、台湾股市跌1.3%、韩国KOSPI跌2.4%，美元与美债因避险需求走强，现货金持平于每盎司3682美元。"
@@ -118,31 +139,10 @@
       "title": "Fed's Musalem tells CNBC that interest rates need to rise",
       "url": "https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/",
       "summary": "圣路易斯联储主席穆萨莱姆周一对CNBC表示，美联储需在春季前继续加息以抑制通胀，金融条件尚未对增长形成拖累，他预计还会有几次加息；投资者目前预计美联储将在1月和3月会议各加息25个基点。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "TSX futures muted as metals losses offset oil gains; Fed concerns linger",
-      "url": "https://www.reuters.com/markets/europe/tsx-futures-muted-metals-losses-offset-oil-gains-fed-concerns-linger-2026-12-14/",
-      "summary": "加拿大蓝筹股期货周一走势平淡，标普/多伦多证交所指数12月期货涨0.07%，金属走弱抵消油价涨幅；布伦特原油期货在触及四个月低点后涨1.3%，金价跌1.2%、现货银跌2.6%，市场预计美联储1月加息25个基点的概率逾82%。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Wall Street Journal",
-      "title": "Asian Equities Rise as Tech Stocks Rebound",
-      "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd",
-      "summary": "油价与美债收益率上周五收低后风险情绪改善，亚洲股市周一走高、科技股反弹；WTI原油期货涨0.8%至每桶77.80美元，布伦特原油期货涨0.9%至85.56美元，现货金跌0.6%至每盎司3706.79美元。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Barron's",
-      "title": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today’s Market",
-      "url": "https://www.barrons.com/articles/stock-movers-4b141823",
-      "summary": "美股周一在2026年最后一个完整交易周开局下跌，投资者等待甲骨文盘后财报以判断AI基建需求及周二通胀数据；甲骨文涨3%、英伟达跌1.9%至125.20美元、美光涨2.1%，百时美施贵宝跌8.4%为标普500表现最差成分股。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-15 11:26"
+    "updated_at": "2026-12-15 13:26"
   }
 }
