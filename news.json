@@ -3,6 +3,41 @@
     {
       "published_at": "2026-12-15",
       "source": "Reuters",
+      "title": "Coinbase launches US stock 'perps' as it takes on exchange operators",
+      "url": "https://www.reuters.com/legal/government/coinbase-launches-us-stock-perps-it-takes-exchange-operators-2026-12-15/",
+      "summary": "Coinbase周二称将在其美国交易所上市部分股票与ETF的永续期货，把这一新型产品带入主流并进一步进军传统交易所领域；首批57个永续期货涵盖苹果、微软、英伟达等最大美股，以及SPDR标普500 ETF与追踪纳指100的Invesco QQQ信托。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Reuters",
+      "title": "Europe's market rally faces a 2027 stress test",
+      "url": "https://www.reuters.com/business/finance/europes-market-rally-faces-2027-stress-test-2026-12-15/",
+      "summary": "欧洲股市今年已上涨9%、标普500仅涨3%（AI涨势消退），路透采访的6位合计管理逾16万亿美元的基金经理称欧洲市场2027年面临高风险考验；经合组织预计欧元区2027年增长仅1.1%、美国增长2.4%，欧元今年已跌8%至约1.076美元。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Reuters",
+      "title": "China's crude oil storage surged in November, but may ease",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/chinas-crude-oil-storage-surged-november-may-ease-2026-12-15/",
+      "summary": "中国11月原油库存增幅为近一年最大，进口激增超过炼厂加工量提升；作为全球最大原油进口国，中国11月原油到港量为每日1224万桶，较10月增长24%、但仍较2025年11月低1.2%，后续库存是否放缓成为原油市场关键问题。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Morningstar",
+      "title": "ECB Rate Decision: What to Expect on Dec. 17",
+      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
+      "summary": "欧洲央行预计12月17日将存款利率上调25个基点至2.75%，为今年第三次加息，路透12月7–9日调查的73位经济学家一致预期此次加息；英国央行同日也被预计加息25个基点至4.25%，此前美联储12月9日已加息、瑞士央行12月10日维持0%不变。"
+    },
+    {
+      "published_at": "2026-12-14",
+      "source": "The Straits Times",
+      "title": "Wall Street indexes fall 1% as AI concerns persist",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
+      "summary": "美股三大指数12月14日均跌逾1%，科技与AI相关股领跌：道指跌494.33点（1.01%）至48499.55点，标普500跌81.59点（1.15%）至6984.58点，纳指跌279.21点（1.18%）至23308.75点；标普500今年仅涨2%，或为2022年以来最弱年度表现，标普银行指数当日跌2.3%。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Reuters",
       "title": "Oracle rises as cloud growth eases funding worries, but AI fears linger",
       "url": "https://www.reuters.com/business/oracle-rises-cloud-growth-eases-funding-worries-ai-fears-linger-2026-12-15/",
       "summary": "甲骨文周二盘前涨5.4%，投资者关注其云业务加速与AI建设融资计划更清晰，忽略合同积压订单下滑；该股今年截至上个收盘已跌约49%，若涨幅保持将增加逾160亿美元市值，公司第二财季合同积压订单由6640亿美元降至6380亿美元，自由现金流为负244亿美元。"
@@ -104,45 +139,10 @@
       "title": "Financials pull FTSE lower ahead of BoE decision",
       "url": "https://www.reuters.com/world/uk/financials-pull-ftse-lower-ahead-boe-decision-2026-12-15/",
       "summary": "伦敦主要股指周二下跌，金融股领跌，投资者在英国央行利率决议前评估英国劳动力市场数据；截至格林尼治时间10:24，富时100指数跌0.49%至10705.02点，富时250指数跌0.30%，交易员预计英国央行本周加息概率为75%（周一为80%），劳埃德银行与巴克莱各跌近2%。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Wall Street Journal",
-      "title": "U.S. Futures Rise Ahead of Inflation Data",
-      "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6",
-      "summary": "美国股指期货在通胀数据公布前上涨，布伦特原油早盘跌0.4%至每桶84.42美元，WTI原油期货跌0.1%至77.44美元；金价涨逾1%但仍低于每盎司3800美元，纽约黄金期货涨1.1%至3731.30美元，白银涨1.9%至42.90美元，铂金涨1.3%至1280.80美元。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "TSX futures advance, lifted by precious metals",
-      "url": "https://www.reuters.com/markets/europe/tsx-futures-advance-lifted-by-precious-metals-2026-12-15/",
-      "summary": "加拿大蓝筹股期货周二走高，贵金属走强提供支撑，投资者等待当日稍晚公布的美国生产者通胀数据；标普/多伦多证交所指数12月期货截至美东时间05:21涨0.4%，现货金在前一交易日大跌后反弹1.1%、现货银涨2%，布伦特原油跌约1.2%，市场定价美联储再加息25个基点的概率逾80%。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "Global investors stay bullish in December despite AI fears, BofA survey shows",
-      "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/",
-      "summary": "美国银行月度基金经理调查显示，全球投资者12月仍保持乐观，经济软着陆预期上升、股票配置增加，尽管市场担忧AI泡沫及与AI超大规模企业相关的信贷风险；调查于12月4–10日进行，161位受访者管理资产4640亿美元，59%预计美联储加息周期在2027年一季度结束、85%预计在7月前结束，做多美元成为最拥挤交易。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "Sterling steady after mixed UK employment data",
-      "url": "https://www.reuters.com/world/uk/sterling-steady-after-mixed-uk-employment-data-2026-12-15/",
-      "summary": "英镑周二一度跌至1.281美元、为2025年4月以来最低，随后企稳，最新报1.2834美元、兑欧元83.66便士；英国截至10月的三个月剔除奖金工资增长放缓至五个月最低，失业率升至4.7%（预期4.6%），市场仍定价英国央行周四加息25个基点的概率约75%。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "Reuters",
-      "title": "Trading Day: AI gloom thickens",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-14/",
-      "summary": "路透指出，欧洲央行、英国央行与日本央行本周均将公布利率决议，市场预计三家均加息25个基点，且可能已接近本轮加息尾声——市场定价显示每家明年仅再有一次25个基点加息被完全计入。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-16 01:26"
+    "updated_at": "2026-12-16 03:26"
   }
 }
