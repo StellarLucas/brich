@@ -3,6 +3,41 @@
     {
       "published_at": "2026-12-16",
       "source": "Reuters",
+      "title": "European shares at three-week low as business activity data, rate outlook weigh",
+      "url": "https://www.reuters.com/business/media-telecom/european-shares-three-week-low-business-activity-data-rate-outlook-weigh-2026-12-16/",
+      "summary": "欧洲股市周三跌至三周低位，泛欧STOXX 600指数0935 GMT跌0.55%至631.20点、为11月26日以来最低，欧元区12月综合PMI初值降至51.3打压情绪；市场普遍预计欧洲央行周四加息25个基点（今年第三次），并预计2027年6月前再加息25个基点，国防股跌1.3%、媒体股跌1.7%、奢侈品股跌2%。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Euro zone growth slows to six-month low in December but new orders, confidence improve, PMI shows",
+      "url": "https://www.reuters.com/markets/europe/euro-zone-growth-slows-six-month-low-december-new-orders-confidence-improve-pmi-2026-12-16/",
+      "summary": "欧元区12月商业活动扩张放缓至六个月低位，S&P Global综合PMI初值由11月的51.9降至51.3、低于路透调查预期的52.0，服务业PMI降至50.9、制造业PMI降至52.1；新订单增速为三个月最快、企业信心改善，路透调查显示欧洲央行周四将把存款利率上调至2.75%。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "FTSE 100 falls as HSBC slides; softer inflation trims rate hike bets",
+      "url": "https://www.reuters.com/world/uk/ftse-100-falls-hsbc-slides-softer-inflation-trims-rate-hike-bets-2026-12-16/",
+      "summary": "英国富时100指数周三1020 GMT跌0.63%至10537.63点，汇丰控股因与交通银行股权相关的会计变更将削减综合权益而跌2.3%，银行板块跌1.8%；英国11月通胀持平于3.6%、低于预期的3.7%，交易员预计英国央行周四加息概率由数据前的84%降至77%。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "UK private-sector growth slows to a crawl in December, PMI shows",
+      "url": "https://www.reuters.com/world/uk/uk-private-sector-growth-slows-crawl-december-pmi-shows-2026-12-16/",
+      "summary": "英国12月私营部门增长意外近乎停滞，S&P Global综合PMI初值由11月的53.4骤降至50.5、低于路透调查所有预测，服务业与制造业PMI分别降至50.5与51.5的六个月与九个月低位；多数受访经济学家仍预计英国央行周四加息至4.25%。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Treasury curve flattens, but economic message remains unclear",
+      "url": "https://www.reuters.com/business/treasury-curve-flattens-economic-message-remains-unclear-2026-12-16/",
+      "summary": "美国2年期与10年期国债收益率利差收窄至10个基点、为两年来最平，3个月与10年期利差仍为47个基点；路透称曲线趋平部分反映市场担忧美联储为把通胀降回2%而加息过度放缓经济，科技与AI股波动也时有推高长债避险买盘、压低长期收益率。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
       "title": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
       "url": "https://www.reuters.com/markets/europe/european-shares-slip-defence-stocks-drag-eyes-ecb-rate-decision-key-data-2026-12-16/",
       "summary": "欧洲股市周三低开，泛欧STOXX 600指数0813 GMT跌0.39%至632.24点，国防股跌1.2%拖累大盘，意法半导体因与亚马逊达成数十亿美元协议逆势涨5%；市场普遍预计欧洲央行周四加息25个基点，并预期2027年6月前再加息25个基点，投资者等待欧元区12月制造业与服务业PMI。"
@@ -104,45 +139,10 @@
       "title": "Oil prices edge higher on US inventory draw",
       "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-edge-higher-us-inventory-draw",
       "summary": "美国原油库存意外下降推动油价12月16日早盘自四个月低位反弹，布伦特期货涨0.41美元（0.49%）至每桶83.58美元，WTI涨0.26美元（0.34%）至76.34美元；截至12月11日当周美国原油库存减少143万桶，而路透调查分析师原预计增加，需求前景疲软担忧仍存。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Investopedia",
-      "title": "5 Things Investors Need to Know About Tuesday's Markets",
-      "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-15-2026-12377675",
-      "summary": "12月15日贵金属走强、金价约每盎司3723美元，布伦特原油跌约0.8%至每桶82.66美元；路透报道称英伟达已暂停向中国交付多款AI芯片，以满足美国出口要求。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
-      "summary": "亚洲股市周三大幅下跌，MSCI亚太指数跌1.9%创4月以来最低，日经与韩国KOSPI均跌逾2%、台湾股市跌3%，纳指期货跌0.74%、欧洲股指期货跌逾1%；美国11月生产者价格月率放缓但服务成本反弹，市场定价美联储明年1月加息概率81%，美元指数稳于105.80附近、接近2025年3月以来高位，布伦特原油早盘约每桶83.17美元。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Malay Mail",
-      "title": "The AI boom has an inflation problem, and the US Fed is taking notice",
-      "url": "https://www.malaymail.com/news/money/2026/12/16/the-ai-boom-has-an-inflation-problem-and-the-us-fed-is-taking-notice/247361",
-      "summary": "纽约联储主席John Williams称预计2027年还需进一步加息以应对持续高通胀，并称AI投资繁荣推高2026年增长、其供应链压力已成为通胀的持续驱动因素；美联储上周加息25个基点至4.00%–4.25%，决策者预计2027年至少再加息两次，通胀已近六年高于2%目标。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Bloomberg",
-      "title": "US Stocks Drop for Second Day on Fed, AI Concerns: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/us-stocks-drop-for-second-day-on-fed,-ai-concerns:-markets-wrap/92541958",
-      "summary": "美股周二连续第二日下跌，标普500跌1.3%、纳指100跌0.9%、道指跌1.6%，MSCI世界指数跌1.2%，美国10年期国债收益率约4.83%；比特币一度跌5.8%至44000美元下方，WTI原油跌2.2%至每桶75.85美元，现货金涨1.1%至每盎司3705.56美元，欧洲央行、英国央行与日本央行本周预计相继加息。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil near four-month low, gold steady",
-      "url": "https://www.moneycontrol.com/news/business/stocks/commodity-corner-oil-near-four-month-low-gold-steady-14104685.html",
-      "summary": "12月16日大宗商品涨跌不一，原油在四个月低位附近企稳、布伦特约每桶83美元、WTI近76美元，波斯湾出口未受油轮袭击中断；金价在每盎司3700美元附近企稳，周二上涨1%，白银跌0.8%至42.48美元，美元指数稳于105.80。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-16 17:26"
+    "updated_at": "2026-12-16 19:26"
   }
 }
