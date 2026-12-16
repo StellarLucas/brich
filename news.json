@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-16",
+      "source": "Wall Street Journal",
+      "title": "Oil Futures Rebound Amid Gulf Shipping Threats",
+      "url": "https://www.wsj.com/business/energy-oil/oil-rebounds-after-tuesdays-losses-amid-gulf-shipping-threats-da659859",
+      "summary": "油价周三反弹，波斯湾袭击升级与美国原油库存下降提供支撑，布伦特原油涨3.6%至每桶86.18美元，WTI涨3%至78.34美元；尽管反弹，布伦特本月仍跌约10%、WTI跌近5%，波斯湾流量大体稳定，主要华尔街银行与预测机构仍预计明年全球原油供应过剩。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Riskiest US junk bonds signal mounting distress, fuel broader credit fears",
+      "url": "https://www.reuters.com/legal/transactional/riskiest-us-junk-bonds-signal-mounting-distress-fuel-broader-credit-fears-2026-12-16/",
+      "summary": "美国高收益债中最危险部分陷入困境，CCC级债券相对BB级的利差上周五达1150个基点、为圣路易斯联储三年数据中最宽，最新报1138个基点；美国高收益信用利差自10月底以来扩大71个基点至周二的385个基点，投资级利差扩大15个基点至101个基点，美联储维持紧缩路径下投资者关注违约与信贷收紧风险。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Fed's Bowman says closely watching inflation for clues for next rate move",
+      "url": "https://www.reuters.com/markets/us/feds-bowman-says-closely-watching-inflation-clues-next-rate-move-2026-12-16/",
+      "summary": "美联储监管副主席Michelle Bowman周三表示，后续数据将决定她对下次政策会议的看法，货币政策并非预设路径；她称通胀仍高且比预期更持久，重要的是价格压力不要加剧或更广泛扩散，并将密切关注能源价格近期下跌能否持续并带动能源成本压力消退。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Fed survey shows CFOs expect higher inflation in 2027",
+      "url": "https://www.reuters.com/business/fed-survey-shows-cfos-expect-higher-inflation-2027-2026-12-16/",
+      "summary": "美联储周三调查显示，企业财务主管预计2027年通胀更高，约450名CFO的季度调查（11月2日至20日进行）显示企业预计明年平均提价4.4%，对经济与自身企业仍乐观但价格压力无缓解迹象；美联储新预测显示官员预计2027年再加息两到三次，通胀仅逐步放缓。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Round-the-clock US stock trading starts slow, but American market rumbles across Asia",
+      "url": "https://www.reuters.com/business/round-the-clock-us-stock-trading-starts-slow-american-market-rumbles-across-asia-2026-12-16/",
+      "summary": "美股全天候交易起步缓慢，纽约证券交易所Arca、纳斯达克等五家交易所12月6日推出后首周成交约406亿美元，与此前私人夜盘场所大体相当；延长时段成交仅占日间近万亿美元现金股票成交的0.83%，但首周已超过澳大利亚市场当周约570亿澳元（365亿美元）成交，英伟达为该时段最活跃股票、日均成交约7.5亿美元。"
+    },
+    {
+      "published_at": "2026-12-16",
       "source": "Reuters",
       "title": "US stocks inch higher with tech, longer-dated US Treasury yields up",
       "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/us-stocks-inch-higher-tech-longer-dated-us-treasury-yields",
@@ -104,45 +139,10 @@
       "title": "UnitedHealth to restructure pharmacy benefit manager as standalone unit",
       "url": "https://www.reuters.com/legal/litigation/unitedhealth-restructure-pharmacy-benefit-manager-standalone-unit-2026-12-16/",
       "summary": "联合健康集团周三表示，将把其药品福利管理业务分拆为Optum Rx旗下的独立业务，并将包括输液护理在内的专科药房业务并入名为Optum Health的部门。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Nvidia halved",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-16/",
-      "summary": "路透称本周重大政策事件集中在周四，全球市场周三仍笼罩年末低迷情绪；英伟达股价在两个多月内跌超50%、市值腰斩，亚洲股市周三跌至数月低位，华尔街期货隔夜回升；市场关注美国11月零售销售与工业生产、12月PMI初值及美联储官员Bowman讲话，货币市场预计英国央行周四加息概率仅略超70%，英国11月CPI意外持平于3.6%。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "US stock futures rise as AI trade recovers; data on tap",
-      "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
-      "summary": "美股期货周三上涨，AI股在前一交易日回调后吸引买盘，市场等待经济数据判断美联储政策路径；美东时间05:20，道指期货涨0.15%、标普500期货涨0.55%、纳指100期货涨0.96%，英伟达盘前涨1.6%、英特尔涨2.5%、美光涨3.1%，Meta与微软分别涨1.4%与0.6%；英伟达周二回吐自10月纪录高点以来一半涨幅，道指连跌五日并年内首次转跌，美国11月零售销售将于美东时间08:30公布。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
-      "summary": "亚洲股市周三大幅下跌，AI交易持久性担忧与美国利率长期维持高位预期打压风险偏好，美元走强；MSCI亚太指数跌1.9%至4月以来最低，日经与韩国KOSPI跌超2%、台湾加权跌3%，纳指期货跌0.74%、欧洲股指期货跌超1%；英伟达美股时段跌3.5%后盘后又跌1%，交易员预计美联储1月加息概率81%，美元指数报105.80、接近2025年3月初以来最高，布伦特原油早盘报每桶83.17美元、本月料跌13%。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil near four-month low, gold steady",
-      "url": "https://www.moneycontrol.com/news/business/stocks/commodity-corner-oil-near-four-month-low-gold-steady-14104685.html",
-      "summary": "大宗商品12月16日涨跌互现，原油在四个月低位附近企稳、黄金持稳；波斯湾出口未受油轮遇袭影响，布伦特原油周二跌近2%后报每桶83美元附近，WTI报76美元附近；油价回落缓和通胀推高美联储加息担忧，金价报每盎司3700美元附近，周二涨1%抹去前一日近半跌幅，白银跌0.8%至42.48美元，美元指数报105.80、接近2025年3月初以来最高。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "European shares at three-week low as business activity data, rate outlook weigh",
-      "url": "https://www.reuters.com/business/media-telecom/european-shares-three-week-low-business-activity-data-rate-outlook-weigh-2026-12-16/",
-      "summary": "欧洲股市周三跌至三周低位，泛欧STOXX 600指数0935 GMT跌0.55%至631.20点、为11月26日以来最低，欧元区12月综合PMI初值降至51.3打压情绪；市场普遍预计欧洲央行周四加息25个基点（今年第三次），并预计2027年6月前再加息25个基点，国防股跌1.3%、媒体股跌1.7%、奢侈品股跌2%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-17 03:26"
+    "updated_at": "2026-12-17 05:26"
   }
 }
