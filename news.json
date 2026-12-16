@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-16",
+      "source": "CNBC TV18",
+      "title": "Asian markets slide as US inflation fuels Fed rate hike bets",
+      "url": "https://www.cnbctv18.com/market/asian-markets-share-price-kospi-nikkei-taiex-wall-street-selloff-us-inflation-fed-rate-hike-bets-ai-stocks-20055230.htm",
+      "summary": "亚洲股市12月16日大幅下跌，美国通胀顽固推高美联储进一步加息预期，并加剧对AI数据中心建设成本的担忧；MSCI亚太指数跌1.3%，韩国KOSPI一度跌约3%，SK海力士与三星电子均跌至少2.6%，日经225跌1.79%、台湾加权跌2.92%、恒生跌1.44%，美国10年期国债收益率约4.82%。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Moneycontrol",
+      "title": "Gold falls as sticky US inflation reinforces rate-hike outlook",
+      "url": "https://www.moneycontrol.com/news/business/commodities/gold-falls-as-sticky-us-inflation-reinforces-rate-hike-outlook-14104916.html",
+      "summary": "美国通胀持续与美联储进一步加息前景打压金价，现货金12月16日一度跌0.8%至每盎司3670美元附近，回吐周二大部分涨幅，新加坡时间上午10:40跌0.5%至3681.90美元；白银跌0.9%至42.45美元，美元接近20个月高位，投资者等待当日美国零售销售数据。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "The Business Times",
+      "title": "Oil prices edge higher on US inventory draw",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-edge-higher-us-inventory-draw",
+      "summary": "美国原油库存意外下降推动油价12月16日早盘自四个月低位反弹，布伦特期货涨0.41美元（0.49%）至每桶83.58美元，WTI涨0.26美元（0.34%）至76.34美元；截至12月11日当周美国原油库存减少143万桶，而路透调查分析师原预计增加，需求前景疲软担忧仍存。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Investopedia",
+      "title": "5 Things Investors Need to Know About Tuesday's Markets",
+      "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-15-2026-12377675",
+      "summary": "12月15日贵金属走强、金价约每盎司3723美元，布伦特原油跌约0.8%至每桶82.66美元；路透报道称英伟达已暂停向中国交付多款AI芯片，以满足美国出口要求。"
+    },
+    {
+      "published_at": "2026-12-16",
       "source": "Reuters",
       "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
@@ -111,38 +139,10 @@
       "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
       "url": "https://www.cnbctv18.com/energy/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats-20055206.htm",
       "summary": "经济增长与能源需求担忧压过中东航运威胁，油价周二跌约2%至四个月低点：布伦特原油期货跌1.92美元（2.3%）至每桶82.86美元，WTI跌1.71美元（2.2%）至75.81美元；中国11月炼油量同比下降而原油进口激增，美元守在21个月高位附近。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "Global investors stay bullish in December despite AI fears, BofA survey shows",
-      "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/",
-      "summary": "美国银行12月基金经理调查显示，全球投资者仍偏乐观：59%预计经济软着陆（11月为50%）、仅4%预计硬着陆，现金持有降至3.5%的极低水平、全球股票配置升至高于均值一个标准差；两大尾部风险均为AI相关——“AI泡沫形成”35%与“AI超大规模企业信用事件”34%，59%认为美联储加息周期将在2027年一季度结束。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "Coinbase launches US stock 'perps' as it takes on exchange operators",
-      "url": "https://www.reuters.com/legal/government/coinbase-launches-us-stock-perps-it-takes-exchange-operators-2026-12-15/",
-      "summary": "Coinbase周二称将在其美国交易所上市部分股票与ETF的永续期货，把这一新型产品带入主流并进一步进军传统交易所领域；首批57个永续期货涵盖苹果、微软、英伟达等最大美股，以及SPDR标普500 ETF与追踪纳指100的Invesco QQQ信托。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "Europe's market rally faces a 2027 stress test",
-      "url": "https://www.reuters.com/business/finance/europes-market-rally-faces-2027-stress-test-2026-12-15/",
-      "summary": "欧洲股市今年已上涨9%、标普500仅涨3%（AI涨势消退），路透采访的6位合计管理逾16万亿美元的基金经理称欧洲市场2027年面临高风险考验；经合组织预计欧元区2027年增长仅1.1%、美国增长2.4%，欧元今年已跌8%至约1.076美元。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "China's crude oil storage surged in November, but may ease",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/chinas-crude-oil-storage-surged-november-may-ease-2026-12-15/",
-      "summary": "中国11月原油库存增幅为近一年最大，进口激增超过炼厂加工量提升；作为全球最大原油进口国，中国11月原油到港量为每日1224万桶，较10月增长24%、但仍较2025年11月低1.2%，后续库存是否放缓成为原油市场关键问题。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-16 11:26"
+    "updated_at": "2026-12-16 13:26"
   }
 }
