@@ -3,6 +3,48 @@
     {
       "published_at": "2026-12-16",
       "source": "Reuters",
+      "title": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
+      "url": "https://www.reuters.com/markets/europe/european-shares-slip-defence-stocks-drag-eyes-ecb-rate-decision-key-data-2026-12-16/",
+      "summary": "欧洲股市周三低开，泛欧STOXX 600指数0813 GMT跌0.39%至632.24点，国防股跌1.2%拖累大盘，意法半导体因与亚马逊达成数十亿美元协议逆势涨5%；市场普遍预计欧洲央行周四加息25个基点，并预期2027年6月前再加息25个基点，投资者等待欧元区12月制造业与服务业PMI。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Sterling slips as November inflation data dampens BoE rate hike bets",
+      "url": "https://www.reuters.com/world/uk/sterling-slips-november-inflation-data-dampens-boe-rate-hike-bets-2026-12-16/",
+      "summary": "英国11月通胀意外持平于3.6%、低于预期的3.7%，英镑周三对美元跌0.45%至1.278美元、接近2025年4月以来低位，对欧元跌0.2%至83.95便士；数据削弱英国央行本周连续第二次加息预期，但交易员仍预计周四加息25个基点概率约78%，低于数据公布前的近90%。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "UK inflation unexpectedly holds at 3.6% in November",
+      "url": "https://www.reuters.com/world/uk/uk-inflation-unexpectedly-holds-36-november-2026-12-16/",
+      "summary": "英国11月通胀意外持平于3.6%，低于路透调查预期的3.7%，数据在英国央行周四利率决议前一日公布；英国央行原希望今年通胀回到2%目标，但自2月底美伊战争推高油价以来通胀持续攀升，央行预计通胀2027年二季度升至5%附近。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+      "url": "https://www.reuters.com/business/goldman-sachs-shifts-fed-rate-hike-forecast-january-after-williams-remarks-2026-12-16/",
+      "summary": "高盛在纽约联储主席John Williams讲话后，将本轮周期最后一次美联储加息预期由3月提前至1月，与多数同行预计加息持续至3月、摩根士丹利预计持续至4月形成对比；美联储上周加息25个基点至4.00%–4.25%，Williams称通胀可能到2029年才回到2%、明年降至2.5%，交易员预计1月加息概率82%。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Bloomberg",
+      "title": "Tech Leads Rebound in Stocks as Treasuries Slip: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/tech-leads-rebound-in-stocks-as-treasuries-slip:-markets-wrap/92549032",
+      "summary": "科技股领涨带动美股期货与亚洲股市自八个月低位反弹，纳指100期货涨1%、标普500期货涨0.6%，Anthropic盘后涨约3.5%，MSCI亚太指数跌幅由近2%收窄至0.2%；比特币跌1%至45000美元下方，布伦特原油涨0.7%至每桶84美元附近，美国10年期国债收益率升2个基点至4.85%，现货金跌0.5%至每盎司3683.65美元。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Gold slips on Fed rate-hike bets",
+      "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/",
+      "summary": "美联储进一步加息预期削弱无息资产黄金吸引力，金价周三下跌；本周欧洲央行、日本央行与英国央行等多个主要央行将公布政策决议。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
       "title": "Morning Bid: Santa rally? Don't think he got the memo",
       "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-16/",
       "summary": "路透称12月市场表现低迷，周三亚洲股市再遭抛售，韩国KOSPI、台湾加权与日经领跌，亚洲午后逢低买盘使MSCI亚太指数企稳；该指数料连续第四个月下跌、年内涨幅仅剩3%，投资者因AI基础设施巨额支出回报存疑而转淡，美联储上周加息并预计明年至少再加息两次，欧洲股市料低开，市场关注英国11月CPI/PPI与12月PMI。"
@@ -97,52 +139,10 @@
       "title": "Commodity Corner: Oil near four-month low, gold steady",
       "url": "https://www.moneycontrol.com/news/business/stocks/commodity-corner-oil-near-four-month-low-gold-steady-14104685.html",
       "summary": "12月16日大宗商品涨跌不一，原油在四个月低位附近企稳、布伦特约每桶83美元、WTI近76美元，波斯湾出口未受油轮袭击中断；金价在每盎司3700美元附近企稳，周二上涨1%，白银跌0.8%至42.48美元，美元指数稳于105.80。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Bloomberg",
-      "title": "Asian Stocks Decline on Fed, AI Trade Concerns: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/asian-stocks-decline-on-fed,-ai-trade-concerns:-markets-wrap/92549032",
-      "summary": "美国通胀持续推高美联储进一步加息预期，亚洲股市周三下跌，MSCI亚太指数跌1.3%，韩国KOSPI跌2.9%、SK海力士与三星电子均跌至少2.6%，日本Topix跌2.1%；标普500期货跌0.2%、恒生期货跌1.2%，美国10年期国债收益率约4.82%，现货金跌0.2%至每盎司3692.87美元，比特币跌1.9%至44313.54美元。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Japan's exports rise in November, but surging imports weigh on trade balance",
-      "url": "https://www.reuters.com/markets/asia/japans-exports-rise-november-surging-imports-weigh-trade-balance-2026-12-16/",
-      "summary": "日本11月出口同比增长11.5%、连续第15个月增长，但低于市场预期的15.1%，半导体相关产品需求强劲；进口同比激增27.5%，贸易逆差扩大至1.22万亿日元（约75.4亿美元），远高于预期的6021亿日元逆差，高能源成本推高进口账单。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Barron's",
-      "title": "Review & Preview: Wiped Out",
-      "url": "https://www.barrons.com/articles/stocks-today-dow-erases-annual-gains-6223f9ea",
-      "summary": "美股周二三大指数全线收跌，道指跌1.6%（约785点）抹去2026年全部涨幅、年内转跌0.7%，标普500跌1.3%创4月以来最低收盘，纳指跌0.9%，标普500全部板块收跌；纽约联储主席John Williams强化鹰派信号，称明年可能需进一步收紧政策。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "OPEC+ to set output quotas when security issues resolved, Saudi Arabia says",
-      "url": "https://www.reuters.com/business/energy/opec-set-output-quotas-when-security-issues-resolved-saudi-arabia-says-2026-12-15/",
-      "summary": "沙特能源大臣Abdulaziz bin Salman周二称，OPEC+在扰乱原油出口的安全问题解决前不会设定产量配额；该组织此前表示将在2027年6月下次会议或市场条件允许时更早决定产量目标。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "BP's modest ambitions still hinge on high oil prices",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/bps-modest-ambitions-still-hinge-high-oil-prices-2026-12-15/",
-      "summary": "路透专栏称，BP新战略仍高度依赖高油价，其支出计划与回购目标基于2025年实际价格每桶70美元（约相当于2027年近80美元），布伦特目前约84美元、3月曾因伊朗战争升破118美元；BP预计将净债务等降至340亿至360亿美元，股息每年至少增长4%。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "Stellantis factory cuts put US turnaround efforts in focus",
-      "url": "https://www.reuters.com/business/autos-transportation/stellantis-factory-cuts-put-us-turnaround-efforts-focus-2026-12-15/",
-      "summary": "Jeep母公司Stellantis意外削减北美所有工厂生产计划，引发投资者、经销商与工会对其美国业务扭亏努力的担忧；消息推动该股周一下跌8%，至公司成立以来最低水平。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-16 15:26"
+    "updated_at": "2026-12-16 17:26"
   }
 }
