@@ -2,6 +2,48 @@
   "items": [
     {
       "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Morning Bid: Santa rally? Don't think he got the memo",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-16/",
+      "summary": "路透称12月市场表现低迷，周三亚洲股市再遭抛售，韩国KOSPI、台湾加权与日经领跌，亚洲午后逢低买盘使MSCI亚太指数企稳；该指数料连续第四个月下跌、年内涨幅仅剩3%，投资者因AI基础设施巨额支出回报存疑而转淡，美联储上周加息并预计明年至少再加息两次，欧洲股市料低开，市场关注英国11月CPI/PPI与12月PMI。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "India business growth hits 7-month high, but confidence dips, PMI shows",
+      "url": "https://www.reuters.com/markets/asia/india-business-growth-hits-7-month-high-confidence-dips-pmi-shows-2026-12-16/",
+      "summary": "汇丰/S&P Global印度12月综合PMI初值升至58.2，高于11月的56.6与路透调查预期的56.5，创七个月高点；服务业PMI升至57.6创5月以来最高，制造业PMI升至56.5创2月以来最强，但招聘仍温和、企业信心不及11月。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Wall Street Journal",
+      "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
+      "url": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8",
+      "summary": "科技股与通胀担忧下，道指与纳指抹去2026年全部涨幅；WSJ美元指数升至2025年3月以来最高，金价涨1.33%至每盎司3716.10美元，布伦特原油跌1.9%至每桶83.17美元。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Dollar holds ground as traders brace for more rate rises",
+      "url": "https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/",
+      "summary": "美元周三亚洲早盘守在21个月高位，美元指数报105.80、接近2025年3月5日以来最高，生产者价格走软未能削弱美联储明年1月加息预期，联邦基金期货显示1月26–27日会议加息25个基点概率81.5%；欧元与英镑分别报1.0759与1.2839，均创逾一年半低位，澳元跌0.2%至0.6424，新西兰元跌0.1%至0.5359，比特币跌2.1%至44258.64美元。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Japan Dec manufacturing activity hits four-month high, PMI shows",
+      "url": "https://www.reuters.com/business/japan-dec-manufacturing-activity-hits-four-month-high-pmi-shows-2026-12-16/",
+      "summary": "S&P Global日本12月制造业PMI初值升至54.8，高于11月的53.6，创8月以来最高，产出与新订单走强；服务业PMI初值升至52.7，高于11月的50.9，创3月以来最高。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Reuters",
+      "title": "Global investors stay bullish in December despite AI fears, BofA survey shows",
+      "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/",
+      "summary": "美国银行12月全球基金经理调查显示，161名受访者管理资产4640亿美元，12月4–10日受访期间全球投资者仍偏多，经济软着陆预期上升、股票配置增至高于常态一个标准差，尽管存在AI泡沫与AI超大规模企业信贷风险担忧；做多美元自1月23日以来首次成为最拥挤交易，10年期美债收益率需达5.7%才足以引发股债轮动。"
+    },
+    {
+      "published_at": "2026-12-16",
       "source": "CNBC TV18",
       "title": "Asian markets slide as US inflation fuels Fed rate hike bets",
       "url": "https://www.cnbctv18.com/market/asian-markets-share-price-kospi-nikkei-taiex-wall-street-selloff-us-inflation-fed-rate-hike-bets-ai-stocks-20055230.htm",
@@ -97,52 +139,10 @@
       "title": "Stellantis factory cuts put US turnaround efforts in focus",
       "url": "https://www.reuters.com/business/autos-transportation/stellantis-factory-cuts-put-us-turnaround-efforts-focus-2026-12-15/",
       "summary": "Jeep母公司Stellantis意外削减北美所有工厂生产计划，引发投资者、经销商与工会对其美国业务扭亏努力的担忧；消息推动该股周一下跌8%，至公司成立以来最低水平。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "Trading Day: S&P 500 posts lowest close since April",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-15/",
-      "summary": "美股周二全线下跌，纳指跌0.9%、标普500跌1.3%创4月以来最低收盘、道指跌1.6%，标普500全部11个板块收跌（能源跌2.4%、工业跌1.8%）；油价跌2%，布伦特与WTI创8月初以来最低收盘，金价涨1%，美元回落、美元兑日元在162.00阻力位停滞。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "AP",
-      "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
-      "url": "https://www.wptf.com/2026/12/15/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady/",
-      "summary": "美股周二连续第二日下跌，标普500跌91.12点（1.3%）至6893.46点，道指跌786.04点（1.6%）至47713.51点，纳指跌0.9%至23106.43点，标普500逾80%成分股收跌；英伟达跌3.6%、市值较10月历史高点已腰斩，苹果跌1.5%、微软跌1.4%，甲骨文涨9.9%，美国10年期国债收益率降至4.83%。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "Fed's Williams says 'flow of data' will drive future policy decisions",
-      "url": "https://www.reuters.com/business/feds-williams-says-flow-data-will-drive-future-policy-decisions-2026-12-15/",
-      "summary": "纽约联储主席John Williams周二提醒，尽管他预计还会加息，但加息的幅度和时点将完全由经济走势决定，美联储行动将由数据流驱动、而非会议日历；他称上周加息25个基点的数据信号“非常明确”。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "Fed's Williams says 'some further tightening' of US monetary policy likely",
-      "url": "https://www.reuters.com/business/feds-williams-says-some-further-tightening-us-monetary-policy-likely-2026-12-15/",
-      "summary": "纽约联储主席John Williams周二称，明年可能需要进一步收紧货币政策以把通胀降回目标，未说明下次加息时点与幅度；美联储上周已加息25个基点至4.00%–4.25%，Williams预计通胀要到2029年才回落至2%、明年降至2.5%，今年经济增长2.75%–3.00%、2027年约2.5%。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "IMF set to approve fresh funding for Ukraine on December 22",
-      "url": "https://www.reuters.com/markets/funds/imf-set-approve-fresh-funding-ukraine-december-22-2026-12-15/",
-      "summary": "知情人士称，国际货币基金组织预计12月22日执行董事会批准向乌克兰拨付新一期资金，批准后乌克兰可获得约16亿美元、该81亿美元四年期贷款计划累计拨付将达39亿美元；IMF估计乌克兰未来两年融资缺口逾500亿美元。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "CNBC TV18",
-      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
-      "url": "https://www.cnbctv18.com/energy/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats-20055206.htm",
-      "summary": "经济增长与能源需求担忧压过中东航运威胁，油价周二跌约2%至四个月低点：布伦特原油期货跌1.92美元（2.3%）至每桶82.86美元，WTI跌1.71美元（2.2%）至75.81美元；中国11月炼油量同比下降而原油进口激增，美元守在21个月高位附近。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-16 13:26"
+    "updated_at": "2026-12-16 15:26"
   }
 }
