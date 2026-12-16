@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Trading Day: Stocks bounce back, dollar surges",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-16/",
+      "summary": "美股周三反弹，道指涨0.4%、标普500涨1.2%、纳指涨1.5%，科技板块涨2.5%，英伟达涨3.4%、闪迪涨12%、AMD涨9%；美元涨0.8%至21个月新高，欧元跌至去年3月以来最低，美元兑日元升破162，美国长端收益率升6个基点，油价涨3%、金价跌2%，高盛美国金融条件指数升至去年4月以来最高。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+      "url": "https://www.reuters.com/world/asia-pacific/japan-australia-drive-asia-pe-revival-with-surge-take-private-deals-2026-12-16/",
+      "summary": "日本与澳大利亚上市公司收购推动亚洲私募股权交易强劲复苏，全球收购基金追逐估值偏低标的；LSEG数据显示，截至12月15日亚洲私募股权参与的上市公司交易达526亿美元、同比增20%、为五年来最高，私募股权参与的并购总额达1830亿美元、同比增23%，有望创历史第二高。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Goldman, Apollo in talks for Anthropic's $17 billion chip financing, Bloomberg News reports",
+      "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
+      "summary": "彭博新闻周三援引知情人士报道，Anthropic正与贷款机构洽谈筹集约170亿美元用于购买英伟达芯片，高盛、Apollo Global Management与黑石参与安排该交易。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
+      "url": "https://www.reuters.com/business/finance/wall-st-brokerages-expect-fed-raise-rates-2027-inflation-persists-2026-12-16/",
+      "summary": "多家全球券商预计美联储2027年至少再加息两次、每次25个基点，多数预计1月即加息；美联储上周12月会议加息25个基点，主席Kevin Warsh称通胀仍过高，交易员预计1月加息概率80%，富国与摩根士丹利预计2027年累计加息75个基点至4.75%-5.00%，美银与德银预计加息50个基点。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Stellantis delays some payments to suppliers, Bloomberg News reports",
+      "url": "https://www.reuters.com/markets/europe/stellantis-delays-some-payments-suppliers-bloomberg-news-reports-2026-12-16/",
+      "summary": "彭博新闻周三援引知情人士报道，Stellantis将至少四家供应商的部分年末付款推迟至2027年，其米兰上市股票跌11%、2026年累计跌超70%；公司要求部分供应商延长付款期限，其中一笔超过5000万欧元（5351万美元）的结算推迟至2027年初。"
+    },
+    {
+      "published_at": "2026-12-16",
       "source": "Wall Street Journal",
       "title": "Oil Futures Rebound Amid Gulf Shipping Threats",
       "url": "https://www.wsj.com/business/energy-oil/oil-rebounds-after-tuesdays-losses-amid-gulf-shipping-threats-da659859",
@@ -104,45 +139,10 @@
       "title": "US business activity slows sharply as factory output contracts, survey shows",
       "url": "https://www.reuters.com/business/us-business-activity-slows-sharply-factory-output-contracts-survey-shows-2026-12-16/",
       "summary": "美国12月商业活动大幅放缓，S&P Global综合PMI初值降至51.3、为3月以来最低，制造业PMI降至52.2，工厂产出指数跌至49.2、为2025年5月以来首次收缩，服务业PMI降至51.7，新订单指数降至52.8，投入价格指数升至62.1。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "US retail sales unchanged in November as expected",
-      "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/",
-      "summary": "美国11月零售销售环比持平、符合预期，汽油价格下跌拖累加油站收入并抵消其他领域强劲增长，10月数据上修为增长0.3%；剔除汽车、汽油、建材和餐饮的核心零售销售11月增长0.7%，高于经济学家预期的0.4%，10月下修为增长0.4%。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Fed rate cuts in 2027 may be extremely under-priced: McGeever",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/fed-rate-cuts-2027-may-be-extremely-under-priced-mcgeever-2026-12-16/",
-      "summary": "路透专栏称，企业盈利增速预计约16%，路透调查共识预计标普500指数明年底约8150点、较11月底调查时高12%，但本周该指数跌破7000点至4月以来最低，部分华尔街大行股价自峰值跌30%，费城半导体指数跌40%，英伟达市值在约两个月内腰斩。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Kitco",
-      "title": "Oil prices rise more than 1% but remain near four-month lows",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/oil-prices-rise-more-1-remain-near-four-month-lows",
-      "summary": "油价周三收复部分失地但仍接近四个月低位，布伦特原油期货1226 GMT涨1.54美元或1.85%至每桶84.71美元，WTI涨1.26美元或1.66%至77.34美元；美国截至12月11日当周原油库存意外减少143万桶，汽油与馏分油库存分别增加49.5万桶与25.5万桶。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "World stocks wobble as Santa rally hopes fade, dollar shines",
-      "url": "https://live.euronext.com/en/financial-news/world-stocks-wobble-santa-rally-hopes-fade-dollar-shines",
-      "summary": "全球股市周三停留在4月以来最低水平附近，AI交易担忧与2027年美国加息前景推动资金涌向债券与美元，欧洲股市跌0.7%，MSCI亚太指数盘中跌2%后收跌0.3%，美元指数升至106.34、为2025年3月以来最高，交易员预计美联储1月加息概率81%，布伦特原油涨1.3%至每桶84美元附近。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "UnitedHealth to restructure pharmacy benefit manager as standalone unit",
-      "url": "https://www.reuters.com/legal/litigation/unitedhealth-restructure-pharmacy-benefit-manager-standalone-unit-2026-12-16/",
-      "summary": "联合健康集团周三表示，将把其药品福利管理业务分拆为Optum Rx旗下的独立业务，并将包括输液护理在内的专科药房业务并入名为Optum Health的部门。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-17 05:26"
+    "updated_at": "2026-12-17 07:26"
   }
 }
