@@ -604,7 +604,7 @@
       "verdict": "无 q50 结论",
       "verdict_reason": "不在 q50 名单，未做五层否决筛查。",
       "watch": "待核",
-      "weight_pct": 12.2,
+      "weight_pct": 12.1,
       "yield": null,
       "yield_live": 2.53,
       "yield_note": "股息率 = 过去 3 年平均每股分红 / 现价（2026-12-08 用户定）"
@@ -822,14 +822,14 @@
       "cashflow_flag": "unknown",
       "code": "GOOGL",
       "currency": "USD",
-      "current_price": 262.57,
+      "current_price": 263.58,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "下次派息：季度股息每股 0.22 美元，12 月 14 日派发",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": -1.51,
+      "day_change_pct": 0.38,
       "dps_3y_avg": 0.88,
       "dps_history": [
         {
@@ -851,24 +851,24 @@
       "in_q50": false,
       "industry": "美股 · 互联网",
       "low_52w": 262.51,
-      "market_value": 2100.56,
-      "market_value_cny": 14096.86,
+      "market_value": 2108.64,
+      "market_value_cny": 14149.19,
       "moat": "宽",
       "name": "谷歌 Alphabet",
       "next_dividend": "下次派息：季度股息每股 0.22 美元，2026 年 12 月 7 日已除息、12 月 14 日派发；下一季预计 2027 年 3 月除息",
       "next_event": "下次派息：季度股息每股 0.22 美元，2026 年 12 月 7 日已除息、12 月 14 日派发",
-      "pnl_amount": -171.44,
-      "prev_close": 266.59,
+      "pnl_amount": -163.36,
+      "prev_close": 262.57,
       "price_30d": [],
-      "return_pct": -7.55,
+      "return_pct": -7.19,
       "sell_warning": {
         "reason": "",
         "triggered": false
       },
       "shares": 8,
       "verdict": "未筛查",
-      "weight_pct": 22.8,
-      "yield_live": 0.34
+      "weight_pct": 22.9,
+      "yield_live": 0.33
     },
     {
       "annual_dps": {
@@ -880,14 +880,14 @@
       "cashflow_flag": "unknown",
       "code": "NVDA",
       "currency": "USD",
-      "current_price": 119.22,
+      "current_price": 120.035,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "下次派息：季度股息每股 0.25 美元，12 月 23 日派发",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": -3.56,
+      "day_change_pct": 0.68,
       "dps_3y_avg": 1.0,
       "dps_history": [
         {
@@ -909,16 +909,16 @@
       "in_q50": false,
       "industry": "美股 · 芯片",
       "low_52w": 124.25,
-      "market_value": 1192.2,
-      "market_value_cny": 8000.85,
+      "market_value": 1200.35,
+      "market_value_cny": 8054.47,
       "moat": "宽",
       "name": "英伟达 NVIDIA",
       "next_dividend": "下次派息：季度股息每股 0.25 美元，2026 年 12 月 2 日已除息、12 月 23 日派发；下一季预计 2027 年 3 月除息",
       "next_event": "下次派息：季度股息每股 0.25 美元，2026 年 12 月 2 日已除息、12 月 23 日派发",
-      "pnl_amount": -407.8,
-      "prev_close": 123.62,
+      "pnl_amount": -399.65,
+      "prev_close": 119.22,
       "price_30d": [],
-      "return_pct": -25.49,
+      "return_pct": -24.98,
       "sell_warning": {
         "reason": "",
         "triggered": false
@@ -926,7 +926,7 @@
       "shares": 10,
       "verdict": "未筛查",
       "weight_pct": 13.0,
-      "yield_live": 0.84
+      "yield_live": 0.83
     },
     {
       "annual_dps": {
@@ -938,14 +938,14 @@
       "cashflow_flag": "unknown",
       "code": "SNDK",
       "currency": "USD",
-      "current_price": 82.25,
+      "current_price": 88.64,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "暂无派息",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": -4.58,
+      "day_change_pct": 7.77,
       "dps_3y_avg": 0,
       "dps_history": [],
       "dps_ttm": 0,
@@ -954,23 +954,23 @@
       "in_q50": false,
       "industry": "美股 · 存储芯片",
       "low_52w": 24.94,
-      "market_value": 82.25,
-      "market_value_cny": 551.98,
+      "market_value": 88.64,
+      "market_value_cny": 594.78,
       "moat": "窄",
       "name": "闪迪 SanDisk",
       "next_dividend": "下次派息：暂无派息记录（未实施分红）",
       "next_event": "下次派息：暂无派息记录（未实施分红）",
-      "pnl_amount": -12.75,
-      "prev_close": 86.2,
+      "pnl_amount": -6.36,
+      "prev_close": 82.25,
       "price_30d": [],
-      "return_pct": -13.42,
+      "return_pct": -6.69,
       "sell_warning": {
         "reason": "",
         "triggered": false
       },
       "shares": 1,
       "verdict": "未筛查",
-      "weight_pct": 0.9,
+      "weight_pct": 1.0,
       "yield_live": 0
     },
     {
@@ -983,14 +983,14 @@
       "cashflow_flag": "unknown",
       "code": "03033",
       "currency": "HKD",
-      "current_price": 3.48,
+      "current_price": 3.484,
       "daily_check": {
         "logic": "港股进攻仓（恒生科技指数，不按股息标准考核）",
         "next_event": "ETF 不派息",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": -1.136,
+      "day_change_pct": -1.023,
       "dps_3y_avg": 0,
       "dps_history": [],
       "dps_ttm": 0,
@@ -999,16 +999,16 @@
       "in_q50": false,
       "industry": "港股 · 科技ETF",
       "low_52w": 3.3,
-      "market_value": 7656.0,
-      "market_value_cny": 6559.91,
+      "market_value": 7664.8,
+      "market_value_cny": 6566.49,
       "moat": "—",
       "name": "南方恒生科技ETF",
       "next_dividend": "下次派息：ETF 不派息（收益累积于净值）",
       "next_event": "下次派息：ETF 不派息（收益累积于净值）",
-      "pnl_amount": -1804.0,
+      "pnl_amount": -1795.2,
       "prev_close": 3.52,
       "price_30d": [],
-      "return_pct": -19.07,
+      "return_pct": -18.98,
       "sell_warning": {
         "reason": "",
         "triggered": false
@@ -1022,19 +1022,19 @@
   "meta": {
     "buy_date": "2026-12-08",
     "buy_price_note": "成本由用户 2026-12-08 告知：中国平安 53.62、招商银行 41.90、博士眼镜 18.80、中国海油 30.10；平安银行、东阿阿胶已移出",
-    "data_date": "2026-12-16",
-    "market_closed": true,
+    "data_date": "2026-12-17",
+    "market_closed": false,
     "schema_version": 3,
     "update_note": "现价/实时股息率/浮盈亏/波段每天 06/12/18/00 + 10:00/14:00 盘中快照更新；DPS/估值/基本面体检每天 18:00 更新一次；price_30d 为最近 30 个交易日收盘价（601318/600036/600938 来自 prices.db 前复权，300622 来自新浪前复权 K 线），每天随更新滚动",
-    "updated_at": "2026-12-16 22:06"
+    "updated_at": "2026-12-17 02:06"
   },
   "totals": {
-    "fx_usdcny": 6.711,
-    "fx_hkdcny": 0.8568319495,
-    "total_cost_cny": 69252.17,
-    "total_market_value_cny": 61718.6,
-    "pnl_cny": -7533.57,
-    "pnl_pct": -10.88,
+    "fx_usdcny": 6.7101,
+    "fx_hkdcny": 0.8567071604,
+    "total_cost_cny": 69247.42,
+    "total_market_value_cny": 61873.93,
+    "pnl_cny": -7373.49,
+    "pnl_pct": -10.65,
     "note": "美股按实时美元/人民币汇率折算；成本为用户亲告成本价×股数"
   },
   "alerts": [
@@ -1048,13 +1048,7 @@
       "level": "关注",
       "name": "英伟达 NVIDIA",
       "code": "NVDA",
-      "text": "最近交易日跌 -3.56%，但清仓规则未触发（分红与股息率均未触发），不动。"
-    },
-    {
-      "level": "关注",
-      "name": "闪迪 SanDisk",
-      "code": "SNDK",
-      "text": "最近交易日跌 -4.58%，但清仓规则未触发（分红与股息率均未触发），不动。"
+      "text": "浮亏 -25.0%，改主意条款未触发，继续持有观察。"
     },
     {
       "level": "进",
@@ -1108,6 +1102,12 @@
       "level": "持有",
       "name": "谷歌 Alphabet",
       "code": "GOOGL",
+      "text": "无触发，持有。"
+    },
+    {
+      "level": "持有",
+      "name": "闪迪 SanDisk",
+      "code": "SNDK",
       "text": "无触发，持有。"
     },
     {
