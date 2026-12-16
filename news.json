@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
+      "summary": "亚洲股市周三大幅下跌，MSCI亚太指数跌1.9%创4月以来最低，日经与韩国KOSPI均跌逾2%、台湾股市跌3%，纳指期货跌0.74%、欧洲股指期货跌逾1%；美国11月生产者价格月率放缓但服务成本反弹，市场定价美联储明年1月加息概率81%，美元指数稳于105.80附近、接近2025年3月以来高位，布伦特原油早盘约每桶83.17美元。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Malay Mail",
+      "title": "The AI boom has an inflation problem, and the US Fed is taking notice",
+      "url": "https://www.malaymail.com/news/money/2026/12/16/the-ai-boom-has-an-inflation-problem-and-the-us-fed-is-taking-notice/247361",
+      "summary": "纽约联储主席John Williams称预计2027年还需进一步加息以应对持续高通胀，并称AI投资繁荣推高2026年增长、其供应链压力已成为通胀的持续驱动因素；美联储上周加息25个基点至4.00%–4.25%，决策者预计2027年至少再加息两次，通胀已近六年高于2%目标。"
+    },
+    {
+      "published_at": "2026-12-15",
+      "source": "Bloomberg",
+      "title": "US Stocks Drop for Second Day on Fed, AI Concerns: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/us-stocks-drop-for-second-day-on-fed,-ai-concerns:-markets-wrap/92541958",
+      "summary": "美股周二连续第二日下跌，标普500跌1.3%、纳指100跌0.9%、道指跌1.6%，MSCI世界指数跌1.2%，美国10年期国债收益率约4.83%；比特币一度跌5.8%至44000美元下方，WTI原油跌2.2%至每桶75.85美元，现货金涨1.1%至每盎司3705.56美元，欧洲央行、英国央行与日本央行本周预计相继加息。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil near four-month low, gold steady",
+      "url": "https://www.moneycontrol.com/news/business/stocks/commodity-corner-oil-near-four-month-low-gold-steady-14104685.html",
+      "summary": "12月16日大宗商品涨跌不一，原油在四个月低位附近企稳、布伦特约每桶83美元、WTI近76美元，波斯湾出口未受油轮袭击中断；金价在每盎司3700美元附近企稳，周二上涨1%，白银跌0.8%至42.48美元，美元指数稳于105.80。"
+    },
+    {
+      "published_at": "2026-12-16",
       "source": "Bloomberg",
       "title": "Asian Stocks Decline on Fed, AI Trade Concerns: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/asian-stocks-decline-on-fed,-ai-trade-concerns:-markets-wrap/92549032",
@@ -111,38 +139,10 @@
       "title": "China's crude oil storage surged in November, but may ease",
       "url": "https://www.reuters.com/commentary/reuters-open-interest/chinas-crude-oil-storage-surged-november-may-ease-2026-12-15/",
       "summary": "中国11月原油库存增幅为近一年最大，进口激增超过炼厂加工量提升；作为全球最大原油进口国，中国11月原油到港量为每日1224万桶，较10月增长24%、但仍较2025年11月低1.2%，后续库存是否放缓成为原油市场关键问题。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Morningstar",
-      "title": "ECB Rate Decision: What to Expect on Dec. 17",
-      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
-      "summary": "欧洲央行预计12月17日将存款利率上调25个基点至2.75%，为今年第三次加息，路透12月7–9日调查的73位经济学家一致预期此次加息；英国央行同日也被预计加息25个基点至4.25%，此前美联储12月9日已加息、瑞士央行12月10日维持0%不变。"
-    },
-    {
-      "published_at": "2026-12-14",
-      "source": "The Straits Times",
-      "title": "Wall Street indexes fall 1% as AI concerns persist",
-      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
-      "summary": "美股三大指数12月14日均跌逾1%，科技与AI相关股领跌：道指跌494.33点（1.01%）至48499.55点，标普500跌81.59点（1.15%）至6984.58点，纳指跌279.21点（1.18%）至23308.75点；标普500今年仅涨2%，或为2022年以来最弱年度表现，标普银行指数当日跌2.3%。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "Oracle rises as cloud growth eases funding worries, but AI fears linger",
-      "url": "https://www.reuters.com/business/oracle-rises-cloud-growth-eases-funding-worries-ai-fears-linger-2026-12-15/",
-      "summary": "甲骨文周二盘前涨5.4%，投资者关注其云业务加速与AI建设融资计划更清晰，忽略合同积压订单下滑；该股今年截至上个收盘已跌约49%，若涨幅保持将增加逾160亿美元市值，公司第二财季合同积压订单由6640亿美元降至6380亿美元，自由现金流为负244亿美元。"
-    },
-    {
-      "published_at": "2026-12-15",
-      "source": "Reuters",
-      "title": "Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips",
-      "url": "https://www.reuters.com/legal/litigation/republican-lawmaker-urges-trump-administration-extend-crackdown-chinese-access-2026-12-15/",
-      "summary": "美国众议院中国问题特别委员会主席、共和党议员John Moolenaar敦促特朗普政府进一步限制中国获取美国AI芯片，称商务部应扩大限制；背景是美新当局调查前英伟达大客户Megaspeed涉嫌向中国走私先进AI芯片，商务部长Lutnick定于周四接受参议员质询。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-16 09:26"
+    "updated_at": "2026-12-16 11:26"
   }
 }
