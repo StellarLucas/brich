@@ -3,6 +3,34 @@
     {
       "published_at": "2026-12-17",
       "source": "Reuters",
+      "title": "US bank stocks endure worst rout in decades as pitfalls multiply",
+      "url": "https://www.reuters.com/business/finance/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply-2026-12-17/",
+      "summary": "美国银行股刚经历至少二十年来最长的连跌：区域银行ETF（KRE）与银行ETF（KBE）截至周二收盘连跌12个交易日，为2005、2006年设立以来首次，摩根大通、美国银行、摩根士丹利与高盛等大行股价均较近期高点跌超20%；美联储上周加息25个基点，交易员预计2027年至少再加息两次，标普500金融股2027年盈利预期增速由2026年的17.7%降至7.5%。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Investor's Business Daily",
+      "title": "Stock Market Today: Dow Jumps 750 Points As Lutnick Testifies; Chip, AI Stocks Lead (Live Coverage)",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/",
+      "summary": "美股周四涨势扩大，道指涨超750点、近1.6%，标普500涨2.2%，纳斯达克综合指数涨超2.9%，芯片股领涨；商务部长卢特尼克就对华先进芯片出口管制在参议院作证，美光在盘后业绩前涨3%，高盛、卡特彼勒、微软、Alphabet与英伟达领涨道指成分股。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Barron's",
+      "title": "Nvidia, Micron, Moderna, Accenture, Lennar, and More Stocks That Explain Today’s Market",
+      "url": "https://www.barrons.com/articles/stock-movers-e5e589f8",
+      "summary": "英伟达周四涨8.4%，彭博报道AI实验室Anthropic计划举债170亿美元购买其芯片；美光在盘后业绩前涨1.8%至816.26美元，Moderna因与默克合作的膀胱癌疫苗中期试验显示前景跳涨11%，埃森哲因第二财季指引弱于预期跌2.7%，住宅建筑商Lennar因业绩大幅不及预期跌6.3%。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "FXStreet",
+      "title": "Fed's Goolsbee: AI-related price pressure overheating must be watched",
+      "url": "https://www.fxstreet.com/news/feds-goolsbee-ai-related-price-pressure-overheating-must-be-watched-202612171350",
+      "summary": "芝加哥联储主席古尔斯比周四在CNBC表示，通胀驱动正从能源与关税的供应冲击转向需求过热，科技产品价格上涨显示AI投资的影响，AI相关价格压力过热必须密切关注，加息路径的陡峭程度将由通胀决定；讲话后美元指数当日跌0.38%至106.18。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
       "title": "Micron plans $25 billion US chip packaging site in New York",
       "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
       "summary": "美光科技周四宣布将在纽约州马西投资250亿美元，建设其首个美国先进封装工厂，用于未来的高带宽内存（HBM）产品。"
@@ -111,38 +139,10 @@
       "title": "NQ: Nasdaq Futures Jump 1% as Blockbuster AI Deals Revive Wall Street's December Rally",
       "url": "https://www.tradingview.com/news/tradingview:2e6f176af094b:0-nq-nasdaq-futures-jump-1-as-blockbuster-ai-deals-revive-wall-street-s-december-rally/",
       "summary": "纳斯达克100指数期货周四早盘涨约0.95%至1%，标普500期货涨0.6%、道指期货涨0.3%，延续周三科技股领涨的反弹；纳斯达克综合指数周三涨1.5%至23449点，标普500涨1.2%，道指涨203点、即0.4%，至47916点，终结五连跌；欧洲央行与英国央行周四公布利率决定，日本央行周五跟进。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Morning Bid: Four central banks, three growth scares, but few nervous doves",
-      "url": "https://www.reuters.com/business/retail-consumer/global-markets-view-europe-2026-12-17/",
-      "summary": "未来24小时料有四家央行加息：台湾央行料加息12.5个基点至全球金融危机以来最高，随后英国央行与欧洲央行各加息25个基点，周五日本央行加息将使基准利率升至31年最高；欧元微涨0.1%至1.0680美元，英镑涨0.1%至1.2767美元，日元持平于162.13，美元指数跌0.1%至106.47、从21个月高位回落；MSCI亚太（日本除外）指数涨1.2%，台股涨3.6%，日经225涨2.7%，标普500电子迷你期货涨0.5%，欧洲股指期货早盘涨0.9%。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "TradingView",
-      "title": "SXXP: STOXX 600 Hits Three-Week Low as Growth Fears Mount Ahead of ECB Rate Decision",
-      "url": "https://www.tradingview.com/news/tradingview:d495e24e9094b:0-sxxp-stoxx-600-hits-three-week-low-as-growth-fears-mount-ahead-of-ecb-rate-decision/",
-      "summary": "泛欧STOXX 600周三跌0.9%至629.03点、为11月26日以来最低，连跌第五个交易日，投资者在欧洲央行决策前减持股票；欧元区12月综合PMI初值降至51.3、为六个月最慢扩张，欧洲奢侈品板块跌3.1%至四年低位；欧洲央行料将存款利率上调25个基点至2.75%、为今年第三次加息，英国央行加息至4.25%的概率近80%。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "European shares slide as soft eurozone PMI data adds to growth fears",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears",
-      "summary": "欧洲基准股指周三收于三周低位、连跌第五个交易日，欧元区商业活动数据疲软加剧增长担忧，欧洲央行料将加息；Stoxx 600跌0.9%至629.03点，欧元区12月综合PMI初值降至51.3，法国下行加深、德国动能减弱；瑞典央行维持利率不变并暗示2027年初再加息可能性降低，奢侈品股跌3.1%至四年低位，军工股跌2.7%，汽车股跌2.2%。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
-      "url": "https://www.reuters.com/world/india/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook-2026-12-17/",
-      "summary": "金价周四从前一交易日触及的两周低位反弹，逢低买盘出现，投资者评估美联储官员言论以判断美国利率前景；现货金0300 GMT涨0.5%至每盎司3676.06美元，周三触及12月2日以来最低，美国黄金期货涨1.6%至3695.40美元，交易员预计1月加息概率80%，现货银涨0.8%至42.74美元，铂金涨1.2%至1306.68美元，钯金涨1.5%至895.83美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-17 23:26"
+    "updated_at": "2026-12-18 01:26"
   }
 }
