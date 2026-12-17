@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-17",
       "source": "Reuters",
+      "title": "Morning Bid: Four central banks, three growth scares, but few nervous doves",
+      "url": "https://www.reuters.com/business/retail-consumer/global-markets-view-europe-2026-12-17/",
+      "summary": "未来24小时料有四家央行加息：台湾央行料加息12.5个基点至全球金融危机以来最高，随后英国央行与欧洲央行各加息25个基点，周五日本央行加息将使基准利率升至31年最高；欧元微涨0.1%至1.0680美元，英镑涨0.1%至1.2767美元，日元持平于162.13，美元指数跌0.1%至106.47、从21个月高位回落；MSCI亚太（日本除外）指数涨1.2%，台股涨3.6%，日经225涨2.7%，标普500电子迷你期货涨0.5%，欧洲股指期货早盘涨0.9%。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "TradingView",
+      "title": "SXXP: STOXX 600 Hits Three-Week Low as Growth Fears Mount Ahead of ECB Rate Decision",
+      "url": "https://www.tradingview.com/news/tradingview:d495e24e9094b:0-sxxp-stoxx-600-hits-three-week-low-as-growth-fears-mount-ahead-of-ecb-rate-decision/",
+      "summary": "泛欧STOXX 600周三跌0.9%至629.03点、为11月26日以来最低，连跌第五个交易日，投资者在欧洲央行决策前减持股票；欧元区12月综合PMI初值降至51.3、为六个月最慢扩张，欧洲奢侈品板块跌3.1%至四年低位；欧洲央行料将存款利率上调25个基点至2.75%、为今年第三次加息，英国央行加息至4.25%的概率近80%。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "European shares slide as soft eurozone PMI data adds to growth fears",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears",
+      "summary": "欧洲基准股指周三收于三周低位、连跌第五个交易日，欧元区商业活动数据疲软加剧增长担忧，欧洲央行料将加息；Stoxx 600跌0.9%至629.03点，欧元区12月综合PMI初值降至51.3，法国下行加深、德国动能减弱；瑞典央行维持利率不变并暗示2027年初再加息可能性降低，奢侈品股跌3.1%至四年低位，军工股跌2.7%，汽车股跌2.2%。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
       "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
       "url": "https://www.reuters.com/world/india/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook-2026-12-17/",
       "summary": "金价周四从前一交易日触及的两周低位反弹，逢低买盘出现，投资者评估美联储官员言论以判断美国利率前景；现货金0300 GMT涨0.5%至每盎司3676.06美元，周三触及12月2日以来最低，美国黄金期货涨1.6%至3695.40美元，交易员预计1月加息概率80%，现货银涨0.8%至42.74美元，铂金涨1.2%至1306.68美元，钯金涨1.5%至895.83美元。"
@@ -101,13 +122,6 @@
     {
       "published_at": "2026-12-16",
       "source": "Reuters",
-      "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
-      "url": "https://www.reuters.com/world/asia-pacific/japan-australia-drive-asia-pe-revival-with-surge-take-private-deals-2026-12-16/",
-      "summary": "日本与澳大利亚上市公司收购推动亚洲私募股权交易强劲复苏，全球收购基金追逐估值偏低标的；LSEG数据显示，截至12月15日亚洲私募股权参与的上市公司交易达526亿美元、同比增20%、为五年来最高，私募股权参与的并购总额达1830亿美元、同比增23%，有望创历史第二高。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
       "title": "Goldman, Apollo in talks for Anthropic's $17 billion chip financing, Bloomberg News reports",
       "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
       "summary": "彭博新闻周三援引知情人士报道，Anthropic正与贷款机构洽谈筹集约170亿美元用于购买英伟达芯片，高盛、Apollo Global Management与黑石参与安排该交易。"
@@ -125,24 +139,10 @@
       "title": "Stellantis delays some payments to suppliers, Bloomberg News reports",
       "url": "https://www.reuters.com/markets/europe/stellantis-delays-some-payments-suppliers-bloomberg-news-reports-2026-12-16/",
       "summary": "彭博新闻周三援引知情人士报道，Stellantis将至少四家供应商的部分年末付款推迟至2027年，其米兰上市股票跌11%、2026年累计跌超70%；公司要求部分供应商延长付款期限，其中一笔超过5000万欧元（5351万美元）的结算推迟至2027年初。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Wall Street Journal",
-      "title": "Oil Futures Rebound Amid Gulf Shipping Threats",
-      "url": "https://www.wsj.com/business/energy-oil/oil-rebounds-after-tuesdays-losses-amid-gulf-shipping-threats-da659859",
-      "summary": "油价周三反弹，波斯湾袭击升级与美国原油库存下降提供支撑，布伦特原油涨3.6%至每桶86.18美元，WTI涨3%至78.34美元；尽管反弹，布伦特本月仍跌约10%、WTI跌近5%，波斯湾流量大体稳定，主要华尔街银行与预测机构仍预计明年全球原油供应过剩。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Riskiest US junk bonds signal mounting distress, fuel broader credit fears",
-      "url": "https://www.reuters.com/legal/transactional/riskiest-us-junk-bonds-signal-mounting-distress-fuel-broader-credit-fears-2026-12-16/",
-      "summary": "美国高收益债中最危险部分陷入困境，CCC级债券相对BB级的利差上周五达1150个基点、为圣路易斯联储三年数据中最宽，最新报1138个基点；美国高收益信用利差自10月底以来扩大71个基点至周二的385个基点，投资级利差扩大15个基点至101个基点，美联储维持紧缩路径下投资者关注违约与信贷收紧风险。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-17 13:26"
+    "updated_at": "2026-12-17 15:26"
   }
 }
