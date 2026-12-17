@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "Micron plans $25 billion US chip packaging site in New York",
+      "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
+      "summary": "美光科技周四宣布将在纽约州马西投资250亿美元，建设其首个美国先进封装工厂，用于未来的高带宽内存（HBM）产品。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "Lagarde comments at ECB press conference",
+      "url": "https://www.reuters.com/markets/europe/lagarde-comments-ecb-press-conference-2026-12-17/",
+      "summary": "欧洲央行周四加息以应对能源价格引发的通胀飙升，并警告物价涨幅可能高于预期、为进一步收紧敞开大门，尽管风险更趋平衡；行长拉加德称能源冲击对潜在通胀的影响有限，但正推高企业生产成本与中间品进口价格，年底多项工资协议到期将密切监测，多数长期通胀预期指标维持在2%左右，私人消费、AI相关投资与政府基建国防支出料为增长主要动力。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "VIEW ECB raises rates for third time this year",
+      "url": "https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/",
+      "summary": "欧洲央行周四如普遍预期将关键利率上调25个基点至2.75%，为今年第三次加息；分析人士指出真正意外是2027年核心通胀预测由2.6%上调至2.8%、2028年为2.4%，暗示管理委员会可能在2027年一季度再加息25个基点，欧元报1.0714美元，德国2年期国债收益率升至3.04%，泛欧STOXX 600指数涨逾1%。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "Europe tightens",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-17/",
+      "summary": "华尔街股市周三反弹，标普500此前一度逼近年内转跌，科技股受芯片板块多项新公告提振、市场等待美光盘后业绩；科技焦虑与利率上升使全球股市走向2018年以来最差的12月，年末反弹希望落空，MSCI全球指数四季度跌近10%、为2022年4至5月以来最差季度，标普500与MSCI全球指数均逼近年内净跌。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "Wall St futures rise as chips extend rally; Micron results awaited",
+      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+      "summary": "美股股指期货周四上涨，芯片股领涨的反弹延续第二天，此前AI板块融资与回报担忧引发抛售；盘前博通涨1.9%、英特尔涨3.4%、AMD涨4.1%、美光在盘后业绩前涨3.6%、英伟达涨5%（其股价周二收盘较10月纪录高点低约50%），道指期货涨0.6%、标普500期货涨1.25%、纳斯达克100期货涨1.92%，交易员计入美联储1月再加息25个基点概率80%。"
+    },
+    {
+      "published_at": "2026-12-17",
       "source": "Barron's",
       "title": "ECB Hikes Rates. Why the BOE Held Them Steady in a Surprise Break with the Fed.",
       "url": "https://www.barrons.com/articles/ecb-bank-england-interest-rates-inflation-fed-8a3be218",
@@ -104,45 +139,10 @@
       "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
       "url": "https://www.reuters.com/world/india/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook-2026-12-17/",
       "summary": "金价周四从前一交易日触及的两周低位反弹，逢低买盘出现，投资者评估美联储官员言论以判断美国利率前景；现货金0300 GMT涨0.5%至每盎司3676.06美元，周三触及12月2日以来最低，美国黄金期货涨1.6%至3695.40美元，交易员预计1月加息概率80%，现货银涨0.8%至42.74美元，铂金涨1.2%至1306.68美元，钯金涨1.5%至895.83美元。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Japan's yen intervention dilemma: When to act, and will it work?",
-      "url": "https://www.reuters.com/business/japans-yen-intervention-dilemma-when-act-will-it-work-2026-12-17/",
-      "summary": "日元逼近7月触发日美联合干预的水平，日本再次面临捍卫日元压力，周五料将加息的日本央行也未必能带来多少缓解；日本7月末日元跌至163.99、为四十年低位后投入15.4万亿日元（950亿美元）托市，如今美元兑日元已跌破162（报162.14），本轮疲软主要源于美联储紧缩预期下的美元全面走强，分析人士预计单靠日本干预只能短暂有限提振日元。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "CNBC",
-      "title": "Asian markets rise in trade as US AI stocks rebound after decline",
-      "url": "https://www.cnbctv18.com/market/asian-markets-share-price-kospi-nikkei-taiex-us-chip-stocks-ai-rally-fed-rate-hike-concerns-20056017.htm",
-      "summary": "亚洲股市周四高开，美股芯片股反弹重燃AI交易信心，盖过美联储进一步加息担忧；纳斯达克100指数此前涨2%、为11月下旬以来最大单日涨幅，标普500涨1.2%、道指涨200点，英伟达、AMD、博通与美光周三涨4%至10%；美国零售销售显示消费韧性但工厂产出8月以来首次意外下降，布伦特原油亚洲早盘报每桶86.5美元附近、WTI近79美元。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Fed rate cuts in 2027 may be extremely under-priced: McGeever",
-      "url": "https://www.reuters.com/markets/us/fed-rate-cuts-2027-may-be-extremely-under-priced-mcgeever-2026-12-16/",
-      "summary": "路透专栏指出，2027年美联储降息的可能性或被市场极度低估；企业盈利增长预计约16%，路透调查共识预计标普500明年底约8150点、较11月底调查时涨12%，但华尔街与AI交易的抛售动能不容忽视，标普500本周跌破7000点、为4月以来最低，部分华尔街大行较峰值跌30%，费城半导体指数跌40%，英伟达两个多月市值蒸发50%。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
-      "url": "https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/",
-      "summary": "美元周四徘徊在21个月高位附近，投资者押注美联储明年继续收紧政策，欧元与英镑在欧洲央行、英国央行决策前处于多月低位；日元跌至近五个月低位、本周首次跌破162，美元指数隔夜升至106.65附近、为2025年3月以来最高，10年期美债收益率升7个基点至4.91%，联邦基金期货显示1月加息25个基点概率80.4%，欧洲央行料加息至存款利率2.75%，英国央行加息概率约74%。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Stocks rally ahead on cues from Wall Street, central banks loom",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
-      "summary": "亚洲股市周四开盘上涨，美股隔夜反弹带动区域股市，交易员等待多家全球央行料将加息；MSCI亚太（日本除外）指数涨1.2%，台湾股市涨3.2%，日经225涨1.6%，标普500电子迷你期货涨跌互现、最新持平，澳股涨0.3%；美元指数涨0.7%至21个月高位，欧元与英镑在欧洲央行、英国央行决策前分别报1.0670与1.2757美元，布伦特原油在亚洲交易涨0.5%至每桶86.63美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-17 21:26"
+    "updated_at": "2026-12-17 23:26"
   }
 }
