@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-17",
       "source": "Reuters",
+      "title": "European shares rebound on tech boost ahead of ECB decision",
+      "url": "https://www.reuters.com/markets/europe/european-shares-rebound-tech-boost-ahead-ecb-decision-2026-12-17/",
+      "summary": "欧洲股市周四从三周低位反弹，科技股受隔夜华尔街上涨提振，投资者等待欧洲央行政策声明中的利率前景；泛欧STOXX 600指数0805 GMT涨0.63%至633.02点，此前周三跌近1%至11月25日以来最低，科技板块涨2.4%，ASML、Aixtron与BE Semiconductor涨3.3%至5%，英飞凌与意法半导体分别涨4.4%与5.4%，能源股涨1.4%、银行股涨1.3%。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "Markets price in two ECB hikes by March, easing after summer",
+      "url": "https://www.reuters.com/markets/europe/markets-price-two-ecb-hikes-by-march-easing-after-summer-2026-12-17/",
+      "summary": "欧元区基准德债收益率在华尔街隔夜反弹后小幅走高，交易员押注欧洲央行周四稍晚加息、2027年3月前再加息一次，存款利率在2027年7月见顶后逐步回落；德国10年期国债收益率升3.5个基点至3.13%，周三曾触及五个月低位3.081%，欧元短期利率远期显示存款利率2027年7月见顶2.96%、年底前回落9个基点，市场已完全计入周四加息、预计3月再加息概率约60%，德国2年期收益率升3个基点至3%。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "TradingView",
+      "title": "NQ: Nasdaq Futures Jump 1% as Blockbuster AI Deals Revive Wall Street's December Rally",
+      "url": "https://www.tradingview.com/news/tradingview:2e6f176af094b:0-nq-nasdaq-futures-jump-1-as-blockbuster-ai-deals-revive-wall-street-s-december-rally/",
+      "summary": "纳斯达克100指数期货周四早盘涨约0.95%至1%，标普500期货涨0.6%、道指期货涨0.3%，延续周三科技股领涨的反弹；纳斯达克综合指数周三涨1.5%至23449点，标普500涨1.2%，道指涨203点、即0.4%，至47916点，终结五连跌；欧洲央行与英国央行周四公布利率决定，日本央行周五跟进。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
       "title": "Morning Bid: Four central banks, three growth scares, but few nervous doves",
       "url": "https://www.reuters.com/business/retail-consumer/global-markets-view-europe-2026-12-17/",
       "summary": "未来24小时料有四家央行加息：台湾央行料加息12.5个基点至全球金融危机以来最高，随后英国央行与欧洲央行各加息25个基点，周五日本央行加息将使基准利率升至31年最高；欧元微涨0.1%至1.0680美元，英镑涨0.1%至1.2767美元，日元持平于162.13，美元指数跌0.1%至106.47、从21个月高位回落；MSCI亚太（日本除外）指数涨1.2%，台股涨3.6%，日经225涨2.7%，标普500电子迷你期货涨0.5%，欧洲股指期货早盘涨0.9%。"
@@ -118,31 +139,10 @@
       "title": "Trading Day: Stocks bounce back, dollar surges",
       "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-16/",
       "summary": "美股周三反弹，道指涨0.4%、标普500涨1.2%、纳指涨1.5%，科技板块涨2.5%，英伟达涨3.4%、闪迪涨12%、AMD涨9%；美元涨0.8%至21个月新高，欧元跌至去年3月以来最低，美元兑日元升破162，美国长端收益率升6个基点，油价涨3%、金价跌2%，高盛美国金融条件指数升至去年4月以来最高。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Goldman, Apollo in talks for Anthropic's $17 billion chip financing, Bloomberg News reports",
-      "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
-      "summary": "彭博新闻周三援引知情人士报道，Anthropic正与贷款机构洽谈筹集约170亿美元用于购买英伟达芯片，高盛、Apollo Global Management与黑石参与安排该交易。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-      "url": "https://www.reuters.com/business/finance/wall-st-brokerages-expect-fed-raise-rates-2027-inflation-persists-2026-12-16/",
-      "summary": "多家全球券商预计美联储2027年至少再加息两次、每次25个基点，多数预计1月即加息；美联储上周12月会议加息25个基点，主席Kevin Warsh称通胀仍过高，交易员预计1月加息概率80%，富国与摩根士丹利预计2027年累计加息75个基点至4.75%-5.00%，美银与德银预计加息50个基点。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Stellantis delays some payments to suppliers, Bloomberg News reports",
-      "url": "https://www.reuters.com/markets/europe/stellantis-delays-some-payments-suppliers-bloomberg-news-reports-2026-12-16/",
-      "summary": "彭博新闻周三援引知情人士报道，Stellantis将至少四家供应商的部分年末付款推迟至2027年，其米兰上市股票跌11%、2026年累计跌超70%；公司要求部分供应商延长付款期限，其中一笔超过5000万欧元（5351万美元）的结算推迟至2027年初。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-17 15:26"
+    "updated_at": "2026-12-17 17:26"
   }
 }
