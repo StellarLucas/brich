@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+      "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
+      "summary": "美光科技周四预计第二财季营收为680亿美元、上下浮动15亿美元，高于LSEG汇总的分析师平均预期676.4亿美元，显示AI数据中心所用内存芯片需求强劲；美光称其2027年高带宽内存（HBM）绝大部分位供应已有协议覆盖，董事会还将股票回购授权提高至350亿美元以上。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "FXStreet",
+      "title": "Japanese Yen gains against Euro on rising bond yields despite ECB rate hike",
+      "url": "https://www.fxstreet.com/news/japanese-yen-gains-against-euro-on-rising-bond-yields-despite-ecb-rate-hike-202612171506",
+      "summary": "欧洲央行周四将三项关键利率各上调25个基点、存款便利利率升至2.75%，行长拉加德称总体通胀未来数月可能上升、长期通胀预期仍在2%左右；日本国债遭抛售，10年期日债收益率升12个基点至约2.69%，市场普遍预计日本央行周五加息25个基点至1.50%、为今年第三次加息。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "TradingView",
+      "title": "News by CNBC TV18 on TradingView, 2026-12-17",
+      "url": "https://www.tradingview.com/news/cnbctv:aaeb55ee3094b:0/",
+      "summary": "美股连续第二日扩大涨势，投资者在过去一个月近乎抹去标普500年内涨幅的抛售后逢低买入，纳斯达克综合指数涨2.8%、标普500涨2.2%、道指涨693点即1.5%，英伟达与特斯拉等超跌股领涨反弹；布伦特原油一度涨3.5%至每桶近89美元。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "The Business Times",
+      "title": "Wall Street opens higher on chips boost",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-opens-higher-chips-boost",
+      "summary": "华尔街主要指数周四高开，芯片股领涨的反弹延续第二天，此前AI板块融资与回报担忧引发抛售，市场同时评估商务部长卢特尼克在参议院银行委员会的作证；道指开盘涨313.8点即0.65%至48230.27点，标普500涨81.4点即1.17%至7055.47点，纳斯达克综合指数涨432.6点即1.85%至23881.124点。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil extends gains on supply concerns; gold price steadies",
+      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-extends-gains-on-supply-concerns-gold-price-steadies-14105554.html",
+      "summary": "大宗商品周四涨跌互现，原油延续前一交易日涨势、中东油轮再遭袭击加剧供应中断担忧，布伦特期货涨50美分即0.6%至每桶86.68美元，WTI期货涨57美分即0.7%至78.91美元；金价在周三受强势美元与美联储进一步加息预期打压后企稳，报每盎司近3660美元。"
+    },
+    {
+      "published_at": "2026-12-17",
       "source": "Barron's",
       "title": "Stocks Are Soaring, But Wall Street Isn't Wowed",
       "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121726/card/stocks-are-soaring-but-wall-street-isn-t-wowed-CDxQgdHwRVUvwtTNnOd2",
@@ -104,45 +139,10 @@
       "title": "ECB Hikes Rates. Why the BOE Held Them Steady in a Surprise Break with the Fed.",
       "url": "https://www.barrons.com/articles/ecb-bank-england-interest-rates-inflation-fed-8a3be218",
       "summary": "英国央行周四意外将利率维持在4%不变，令原本预期其跟随美联储加息25个基点的投资者措手不及，欧洲央行则如普遍预期将存款利率上调25个基点至2.75%；英国央行货币政策委员会以5比4投票维持利率，行长安德鲁·贝利支持按兵不动，4名委员主张加息至4.25%，英国11月CPI同比涨3.6%、低于预期的3.7%，委员会称现有证据不支持连续加息，但2月仍可能加息。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "European Central Bank",
-      "title": "Monetary policy decisions",
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "summary": "欧洲央行管理委员会周四决定将三项关键利率各上调25个基点，存款便利利率、主要再融资利率与边际贷款便利利率将分别升至2.75%、2.90%与3.15%，自2026年12月23日起生效；资产购买计划与疫情紧急购买计划组合继续以可测且可预期的速度缩减，欧洲央行行长将于欧洲中部时间14:45召开新闻发布会说明决策考量。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Bank of England wrong-foots investors by holding rates but could move in February",
-      "url": "https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/",
-      "summary": "英国央行周四意外维持利率不变，令押注加息的许多投资者措手不及，但表示若通胀压力积聚，下一次2月会议可能加息；货币政策委员会以5比4投票将基准利率维持在4.0%，行长安德鲁·贝利支持暂缓加息，英国央行此前在11月将借贷成本上调25个基点至4%，欧洲央行则料于周四稍晚加息。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Wall Street Journal",
-      "title": "Sterling Falls After BOE Leaves Rates Steady",
-      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c",
-      "summary": "英国央行以5比4投票将利率维持在4.0%后，英镑对美元跌至20个月低位、对欧元跌至两个月低位，4名委员主张加息至4.25%，市场此前计入加息25个基点概率80%；英镑由决议前1.2781美元跌至1.2711美元，欧元对英镑由0.8369升至0.8413，英国央行称11月以来潜在通胀指标仍高，但能源价格冲击的连锁效应证据仍有限。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Taiwan hikes benchmark interest rate, as expected",
-      "url": "https://www.reuters.com/markets/asia/taiwan-hikes-benchmark-interest-rate-expected-2026-12-17/",
-      "summary": "台湾央行周四如预期将政策利率上调12.5个基点至2.125%，因对通胀的担忧，路透调查中多数经济学家此前预测了此次加息，这是台湾央行自2024年3月以来首次加息。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "FTSE 100 rebounds on global rally; BoE decision in focus",
-      "url": "https://www.reuters.com/world/uk/ftse-100-rebounds-global-rally-boe-decision-focus-2026-12-17/",
-      "summary": "英国蓝筹股FTSE 100周四从三周低位反弹，受华尔街隔夜涨势带动的全球反弹提振，投资者等待英国央行政策决定及利率前景；FTSE 100在1000 GMT涨0.31%至10529.47点，此前一交易日跌超1%，中型股FTSE 250涨0.64%；周三通胀数据弱于预期后，英国央行料在一个多月内第二次加息、将利率升至4.25%，LSEG数据显示交易员计入加息概率81.5%；油价因中东油轮再遭袭击涨近2%，能源股涨1.7%，贵金属与工业金属矿业股分别涨2.4%与3.1%，巴克莱涨1.7%、Investec涨3.4%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-18 03:26"
+    "updated_at": "2026-12-18 05:27"
   }
 }
