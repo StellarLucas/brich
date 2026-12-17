@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-17",
+      "source": "FXStreet",
+      "title": "Bank of Japan expected to hike interest rates as Japanese Yen remains under pressure",
+      "url": "https://www.fxstreet.com/news/bank-of-japan-set-to-raise-interest-rates-to-a-31-year-high-as-focus-shifts-to-2027-202612172200",
+      "summary": "日本央行料在周五结束的两天会议上将基准利率由1.25%上调25个基点至1.50%、为31年来最高水平；日元持续承压，美元兑日元本周一度突破162，尽管日本当局多次警告汇市过度波动，市场焦点转向行长植田和男对2027年加息路径的指引。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "AP",
+      "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
+      "url": "https://www.westerninvestor.com/national-business/sp-500-soars-32-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying-13142104",
+      "summary": "美股周四收盘大涨，标普500涨3.2%至7196.60点、为今年第二好单日表现，道指涨1057点即2.2%至48973.79点，纳斯达克综合指数涨4.1%至24420.18点；英伟达涨11.9%为标普500最大拉动力，美光在业绩公布前涨7.2%，甲骨文涨6.8%。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Morningstar",
+      "title": "Gold Is Headed for Its Weakest Year Since 2013. Here's What Could Turn It Around — Commodities Roundup",
+      "url": "https://www.morningstar.com/news/dow-jones/202612175493/gold-is-headed-for-its-weakest-year-since-2013-heres-what-could-turn-it-around-commodities-roundup",
+      "summary": "道琼斯大宗商品综述称金价正走向2013年以来最弱年度表现，周四黄金期货涨1.4%至每盎司3690.10美元；油轮遇袭范围扩大推动原油连续第二日大涨，布伦特原油涨3.1%至每桶88.85美元，WTI涨3.6%至81.18美元，铜期货涨2.1%至每吨11932.50美元。"
+    },
+    {
+      "published_at": "2026-12-17",
       "source": "Reuters",
       "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
       "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
@@ -118,31 +139,10 @@
       "title": "VIEW ECB raises rates for third time this year",
       "url": "https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/",
       "summary": "欧洲央行周四如普遍预期将关键利率上调25个基点至2.75%，为今年第三次加息；分析人士指出真正意外是2027年核心通胀预测由2.6%上调至2.8%、2028年为2.4%，暗示管理委员会可能在2027年一季度再加息25个基点，欧元报1.0714美元，德国2年期国债收益率升至3.04%，泛欧STOXX 600指数涨逾1%。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Europe tightens",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-17/",
-      "summary": "华尔街股市周三反弹，标普500此前一度逼近年内转跌，科技股受芯片板块多项新公告提振、市场等待美光盘后业绩；科技焦虑与利率上升使全球股市走向2018年以来最差的12月，年末反弹希望落空，MSCI全球指数四季度跌近10%、为2022年4至5月以来最差季度，标普500与MSCI全球指数均逼近年内净跌。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Wall St futures rise as chips extend rally; Micron results awaited",
-      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
-      "summary": "美股股指期货周四上涨，芯片股领涨的反弹延续第二天，此前AI板块融资与回报担忧引发抛售；盘前博通涨1.9%、英特尔涨3.4%、AMD涨4.1%、美光在盘后业绩前涨3.6%、英伟达涨5%（其股价周二收盘较10月纪录高点低约50%），道指期货涨0.6%、标普500期货涨1.25%、纳斯达克100期货涨1.92%，交易员计入美联储1月再加息25个基点概率80%。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Barron's",
-      "title": "ECB Hikes Rates. Why the BOE Held Them Steady in a Surprise Break with the Fed.",
-      "url": "https://www.barrons.com/articles/ecb-bank-england-interest-rates-inflation-fed-8a3be218",
-      "summary": "英国央行周四意外将利率维持在4%不变，令原本预期其跟随美联储加息25个基点的投资者措手不及，欧洲央行则如普遍预期将存款利率上调25个基点至2.75%；英国央行货币政策委员会以5比4投票维持利率，行长安德鲁·贝利支持按兵不动，4名委员主张加息至4.25%，英国11月CPI同比涨3.6%、低于预期的3.7%，委员会称现有证据不支持连续加息，但2月仍可能加息。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-18 05:27"
+    "updated_at": "2026-12-18 07:26"
   }
 }
