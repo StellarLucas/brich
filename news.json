@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-17",
       "source": "Reuters",
+      "title": "FTSE 100 rebounds on global rally; BoE decision in focus",
+      "url": "https://www.reuters.com/world/uk/ftse-100-rebounds-global-rally-boe-decision-focus-2026-12-17/",
+      "summary": "英国蓝筹股FTSE 100周四从三周低位反弹，受华尔街隔夜涨势带动的全球反弹提振，投资者等待英国央行政策决定及利率前景；FTSE 100在1000 GMT涨0.31%至10529.47点，此前一交易日跌超1%，中型股FTSE 250涨0.64%；周三通胀数据弱于预期后，英国央行料在一个多月内第二次加息、将利率升至4.25%，LSEG数据显示交易员计入加息概率81.5%；油价因中东油轮再遭袭击涨近2%，能源股涨1.7%，贵金属与工业金属矿业股分别涨2.4%与3.1%，巴克莱涨1.7%、Investec涨3.4%。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "Sterling nudges up versus dollar as Bank of England decision looms",
+      "url": "https://www.reuters.com/world/uk/sterling-nudges-up-versus-dollar-as-bank-england-decision-looms-2026-12-17/",
+      "summary": "英镑周四对美元小幅走高、对欧元持稳，投资者等待英国央行政策决定；货币市场计入加息25个基点概率约80%，如加息将是英国央行2026年第二次加息；英镑最新涨0.25%至1.2786美元，仍在2025年4月以来低位附近，美元受避险需求与美联储鹰派立场支撑；路透调查经济学家多预计货币政策委员会以5比4投票支持加息，英镑对欧元跌不到0.1%至每欧元83.70便士。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Wall Street Journal",
+      "title": "U.S. Stocks Rise After Tech Deals Ease AI Fears",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2",
+      "summary": "美股在科技交易缓解AI担忧后上涨；油价反弹，布伦特原油涨3.62%至每桶86.18美元，波斯湾袭击升级；金价跌2.65%至每金衡盎司3617.80美元，白银跌3.63%至41.38美元。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
       "title": "European shares rebound on tech boost ahead of ECB decision",
       "url": "https://www.reuters.com/markets/europe/european-shares-rebound-tech-boost-ahead-ecb-decision-2026-12-17/",
       "summary": "欧洲股市周四从三周低位反弹，科技股受隔夜华尔街上涨提振，投资者等待欧洲央行政策声明中的利率前景；泛欧STOXX 600指数0805 GMT涨0.63%至633.02点，此前周三跌近1%至11月25日以来最低，科技板块涨2.4%，ASML、Aixtron与BE Semiconductor涨3.3%至5%，英飞凌与意法半导体分别涨4.4%与5.4%，能源股涨1.4%、银行股涨1.3%。"
@@ -118,31 +139,10 @@
       "title": "Gold holds steady as markets assess Fed rate outlook",
       "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-markets-assess-fed-rate-outlook",
       "summary": "金价周四企稳，此前触及两周低位，强势美元与美联储进一步加息预期继续压制金价；现货金0022 GMT基本持平于每盎司3661.38美元，周三触及12月2日以来最低，美国黄金期货涨1.1%至3679.80美元；现货银持平42.46美元，铂金涨0.4%至1296.57美元，钯金涨0.3%至885.18美元；欧洲央行周四几乎确定加息。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "ECB to hike rates again as investors look ahead to 2027",
-      "url": "https://www.reuters.com/business/ecb-hike-rates-again-investors-look-ahead-2027-2026-12-16/",
-      "summary": "欧洲央行周四几乎确定再次加息，能源价格引发的通胀飙升比预期更持久，投资者关注其是否暗示后续行动；欧洲央行今年已两次加息、领先全球同行，通胀曾升至2%目标的两倍，周四料加息25个基点至基准利率2.75%；约半数观察人士预计明年3月再加息一次后长期暂停，另一半认为本次为本轮最后一次，欧洲央行将上调明年通胀预测、把通胀回目标时点推至2028年。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "EU leaders appoint De Cos as next ECB head",
-      "url": "https://www.reuters.com/world/eu-leaders-appoint-de-cos-next-ecb-head-2026-12-16/",
-      "summary": "欧盟领导人周三任命西班牙央行资深官员Pablo Hernandez de Cos为下一任欧洲央行行长，显示政策延续；领导人还任命法国的Laurence Boone接替Isabel Schnabel负责市场操作，德国的Markus Brunnermeier在Philip Lane于5月31日离任后接任首席经济学家。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Trading Day: Stocks bounce back, dollar surges",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-16/",
-      "summary": "美股周三反弹，道指涨0.4%、标普500涨1.2%、纳指涨1.5%，科技板块涨2.5%，英伟达涨3.4%、闪迪涨12%、AMD涨9%；美元涨0.8%至21个月新高，欧元跌至去年3月以来最低，美元兑日元升破162，美国长端收益率升6个基点，油价涨3%、金价跌2%，高盛美国金融条件指数升至去年4月以来最高。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-17 17:26"
+    "updated_at": "2026-12-17 19:26"
   }
 }
