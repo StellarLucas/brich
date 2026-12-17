@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "published_at": "2026-12-17",
+      "source": "Bloomberg",
+      "title": "Asian Stocks Rise as AI Optimism Builds, Oil Gains: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-rise-as-ai-optimism-builds,-oil-gains:-markets-wrap/92556389",
+      "summary": "亚洲股市周四上涨，美股芯片股反弹重燃AI交易乐观情绪，盖过美联储进一步加息担忧；MSCI亚太指数早盘涨0.6%，韩国KOSPI涨2.1%，SK海力士涨3.9%、三星电子涨2.8%，纳斯达克100指数此前涨2%、标普500涨1.2%，Anthropic拟筹约170亿美元购买英伟达芯片的消息提振情绪；美元指数涨0.6%至2025年4月以来最高，美国原油连涨第二天、交投于每桶79美元附近，WTI涨0.6%至78.83美元。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "Bank of England set to raise rates even as slowdown signs gather",
+      "url": "https://www.reuters.com/world/uk/bank-england-set-raise-rates-even-slowdown-signs-gather-2026-12-17/",
+      "summary": "英国央行周四料再次加息，尽管经济放缓迹象出现、通胀压力弱于预期；市场押注其六周内第二次加息25个基点，周三利率期货显示12月会议加息至4.25%（2025年年中以来最高）的概率近80%，路透调查经济学家多预计货币政策委员会以5比4投票通过加息；英国央行上月已加息25个基点至4%，欧洲央行周四亦料加息。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "Australia unemployment dips in November, market still seeks rate cuts",
+      "url": "https://www.reuters.com/world/asia-pacific/australia-unemployment-dips-november-market-still-seeks-rate-cuts-2026-12-17/",
+      "summary": "澳大利亚11月就业在连续两个月下降后温和回升，失业率从4.9%降至4.8%、脱离五年高位，劳动参与率持平66.5%；澳元守在0.6406美元、接近17个月低位，投资者仍押注最早5月降息，今年以来澳洲联储已五次加息、经济放缓迹象广泛。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "Gold holds steady as markets assess Fed rate outlook",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-markets-assess-fed-rate-outlook",
+      "summary": "金价周四企稳，此前触及两周低位，强势美元与美联储进一步加息预期继续压制金价；现货金0022 GMT基本持平于每盎司3661.38美元，周三触及12月2日以来最低，美国黄金期货涨1.1%至3679.80美元；现货银持平42.46美元，铂金涨0.4%至1296.57美元，钯金涨0.3%至885.18美元；欧洲央行周四几乎确定加息。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "ECB to hike rates again as investors look ahead to 2027",
+      "url": "https://www.reuters.com/business/ecb-hike-rates-again-investors-look-ahead-2027-2026-12-16/",
+      "summary": "欧洲央行周四几乎确定再次加息，能源价格引发的通胀飙升比预期更持久，投资者关注其是否暗示后续行动；欧洲央行今年已两次加息、领先全球同行，通胀曾升至2%目标的两倍，周四料加息25个基点至基准利率2.75%；约半数观察人士预计明年3月再加息一次后长期暂停，另一半认为本次为本轮最后一次，欧洲央行将上调明年通胀预测、把通胀回目标时点推至2028年。"
+    },
+    {
+      "published_at": "2026-12-16",
+      "source": "Reuters",
+      "title": "EU leaders appoint De Cos as next ECB head",
+      "url": "https://www.reuters.com/world/eu-leaders-appoint-de-cos-next-ecb-head-2026-12-16/",
+      "summary": "欧盟领导人周三任命西班牙央行资深官员Pablo Hernandez de Cos为下一任欧洲央行行长，显示政策延续；领导人还任命法国的Laurence Boone接替Isabel Schnabel负责市场操作，德国的Markus Brunnermeier在Philip Lane于5月31日离任后接任首席经济学家。"
+    },
+    {
       "published_at": "2026-12-16",
       "source": "Reuters",
       "title": "Trading Day: Stocks bounce back, dollar surges",
@@ -97,52 +139,10 @@
       "title": "US homebuilder sentiment falls to 15-year low in December",
       "url": "https://www.reuters.com/business/us-homebuilder-sentiment-falls-15-year-low-december-2026-12-16/",
       "summary": "美国12月房屋建筑商信心跌至15年低位，NAHB/富国银行住房市场指数降1点至24、为2011年12月以来最低，低于路透调查预期的25；约42%的建筑商本月降价，平均降幅升至7%、为2022年12月以来最大，潜在买家流量指数持平于16。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "US oil producers grow cautious despite rising output, Dallas Fed survey shows",
-      "url": "https://www.reuters.com/business/energy/us-oil-producers-grow-cautious-despite-rising-output-dallas-fed-survey-shows-2026-12-16/",
-      "summary": "达拉斯联储调查显示，德克萨斯、路易斯安那与新墨西哥州油气活动四季度继续扩张但增速放缓；受访者平均预计WTI原油2027年底为每桶79美元，预测区间60至100美元，周三上午WTI交投于78美元附近，Henry Hub天然气2027年底预期为每百万英热单位3.39美元，现货约3.29美元。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Wall Street Journal",
-      "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
-      "url": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8",
-      "summary": "道琼斯工业平均指数跌786.04点或1.62%至47713.51点，为4月10日以来首次年内转跌；纳斯达克综合指数跌202.32点或0.87%至23106.43点，年内亦转跌；标普500指数跌91.12点或1.3%至6893.46点，年内仍微涨，投资者对AI与通胀的担忧升温。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Japan's November oil import price in yen hits record as Iran war drags on",
-      "url": "https://www.reuters.com/business/energy/japans-november-oil-import-price-yen-hits-record-iran-war-drags-2026-12-16/",
-      "summary": "日本财务省数据显示，11月原油进口价格以日元计创纪录，清关进口价同比涨82.1%至每千升125120日元（774美元），为1979年有可比记录以来最高，超过2026年6月的117726日元；以美元计为每桶125.73美元，为历史第四高，中东战争供应扰动与日元走弱推高进口成本。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Dollar holds ground as traders brace for more rate rises",
-      "url": "https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/",
-      "summary": "美元周三亚洲早盘守在21个月高位，美元指数报105.80、接近2025年3月5日以来最高，生产者价格走软未削弱美联储下月加息预期；联邦基金期货显示1月26至27日会议加息25个基点概率81.5%，美元兑日元报161.78，澳元跌0.2%至0.6424美元，纽元跌0.1%至0.5359美元，欧元与英镑分别报1.0759与1.2839美元，比特币跌2.1%至44258.64美元。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "Gold slips on Fed rate-hike bets",
-      "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/",
-      "summary": "金价周三下跌，美联储进一步加息预期削弱无息黄金吸引力；现货金0130 GMT跌0.5%至每盎司3686.46美元，美国黄金期货跌0.8%至3708.20美元，美元守在21个月高位附近，交易员预计美联储1月加息概率82%；现货银跌1.1%至42.35美元，铂金跌0.7%至1298.37美元，钯金跌0.6%至889.03美元。"
-    },
-    {
-      "published_at": "2026-12-16",
-      "source": "Reuters",
-      "title": "US business activity slows sharply as factory output contracts, survey shows",
-      "url": "https://www.reuters.com/business/us-business-activity-slows-sharply-factory-output-contracts-survey-shows-2026-12-16/",
-      "summary": "美国12月商业活动大幅放缓，S&P Global综合PMI初值降至51.3、为3月以来最低，制造业PMI降至52.2，工厂产出指数跌至49.2、为2025年5月以来首次收缩，服务业PMI降至51.7，新订单指数降至52.8，投入价格指数升至62.1。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-17 07:26"
+    "updated_at": "2026-12-17 09:26"
   }
 }
