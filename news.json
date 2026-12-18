@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Morning Bid: When 87% margins aren't merry enough for Santa",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-18/",
+      "summary": "路透晨报称，美光盘后跌约6%令华尔街圣诞行情在亚洲褪色，亚洲指数仍涨约1%、纳斯达克期货跌1%、欧洲股指期货持平；美光营收同比增366%、毛利率87%，但营收环比增速放缓，日本央行已加息至1.5%、市场定价明年3月升至1.75%概率68%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "China seen holding lending rates for 19th month as Fed tightening looms",
+      "url": "https://www.reuters.com/markets/asia/china-seen-holding-lending-rates-19th-month-fed-tightening-looms-2026-12-18/",
+      "summary": "路透调查显示，26名受访者一致预计中国周一将连续第19个月维持贷款市场报价利率不变，一年期3.00%、五年期3.50%；海外主要经济体、尤其美联储紧缩可能制约北京宽松空间，中国10年期国债与美债利差周五扩至350个基点。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Bank of Japan Governor Ueda's comments at news conference",
+      "url": "https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/",
+      "summary": "日本央行周五如广泛预期将利率升至31年高位，行长植田和男在记者会上称，企业更积极提价加薪使汇率变动对通胀影响加大，需密切关注美国经济与市场走势对日本经济和物价的影响，加息步伐逐次会议判断。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Bloomberg via SWI swissinfo",
+      "title": "US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron%2c-bitcoin-resumes-slide%3a-markets-wrap/92564074",
+      "summary": "彭博称，美光营收展望未打动投资者，美股期货在周四大涨后回落，纳斯达克100期货跌1%、标普500期货跌0.5%，美光隔夜跌超7%、英伟达跌约3%；比特币跌2.3%至44865.7美元，布伦特原油跌0.4%至每桶89.27美元，现货金跌0.6%至每盎司3671.60美元。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Saxo Bank",
+      "title": "Market Quick Take - Huge options expiry day ahead after massive tech rally - 18 December 2026",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026",
+      "summary": "盛宝快评称，芯片股周四领涨华尔街，标普500涨3.2%、纳斯达克100涨4.4%、道指涨2.2%，欧洲STOXX 600涨1.2%；日本央行加息至1.5%，周五为美国股指期货与期权季度到期日，美光展望令人失望后标普500期货跌0.5%。"
+    },
+    {
+      "published_at": "2026-12-18",
       "source": "Channel News Asia",
       "title": "Bank of Japan Governor Ueda's comments at news conference",
       "url": "https://www.channelnewsasia.com/business/bank-japan-governor-uedas-comments-news-conference-6725111",
@@ -104,45 +139,10 @@
       "title": "Bank of Japan hikes interest rates to 31-year high",
       "url": "https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716",
       "summary": "日本央行周五将短期政策利率上调25个基点至1.5%、为1995年以来最高，投票结果为7比2，并强调继续推高借贷成本的决心；其政策利率仍远低于美联储4.00%至4.25%，美元走强已将日元推至160关口下方。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Asian stocks rise after US tech rally, yen frail before BOJ",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-      "summary": "亚洲股市周五小幅走高，韩国Kospi涨0.3%、日经指数涨1.3%，MSCI亚太（除日本）指数涨1%、料本周小幅收涨；美光业绩令人失望令纳斯达克期货在亚洲早盘跌0.9%，此前纳斯达克收盘涨超4%，日元报161.59兑美元、接近7月以来最弱水平。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil holds sharp gains; gold heads for second straight weekly decline",
-      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-holds-sharp-gains-gold-heads-for-second-straight-weekly-decline-14106461.html",
-      "summary": "大宗商品周五涨跌互现，原油守住三个多月来最大两日涨幅，布伦特原油报每桶约89美元、此前两个交易日累计涨近8%，WTI报约81美元；金价亚洲早盘承压、料连续第二周下跌，现货金跌0.2%至每盎司3686.95美元，2月美国黄金期货跌0.7%至3706.40美元。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "US bank stocks endure worst rout in decades as pitfalls multiply",
-      "url": "https://www.reuters.com/business/finance/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply-2026-12-17/",
-      "summary": "美国银行股经历至少二十年来最长连跌，区域银行与银行ETF连跌12个交易日至周二收盘，摩根大通、美国银行、摩根士丹利与高盛等大型银行股均较近期高点跌至少20%；标普500金融公司2027年盈利预计增长7.5%，低于2026年的17.7%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-      "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
-      "summary": "日元周五徘徊在四个月低位附近、报161.59兑美元，市场等待日本央行政策决定，普遍预计其将政策利率由1.25%上调至1.50%、为31年来最高；美元指数报106.2、本周涨0.5%，料录得2023年7月以来最长八周连涨，联邦基金利率期货定价美联储1月下旬加息25个基点概率为84%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Gold poised for second weekly fall as Fed rate concerns loom",
-      "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/",
-      "summary": "金价周五亚洲早盘承压、料连续第二周下跌，现货金跌0.2%至每盎司3686.95美元，2月美国黄金期货跌0.7%至3706.40美元；通胀持续令市场预期美联储进一步加息，交易员预计1月加息概率为84%，美联储上周已加息25个基点至4.00%至4.25%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-18 15:26"
+    "updated_at": "2026-12-18 17:26"
   }
 }
