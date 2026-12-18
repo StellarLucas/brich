@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-18",
+      "source": "Wall Street Journal",
+      "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
+      "summary": "华尔街日报称，美股周五三大指数全线收高，标普500涨104.73点或1.46%至7301.33点，纳斯达克综合指数涨468点或1.92%至24888.18点并脱离回调区间，道指涨600.84点或1.23%至49574.63点；密歇根大学12月消费者信心升至2月伊朗冲突以来最高，美光因营收展望谨慎跌6.2%，10年期美债收益率升至4.978%，布伦特原油涨0.4%至每桶90.02美元、本周涨逾6%，金价跌1.49%至每盎司3659.10美元。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Associated Press",
+      "title": "How major US stock indexes fared Friday 12/18/2026",
+      "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-friday-12-18-2026-22588292.php",
+      "summary": "美联社称，标普500周五涨104.73点或1.5%至7301.33点，录得2025年4月以来最佳三日表现，道指涨600.84点或1.2%至49574.63点，纳斯达克综合指数涨468点或1.9%至24888.18点，罗素2000涨19.31点或0.7%至2687.17点；本周标普500涨3.3%、道指涨1.2%、纳斯达克涨5.5%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Morningstar",
+      "title": "Bank of Japan Raises Rates to Highest Since 1995",
+      "url": "https://www.morningstar.com/news/dow-jones/2026121710980/bank-of-japan-raises-rates-to-highest-since-1995",
+      "summary": "晨星援引道琼斯称，日本央行周五将政策利率由1.25%上调至1.50%、为1995年以来最高，投票7比2，委员浅田与佐藤反对，为今年继6月和9月后第三次加息；央行称金融条件仍宽松、为2027年进一步收紧留门，经济学家预计终端利率在1.75%至2.00%之间。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Al Jazeera",
+      "title": "Japan hikes interest rates to highest level since 1995",
+      "url": "https://www.aljazeera.com/amp/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995",
+      "summary": "半岛电视台称，日本央行周五以7比2将基准利率由1.25%上调至1.5%、为1995年4月以来最高，背景是AI相关投资火热、日元疲弱与油价高企；日本11月核心通胀达2.6%、高于央行2%目标，牛津经济研究院预计明年4月再加息至终端利率1.75%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil holds sharp gains; gold heads for second straight weekly decline",
+      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-holds-sharp-gains-gold-heads-for-second-straight-weekly-decline-14106461.html",
+      "summary": "Moneycontrol称，油价周五守住逾三个月最大两日涨幅，布伦特原油在每桶89美元附近、前两日累计涨近8%，WTI在81美元附近，中东袭击威胁供应流出；现货金跌0.2%至每盎司3686.95美元、料连续第二周下跌，美元指数报106.2、自2025年3月以来高位回落但本周仍涨0.5%。"
+    },
+    {
+      "published_at": "2026-12-18",
       "source": "Reuters",
       "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC",
       "url": "https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/",
@@ -104,45 +139,10 @@
       "title": "Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike",
       "url": "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/",
       "summary": "路透称，日本央行周五如预期以7比2将政策利率上调25个基点至1.5%的31年高位后，日元涨幅收窄至约161.40兑美元、日经期货涨1%，日本10年期国债收益率升6个基点至2.715%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "The Edge Singapore",
-      "title": "Fed’s Williams says rates likely have to move higher",
-      "url": "https://www.theedgesingapore.com/news/us-economy/feds-williams-says-rates-likely-have-move-higher",
-      "summary": "纽约联储主席威廉姆斯周五在CNBC表示，强劲需求持续推高通胀，利率可能需要进一步上升以保持供需平衡，AI投资带来先于供给的需求冲击；美联储上周一致加息25个基点、为今年第二次，通胀已近六年高于2%目标。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "The Business Times",
-      "title": "S&P 500 and Nasdaq open subdued as Micron warns on demand",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-sp-500-nasdaq-open-subdued-micron-results-halt-ai-rally",
-      "summary": "美股周五开盘低迷，美光需求警告给前一交易日半导体领涨的反弹踩刹车、耐克亦下跌；道指开盘涨185.1点或0.38%至49158.93点，标普500涨2.7点或0.04%至7199.26点，纳斯达克综合指数跌20.4点或0.08%至24399.769点。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Oil slips but Middle East tanker attacks reboot risk premium",
-      "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
-      "summary": "路透称，油价周五早盘下跌但主要基准料周涨5%，伊朗对中东油轮的袭击升级重燃供应中断担忧；布伦特期货格林尼治时间01:45跌0.13%至每桶89.54美元，WTI跌0.12%至81.37美元，两者周四均涨4%、周三涨约3%，伊朗周四袭击至少8艘油轮、其中6艘载有原油。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "European funds lead weekly inflows into global equity funds in the week to December 16",
-      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-18/",
-      "summary": "路透援引LSEG Lipper数据称，截至12月16日一周全球股票基金恢复流入，净流入125.4亿美元、扭转前一周60.9亿美元流出，欧洲基金净流入135.9亿美元为11月18日以来最大单周买入；亚洲股票基金净流入35.6亿美元，美国基金则净流出81亿美元。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
-      "url": "https://www.reuters.com/business/finance/ai-euphoria-anxiety-nvidias-turbulent-2026-five-charts-2026-12-18/",
-      "summary": "路透称，曾傲视全球市场的AI风向标英伟达以大幅缩水的姿态进入2027年，其股价已回吐大部分涨幅；自黄仁勋离开又在11天后回归以来，标普500与纳斯达克综合指数分别下跌近5%和4%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-19 05:27"
+    "updated_at": "2026-12-19 07:28"
   }
 }
