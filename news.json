@@ -1,6 +1,55 @@
 {
   "items": [
     {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+      "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
+      "summary": "日元周五徘徊在四个月低位附近、报161.59兑美元，市场等待日本央行政策决定，普遍预计其将政策利率由1.25%上调至1.50%、为31年来最高；美元指数报106.2、本周涨0.5%，料录得2023年7月以来最长八周连涨，联邦基金利率期货定价美联储1月下旬加息25个基点概率为84%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Gold poised for second weekly fall as Fed rate concerns loom",
+      "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/",
+      "summary": "金价周五亚洲早盘承压、料连续第二周下跌，现货金跌0.2%至每盎司3686.95美元，2月美国黄金期货跌0.7%至3706.40美元；通胀持续令市场预期美联储进一步加息，交易员预计1月加息概率为84%，美联储上周已加息25个基点至4.00%至4.25%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "The Business Times",
+      "title": "Gold advances as US dollar retreats and risk appetite returns",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-advances-us-dollar-retreats-and-risk-appetite-returns",
+      "summary": "金价周四一度涨1.7%、升破每盎司3700美元，纽约午后现货金涨1.3%至3703.91美元，白银涨2.3%至43.41美元，美元涨势停滞且科技股大涨提振风险偏好；油价因伊朗扩大霍尔木兹海峡附近航运袭击涨超3%，金价2026年迄今仍跌约14%、料为2013年以来最差年度表现。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Japan's core consumer inflation jumps in November",
+      "url": "https://www.reuters.com/business/japans-core-consumer-inflation-jumps-november-2026-12-17/",
+      "summary": "日本11月核心消费者物价同比涨2.6%、连续第三个月加速且符合市场预期中值，高于10月的2.2%，连续三个月超过日本央行2%目标；数据在日本央行周五结束的两天会议前公布，市场普遍预计其加息至31年来最高水平，路透调查预计随后明年3月底前再升至1.75%、2028年前升至2%。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+      "url": "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/",
+      "summary": "日本央行料周五将政策利率由1.25%上调至1.50%、为1995年以来最高，并强调继续推高借贷成本的决心；日元跌破160后承压、美联储利率为4.00%至4.25%令利差仍宽，市场焦点在行长植田和男记者会对2027年加息步伐的指引，12月加息将紧随6月与9月两次加息。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "TRADING DAY Nvidia supercharges Wall Street surge",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-17/",
+      "summary": "路透市场日评称英伟达大涨提振华尔街，道指涨2.2%、标普500涨3.2%、纳斯达克涨4.1%，标普500全部11个板块上涨、科技板块涨5.5%；油价涨4%、金价涨1.5%，美国国债短端收益率升11个基点、曲线趋平，日本央行周五决定将为今年主要央行利率决策收官。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Wall Street Journal",
+      "title": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
+      "url": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c",
+      "summary": "亚洲股市周四涨跌互现，投资者权衡科技板块进展与美联储进一步加息前景：台湾加权指数涨3.8%、台积电涨3.5%，韩国Kospi涨1.9%，日经指数涨2.8%，上证综合指数跌0.1%，恒生指数跌0.3%，新加坡海峡时报指数跌1.2%；美光宣布85亿美元为苹果制造内存芯片的交易，三星电子称将把美国半导体制造投资增至1330亿美元。"
+    },
+    {
       "published_at": "2026-12-17",
       "source": "FXStreet",
       "title": "Bank of Japan expected to hike interest rates as Japanese Yen remains under pressure",
@@ -90,59 +139,10 @@
       "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/us-stocks-soar-on-exuberance-around-ai-trade:-markets-wrap/92556389",
       "summary": "彭博报道美股涨势扩大，标普500涨2.8%、纳斯达克100涨3.8%，英伟达、微软与博通领涨，欧洲Stoxx 600料终结五连跌；美国10年期国债收益率升至4.98%，布伦特原油涨破每桶89美元，周五期权到期规模达8.3万亿美元、为史上最大。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "US bank stocks endure worst rout in decades as pitfalls multiply",
-      "url": "https://www.reuters.com/business/finance/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply-2026-12-17/",
-      "summary": "美国银行股刚经历至少二十年来最长的连跌：区域银行ETF（KRE）与银行ETF（KBE）截至周二收盘连跌12个交易日，为2005、2006年设立以来首次，摩根大通、美国银行、摩根士丹利与高盛等大行股价均较近期高点跌超20%；美联储上周加息25个基点，交易员预计2027年至少再加息两次，标普500金融股2027年盈利预期增速由2026年的17.7%降至7.5%。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Investor's Business Daily",
-      "title": "Stock Market Today: Dow Jumps 750 Points As Lutnick Testifies; Chip, AI Stocks Lead (Live Coverage)",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/",
-      "summary": "美股周四涨势扩大，道指涨超750点、近1.6%，标普500涨2.2%，纳斯达克综合指数涨超2.9%，芯片股领涨；商务部长卢特尼克就对华先进芯片出口管制在参议院作证，美光在盘后业绩前涨3%，高盛、卡特彼勒、微软、Alphabet与英伟达领涨道指成分股。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Barron's",
-      "title": "Nvidia, Micron, Moderna, Accenture, Lennar, and More Stocks That Explain Today’s Market",
-      "url": "https://www.barrons.com/articles/stock-movers-e5e589f8",
-      "summary": "英伟达周四涨8.4%，彭博报道AI实验室Anthropic计划举债170亿美元购买其芯片；美光在盘后业绩前涨1.8%至816.26美元，Moderna因与默克合作的膀胱癌疫苗中期试验显示前景跳涨11%，埃森哲因第二财季指引弱于预期跌2.7%，住宅建筑商Lennar因业绩大幅不及预期跌6.3%。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "FXStreet",
-      "title": "Fed's Goolsbee: AI-related price pressure overheating must be watched",
-      "url": "https://www.fxstreet.com/news/feds-goolsbee-ai-related-price-pressure-overheating-must-be-watched-202612171350",
-      "summary": "芝加哥联储主席古尔斯比周四在CNBC表示，通胀驱动正从能源与关税的供应冲击转向需求过热，科技产品价格上涨显示AI投资的影响，AI相关价格压力过热必须密切关注，加息路径的陡峭程度将由通胀决定；讲话后美元指数当日跌0.38%至106.18。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Micron plans $25 billion US chip packaging site in New York",
-      "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
-      "summary": "美光科技周四宣布将在纽约州马西投资250亿美元，建设其首个美国先进封装工厂，用于未来的高带宽内存（HBM）产品。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Lagarde comments at ECB press conference",
-      "url": "https://www.reuters.com/markets/europe/lagarde-comments-ecb-press-conference-2026-12-17/",
-      "summary": "欧洲央行周四加息以应对能源价格引发的通胀飙升，并警告物价涨幅可能高于预期、为进一步收紧敞开大门，尽管风险更趋平衡；行长拉加德称能源冲击对潜在通胀的影响有限，但正推高企业生产成本与中间品进口价格，年底多项工资协议到期将密切监测，多数长期通胀预期指标维持在2%左右，私人消费、AI相关投资与政府基建国防支出料为增长主要动力。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "VIEW ECB raises rates for third time this year",
-      "url": "https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/",
-      "summary": "欧洲央行周四如普遍预期将关键利率上调25个基点至2.75%，为今年第三次加息；分析人士指出真正意外是2027年核心通胀预测由2.6%上调至2.8%、2028年为2.4%，暗示管理委员会可能在2027年一季度再加息25个基点，欧元报1.0714美元，德国2年期国债收益率升至3.04%，泛欧STOXX 600指数涨逾1%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-18 07:26"
+    "updated_at": "2026-12-18 09:26"
   }
 }
