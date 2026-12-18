@@ -4,7 +4,7 @@
       "level": "关注",
       "name": "闪迪 SanDisk",
       "code": "SNDK",
-      "text": "最近交易日跌 -7.74%，但清仓规则未触发（分红与股息率均未触发），不动。"
+      "text": "最近交易日跌 -4.38%，但清仓规则未触发（分红与股息率均未触发），不动。"
     },
     {
       "level": "进",
@@ -272,7 +272,7 @@
       "verdict": "不买",
       "verdict_reason": "财报趋势否决：2026 三季报前三季度归母 -27.3%、Q3 单季 -93.7%，主因投资端公允价值 -643 亿。",
       "watch": "利润下滑主因是投资端公允价值波动，非承保端；跟踪营运利润与 NBV 能否企稳，以及 Q4 投资收益是否修复。",
-      "weight_pct": 16.7,
+      "weight_pct": 16.6,
       "yield": 5.05,
       "yield_live": 4.77,
       "yield_note": "股息率 = 过去 3 年平均每股分红 / 现价（2026-12-08 用户定）"
@@ -475,7 +475,7 @@
       "verdict": "等待",
       "verdict_reason": "全板块基本面最强：ROE晨星标准化13.52%、ROA1.14%双双领先，2024年ROE14.49%，但无星级/公允价值可验证，按规则等待。",
       "watch": "待核",
-      "weight_pct": 13.3,
+      "weight_pct": 13.2,
       "yield": 4.72,
       "yield_live": 4.67,
       "yield_note": "股息率 = 过去 3 年平均每股分红 / 现价（2026-12-08 用户定）"
@@ -895,14 +895,14 @@
       "cashflow_flag": "unknown",
       "code": "GOOGL",
       "currency": "USD",
-      "current_price": 282.38,
+      "current_price": 282.49,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "下次派息：季度股息每股 0.22 美元，12 月 14 日派发",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": 0.88,
+      "day_change_pct": 0.92,
       "dps_3y_avg": 0.88,
       "dps_history": [
         {
@@ -924,23 +924,23 @@
       "in_q50": false,
       "industry": "美股 · 互联网",
       "low_52w": 262.51,
-      "market_value": 2259.04,
-      "market_value_cny": 15142.35,
+      "market_value": 2259.92,
+      "market_value_cny": 15148.24,
       "moat": "宽",
       "name": "谷歌 Alphabet",
       "next_dividend": "下次派息：季度股息每股 0.22 美元，2026 年 12 月 7 日已除息、12 月 14 日派发；下一季预计 2027 年 3 月除息",
       "next_event": "下次派息：季度股息每股 0.22 美元，2026 年 12 月 7 日已除息、12 月 14 日派发",
-      "pnl_amount": -12.96,
+      "pnl_amount": -12.08,
       "prev_close": 279.92,
       "price_30d": [],
-      "return_pct": -0.57,
+      "return_pct": -0.53,
       "sell_warning": {
         "reason": "",
         "triggered": false
       },
       "shares": 8,
       "verdict": "未筛查",
-      "weight_pct": 23.5,
+      "weight_pct": 23.4,
       "yield_live": 0.31
     },
     {
@@ -953,14 +953,14 @@
       "cashflow_flag": "unknown",
       "code": "NVDA",
       "currency": "USD",
-      "current_price": 138.96,
+      "current_price": 141.22,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "下次派息：季度股息每股 0.25 美元，12 月 23 日派发",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": 0.86,
+      "day_change_pct": 2.5,
       "dps_3y_avg": 1.0,
       "dps_history": [
         {
@@ -982,24 +982,24 @@
       "in_q50": false,
       "industry": "美股 · 芯片",
       "low_52w": 124.25,
-      "market_value": 1389.6,
-      "market_value_cny": 9314.49,
+      "market_value": 1412.2,
+      "market_value_cny": 9465.98,
       "moat": "宽",
       "name": "英伟达 NVIDIA",
       "next_dividend": "下次派息：季度股息每股 0.25 美元，2026 年 12 月 2 日已除息、12 月 23 日派发；下一季预计 2027 年 3 月除息",
       "next_event": "下次派息：季度股息每股 0.25 美元，2026 年 12 月 2 日已除息、12 月 23 日派发",
-      "pnl_amount": -210.4,
+      "pnl_amount": -187.8,
       "prev_close": 137.77,
       "price_30d": [],
-      "return_pct": -13.15,
+      "return_pct": -11.74,
       "sell_warning": {
         "reason": "",
         "triggered": false
       },
       "shares": 10,
       "verdict": "未筛查",
-      "weight_pct": 14.4,
-      "yield_live": 0.72
+      "weight_pct": 14.6,
+      "yield_live": 0.71
     },
     {
       "annual_dps": {
@@ -1011,14 +1011,14 @@
       "cashflow_flag": "unknown",
       "code": "SNDK",
       "currency": "USD",
-      "current_price": 89.08,
+      "current_price": 92.32,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "暂无派息",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": -7.74,
+      "day_change_pct": -4.38,
       "dps_3y_avg": 0,
       "dps_history": [],
       "dps_ttm": 0,
@@ -1027,23 +1027,23 @@
       "in_q50": false,
       "industry": "美股 · 存储芯片",
       "low_52w": 24.94,
-      "market_value": 89.08,
-      "market_value_cny": 597.1,
+      "market_value": 92.32,
+      "market_value_cny": 618.82,
       "moat": "窄",
       "name": "闪迪 SanDisk",
       "next_dividend": "下次派息：暂无派息记录（未实施分红）",
       "next_event": "下次派息：暂无派息记录（未实施分红）",
-      "pnl_amount": -5.92,
+      "pnl_amount": -2.68,
       "prev_close": 96.55,
       "price_30d": [],
-      "return_pct": -6.23,
+      "return_pct": -2.82,
       "sell_warning": {
         "reason": "",
         "triggered": false
       },
       "shares": 1,
       "verdict": "未筛查",
-      "weight_pct": 0.9,
+      "weight_pct": 1.0,
       "yield_live": 0
     },
     {
@@ -1073,7 +1073,7 @@
       "industry": "港股 · 科技ETF",
       "low_52w": 3.3,
       "market_value": 7634.0,
-      "market_value_cny": 6534.0,
+      "market_value_cny": 6532.32,
       "moat": "—",
       "name": "南方恒生科技ETF",
       "next_dividend": "下次派息：ETF 不派息（收益累积于净值）",
@@ -1099,15 +1099,15 @@
     "market_closed": false,
     "schema_version": 3,
     "update_note": "现价/实时股息率/浮盈亏/波段每天 06/12/18/00 + 10:00/14:00 盘中快照更新；DPS/估值/基本面体检每天 18:00 更新一次；price_30d 为最近 30 个交易日收盘价（601318/600036/600938 来自 prices.db 前复权，300622 来自新浪前复权 K 线），每天随更新滚动",
-    "updated_at": "2026-12-19 02:09"
+    "updated_at": "2026-12-19 06:06"
   },
   "totals": {
     "fx_usdcny": 6.703,
-    "fx_hkdcny": 0.8559079043,
-    "total_cost_cny": 69211.69,
-    "total_market_value_cny": 64474.94,
-    "pnl_cny": -4736.75,
-    "pnl_pct": -6.84,
+    "fx_hkdcny": 0.8556881872,
+    "total_cost_cny": 69209.61,
+    "total_market_value_cny": 64652.36,
+    "pnl_cny": -4557.25,
+    "pnl_pct": -6.58,
     "note": "美股按实时美元/人民币汇率折算；成本为用户亲告成本价×股数"
   }
 }
