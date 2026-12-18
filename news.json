@@ -2,6 +2,48 @@
   "items": [
     {
       "published_at": "2026-12-18",
+      "source": "Nikkei Asia",
+      "title": "BOJ raises rates to 1.5%, most hikes in a single year since 1989",
+      "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989",
+      "summary": "日本央行周五将基准利率上调25个基点至1.5%、为31年来最高水平，以遏制通胀上行风险并稳定日元；此次加息紧随美联储上周加息25个基点至4%至4.25%，通胀黏性令美联储暗示2027年至少再加息两次。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike",
+      "url": "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/",
+      "summary": "日本央行如预期以7比2投票将政策利率上调25个基点至1.5%、为31年来最高后，日元回吐早盘涨幅、报161.40兑美元（升约0.1%），日经期货涨幅扩大至1%，10年期日本国债收益率升6个基点至2.715%，行长植田和男定于格林尼治时间06:30举行记者会。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Channel News Asia",
+      "title": "Bank of Japan hikes interest rates to 31-year high",
+      "url": "https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716",
+      "summary": "日本央行周五将短期政策利率上调25个基点至1.5%、为1995年以来最高，投票结果为7比2，并强调继续推高借贷成本的决心；其政策利率仍远低于美联储4.00%至4.25%，美元走强已将日元推至160关口下方。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Asian stocks rise after US tech rally, yen frail before BOJ",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+      "summary": "亚洲股市周五小幅走高，韩国Kospi涨0.3%、日经指数涨1.3%，MSCI亚太（除日本）指数涨1%、料本周小幅收涨；美光业绩令人失望令纳斯达克期货在亚洲早盘跌0.9%，此前纳斯达克收盘涨超4%，日元报161.59兑美元、接近7月以来最弱水平。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil holds sharp gains; gold heads for second straight weekly decline",
+      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-holds-sharp-gains-gold-heads-for-second-straight-weekly-decline-14106461.html",
+      "summary": "大宗商品周五涨跌互现，原油守住三个多月来最大两日涨幅，布伦特原油报每桶约89美元、此前两个交易日累计涨近8%，WTI报约81美元；金价亚洲早盘承压、料连续第二周下跌，现货金跌0.2%至每盎司3686.95美元，2月美国黄金期货跌0.7%至3706.40美元。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "US bank stocks endure worst rout in decades as pitfalls multiply",
+      "url": "https://www.reuters.com/business/finance/us-bank-stocks-endure-worst-rout-decades-pitfalls-multiply-2026-12-17/",
+      "summary": "美国银行股经历至少二十年来最长连跌，区域银行与银行ETF连跌12个交易日至周二收盘，摩根大通、美国银行、摩根士丹利与高盛等大型银行股均较近期高点跌至少20%；标普500金融公司2027年盈利预计增长7.5%，低于2026年的17.7%。"
+    },
+    {
+      "published_at": "2026-12-18",
       "source": "Reuters",
       "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
       "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
@@ -97,52 +139,10 @@
       "title": "Wall Street opens higher on chips boost",
       "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-opens-higher-chips-boost",
       "summary": "华尔街主要指数周四高开，芯片股领涨的反弹延续第二天，此前AI板块融资与回报担忧引发抛售，市场同时评估商务部长卢特尼克在参议院银行委员会的作证；道指开盘涨313.8点即0.65%至48230.27点，标普500涨81.4点即1.17%至7055.47点，纳斯达克综合指数涨432.6点即1.85%至23881.124点。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil extends gains on supply concerns; gold price steadies",
-      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-extends-gains-on-supply-concerns-gold-price-steadies-14105554.html",
-      "summary": "大宗商品周四涨跌互现，原油延续前一交易日涨势、中东油轮再遭袭击加剧供应中断担忧，布伦特期货涨50美分即0.6%至每桶86.68美元，WTI期货涨57美分即0.7%至78.91美元；金价在周三受强势美元与美联储进一步加息预期打压后企稳，报每盎司近3660美元。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Barron's",
-      "title": "Stocks Are Soaring, But Wall Street Isn't Wowed",
-      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121726/card/stocks-are-soaring-but-wall-street-isn-t-wowed-CDxQgdHwRVUvwtTNnOd2",
-      "summary": "美股周四盘中大涨，纳斯达克综合指数涨3.9%、标普500涨3%、道指涨2%即981点；有分析人士称情绪化行情下难以预测收盘，但对11月低点的成功回测令人鼓舞。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
-      "url": "https://www.reuters.com/markets/europe/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed-2026-12-17/",
-      "summary": "英国央行以5比4投票将利率维持在4%并称2月可能加息，欧洲央行如预期加息25个基点但指出通胀上行风险已更趋平衡；日本央行料周五加息，而英欧两大央行可能按兵不动、美联储则转向进一步加息，全球央行政策路径出现分化。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Channel News Asia",
-      "title": "Oil prices up more than $3 as Middle East tanker attacks fan supply concerns",
-      "url": "https://www.channelnewsasia.com/business/oil-prices-up-more-3-middle-east-tanker-attacks-fan-supply-concerns-6721801",
-      "summary": "油价周四涨超3美元，布伦特期货美东时间13:17涨3.14美元、即3.64%，至每桶89.32美元，WTI涨3.09美元、即3.94%，至81.43美元；海事安全消息人士称伊朗过去24小时袭击中东至少8艘油轮，为2月美以与伊朗战争爆发以来单日最多。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "US weekly jobless claims back at more than 57-year lows",
-      "url": "https://www.reuters.com/business/us-weekly-jobless-claims-back-more-than-57-year-lows-2026-12-17/",
-      "summary": "美国上周初请失业金人数减少1.4万至经季调的18.1万，回到57年多来低位，低于路透调查预期的19.5万，四周均值降至18.7万，续请失业金人数则增加3万至168.3万；11月进口价格涨0.8%，此前10月涨1.1%。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "SWI swissinfo.ch",
-      "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/us-stocks-soar-on-exuberance-around-ai-trade:-markets-wrap/92556389",
-      "summary": "彭博报道美股涨势扩大，标普500涨2.8%、纳斯达克100涨3.8%，英伟达、微软与博通领涨，欧洲Stoxx 600料终结五连跌；美国10年期国债收益率升至4.98%，布伦特原油涨破每桶89美元，周五期权到期规模达8.3万亿美元、为史上最大。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-18 09:26"
+    "updated_at": "2026-12-18 11:27"
   }
 }
