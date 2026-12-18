@@ -4,7 +4,7 @@
       "level": "关注",
       "name": "闪迪 SanDisk",
       "code": "SNDK",
-      "text": "最近交易日跌 -7.87%，但清仓规则未触发（分红与股息率均未触发），不动。"
+      "text": "最近交易日跌 -7.74%，但清仓规则未触发（分红与股息率均未触发），不动。"
     },
     {
       "level": "进",
@@ -895,14 +895,14 @@
       "cashflow_flag": "unknown",
       "code": "GOOGL",
       "currency": "USD",
-      "current_price": 282.68,
+      "current_price": 282.38,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "下次派息：季度股息每股 0.22 美元，12 月 14 日派发",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": 0.99,
+      "day_change_pct": 0.88,
       "dps_3y_avg": 0.88,
       "dps_history": [
         {
@@ -924,16 +924,16 @@
       "in_q50": false,
       "industry": "美股 · 互联网",
       "low_52w": 262.51,
-      "market_value": 2261.44,
-      "market_value_cny": 15158.43,
+      "market_value": 2259.04,
+      "market_value_cny": 15142.35,
       "moat": "宽",
       "name": "谷歌 Alphabet",
       "next_dividend": "下次派息：季度股息每股 0.22 美元，2026 年 12 月 7 日已除息、12 月 14 日派发；下一季预计 2027 年 3 月除息",
       "next_event": "下次派息：季度股息每股 0.22 美元，2026 年 12 月 7 日已除息、12 月 14 日派发",
-      "pnl_amount": -10.56,
+      "pnl_amount": -12.96,
       "prev_close": 279.92,
       "price_30d": [],
-      "return_pct": -0.46,
+      "return_pct": -0.57,
       "sell_warning": {
         "reason": "",
         "triggered": false
@@ -953,14 +953,14 @@
       "cashflow_flag": "unknown",
       "code": "NVDA",
       "currency": "USD",
-      "current_price": 138.93,
+      "current_price": 138.96,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "下次派息：季度股息每股 0.25 美元，12 月 23 日派发",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": 0.84,
+      "day_change_pct": 0.86,
       "dps_3y_avg": 1.0,
       "dps_history": [
         {
@@ -982,16 +982,16 @@
       "in_q50": false,
       "industry": "美股 · 芯片",
       "low_52w": 124.25,
-      "market_value": 1389.3,
-      "market_value_cny": 9312.48,
+      "market_value": 1389.6,
+      "market_value_cny": 9314.49,
       "moat": "宽",
       "name": "英伟达 NVIDIA",
       "next_dividend": "下次派息：季度股息每股 0.25 美元，2026 年 12 月 2 日已除息、12 月 23 日派发；下一季预计 2027 年 3 月除息",
       "next_event": "下次派息：季度股息每股 0.25 美元，2026 年 12 月 2 日已除息、12 月 23 日派发",
-      "pnl_amount": -210.7,
+      "pnl_amount": -210.4,
       "prev_close": 137.77,
       "price_30d": [],
-      "return_pct": -13.17,
+      "return_pct": -13.15,
       "sell_warning": {
         "reason": "",
         "triggered": false
@@ -1011,14 +1011,14 @@
       "cashflow_flag": "unknown",
       "code": "SNDK",
       "currency": "USD",
-      "current_price": 88.95,
+      "current_price": 89.08,
       "daily_check": {
         "logic": "美股进攻仓（成长股，不按股息标准考核）",
         "next_event": "暂无派息",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": -7.87,
+      "day_change_pct": -7.74,
       "dps_3y_avg": 0,
       "dps_history": [],
       "dps_ttm": 0,
@@ -1027,16 +1027,16 @@
       "in_q50": false,
       "industry": "美股 · 存储芯片",
       "low_52w": 24.94,
-      "market_value": 88.95,
-      "market_value_cny": 596.23,
+      "market_value": 89.08,
+      "market_value_cny": 597.1,
       "moat": "窄",
       "name": "闪迪 SanDisk",
       "next_dividend": "下次派息：暂无派息记录（未实施分红）",
       "next_event": "下次派息：暂无派息记录（未实施分红）",
-      "pnl_amount": -6.05,
+      "pnl_amount": -5.92,
       "prev_close": 96.55,
       "price_30d": [],
-      "return_pct": -6.37,
+      "return_pct": -6.23,
       "sell_warning": {
         "reason": "",
         "triggered": false
@@ -1099,15 +1099,15 @@
     "market_closed": false,
     "schema_version": 3,
     "update_note": "现价/实时股息率/浮盈亏/波段每天 06/12/18/00 + 10:00/14:00 盘中快照更新；DPS/估值/基本面体检每天 18:00 更新一次；price_30d 为最近 30 个交易日收盘价（601318/600036/600938 来自 prices.db 前复权，300622 来自新浪前复权 K 线），每天随更新滚动",
-    "updated_at": "2026-12-19 02:06"
+    "updated_at": "2026-12-19 02:09"
   },
   "totals": {
     "fx_usdcny": 6.703,
     "fx_hkdcny": 0.8559079043,
     "total_cost_cny": 69211.69,
-    "total_market_value_cny": 64488.14,
-    "pnl_cny": -4723.55,
-    "pnl_pct": -6.82,
+    "total_market_value_cny": 64474.94,
+    "pnl_cny": -4736.75,
+    "pnl_pct": -6.84,
     "note": "美股按实时美元/人民币汇率折算；成本为用户亲告成本价×股数"
   }
 }
