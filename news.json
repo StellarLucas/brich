@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-18",
+      "source": "The Edge Malaysia",
+      "title": "Wall Street rises as megacaps, financials offset Micron warning impact",
+      "url": "https://theedgemalaysia.com/node/830392",
+      "summary": "美股周五上涨，消费可选与金融股支撑大盘，美光需求警告令半导体反弹停滞、其股价跌10.6%、半导体指数跌3.2%；美东时间10:15道指涨0.78%至49357.82点，标普500涨0.41%至7226.30点，纳斯达克涨0.27%至24485.09点，耐克因营收不及预期及中国销售大跌而跌4.7%，密歇根大学消费者信心终值56.4高于预估55.7。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "US consumer sentiment improves in December",
+      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+      "summary": "路透称，密歇根大学12月消费者信心指数终值升至56.4，高于初值55.7与11月的51.5，也高于路透调查预估的55.7；未来一年通胀预期维持在3.5%不变，经济前景不确定性仍存。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Anadolu Agency",
+      "title": "Brent futures top $90 as Middle East tanker attacks lift energy markets",
+      "url": "https://www.aa.com.tr/en/economy/brent-futures-top-90-as-middle-east-tanker-attacks-lift-energy-markets/4164031",
+      "summary": "布伦特原油期货周五突破每桶90美元，格林尼治时间15:15涨0.99%至90.55美元、本周涨6.41%，自周二四个月收盘低位83.17美元反弹；WTI涨0.57%至82美元、本周涨5.8%，中东24小时内至少8艘油轮遇袭为2月冲突以来单日最高。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "FTSE 100 holds firm as retail sales lift sentiment",
+      "url": "https://www.reuters.com/world/uk/ftse-100-holds-firm-retail-sales-lift-sentiment-2026-12-18/",
+      "summary": "路透称，英国富时100指数周五格林尼治时间10:18涨0.3%、富时250涨0.2%，英国11月零售销售意外环比升0.3%、好于预估的跌0.2%，油价高企支撑能源股，BP与壳牌分别涨1.2%和1.4%；富时100料录得连续第二周下跌。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike",
+      "url": "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/",
+      "summary": "路透称，日本央行周五如预期以7比2将政策利率上调25个基点至1.5%的31年高位后，日元涨幅收窄至约161.40兑美元、日经期货涨1%，日本10年期国债收益率升6个基点至2.715%。"
+    },
+    {
+      "published_at": "2026-12-18",
       "source": "The Edge Singapore",
       "title": "Fed’s Williams says rates likely have to move higher",
       "url": "https://www.theedgesingapore.com/news/us-economy/feds-williams-says-rates-likely-have-move-higher",
@@ -104,45 +139,10 @@
       "title": "European shares steady as investors digest ECB decision; Novo Nordisk gains",
       "url": "https://www.reuters.com/markets/europe/european-shares-steady-investors-digest-ecb-decision-novo-nordisk-gains-2026-12-18/",
       "summary": "路透称，欧洲股市周五开盘持稳，泛欧STOXX 600指数格林尼治时间08:06涨0.17%至637.61点，医疗保健股领涨0.6%；诺和诺德因美国FDA批准其新一代减肥药涨3.4%，欧洲科技股跌0.1%，投资者消化欧洲央行加息决定。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Wall Street Journal",
-      "title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
-      "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d",
-      "summary": "《华尔街日报》称，美股科技股隔夜大涨、纳斯达克涨4.1%后，亚洲市场周五涨势减弱，日经涨1.1%、台湾加权涨0.4%、上证收涨0.1%、韩国KOSPI收跌0.1%、恒生涨0.5%；WTI原油跌0.3%至每桶81.23美元，布伦特跌0.35%至89.35美元，现货金跌0.6%至每盎司3671.12美元。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Asian stocks rise after US tech rally, yen frail before BOJ",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-      "summary": "路透称，亚洲股市周五小幅走高，美光业绩令人失望令纳斯达克期货在亚洲早盘跌0.9%，韩国KOSPI涨0.3%、日经涨1.3%、MSCI亚太指数涨1%；日元报161.59兑美元、接近7月以来最弱并料连续第四周下跌，欧元报1.0727美元，英镑报1.2785美元。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Morning Bid: When 87% margins aren't merry enough for Santa",
-      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-18/",
-      "summary": "路透晨报称，美光盘后跌约6%令华尔街圣诞行情在亚洲褪色，亚洲指数仍涨约1%、纳斯达克期货跌1%、欧洲股指期货持平；美光营收同比增366%、毛利率87%，但营收环比增速放缓，日本央行已加息至1.5%、市场定价明年3月升至1.75%概率68%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "China seen holding lending rates for 19th month as Fed tightening looms",
-      "url": "https://www.reuters.com/markets/asia/china-seen-holding-lending-rates-19th-month-fed-tightening-looms-2026-12-18/",
-      "summary": "路透调查显示，26名受访者一致预计中国周一将连续第19个月维持贷款市场报价利率不变，一年期3.00%、五年期3.50%；海外主要经济体、尤其美联储紧缩可能制约北京宽松空间，中国10年期国债与美债利差周五扩至350个基点。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Bank of Japan Governor Ueda's comments at news conference",
-      "url": "https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/",
-      "summary": "日本央行周五如广泛预期将利率升至31年高位，行长植田和男在记者会上称，企业更积极提价加薪使汇率变动对通胀影响加大，需密切关注美国经济与市场走势对日本经济和物价的影响，加息步伐逐次会议判断。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-18 23:27"
+    "updated_at": "2026-12-19 01:26"
   }
 }
