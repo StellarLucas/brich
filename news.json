@@ -3,6 +3,34 @@
     {
       "published_at": "2026-12-18",
       "source": "Reuters",
+      "title": "Most major central banks hiked in unison this year, but 2027 looks different",
+      "url": "https://www.reuters.com/business/finance/global-markets-central-banks-graphic-2026-12-18/",
+      "summary": "路透称，欧洲央行与日本央行本周加息并保留进一步加息可能，跟随上周鹰派的美联储；英国央行意外跳过12月加息但暗示明年初可能加息，市场预计澳洲联储明年降息，2027年主要央行政策路径将分化，美联储上周加息25个基点、最新预测指向明年至少再升50个基点。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/",
+      "summary": "路透称，标普500周四涨逾3%后有望周线上涨，但仍较10月6日历史高位低约8%、2026年迄今涨5%；下周三公布的核心PCE预计同比升3.3%，将影响2027年利率预期，美联储本月已加息25个基点、为今年第二次，市场定价2027年再加息约两次。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Gold poised for second weekly fall as Fed rate concerns loom",
+      "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/",
+      "summary": "路透称，金价周五亚洲早盘低迷、料连续第二周下跌，现货金跌0.2%至每盎司3686.95美元、美国2月期金跌0.7%至3706.40美元；美联储上周将基准利率升至4.00%至4.25%，交易员认为1月再加息概率达84%，现货银跌0.5%至43.18美元。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Reuters",
+      "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+      "url": "https://www.reuters.com/markets/europe/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed-2026-12-17/",
+      "summary": "路透称，英国央行周四意外以5比4维持利率在4%并下调明年通胀预测至4%、称2月可能加息，欧洲央行如预期加息25个基点；两行与上周加息并暗示明年继续加息的美联储出现分化，市场高度确信美联储1月再加息、3月第三次加息预期也在上升。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
       "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results",
       "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
       "summary": "路透称，美股股指期货周五小幅走低，投资者在前一交易日半导体领涨后暂停追高，美光盘前跌5.4%、耐克跌3%；美东时间05:26道指期货跌0.03%、标普500期货跌0.23%、纳斯达克100期货跌0.51%，AMD跌2.1%、英特尔跌2.8%、博通跌1%。"
@@ -111,38 +139,10 @@
       "title": "Morning Brew December 18 2026",
       "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-18-2026-18122026",
       "summary": "盛宝银行晨报称，日本央行加息至31年高位、欧洲央行如预期加息、英国央行意外按兵不动，华尔街在芯片股带动下大涨但美光指引给亚洲市场蒙阴影；周五为今年最大期权到期日，美联储上周加息并预计2027年至少再加息两次。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "VIEW Investors react to BOJ's decision to raise rates",
-      "url": "https://www.reuters.com/business/view-investors-react-bojs-decision-raise-rates-2026-12-18/",
-      "summary": "日本央行周五以7比2投票将政策利率上调25个基点至1.5%、为31年来最高，两名委员主张维持不变；市场人士称此举是低基数下的正常化而非紧缩冲击，焦点转向行长植田和男记者会能否比美联储更鹰派，以及明年3月或4月是否再升至1.75%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "BOJ raises interest rates to 31-year high",
-      "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
-      "summary": "日本央行周五如市场广泛预期将政策利率上调25个基点至1.5%、为31年来最高，以防通胀 超过2%目标，投票结果为7比2；行长植田和男定于格林尼治时间06:30举行记者会解释决定。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Barron's",
-      "title": "ECB Hikes Rates. Why the BOE Held Them Steady in a Surprise Break with the Fed.",
-      "url": "https://www.barrons.com/articles/ecb-bank-england-interest-rates-inflation-fed-8a3be218",
-      "summary": "欧洲央行周四如预期将存款利率上调25个基点至2.75%，英国央行则意外以5比4投票维持利率在4%不变、未跟随美联储加息；英镑跌0.1%至1.28美元，英国10年期国债收益率升3个基点至5.01%，伦敦富时100指数涨0.7%，英国通胀为3.6%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Business Recorder",
-      "title": "European shares rebound as tech, commodity stocks gain",
-      "url": "https://www.brecorder.com/news/40454192",
-      "summary": "欧洲股市周四从三周低位反弹、收涨超1%，泛欧STOXX 600指数涨1.2%至636.55点，科技股涨3.9%、银行股涨2.1%；欧洲央行将利率上调25个基点至2.75%、为今年第三次加息，并将明年通胀预测由2.5%上调至3.1%，英国央行意外维持利率不变。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-18 19:26"
+    "updated_at": "2026-12-18 21:26"
   }
 }
