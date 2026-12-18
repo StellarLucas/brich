@@ -2,6 +2,48 @@
   "items": [
     {
       "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "VIEW Investors react to BOJ's decision to raise rates",
+      "url": "https://www.reuters.com/business/view-investors-react-bojs-decision-raise-rates-2026-12-18/",
+      "summary": "日本央行周五以7比2投票将政策利率上调25个基点至1.5%、为31年来最高，两名委员主张维持不变；市场人士称此举是低基数下的正常化而非紧缩冲击，焦点转向行长植田和男记者会能否比美联储更鹰派，以及明年3月或4月是否再升至1.75%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "BOJ raises interest rates to 31-year high",
+      "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+      "summary": "日本央行周五如市场广泛预期将政策利率上调25个基点至1.5%、为31年来最高，以防通胀 超过2%目标，投票结果为7比2；行长植田和男定于格林尼治时间06:30举行记者会解释决定。"
+    },
+    {
+      "published_at": "2026-12-17",
+      "source": "Barron's",
+      "title": "ECB Hikes Rates. Why the BOE Held Them Steady in a Surprise Break with the Fed.",
+      "url": "https://www.barrons.com/articles/ecb-bank-england-interest-rates-inflation-fed-8a3be218",
+      "summary": "欧洲央行周四如预期将存款利率上调25个基点至2.75%，英国央行则意外以5比4投票维持利率在4%不变、未跟随美联储加息；英镑跌0.1%至1.28美元，英国10年期国债收益率升3个基点至5.01%，伦敦富时100指数涨0.7%，英国通胀为3.6%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Business Recorder",
+      "title": "European shares rebound as tech, commodity stocks gain",
+      "url": "https://www.brecorder.com/news/40454192",
+      "summary": "欧洲股市周四从三周低位反弹、收涨超1%，泛欧STOXX 600指数涨1.2%至636.55点，科技股涨3.9%、银行股涨2.1%；欧洲央行将利率上调25个基点至2.75%、为今年第三次加息，并将明年通胀预测由2.5%上调至3.1%，英国央行意外维持利率不变。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "The Business Times",
+      "title": "US stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-stocks-surge-nasdaq-leaps-more-4-tech-powers-rally",
+      "summary": "美股周四大幅上涨，科技股连续第二日领涨，道指涨1057.37点即2.21%至48973.79点，标普500涨3.19%至7196.60点，纳斯达克涨4.14%至24420.18点；英伟达涨11.9%为11月23日以来最大单日涨幅，费城半导体指数涨8.7%，美光收涨7.2%后盘后跌5%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "TradingView",
+      "title": "News by CNBC TV18 on TradingView, 2026-12-18",
+      "url": "https://www.tradingview.com/news/cnbctv:56245fe3b094b:0/",
+      "summary": "亚洲股市周五上涨，AI交易复苏势头增强但投资者对美光营收展望不佳保持警惕，MSCI亚太指数涨0.5%、恒生期货涨0.5%；此前华尔街纳斯达克100指数涨4.4%、标普500涨3.2%，英伟达涨近12%，美光盘后跌约8%、纳斯达克期货在亚洲跌0.8%。"
+    },
+    {
+      "published_at": "2026-12-18",
       "source": "Nikkei Asia",
       "title": "BOJ raises rates to 1.5%, most hikes in a single year since 1989",
       "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989",
@@ -97,52 +139,10 @@
       "title": "Bank of Japan expected to hike interest rates as Japanese Yen remains under pressure",
       "url": "https://www.fxstreet.com/news/bank-of-japan-set-to-raise-interest-rates-to-a-31-year-high-as-focus-shifts-to-2027-202612172200",
       "summary": "日本央行料在周五结束的两天会议上将基准利率由1.25%上调25个基点至1.50%、为31年来最高水平；日元持续承压，美元兑日元本周一度突破162，尽管日本当局多次警告汇市过度波动，市场焦点转向行长植田和男对2027年加息路径的指引。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "AP",
-      "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
-      "url": "https://www.westerninvestor.com/national-business/sp-500-soars-32-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying-13142104",
-      "summary": "美股周四收盘大涨，标普500涨3.2%至7196.60点、为今年第二好单日表现，道指涨1057点即2.2%至48973.79点，纳斯达克综合指数涨4.1%至24420.18点；英伟达涨11.9%为标普500最大拉动力，美光在业绩公布前涨7.2%，甲骨文涨6.8%。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Morningstar",
-      "title": "Gold Is Headed for Its Weakest Year Since 2013. Here's What Could Turn It Around — Commodities Roundup",
-      "url": "https://www.morningstar.com/news/dow-jones/202612175493/gold-is-headed-for-its-weakest-year-since-2013-heres-what-could-turn-it-around-commodities-roundup",
-      "summary": "道琼斯大宗商品综述称金价正走向2013年以来最弱年度表现，周四黄金期货涨1.4%至每盎司3690.10美元；油轮遇袭范围扩大推动原油连续第二日大涨，布伦特原油涨3.1%至每桶88.85美元，WTI涨3.6%至81.18美元，铜期货涨2.1%至每吨11932.50美元。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
-      "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
-      "summary": "美光科技周四预计第二财季营收为680亿美元、上下浮动15亿美元，高于LSEG汇总的分析师平均预期676.4亿美元，显示AI数据中心所用内存芯片需求强劲；美光称其2027年高带宽内存（HBM）绝大部分位供应已有协议覆盖，董事会还将股票回购授权提高至350亿美元以上。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "FXStreet",
-      "title": "Japanese Yen gains against Euro on rising bond yields despite ECB rate hike",
-      "url": "https://www.fxstreet.com/news/japanese-yen-gains-against-euro-on-rising-bond-yields-despite-ecb-rate-hike-202612171506",
-      "summary": "欧洲央行周四将三项关键利率各上调25个基点、存款便利利率升至2.75%，行长拉加德称总体通胀未来数月可能上升、长期通胀预期仍在2%左右；日本国债遭抛售，10年期日债收益率升12个基点至约2.69%，市场普遍预计日本央行周五加息25个基点至1.50%、为今年第三次加息。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "TradingView",
-      "title": "News by CNBC TV18 on TradingView, 2026-12-17",
-      "url": "https://www.tradingview.com/news/cnbctv:aaeb55ee3094b:0/",
-      "summary": "美股连续第二日扩大涨势，投资者在过去一个月近乎抹去标普500年内涨幅的抛售后逢低买入，纳斯达克综合指数涨2.8%、标普500涨2.2%、道指涨693点即1.5%，英伟达与特斯拉等超跌股领涨反弹；布伦特原油一度涨3.5%至每桶近89美元。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "The Business Times",
-      "title": "Wall Street opens higher on chips boost",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-opens-higher-chips-boost",
-      "summary": "华尔街主要指数周四高开，芯片股领涨的反弹延续第二天，此前AI板块融资与回报担忧引发抛售，市场同时评估商务部长卢特尼克在参议院银行委员会的作证；道指开盘涨313.8点即0.65%至48230.27点，标普500涨81.4点即1.17%至7055.47点，纳斯达克综合指数涨432.6点即1.85%至23881.124点。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-18 11:27"
+    "updated_at": "2026-12-18 13:29"
   }
 }
