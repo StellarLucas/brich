@@ -2,6 +2,48 @@
   "items": [
     {
       "published_at": "2026-12-18",
+      "source": "Barron's",
+      "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+      "url": "https://www.barrons.com/articles/stock-movers-3e361d68",
+      "summary": "巴伦周刊称，美股周五稳健上涨，三大指数有望录得一年多来最佳三日表现，尽管美光财报重燃对AI繁荣的担忧；美光跌7.5%，闪迪跌8.3%为标普500表现最差成分股，耐克跌3.8%为道指表现最差成分股，其第二财季盈利与营收均不及预期、大中华区销售大幅下滑。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "SRN News",
+      "title": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike",
+      "url": "https://srnnews.com/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj/",
+      "summary": "美股周五收高，道指涨836.31点或1.71%至49810.10点，标普500涨112.65点或1.57%至7309.25点，纳斯达克综合指数涨373.73点或1.53%至24793.90点；此前周四标普500已跳涨3.19%、纳斯达克大涨4.14%，由科技与AI相关股领涨。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Atlanta Fed candidate withdraws, Bloomberg News reports",
+      "url": "https://www.reuters.com/markets/us/atlanta-fed-candidate-withdraws-bloomberg-news-reports-2026-12-18/",
+      "summary": "路透援引彭博新闻称，亚特兰大联储新任主席遴选再遇挫折，一名获其董事会支持的候选人因该职位财务剥离要求在近几周退出，且尚未获美联储理事会批准；延迟可能使亚特兰大联储在2027年1月26日至27日FOMC会议上没有利率决策投票权，圣路易斯联储主席穆萨莱姆为指定替补，谢丽尔·维纳布尔任临时主席。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "The Economic Times",
+      "title": "Gold price today: Will precious metal prices fall further as US dollar strengthens and Fed rate hike fears mount?",
+      "url": "https://economictimes.indiatimes.com/world/business/gold-price-today-will-precious-metal-prices-fall-further-as-us-dollar-strengthens-and-fed-rate-hike-fears-mount/articleshow/136855766.cms",
+      "summary": "金价周五跌1.6%，现货金跌至每盎司3635.69美元，美国2月期金跌2.2%至3653.20美元，美元走强与美债收益率上升施压贵金属；美元指数近日触及21个月高位后仍处高位，10年期美债收益率周五逼近4.98%、高于本周早些时候的约4.82%，美联储12月已加息25个基点至4%至4.25%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "CNBC Africa",
+      "title": "Oil prices set for 5% weekly gain as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "url": "https://cnbc.africa/2026/brent-oil-holds-near-90-as-iranian-tanker-attacks-spread-beyond-strait-of-hormuz",
+      "summary": "油价周五小幅走低但料周涨逾5%，2月布伦特期货周五上午跌0.6%至每桶89.11美元，1月WTI期货跌0.7%至80.93美元，两者上一交易日均收涨逾4%、周三涨约3%并自四个月低位反弹；伊朗袭击中东至少8艘油轮，为2月28日美以对伊战争开始以来单日最高。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Channel News Asia",
+      "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes",
+      "url": "https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716",
+      "summary": "日本央行周五如预期以7比2将政策利率上调25个基点至1.5%、为1995年以来最高，并强调继续推高借贷成本的决心；日元自四个月低位走强至161.15兑美元，日本11月核心消费者通胀达2.6%、高于央行2%目标且为一年来最快，路透调查预计明年3月底前再升至1.75%、2028年前升至2%。"
+    },
+    {
+      "published_at": "2026-12-18",
       "source": "The Edge Malaysia",
       "title": "Wall Street rises as megacaps, financials offset Micron warning impact",
       "url": "https://theedgemalaysia.com/node/830392",
@@ -97,52 +139,10 @@
       "title": "Most major central banks hiked in unison this year, but 2027 looks different",
       "url": "https://www.reuters.com/business/finance/global-markets-central-banks-graphic-2026-12-18/",
       "summary": "路透称，欧洲央行与日本央行本周加息并保留进一步加息可能，跟随上周鹰派的美联储；英国央行意外跳过12月加息但暗示明年初可能加息，市场预计澳洲联储明年降息，2027年主要央行政策路径将分化，美联储上周加息25个基点、最新预测指向明年至少再升50个基点。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-      "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/",
-      "summary": "路透称，标普500周四涨逾3%后有望周线上涨，但仍较10月6日历史高位低约8%、2026年迄今涨5%；下周三公布的核心PCE预计同比升3.3%，将影响2027年利率预期，美联储本月已加息25个基点、为今年第二次，市场定价2027年再加息约两次。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Gold poised for second weekly fall as Fed rate concerns loom",
-      "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/",
-      "summary": "路透称，金价周五亚洲早盘低迷、料连续第二周下跌，现货金跌0.2%至每盎司3686.95美元、美国2月期金跌0.7%至3706.40美元；美联储上周将基准利率升至4.00%至4.25%，交易员认为1月再加息概率达84%，现货银跌0.5%至43.18美元。"
-    },
-    {
-      "published_at": "2026-12-17",
-      "source": "Reuters",
-      "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
-      "url": "https://www.reuters.com/markets/europe/boe-rate-pause-ecb-hike-open-door-possible-policy-divergence-fed-2026-12-17/",
-      "summary": "路透称，英国央行周四意外以5比4维持利率在4%并下调明年通胀预测至4%、称2月可能加息，欧洲央行如预期加息25个基点；两行与上周加息并暗示明年继续加息的美联储出现分化，市场高度确信美联储1月再加息、3月第三次加息预期也在上升。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results",
-      "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
-      "summary": "路透称，美股股指期货周五小幅走低，投资者在前一交易日半导体领涨后暂停追高，美光盘前跌5.4%、耐克跌3%；美东时间05:26道指期货跌0.03%、标普500期货跌0.23%、纳斯达克100期货跌0.51%，AMD跌2.1%、英特尔跌2.8%、博通跌1%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Festive cheer? Or time for a lie-down?",
-      "url": "https://www.reuters.com/business/take-five/global-markets-themes-2026-12-18/",
-      "summary": "路透周展望称，全球股市12月跌逾2%、全年仅涨4%为2022年以来最弱，新兴市场本月跌4.5%；金价2026年跌14%、料创2013年以来最大年度跌幅，美元全年涨近8%料创2015年以来最佳，下周美国核心PCE预计同比升3.3%，中国12月21日公布LPR料维持不变。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "European shares steady as investors digest ECB decision; Novo Nordisk gains",
-      "url": "https://www.reuters.com/markets/europe/european-shares-steady-investors-digest-ecb-decision-novo-nordisk-gains-2026-12-18/",
-      "summary": "路透称，欧洲股市周五开盘持稳，泛欧STOXX 600指数格林尼治时间08:06涨0.17%至637.61点，医疗保健股领涨0.6%；诺和诺德因美国FDA批准其新一代减肥药涨3.4%，欧洲科技股跌0.1%，投资者消化欧洲央行加息决定。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-19 01:26"
+    "updated_at": "2026-12-19 03:26"
   }
 }
