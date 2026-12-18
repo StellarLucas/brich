@@ -2,6 +2,62 @@
   "items": [
     {
       "published_at": "2026-12-18",
+      "source": "The Edge Singapore",
+      "title": "Fed’s Williams says rates likely have to move higher",
+      "url": "https://www.theedgesingapore.com/news/us-economy/feds-williams-says-rates-likely-have-move-higher",
+      "summary": "纽约联储主席威廉姆斯周五在CNBC表示，强劲需求持续推高通胀，利率可能需要进一步上升以保持供需平衡，AI投资带来先于供给的需求冲击；美联储上周一致加息25个基点、为今年第二次，通胀已近六年高于2%目标。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "The Business Times",
+      "title": "S&P 500 and Nasdaq open subdued as Micron warns on demand",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-sp-500-nasdaq-open-subdued-micron-results-halt-ai-rally",
+      "summary": "美股周五开盘低迷，美光需求警告给前一交易日半导体领涨的反弹踩刹车、耐克亦下跌；道指开盘涨185.1点或0.38%至49158.93点，标普500涨2.7点或0.04%至7199.26点，纳斯达克综合指数跌20.4点或0.08%至24399.769点。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Oil slips but Middle East tanker attacks reboot risk premium",
+      "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
+      "summary": "路透称，油价周五早盘下跌但主要基准料周涨5%，伊朗对中东油轮的袭击升级重燃供应中断担忧；布伦特期货格林尼治时间01:45跌0.13%至每桶89.54美元，WTI跌0.12%至81.37美元，两者周四均涨4%、周三涨约3%，伊朗周四袭击至少8艘油轮、其中6艘载有原油。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "European funds lead weekly inflows into global equity funds in the week to December 16",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-18/",
+      "summary": "路透援引LSEG Lipper数据称，截至12月16日一周全球股票基金恢复流入，净流入125.4亿美元、扭转前一周60.9亿美元流出，欧洲基金净流入135.9亿美元为11月18日以来最大单周买入；亚洲股票基金净流入35.6亿美元，美国基金则净流出81亿美元。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+      "url": "https://www.reuters.com/business/finance/ai-euphoria-anxiety-nvidias-turbulent-2026-five-charts-2026-12-18/",
+      "summary": "路透称，曾傲视全球市场的AI风向标英伟达以大幅缩水的姿态进入2027年，其股价已回吐大部分涨幅；自黄仁勋离开又在11天后回归以来，标普500与纳斯达克综合指数分别下跌近5%和4%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Mapping the Market: Ray of hope for S&P 500 recovery",
+      "url": "https://www.reuters.com/markets/global-markets-technicals-2026-12-18/",
+      "summary": "路透技术分析称，标普500本月峰谷跌幅逾7%并接近2026年低位，出现可能双底的初步迹象，但须先升回12月2日反弹高位7427.36点才完成形态；上方阻力包括38.2%斐波那契回撤位7260.97点与200日均线约7377点，跌破11月20日低点6882.66点则形态失效。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "US funding markets face modest year-end stress, but debt ceiling risks loom",
+      "url": "https://www.reuters.com/legal/transactional/us-funding-markets-face-modest-year-end-stress-debt-ceiling-risks-loom-2026-12-18/",
+      "summary": "路透称，分析师认为美国货币市场料可避免年末资金压力带来的重大扰动，但临近的债务上限可能在2027年给短期借贷成本带来新的波动。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Morning Bid: Is Nvidia off Santa's naughty list?",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-18/",
+      "summary": "路透晨报称，全球股市在本年最后一个完整交易周末反弹，受挫科技股重获买盘，半导体指数SOX周四跃升8%、英伟达周四涨约12%为11月23日黄仁勋复职CEO以来最大单日涨幅；布伦特油价仍远低于3月战时高位每桶118美元。"
+    },
+    {
+      "published_at": "2026-12-18",
       "source": "Reuters",
       "title": "Most major central banks hiked in unison this year, but 2027 looks different",
       "url": "https://www.reuters.com/business/finance/global-markets-central-banks-graphic-2026-12-18/",
@@ -83,66 +139,10 @@
       "title": "Bank of Japan Governor Ueda's comments at news conference",
       "url": "https://www.reuters.com/markets/asia/bank-japan-governor-uedas-comments-news-conference-2026-12-18/",
       "summary": "日本央行周五如广泛预期将利率升至31年高位，行长植田和男在记者会上称，企业更积极提价加薪使汇率变动对通胀影响加大，需密切关注美国经济与市场走势对日本经济和物价的影响，加息步伐逐次会议判断。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Bloomberg via SWI swissinfo",
-      "title": "US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron%2c-bitcoin-resumes-slide%3a-markets-wrap/92564074",
-      "summary": "彭博称，美光营收展望未打动投资者，美股期货在周四大涨后回落，纳斯达克100期货跌1%、标普500期货跌0.5%，美光隔夜跌超7%、英伟达跌约3%；比特币跌2.3%至44865.7美元，布伦特原油跌0.4%至每桶89.27美元，现货金跌0.6%至每盎司3671.60美元。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Saxo Bank",
-      "title": "Market Quick Take - Huge options expiry day ahead after massive tech rally - 18 December 2026",
-      "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026",
-      "summary": "盛宝快评称，芯片股周四领涨华尔街，标普500涨3.2%、纳斯达克100涨4.4%、道指涨2.2%，欧洲STOXX 600涨1.2%；日本央行加息至1.5%，周五为美国股指期货与期权季度到期日，美光展望令人失望后标普500期货跌0.5%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Channel News Asia",
-      "title": "Bank of Japan Governor Ueda's comments at news conference",
-      "url": "https://www.channelnewsasia.com/business/bank-japan-governor-uedas-comments-news-conference-6725111",
-      "summary": "日本央行行长植田和男在加息后记者会上称，通胀大致符合10月展望、风险未明显升高，加息步伐不预设、逐次会议判断；他强调汇率变动对通胀预期影响加大，需密切关注美国经济与市场走势对日本经济和物价的影响。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "The Korea Times",
-      "title": "Bank of Japan raises rates to 31-year high, signals more hikes",
-      "url": "https://www.koreatimes.co.kr/world/20261218/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes",
-      "summary": "日本央行周五以7比2将政策利率上调25个基点至1.5%、为1995年以来最高，并强调继续推高借贷成本，金融条件仍宽松；日元自四个月低位回升至161.15兑美元，日本11月核心通胀升至2.6%，政策利率仍远低于美联储4.00%至4.25%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Channel News Asia",
-      "title": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike",
-      "url": "https://www.channelnewsasia.com/business/japans-nikkei-extends-gains-yen-remains-firm-after-boj-rate-hike-6724721",
-      "summary": "日本央行如预期加息至1.5%后，日经指数周五扩大涨幅，日元维持强势、约升0.3%至161.05兑美元；10年期日本国债收益率升3.5个基点至2.69%、盘中一度达2.72%，日元仍在160关口弱侧、干预风险受关注。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Channel News Asia",
-      "title": "Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023",
-      "url": "https://www.channelnewsasia.com/business/yen-firms-boj-delivers-expected-hike-dollar-eyes-best-run-2023-6724466",
-      "summary": "日本央行如预期加息并暗示进一步紧缩后，日元周五自四个月低位回升、一度至160.75兑美元，但仍料连续第四周下跌；美元则料录得三年多来最长连涨，市场关注植田和男对2027年加息步伐的指引。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Morningstar",
-      "title": "Bank of Japan Raises Rates to Highest Since 1995 — Update",
-      "url": "https://www.morningstar.com/news/dow-jones/2026121711069/bank-of-japan-raises-rates-to-highest-since-1995-update",
-      "summary": "日本央行周五将基准利率由1.25%上调至1.50%、为31年来最高、为今年第三次加息，投票7比2；日元在决定后波动、约报161.10兑美元，10年期日本国债收益率报2.695%，市场焦点转向植田和男对明年加息高度与速度的暗示。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Saxo Bank",
-      "title": "Morning Brew December 18 2026",
-      "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-18-2026-18122026",
-      "summary": "盛宝银行晨报称，日本央行加息至31年高位、欧洲央行如预期加息、英国央行意外按兵不动，华尔街在芯片股带动下大涨但美光指引给亚洲市场蒙阴影；周五为今年最大期权到期日，美联储上周加息并预计2027年至少再加息两次。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-18 21:26"
+    "updated_at": "2026-12-18 23:27"
   }
 }
