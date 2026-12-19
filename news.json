@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "published_at": "2026-12-19",
+      "source": "Channel News Asia",
+      "title": "US stocks close higher for third day but Micron weighs on chip rally",
+      "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
+      "summary": "美股周五连续第三日收高，消费可选股领涨，美光需求警告令半导体反弹受阻、股价跌6.2%，费城半导体指数仅涨0.1%；道指涨600.84点或1.23%至49574.63点，标普500涨104.73点或1.46%至7301.33点，纳斯达克综合指数涨468点或1.92%至24888.18点，标普500三日累计涨5.9%、纳斯达克涨7.7%，均为2025年4月以来最佳三日表现，本周分别涨3.33%和5.51%。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "The Business Times",
+      "title": "Oil set for weekly gain on Middle East tanker attacks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-set-weekly-gain-middle-east-tanker-attacks",
+      "summary": "油价周五持稳并料录得周涨幅，背景是伊朗对中东油轮的袭击升级；布伦特期货收于每桶90.01美元、涨0.36美元或0.4%，WTI期货跌0.26美元或0.32%至每桶81.25美元，布伦特本周涨逾6%、WTI涨逾5%。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "TradingView",
+      "title": "Oil prices mixed Friday after ending week higher on Middle East attacks",
+      "url": "https://www.tradingview.com/news/seekingalpha:f23e0e6a3094b:0-oil-prices-mixed-friday-after-ending-week-higher-on-middle-east-attacks/",
+      "summary": "原油期货周五涨跌互现，此前因波斯湾航运袭击增多连续两日强涨；1月WTI跌0.3%至每桶81.25美元，2月布伦特涨0.4%至每桶90.02美元，全周WTI涨5.2%、布伦特涨6.2%；美国天然气期货周五跌1%至每百万英热单位3.571美元、全周大跌10.1%，能源股ETF XLE本周涨2.1%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Associated Press",
+      "title": "Global benchmarks mostly rise after AI stock rally sent Wall Street higher",
+      "url": "https://www.theweek.in/wire-updates/business/2026/12/18/global-benchmarks-mostly-rise-after-ai-stock-rally-sent-wall-street-higher.html",
+      "summary": "美联社称，全球股市周五多数走高，此前英伟达等AI相关股大涨推高华尔街；日本日经225跳涨1.2%至60482.35点，澳大利亚标普/ASX 200涨0.7%至8788.30点，韩国Kospi跌近0.1%至5150.48点，香港恒生指数涨0.6%至22006.64点，上证综指微涨0.1%至3619.74点。"
+    },
+    {
       "published_at": "2026-12-18",
       "source": "Wall Street Journal",
       "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
@@ -111,38 +139,10 @@
       "title": "Wall Street rises as megacaps, financials offset Micron warning impact",
       "url": "https://theedgemalaysia.com/node/830392",
       "summary": "美股周五上涨，消费可选与金融股支撑大盘，美光需求警告令半导体反弹停滞、其股价跌10.6%、半导体指数跌3.2%；美东时间10:15道指涨0.78%至49357.82点，标普500涨0.41%至7226.30点，纳斯达克涨0.27%至24485.09点，耐克因营收不及预期及中国销售大跌而跌4.7%，密歇根大学消费者信心终值56.4高于预估55.7。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "US consumer sentiment improves in December",
-      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
-      "summary": "路透称，密歇根大学12月消费者信心指数终值升至56.4，高于初值55.7与11月的51.5，也高于路透调查预估的55.7；未来一年通胀预期维持在3.5%不变，经济前景不确定性仍存。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Anadolu Agency",
-      "title": "Brent futures top $90 as Middle East tanker attacks lift energy markets",
-      "url": "https://www.aa.com.tr/en/economy/brent-futures-top-90-as-middle-east-tanker-attacks-lift-energy-markets/4164031",
-      "summary": "布伦特原油期货周五突破每桶90美元，格林尼治时间15:15涨0.99%至90.55美元、本周涨6.41%，自周二四个月收盘低位83.17美元反弹；WTI涨0.57%至82美元、本周涨5.8%，中东24小时内至少8艘油轮遇袭为2月冲突以来单日最高。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "FTSE 100 holds firm as retail sales lift sentiment",
-      "url": "https://www.reuters.com/world/uk/ftse-100-holds-firm-retail-sales-lift-sentiment-2026-12-18/",
-      "summary": "路透称，英国富时100指数周五格林尼治时间10:18涨0.3%、富时250涨0.2%，英国11月零售销售意外环比升0.3%、好于预估的跌0.2%，油价高企支撑能源股，BP与壳牌分别涨1.2%和1.4%；富时100料录得连续第二周下跌。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike",
-      "url": "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/",
-      "summary": "路透称，日本央行周五如预期以7比2将政策利率上调25个基点至1.5%的31年高位后，日元涨幅收窄至约161.40兑美元、日经期货涨1%，日本10年期国债收益率升6个基点至2.715%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-19 07:28"
+    "updated_at": "2026-12-19 09:26"
   }
 }
