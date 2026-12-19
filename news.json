@@ -3,6 +3,20 @@
     {
       "published_at": "2026-12-19",
       "source": "Reuters",
+      "title": "Colombia's Congress passes watered-down tax reform bill",
+      "url": "https://www.reuters.com/world/americas/colombias-congress-passes-watered-down-tax-reform-bill-2026-12-19/",
+      "summary": "路透称，哥伦比亚国会周五午夜通过一项财政改革，旨在增加税收并赋予总统削减公共支出的权力，但重大修改后专家认为其不足以整顿该国财政；该法案涉及约50万亿比索（145亿美元）的支出削减和税收增加，相当于2027年GDP的约2.3%，改革对哥伦比亚争取IMF融资额度至关重要，经济学家估计该额度在80亿至200亿美元之间。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "Wall Street Journal",
+      "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
+      "summary": "《华尔街日报》称，美股周五在消费者信心改善和人工智能乐观情绪回升带动下收高，标普500涨104.73点或1.46%至7301.33点，纳斯达克综合指数涨468.00点或1.92%至24888.18点，道指涨600.84点或1.23%至49574.63点；2年期美债收益率升0.026个百分点至4.815%，10年期升0.006个百分点至4.978%，美元指数涨0.4%，金价跌1.49%至每盎司3659.10美元。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "Reuters",
       "title": "China summons city officials over alleged sale of sick pig meat",
       "url": "https://www.reuters.com/markets/commodities/china-summons-city-officials-over-alleged-sale-sick-pig-meat-2026-12-19/",
       "summary": "路透称，中国当局约谈东北城市哈尔滨的官员，并下令调查涉嫌非法屠宰和销售病猪肉一事，此前公众对食品安全广泛担忧。"
@@ -94,55 +108,41 @@
     {
       "published_at": "2026-12-18",
       "source": "Reuters",
+      "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC",
+      "url": "https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/",
+      "summary": "路透称，纽约联储主席约翰·威廉姆斯周五在CNBC采访中表示，推高通胀的力量正从供给冲击转向需求冲击、部分与人工智能投资有关，这指向美联储需要采取更紧缩的货币政策立场；美联储12月9日已将目标利率区间上调25个基点至4%至4.25%，官员们还预计明年再加息50个基点，威廉姆斯周二曾将通胀回到2%目标的时间推迟至2029年。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "ECB policymakers sparred over higher inflation projections, sources say",
+      "url": "https://www.reuters.com/business/finance/ecb-policymakers-sparred-over-higher-inflation-projections-sources-say-2026-12-18/",
+      "summary": "路透援引知情人士称，欧洲央行决策者周四会议上就该行更高的通胀预测及相关风险发生争论，一些人认为工作人员高估了未来价格增长；欧洲央行当次会议已加息，其季度预测显示通胀到2029年初仍高于2%目标，今年和明年通胀均预计为3.1%、2028年为2.3%，高于9月预测的3%、2.5%和2.1%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Russian central bank warns of rate hikes as drone attacks drive up prices",
+      "url": "https://www.reuters.com/markets/europe/russian-central-bank-warns-rate-hikes-drone-attacks-drive-up-prices-2026-12-18/",
+      "summary": "路透称，俄罗斯央行周五将关键利率维持在14%，并提示2027年可能加息，背景是无人机袭击推高通胀；俄罗斯年通胀率截至12月14日升至7.7%，超过央行全年7.1%至7.6%的估计，行长纳比乌琳娜排除了2月12日下次政策会议放松货币政策的可能。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "Brazil sees federal debt climbing as much as 16% in 2027",
+      "url": "https://www.reuters.com/world/americas/brazil-sees-federal-debt-climbing-much-16-2027-2026-12-18/",
+      "summary": "路透称，巴西财政部周五预计2027年联邦公共债务最多增长16%至11.5万亿雷亚尔（2.03万亿美元），高借贷成本继续给这一拉美最大经济体的财政带来压力；明年到期的2.1万亿雷亚尔国内债务中56.7%为与基准Selic利率挂钩的浮动利率证券，Selic目前为13.75%，央行调查的经济学家预计明年末降至13.00%。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
       "title": "European funds lead weekly inflows into global equity funds in the week to December 16",
       "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-18/",
       "summary": "路透援引LSEG Lipper数据称，截至12月16日一周全球股票基金流入125.4亿美元、扭转前一周60.9亿美元的流出，欧洲基金净流入135.9亿美元为11月18日以来最大单周买入，科技基金流入86.3亿美元结束三周流出；货币市场基金三周来首次流出988.2亿美元，黄金和贵金属基金流出8.52亿美元。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-      "url": "https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/",
-      "summary": "路透称，比特币2026年下跌约46%、料创2022年以来最差年度表现，受美联储加息、AI交易波动和量子计算威胁担忧拖累；分析师和行业高管预计宏观与网络安全风险将在2027年继续压制这一全球持有最广泛的加密货币。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Russia's fuel subsidies head for yearly record high, may force government to cut payments",
-      "url": "https://www.reuters.com/business/energy/russias-fuel-subsidies-head-yearly-record-high-may-force-government-cut-payments-2026-12-18/",
-      "summary": "路透根据政府数据测算，俄罗斯对燃料生产企业的补贴今年已翻倍多并料创年度纪录，2026年1至11月炼油商已获2.04万亿卢布、为2025年全年的2.3倍，占同期石油开采税收入的28%，当局正考虑调整补贴计算方式；俄预算赤字今年料约占GDP的3%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "US biofuels industry scores major win as Senate passes farm bill with year-round E15",
-      "url": "https://www.reuters.com/business/energy/us-biofuels-industry-scores-major-win-senate-passes-farm-bill-with-year-round-2026-12-18/",
-      "summary": "路透称，美国参议院周五以88比9通过五年期农业法案，允许全年销售含15%乙醇的E15汽油并取消季节性限制，法案将送交特朗普签署；将乙醇占比从10%升至15%或使玉米净需求增加14亿蒲式耳，目前E15在35个州约5500个站点销售。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Canadian dollar heads for weekly decline as interest-rate divergence weighs",
-      "url": "https://www.reuters.com/markets/us/canadian-dollar-heads-weekly-decline-interest-rate-divergence-weighs-2026-12-18/",
-      "summary": "路透称，加元周五兑美元涨0.2%至1.4415，但全周仍跌0.2%、连续第二周下跌，周三曾触及1.4492的2025年3月以来最弱水平；加拿大10月零售销售环比跌1%、11月年通胀率降至2.4%，市场预计加拿大央行1月暂停收紧而美联储再加息，美加政策利率差料难收窄，美国原油期货涨0.4%至每桶81.85美元。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "MarketWatch",
-      "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
-      "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147",
-      "summary": "MarketWatch称，标普500周二回测11月低点后两个交易日大涨4.4%、为2025年4月以来最大两日涨幅，美银策略师称12月15日全球91%股指跌破50日和200日均线触发了其全球宽度规则的逆向买入信号，该信号自2001年以来出现24次、胜率75%；但美银团队认为仓位、企业盈利预期和货币政策使标普500在200日均线7377点上方持续反弹的可能性不大，投资级债券过去五周流出228亿美元、为2022年11月以来最大。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Associated Press",
-      "title": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago",
-      "url": "https://www.barchart.com/story/news/9342777/us-stocks-rally-to-the-finish-of-their-best-3-day-stretch-since-two-aprils-ago",
-      "summary": "美联社称，标普500周五涨1.5%完成自2025年4月以来最佳三日走势，道指涨600点或1.2%，纳斯达克涨1.9%；美光季度利润和营收超预期但股价跌6.2%，英伟达涨2.5%，前一日涨11.8%为黄仁勋11月重返CEO以来最佳单日表现。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-19 23:27"
+    "updated_at": "2026-12-20 01:27"
   }
 }
