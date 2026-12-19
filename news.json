@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "published_at": "2026-12-19",
+      "source": "TradingView",
+      "title": "Wall Street Extends Rally for Third Day as Micron Slides; Nvidia and Anthropic Gain",
+      "url": "https://www.tradingview.com/news/binance_news:a70f531a3094b:0-wall-street-extends-rally-for-third-day-as-micron-slides-nvidia-and-anthropic-gain/",
+      "summary": "美股周五连续第三日上涨，道指涨600.84点或1.23%至49574.63点，标普500涨104.73点或1.46%至7301.33点，纳斯达克涨468点或1.92%至24888.18点；英伟达涨约2.5%、Anthropic涨近13%市值突破2万亿美元，美光业绩超预期但指引令投资者失望、跌6.22%，其第二财季营收指引约680亿美元。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "The Straits Times",
+      "title": "US stocks rise as Micron weighs on chip rally",
+      "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
+      "summary": "路透经海峡时报报道，美股周五连续第三日收高，标普500三日累计涨5.9%、纳斯达克涨7.7%，均为2025年4月以来最佳三日表现；美光警告美国出口管制、中国市场疲弱和数据中心监管趋严，股价跌6.2%，费城半导体指数仅涨0.1%，此前两日累计涨15.2%；周五季度期权到期涉及约8.3万亿美元股票名义价值，美股成交量达269.9亿股。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Associated Press",
+      "title": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago",
+      "url": "https://www.barchart.com/story/news/9342777/us-stocks-rally-to-the-finish-of-their-best-3-day-stretch-since-two-aprils-ago",
+      "summary": "美联社称，标普500周五涨1.5%完成自2025年4月以来最佳三日走势，道指涨600点或1.2%，纳斯达克涨1.9%；美光季度利润和营收超预期但股价跌6.2%，英伟达涨2.5%，前一日涨11.8%为黄仁勋11月重返CEO以来最佳单日表现。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "Stockbiz",
+      "title": "Japan and Europe tighten monetary policy together",
+      "url": "https://stockbiz.vn/en/news/japan-and-europe-tighten-monetary-policy-together/43215493",
+      "summary": "欧洲央行12月17日将存款利率上调至2.75%、日本央行12月18日将基准利率上调至1.5%，均为今年第三次加息，背景是3月伊朗冲突以来能源价格大涨；日本央行以7比2通过加息、利率为1995年以来最高，欧洲央行预计2026和2027年通胀均为3.1%、2029年回到2%目标，欧元区今年经济料增长1.1%。"
+    },
+    {
       "published_at": "2026-12-18",
       "source": "Reuters",
       "title": "Atlanta Fed candidate withdraws, Bloomberg News reports",
@@ -111,38 +139,10 @@
       "title": "How major US stock indexes fared Friday 12/18/2026",
       "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-friday-12-18-2026-22588292.php",
       "summary": "美联社称，标普500周五涨104.73点或1.5%至7301.33点，录得2025年4月以来最佳三日表现，道指涨600.84点或1.2%至49574.63点，纳斯达克综合指数涨468点或1.9%至24888.18点，罗素2000涨19.31点或0.7%至2687.17点；本周标普500涨3.3%、道指涨1.2%、纳斯达克涨5.5%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Morningstar",
-      "title": "Bank of Japan Raises Rates to Highest Since 1995",
-      "url": "https://www.morningstar.com/news/dow-jones/2026121710980/bank-of-japan-raises-rates-to-highest-since-1995",
-      "summary": "晨星援引道琼斯称，日本央行周五将政策利率由1.25%上调至1.50%、为1995年以来最高，投票7比2，委员浅田与佐藤反对，为今年继6月和9月后第三次加息；央行称金融条件仍宽松、为2027年进一步收紧留门，经济学家预计终端利率在1.75%至2.00%之间。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Al Jazeera",
-      "title": "Japan hikes interest rates to highest level since 1995",
-      "url": "https://www.aljazeera.com/amp/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995",
-      "summary": "半岛电视台称，日本央行周五以7比2将基准利率由1.25%上调至1.5%、为1995年4月以来最高，背景是AI相关投资火热、日元疲弱与油价高企；日本11月核心通胀达2.6%、高于央行2%目标，牛津经济研究院预计明年4月再加息至终端利率1.75%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil holds sharp gains; gold heads for second straight weekly decline",
-      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-holds-sharp-gains-gold-heads-for-second-straight-weekly-decline-14106461.html",
-      "summary": "Moneycontrol称，油价周五守住逾三个月最大两日涨幅，布伦特原油在每桶89美元附近、前两日累计涨近8%，WTI在81美元附近，中东袭击威胁供应流出；现货金跌0.2%至每盎司3686.95美元、料连续第二周下跌，美元指数报106.2、自2025年3月以来高位回落但本周仍涨0.5%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC",
-      "url": "https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/",
-      "summary": "路透称，纽约联储主席威廉姆斯周五在CNBC表示，推高通胀的力量正从供给冲击转向需求冲击，指向更紧的货币政策立场，AI投资带来先于供给的需求冲击；美联储12月9日已加息25个基点至4%至4.25%，官员预计明年再加息50个基点，威廉姆斯预计通胀2029年才回到2%目标。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-19 15:25"
+    "updated_at": "2026-12-19 17:26"
   }
 }
