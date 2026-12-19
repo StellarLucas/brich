@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-18",
       "source": "Reuters",
+      "title": "Atlanta Fed candidate withdraws, Bloomberg News reports",
+      "url": "https://www.reuters.com/markets/us/atlanta-fed-candidate-withdraws-bloomberg-news-reports-2026-12-18/",
+      "summary": "路透援引彭博新闻称，亚特兰大联储新任主席遴选再遇挫折，一名获董事会支持的候选人因该职位相关的财务资产处置要求退出考虑。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "BoE surprise, Nvidia roller coaster, and the cyber tax: The financial week in five charts",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/boe-surprise-nvidia-roller-coaster-cyber-tax-financial-week-five-charts-2026-12-18/",
+      "summary": "路透回顾本周金融市场称，欧洲央行和日本央行跟随美联储加息、英国央行则意外按兵不动，各大央行均保留明年政策选项，市场认为美联储可能在其他央行停步后仍继续收紧；美元指数周三升至2025年3月以来最高，布伦特原油在年末临近时交投于每桶89美元附近。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
+      "title": "FTSE 100 holds firm as retail sales lift sentiment",
+      "url": "https://www.reuters.com/world/uk/ftse-100-holds-firm-retail-sales-lift-sentiment-2026-12-18/",
+      "summary": "路透称，英国富时100指数周五保持坚挺，强于预期的零售销售提振情绪、高油价支撑能源股，蓝筹指数在1018 GMT涨0.3%、富时250指数涨0.2%；全球股市周五涨跌互现，AI交易担忧缓和了周四涨势，欧洲央行和日本央行加息也压制情绪，投资者预计英国央行到2027年底至少加息两次、每次25个基点。"
+    },
+    {
+      "published_at": "2026-12-18",
+      "source": "Reuters",
       "title": "US consumer sentiment improves in December",
       "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
       "summary": "路透称，美国12月消费者信心改善但经济前景不确定性仍存，密歇根大学消费者信心指数终值升至56.4、高于初值55.7和11月的51.5；未来一年通胀预期维持3.5%、低于11月的3.7%，未来五年通胀预期维持3.2%、低于11月的3.3%。"
@@ -118,31 +139,10 @@
       "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC",
       "url": "https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/",
       "summary": "路透称，纽约联储主席威廉姆斯周五在CNBC表示，推高通胀的力量正从供给冲击转向需求冲击，指向更紧的货币政策立场，AI投资带来先于供给的需求冲击；美联储12月9日已加息25个基点至4%至4.25%，官员预计明年再加息50个基点，威廉姆斯预计通胀2029年才回到2%目标。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Pound on track for third weekly fall after BoE holds rates",
-      "url": "https://www.reuters.com/world/uk/pound-track-third-weekly-fall-after-boe-holds-rates-2026-12-18/",
-      "summary": "路透称，英镑周五基本持平于1.279美元、自周四20个月低位1.271美元回升，料连续第三周下跌、本周跌1%；英国央行周四意外以窄幅投票维持利率于4%不变但暗示明年初可能加息，市场预计2月加息概率约60%，欧洲央行周四已完成今年第三次加息。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-      "url": "https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/",
-      "summary": "路透称，分析师与业内高管预计，宏观与网络安全风险将使比特币2027年继续承压；比特币2026年已跌约46%、料录得2022年以来最差年度表现，现报约46000美元，美联储本月已加息并暗示明年进一步加息。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Reuters",
-      "title": "India rate panel favoured forceful hike to anchor inflation expectations, minutes show",
-      "url": "https://www.reuters.com/world/india/india-rate-panel-favoured-forceful-hike-anchor-inflation-expectations-minutes-2026-12-18/",
-      "summary": "路透称，印度央行货币政策委员会会议纪要显示，委员们支持有力加息以锚定通胀预期；印度央行本月早些时候已将基准回购利率上调50个基点至6%，委员纳格什·库马尔是唯一支持加息25个基点者，全球主要央行近期均在收紧政策对抗通胀。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-19 13:27"
+    "updated_at": "2026-12-19 15:25"
   }
 }
