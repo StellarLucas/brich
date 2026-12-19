@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-19",
+      "source": "Reuters",
+      "title": "US Treasury lifts sanctions on six companies and nine tankers",
+      "url": "https://www.reuters.com/world/asia-pacific/us-treasury-lifts-sanctions-six-companies-nine-tankers-2026-12-19/",
+      "summary": "路透称，美国财政部周五解除对六家公司和九艘油轮的制裁，这些实体此前被指与一个将伊朗石油伪装成伊拉克石油走私的网络有关；财政部外国资产控制办公室将迪拜的Babylon Navigation DMCC及五家与其关联的马绍尔群岛公司移出制裁名单。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "Reuters",
+      "title": "Bouygues-led consortium signs $21.70 billion deal to buy SFR from Altice France",
+      "url": "https://www.reuters.com/markets/deals/bouygues-led-consortium-signs-2170-billion-deal-buy-sfr-altice-france-2026-12-19/",
+      "summary": "路透称，Bouygues Telecom、Free-Iliad集团与Orange周六宣布签署有约束力协议，联合收购Altice France旗下电信运营商SFR，交易基于Altice France资产203.5亿欧元（217亿美元）的企业价值。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "The Economic Times",
+      "title": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
+      "summary": "下周三公布的美国11月个人消费支出价格指数是年内剩余时间少数能左右市场的事件之一，美联储以该指标观察通胀，读数可能改变2027年利率前景；路透调查预计11月核心PCE同比涨3.3%，美联储本月已加息25个基点、为2026年第二次加息，市场定价2027年再加息约两次，标普500本周在周四半导体反弹带动下大涨逾3%、周五再涨1.5%。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "TradingView",
+      "title": "The Weekly Bond Spread: AI Rebound Hits Treasuries As Dollar Extends Win Streak To Eight Weeks",
+      "url": "https://www.tradingview.com/news/stocktwits:b2ddd33cb094b:0-the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/",
+      "summary": "截至12月18日一周，美债承压，10年期收益率升10个基点收于4.98%、2年期升6个基点至4.82%、30年期升10个基点至5.37%，美元指数涨0.7%至106.3并连涨八周；标普500本周涨约3.3%、纳斯达克100涨5.8%、道指涨约1.2%，现货金跌向每盎司3650美元、本周跌近2.2%，市场对美联储1月加息25个基点的押注达83%。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "Stockbiz",
+      "title": "Markets on December 19: Oil tops USD 90 per barrel, gold continues to fall, palm oil posts its biggest gain in more than 2 years",
+      "url": "https://stockbiz.vn/en/news/markets-on-december-19-oil-tops-usd-90-per-barrel-gold-continues-to-fall-palm-oil-posts-its-biggest-gain-in-more-than-2-years/43216326",
+      "summary": "12月18日收盘，2027年2月布伦特原油涨0.36美元或0.4%至每桶90.01美元、2027年1月WTI跌0.26美元或0.32%至81.25美元，全周布伦特涨6.18%、WTI涨5.25%；现货金跌逾1%至每盎司3657.16美元、2027年2月美国金期货跌1.5%至3677.90美元，金价全周跌逾2%并连续第二周下跌，马来西亚棕榈油本周涨约8%、料创逾两年来最大单周涨幅。"
+    },
+    {
+      "published_at": "2026-12-19",
       "source": "TradingView",
       "title": "Wall Street Extends Rally for Third Day as Micron Slides; Nvidia and Anthropic Gain",
       "url": "https://www.tradingview.com/news/binance_news:a70f531a3094b:0-wall-street-extends-rally-for-third-day-as-micron-slides-nvidia-and-anthropic-gain/",
@@ -104,45 +139,10 @@
       "title": "US stocks close higher for third day but Micron weighs on chip rally",
       "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
       "summary": "美股周五连续第三日收高，消费可选股领涨，美光需求警告令半导体反弹受阻、股价跌6.2%，费城半导体指数仅涨0.1%；道指涨600.84点或1.23%至49574.63点，标普500涨104.73点或1.46%至7301.33点，纳斯达克综合指数涨468点或1.92%至24888.18点，标普500三日累计涨5.9%、纳斯达克涨7.7%，均为2025年4月以来最佳三日表现，本周分别涨3.33%和5.51%。"
-    },
-    {
-      "published_at": "2026-12-19",
-      "source": "The Business Times",
-      "title": "Oil set for weekly gain on Middle East tanker attacks",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-set-weekly-gain-middle-east-tanker-attacks",
-      "summary": "油价周五持稳并料录得周涨幅，背景是伊朗对中东油轮的袭击升级；布伦特期货收于每桶90.01美元、涨0.36美元或0.4%，WTI期货跌0.26美元或0.32%至每桶81.25美元，布伦特本周涨逾6%、WTI涨逾5%。"
-    },
-    {
-      "published_at": "2026-12-19",
-      "source": "TradingView",
-      "title": "Oil prices mixed Friday after ending week higher on Middle East attacks",
-      "url": "https://www.tradingview.com/news/seekingalpha:f23e0e6a3094b:0-oil-prices-mixed-friday-after-ending-week-higher-on-middle-east-attacks/",
-      "summary": "原油期货周五涨跌互现，此前因波斯湾航运袭击增多连续两日强涨；1月WTI跌0.3%至每桶81.25美元，2月布伦特涨0.4%至每桶90.02美元，全周WTI涨5.2%、布伦特涨6.2%；美国天然气期货周五跌1%至每百万英热单位3.571美元、全周大跌10.1%，能源股ETF XLE本周涨2.1%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Associated Press",
-      "title": "Global benchmarks mostly rise after AI stock rally sent Wall Street higher",
-      "url": "https://www.theweek.in/wire-updates/business/2026/12/18/global-benchmarks-mostly-rise-after-ai-stock-rally-sent-wall-street-higher.html",
-      "summary": "美联社称，全球股市周五多数走高，此前英伟达等AI相关股大涨推高华尔街；日本日经225跳涨1.2%至60482.35点，澳大利亚标普/ASX 200涨0.7%至8788.30点，韩国Kospi跌近0.1%至5150.48点，香港恒生指数涨0.6%至22006.64点，上证综指微涨0.1%至3619.74点。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Wall Street Journal",
-      "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
-      "summary": "华尔街日报称，美股周五三大指数全线收高，标普500涨104.73点或1.46%至7301.33点，纳斯达克综合指数涨468点或1.92%至24888.18点并脱离回调区间，道指涨600.84点或1.23%至49574.63点；密歇根大学12月消费者信心升至2月伊朗冲突以来最高，美光因营收展望谨慎跌6.2%，10年期美债收益率升至4.978%，布伦特原油涨0.4%至每桶90.02美元、本周涨逾6%，金价跌1.49%至每盎司3659.10美元。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Associated Press",
-      "title": "How major US stock indexes fared Friday 12/18/2026",
-      "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-friday-12-18-2026-22588292.php",
-      "summary": "美联社称，标普500周五涨104.73点或1.5%至7301.33点，录得2025年4月以来最佳三日表现，道指涨600.84点或1.2%至49574.63点，纳斯达克综合指数涨468点或1.9%至24888.18点，罗素2000涨19.31点或0.7%至2687.17点；本周标普500涨3.3%、道指涨1.2%、纳斯达克涨5.5%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-19 17:26"
+    "updated_at": "2026-12-19 19:26"
   }
 }
