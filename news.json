@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "published_at": "2026-12-20",
+      "source": "Business News Malaysia",
+      "title": "Central Banks Tighten as Oil Shock Tests Global Banks",
+      "url": "https://businessnews.com.my/central-banks-rate-hikes-basel-ai-fraud-2026/",
+      "summary": "全球主要央行在2026年底仍推高借贷成本，中东冲突引发的能源冲击使多国通胀高于目标；12月美联储、欧洲央行和日本央行均加息，英国央行在11月加息后以5比4维持4%不变，美联储主席沃什称通胀“并非仅限于本国海岸”，克利夫兰联储主席哈马克预计2027年还会进一步加息。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "FX Recap",
+      "title": "December Central Bank Recap: Five Hikes, Three Holds",
+      "url": "https://fxrecap.com/forex-news/top-stories/december-central-bank-decisions-recap",
+      "summary": "12月前三周八家主要央行定息、五家加息：美联储、欧洲央行、日本央行、加拿大央行和新西兰联储均上调25个基点，美联储目标区间4.00%–4.25%、欧洲央行存款利率2.75%、日本央行政策利率约1.5%，英国央行以5比4维持4%不变；12月18日美国10年期国债收益率4.98%、2年期4.81%。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "Arcyto",
+      "title": "Fed signals more hikes as Iran tanker attacks lift oil",
+      "url": "https://arcyto.com/brief/2026-12-19",
+      "summary": "圣路易斯联储主席穆萨勒姆与纽约联储主席威廉姆斯本周均暗示可能进一步加息，威廉姆斯称AI相关需求可能需要略高利率，市场定价1月再加息概率约85%；本周标普500涨3.33%至7301.33点、纳斯达克涨5.51%至24888.18点，布伦特原油涨6.19%至每桶90.02美元，美国10年期收益率升至4.98%。"
+    },
+    {
       "published_at": "2026-12-19",
       "source": "swissinfo.ch",
       "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
@@ -118,31 +139,10 @@
       "title": "Yemen's Houthis say they hit three power stations in Saudi Arabia's Jazan region, no Saudi confirmation",
       "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/",
       "summary": "路透称，也门胡塞武装周六称袭击了沙特西南部吉赞地区的三座电站，沙特方面暂未证实；胡塞周五还称袭击了沙特多地的油气设施和电站，包括利雅得、吉赞和富油的东部省，沙特周五称一枚空中投射物击中吉赞一座配电站并引发变压器起火、短暂影响少量用户供电。"
-    },
-    {
-      "published_at": "2026-12-19",
-      "source": "Reuters",
-      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-      "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
-      "summary": "路透称，罗马尼亚总统尼库绍尔·达恩周六表示，周五黑海罗马尼亚领海内或附近三艘商船遭无人机袭击“毫无疑问”是俄罗斯所为、无人机自克里米亚半岛发射；三艘船均在连接黑海与多瑙河的苏利纳运河附近被击中，该运河已成为全球最大粮食和食用油出口国之一乌克兰的主要出口通道，10月以来罗马尼亚和保加利亚沿岸已有18艘船被击中。"
-    },
-    {
-      "published_at": "2026-12-19",
-      "source": "Reuters",
-      "title": "US Treasury lifts sanctions on six companies and nine tankers",
-      "url": "https://www.reuters.com/world/asia-pacific/us-treasury-lifts-sanctions-six-companies-nine-tankers-2026-12-19/",
-      "summary": "路透称，美国财政部周五解除对六家公司和九艘油轮的制裁，这些实体此前被指与一个将伊朗石油伪装成伊拉克石油走私的网络有关；财政部外国资产控制办公室将迪拜的Babylon Navigation DMCC及五家与其关联的马绍尔群岛公司移出制裁名单。"
-    },
-    {
-      "published_at": "2026-12-19",
-      "source": "Reuters",
-      "title": "Bouygues-led consortium signs $21.70 billion deal to buy SFR from Altice France",
-      "url": "https://www.reuters.com/markets/deals/bouygues-led-consortium-signs-2170-billion-deal-buy-sfr-altice-france-2026-12-19/",
-      "summary": "路透称，Bouygues Telecom、Free-Iliad集团与Orange周六宣布签署有约束力协议，联合收购Altice France旗下电信运营商SFR，交易基于Altice France资产203.5亿欧元（217亿美元）的企业价值。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-20 07:25"
+    "updated_at": "2026-12-20 09:25"
   }
 }
