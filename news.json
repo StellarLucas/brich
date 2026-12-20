@@ -3,6 +3,13 @@
     {
       "published_at": "2026-12-20",
       "source": "Reuters",
+      "title": "China records first shipment of gallium to the US since 2023",
+      "url": "https://www.reuters.com/markets/commodities/china-records-first-shipment-gallium-us-since-2023-2026-12-20/",
+      "summary": "路透援引海关数据称，中国11月向美国出口505公斤未锻轧及锻轧镓，为2023年实施出口管制、且自2023年6月以来首批对美镓出口；中国当月镓总出口环比激增783%至7.509吨，为2025年12月以来单月最高。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "Reuters",
       "title": "China taps more copper concentrate from Russia even as total imports fall",
       "url": "https://www.reuters.com/markets/commodities/china-taps-more-copper-concentrate-russia-even-total-imports-fall-2026-12-20/",
       "summary": "路透称，中国今年前11个月自俄罗斯进口铜精矿140万吨、同比大增75.6%并创至少2015年以来同期最高，但中国铜精矿总进口罕见下降，全球冶炼厂对稀缺精矿的竞争加剧。"
@@ -128,21 +135,14 @@
     },
     {
       "published_at": "2026-12-18",
-      "source": "Trading Economics",
-      "title": "Week Ahead - Dec 21st",
-      "url": "https://tradingeconomics.com/articles/12182026183700.htm",
-      "summary": "圣诞缩短交易周中，美国11月PCE通胀将于周三公布，预计整体环比持平、核心环比涨0.2%，同日公布的第三季度GDP终值预计确认年化增长4.3%，耐用品订单预计下降0.5%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "The Business Times",
-      "title": "European shares rebound as tech, commodity stocks gain; ECB raises rates",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-rebound-tech-commodity-stocks-gain-ecb-raises-rates",
-      "summary": "欧洲股市周四从三周低点反弹，泛欧STOXX 600涨1.2%至636.55点，科技股涨3.9%、能源股涨2.9%；欧洲央行加息25个基点至2.75%、为2026年第三次加息，并将2027年通胀预测上调至3.1%，英国央行意外维持利率不变、FTSE 100涨1%。"
+      "source": "The Economic Times",
+      "title": "China likely to keep benchmark lending rates unchanged for 19th straight month",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/china-likely-to-keep-benchmark-lending-rates-unchanged-for-19th-straight-month/articleshow/136845214.cms",
+      "summary": "路透调查显示，26位市场参与者一致预计中国12月21日将1年期LPR维持在3.00%、5年期以上LPR维持在3.50%，为连续第19个月不变；12月18日中美10年期国债利差扩大至350个基点，接近9月361个基点的纪录。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-20 17:26"
+    "updated_at": "2026-12-20 19:26"
   }
 }
