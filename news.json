@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "published_at": "2026-12-21",
+      "source": "EnergyReader",
+      "title": "Trader Morning Call, Monday December 21, 2026",
+      "url": "https://energyreader.io/brief/21919",
+      "summary": "欧佩克+联合部长级监督委员会周一开会；布伦特原油上周五结算每桶90.60美元、本周涨6.78%，WTI结算81.59美元、涨5.16%，油轮袭击盖过了全球库存增加与亚洲需求疲弱的预期，美元指数报106.44、美元兑日元161.50。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "SWI swissinfo.ch",
+      "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/stocks-in-asia-may-slip-on-us-chip-export-curbs:-markets-wrap/92575480",
+      "summary": "彭博称，美国参议院通过收紧先进芯片与设备出口管制的措施后，亚洲股市在圣诞缩短交易周面临新的逆风；上周五标普500与纳斯达克100各涨约1.5%，布伦特原油站上每桶90美元，美国10年期国债收益率收于4.98%，市场同时关注中国周一公布的贷款市场报价利率。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "Reuters",
+      "title": "The Asian equity investor's New Year's resolution? Cut concentration risk",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/asian-equity-investors-new-years-resolution-cut-concentration-risk-manishi-2026-12-20/",
+      "summary": "路透专栏称，2027年全球股票投资者的首要课题可能是降低集中度，尤其是美股与AI；国际货币基金组织预计发达经济体增速由2026年的2.1%降至2027年的1.8%，截至10月外国投资者持有逾30%的美国股市，约为20年前的近两倍。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "Moostrade",
+      "title": "Gold and Silver Fall for a Second Week as Oil Leads Commodities",
+      "url": "https://moostrade.com/news/gold-and-silver-fall-for-second-week-as-oil-leads-commodities",
+      "summary": "美元走强与美债收益率居高使金银连续第二周下跌，两者本周均跌约2%，黄金周五跌破每盎司3660美元、白银跌破43美元；原油则涨约6%成为本周表现最佳大宗商品，布伦特原油站上每桶90美元。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "Sharecast",
+      "title": "Asia report: Stocks mostly rise as BoJ lifts interest rates",
+      "url": "https://www.sharecast.com/news/market-report-asia/asia-report-stocks-mostly-rise-as-boj-lifts-interest-rates--24485901.html",
+      "summary": "亚洲股市上周五多数上涨，日经225涨1.2%并两周来首次收于60000点上方，尽管日本央行以7比2将基准利率上调25个基点至1.5%的31年高位；台湾加权指数涨0.4%、韩国Kospi跌0.1%、澳大利亚S&P/ASX 200涨0.7%。"
+    },
+    {
       "published_at": "2026-12-20",
       "source": "Reuters",
       "title": "US Senate passes export-control legislation amid Nvidia concerns",
@@ -104,45 +139,10 @@
       "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
       "url": "https://www.reuters.com/business/media-telecom/alphabet-pays-362-million-eu-tax-outside-ireland-despite-100-billion-european-2026-12-20/",
       "summary": "路透称，谷歌母公司Alphabet报告其2025年在爱尔兰以外的欧盟地区缴纳所得税3.62亿美元，尽管其欧洲销售额约1000亿美元。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "TipRanks",
-      "title": "The Week That Was, The Week Ahead: Macro and Markets, December 20",
-      "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-20",
-      "summary": "美股以三连涨结束一周，纳斯达克100指数周五涨1.53%至27826.76点、标普500涨1.46%至7301.33点、道指涨1.23%至49574.63点；美国10年期国债收益率约4.99%，黄金跌1.8%至每盎司3667.50美元，美光尽管季报创纪录仍跌6.22%。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "Money in the World",
-      "title": "Five Hikes, Five Holds: How the World's Big Central Banks Ended 2026",
-      "url": "http://moneyintheworld.com/news/central-banks-five-hikes-five-holds-year-end/",
-      "summary": "12月定息的十家主要央行中五家加息25个基点、五家按兵不动、无一家降息：美联储目标区间升至4.00%–4.25%、欧洲央行存款利率2.75%、日本央行政策利率1.5%为31年高位，英国央行以5比4维持4%不变；美国10年期国债收益率近4.98%、美元指数周末约106，期货市场隐含2027年美联储再紧缩约58个基点。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "The Economic Times",
-      "title": "Charting the global economy: ECB, BOJ raise interest rate",
-      "url": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/charting-the-global-economy-ecb-boj-raise-interest-rate/articleshow/136889261.cms",
-      "summary": "彭博图表综述显示，欧洲央行将存款利率上调25个基点至2.75%、称能源冲击更持久，日本央行年内第三次加息至1.5%的1995年以来高位，英国央行意外维持不变；欧元区12月综合PMI降至51.3，美国11月零售销售基本持平但核心对照组销售涨0.7%。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "AXT News",
-      "title": "Brent Crude Closes Above $90 After Middle East Tanker Strikes as Gold Slips Near $3,658",
-      "url": "https://axtnews.com/articles/commodities/brent-9001-tanker-strikes-gold-slips-3658-stronger-dollar-december-2026.html",
-      "summary": "布伦特原油2月期货12月18日结算每桶90.01美元、本周涨6.2%，中东至少八艘油轮遭袭推高供应担忧，WTI结算81.25美元、本周涨5.2%；现货黄金回落至每盎司约3658美元，COMEX黄金期货跌1.5%至3677.90美元。"
-    },
-    {
-      "published_at": "2026-12-19",
-      "source": "The Daily Ledger",
-      "title": "Stock market week ahead: PCE and GDP hit Dec. 23, then Christmas Eve",
-      "url": "https://thedailyledgerus.com/2026-12-19-stock-market-week-ahead-dec-21-24-pce-gdp-dec-23-santa-rally/",
-      "summary": "圣诞缩短交易周的关键日是12月23日：美国经济分析局将于美东时间上午8:30同时公布11月PCE通胀与三季度GDP终值，上次PCE同比涨3.8%、核心涨3.3%，GDP二估年化增长4.3%；美股12月24日提前至下午1点收盘、25日休市。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-21 05:26"
+    "updated_at": "2026-12-21 07:26"
   }
 }
