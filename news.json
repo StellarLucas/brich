@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-20",
+      "source": "Moneycontrol",
+      "title": "US inflation test and West Asia tensions to drive commodities in Christmas-shortened week",
+      "url": "https://www.moneycontrol.com/news/business/commodities/us-inflation-test-and-west-asia-tensions-to-drive-commodities-in-christmas-shortened-week-14107698.html",
+      "summary": "截至12月18日一周，布伦特原油涨约6%并站上每桶90美元、WTI回升至82美元附近，西印度油轮袭击推高供应担忧；黄金与白银连续第二周下跌、周五分别跌破每盎司3660美元和43美元，圣诞缩短交易周的清淡流动性可能放大波动。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "SUNX",
+      "title": "SUNX Daily Market Watch | December 20, 2026",
+      "url": "https://support.sunx.vip/hc/en-001/articles/18839412472719-SUNX-Daily-Market-Watch-December-20-2026",
+      "summary": "12月18日美股道指涨1.23%至49574.63点、标普500涨1.46%至7301.33点、纳斯达克涨1.92%至24888.18点；美元指数收于106.4附近、连涨八周，美国10年期国债收益率约4.98%，布伦特原油约每桶90.02美元。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "Devdiscourse",
+      "title": "GLOBAL MARKETS-Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "url": "https://www.devdiscourse.com/article/international/4023245-global-markets-stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike",
+      "summary": "全球股市周五涨超1%，纳斯达克三日涨7.7%、为2025年4月以来最大三日涨幅，MSCI全球指数涨1.21%至1065.86点，泛欧STOXX 600涨1.1%至643.73点；日本央行加息后日元一度走强，美元指数涨0.25%至106.29，现货黄金跌1.05%至每盎司3656.01美元。"
+    },
+    {
+      "published_at": "2026-12-20",
       "source": "QUE.com",
       "title": "Stocks Just Had Their Best Three-Day Run Since April 2025 — Here's the 2027 Investing Playbook",
       "url": "https://que.com/stocks-just-had-their-best-three-day-run-since-april-2025-heres-the-2027-investing-playbook/",
@@ -118,31 +139,10 @@
       "title": "Wall Street regulator scraps equities trade-through rule",
       "url": "https://www.moneycontrol.com/news/business/markets/wall-street-regulator-scraps-equities-trade-through-rule-14107403.html",
       "summary": "路透经Moneycontrol报道，美国证券交易委员会周五最终敲定废除一项数十年历史的规则，该规则原本确保投资者以最优价格成交；被废除的“穿透交易”规则禁止交易所、另类交易系统和经纪商以劣于全国最佳买卖报价的价格执行股票订单，Citadel Securities随即公开反对这一决定。"
-    },
-    {
-      "published_at": "2026-12-19",
-      "source": "Business Chronicle",
-      "title": "Brent Crude Climbs 6.19% to $90.02 as Tanker Attacks Heighten Supply Concerns",
-      "url": "https://businesschronicleng.com/news/brent-crude-climbs-619-to-9002-as-tanker-attacks-heighten-supply-concerns-fyTcS",
-      "summary": "截至12月18日一周，2027年2月布伦特原油期货涨6.19%收于每桶90.02美元，WTI涨5.25%收于81.25美元，中东地缘紧张与油轮袭击推高供应担忧；同期2027年1月天然气期货跌10.07%至每百万英热单位3.571美元，2027年2月黄金期货跌1.76%至每盎司3677.90美元。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "Chosun",
-      "title": "U.S., Japan, and Eurozone Raise Rates Together Again",
-      "url": "https://www.chosun.com/english/market-money-en/2026/12/18/MGVS6RGDRJDHTF62SQUBPQWZFM/",
-      "summary": "日本央行12月18日将基准利率上调0.25个百分点至1.5%，为今年第三次加息、1995年以来最高；欧洲央行12月17日亦第三次加息、存款利率升至2.75%，并将明年欧元区通胀预测由2.5%上调至3.1%，路透调查预计日本央行明年再加息两次、年底基准利率达2%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "FXStreet",
-      "title": "Euro holds losses as Japanese Yen remains stronger on BoJ rate hike",
-      "url": "https://www.fxstreet.com/news/euro-holds-losses-as-japanese-yen-remains-stronger-on-boj-rate-hike-202612180303",
-      "summary": "日本央行将短期利率目标由1.25%上调至1.50%、为1995年以来最高后，日元走强，欧元兑日元接近12月17日触及的14个月低点172.45附近；欧洲央行此前已将存款利率上调25个基点至2.75%，为今年第三次加息，欧元区通胀预计2026和2027年均为3.1%、2028年2.3%、2029年2.0%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-20 11:25"
+    "updated_at": "2026-12-20 13:25"
   }
 }
