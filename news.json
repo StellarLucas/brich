@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-20",
+      "source": "Reuters",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "summary": "路透称，美国参议院周日凌晨通过出口管制法案，拟赋予国会对先进芯片出口的权力、要求企业追踪芯片以打击走私，并要求美国盟友进一步限制向中国销售芯片制造设备，包括ASML的DUV浸没式光刻机；法案周一将交众议院审议。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "FinPrism",
+      "title": "PCE inflation report: Wall Street's Christmas week ahead",
+      "url": "https://finprism.org/week-ahead-pce-inflation-holiday-week/",
+      "summary": "美股在标普500上周涨3.3%后进入圣诞缩短交易周，12月23日公布的11月PCE通胀是关键考验，FactSet调查预计核心PCE同比涨3.2%；同日还将公布三季度GDP终值，美股周四提前至美东时间下午1点收盘、周五休市。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "Business Recorder",
+      "title": "Oil set for weekly gain on ME tanker attacks",
+      "url": "https://www.brecorder.com/news/40454444",
+      "summary": "布伦特原油期货周五结算每桶90.01美元、涨0.4%，WTI结算81.25美元、跌0.32%，两者本周分别涨逾6%和逾5%；伊朗周四在中东袭击至少八艘油轮，为2月战争爆发以来单日最多，布伦特此前曾跌至四个月低点82.61美元。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "Business News Malaysia",
+      "title": "Central Banks Tighten as Oil Shock Tests Global Banks",
+      "url": "https://businessnews.com.my/central-banks-rate-hikes-basel-ai-fraud-2026/",
+      "summary": "全球主要央行以继续收紧结束2026年：美联储、欧洲央行与日本央行12月均加息，日本央行升至1.5%的1995年以来高位，英国央行以5比4维持4%不变；能源冲击使多国通胀仍高于目标。"
+    },
+    {
+      "published_at": "2026-12-20",
       "source": "Wall Street Journal",
       "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
@@ -111,38 +139,10 @@
       "title": "Stock market week ahead: PCE and GDP hit Dec. 23, then Christmas Eve",
       "url": "https://thedailyledgerus.com/2026-12-19-stock-market-week-ahead-dec-21-24-pce-gdp-dec-23-santa-rally/",
       "summary": "圣诞缩短交易周的关键日是12月23日：美国经济分析局将于美东时间上午8:30同时公布11月PCE通胀与三季度GDP终值，上次PCE同比涨3.8%、核心涨3.3%，GDP二估年化增长4.3%；美股12月24日提前至下午1点收盘、25日休市。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "Reuters",
-      "title": "China records first shipment of gallium to the US since 2023",
-      "url": "https://www.reuters.com/markets/commodities/china-records-first-shipment-gallium-us-since-2023-2026-12-20/",
-      "summary": "路透援引海关数据称，中国11月向美国出口505公斤未锻轧及锻轧镓，为2023年实施出口管制、且自2023年6月以来首批对美镓出口；中国当月镓总出口环比激增783%至7.509吨，为2025年12月以来单月最高。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "Reuters",
-      "title": "China taps more copper concentrate from Russia even as total imports fall",
-      "url": "https://www.reuters.com/markets/commodities/china-taps-more-copper-concentrate-russia-even-total-imports-fall-2026-12-20/",
-      "summary": "路透称，中国今年前11个月自俄罗斯进口铜精矿140万吨、同比大增75.6%并创至少2015年以来同期最高，但中国铜精矿总进口罕见下降，全球冶炼厂对稀缺精矿的竞争加剧。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "Moneycontrol",
-      "title": "US inflation test and West Asia tensions to drive commodities in Christmas-shortened week",
-      "url": "https://www.moneycontrol.com/news/business/commodities/us-inflation-test-and-west-asia-tensions-to-drive-commodities-in-christmas-shortened-week-14107698.html",
-      "summary": "截至12月18日一周，布伦特原油涨约6%并站上每桶90美元、WTI回升至82美元附近，西印度油轮袭击推高供应担忧；黄金与白银连续第二周下跌、周五分别跌破每盎司3660美元和43美元，圣诞缩短交易周的清淡流动性可能放大波动。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "SUNX",
-      "title": "SUNX Daily Market Watch | December 20, 2026",
-      "url": "https://support.sunx.vip/hc/en-001/articles/18839412472719-SUNX-Daily-Market-Watch-December-20-2026",
-      "summary": "12月18日美股道指涨1.23%至49574.63点、标普500涨1.46%至7301.33点、纳斯达克涨1.92%至24888.18点；美元指数收于106.4附近、连涨八周，美国10年期国债收益率约4.98%，布伦特原油约每桶90.02美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-21 03:26"
+    "updated_at": "2026-12-21 05:26"
   }
 }
