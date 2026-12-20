@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-20",
+      "source": "Money in the World",
+      "title": "Five Hikes, Five Holds: How the World's Big Central Banks Ended 2026",
+      "url": "http://moneyintheworld.com/news/central-banks-five-hikes-five-holds-year-end/",
+      "summary": "12月定息的十家主要央行中五家加息25个基点、五家按兵不动、无一家降息：美联储目标区间升至4.00%–4.25%、欧洲央行存款利率2.75%、日本央行政策利率1.5%为31年高位，英国央行以5比4维持4%不变；美国10年期国债收益率近4.98%、美元指数周末约106，期货市场隐含2027年美联储再紧缩约58个基点。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "The Economic Times",
+      "title": "Charting the global economy: ECB, BOJ raise interest rate",
+      "url": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/charting-the-global-economy-ecb-boj-raise-interest-rate/articleshow/136889261.cms",
+      "summary": "彭博图表综述显示，欧洲央行将存款利率上调25个基点至2.75%、称能源冲击更持久，日本央行年内第三次加息至1.5%的1995年以来高位，英国央行意外维持不变；欧元区12月综合PMI降至51.3，美国11月零售销售基本持平但核心对照组销售涨0.7%。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "AXT News",
+      "title": "Brent Crude Closes Above $90 After Middle East Tanker Strikes as Gold Slips Near $3,658",
+      "url": "https://axtnews.com/articles/commodities/brent-9001-tanker-strikes-gold-slips-3658-stronger-dollar-december-2026.html",
+      "summary": "布伦特原油2月期货12月18日结算每桶90.01美元、本周涨6.2%，中东至少八艘油轮遭袭推高供应担忧，WTI结算81.25美元、本周涨5.2%；现货黄金回落至每盎司约3658美元，COMEX黄金期货跌1.5%至3677.90美元。"
+    },
+    {
+      "published_at": "2026-12-19",
+      "source": "The Daily Ledger",
+      "title": "Stock market week ahead: PCE and GDP hit Dec. 23, then Christmas Eve",
+      "url": "https://thedailyledgerus.com/2026-12-19-stock-market-week-ahead-dec-21-24-pce-gdp-dec-23-santa-rally/",
+      "summary": "圣诞缩短交易周的关键日是12月23日：美国经济分析局将于美东时间上午8:30同时公布11月PCE通胀与三季度GDP终值，上次PCE同比涨3.8%、核心涨3.3%，GDP二估年化增长4.3%；美股12月24日提前至下午1点收盘、25日休市。"
+    },
+    {
+      "published_at": "2026-12-20",
       "source": "Reuters",
       "title": "China records first shipment of gallium to the US since 2023",
       "url": "https://www.reuters.com/markets/commodities/china-records-first-shipment-gallium-us-since-2023-2026-12-20/",
@@ -111,38 +139,10 @@
       "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
       "url": "https://www.swissinfo.ch/eng/fed-to-look-beyond-moderation-in-preferred-inflation-gauge/92572989",
       "summary": "彭博经swissinfo报道，美国经济分析局周三数据预计显示11月剔除食品和能源的核心PCE价格指数环比涨0.2%；下周还将公布东京通胀、中国贷款市场报价利率等数据，中国1年期和5年期LPR预计分别维持3%和3.5%不变。"
-    },
-    {
-      "published_at": "2026-12-19",
-      "source": "Upstox",
-      "title": "Crude oil tumbles 6% over the week amid tanker attacks in Middle East; gold, silver prices fall; key factors",
-      "url": "https://upstox.com/news/market-news/commodities/crude-oil-tumbles-6-over-the-week-amid-tanker-attacks-in-middle-east-gold-silver-prices-fall-key-factors/article-205318/",
-      "summary": "截至12月18日一周，布伦特原油期货涨约6.2%至每桶约90.02美元、WTI接近82美元，中东油轮袭击推高供应担忧；COMEX黄金周跌近1.76%并连续第二周下跌，美元指数12月18日在106.4、连涨八周。"
-    },
-    {
-      "published_at": "2026-12-19",
-      "source": "Reuters",
-      "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
-      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
-      "summary": "路透称，胡塞武装周六在沙特主导力量打击也门拉斯伊萨港后，威胁袭击沙特红海港口；双方在也门红海沿岸的交火已升级，该地区靠近海湾产油国的重要航运通道曼德海峡。"
-    },
-    {
-      "published_at": "2026-12-19",
-      "source": "Muskegon Tribune",
-      "title": "Anthropic-Nvidia deal rescues chip stocks, easing market worries",
-      "url": "https://muskegontribune.com/anthropic-nvidia-deal-rescues-chip-stocks-easing-market-worries/?amp=1",
-      "summary": "Anthropic拟借款约170亿美元购买英伟达芯片的消息周四提振AI交易，英伟达涨近12%、16家大型美国上市芯片商合计市值增加约9000亿美元，标普500周四涨3.2%、纳斯达克100涨4.4%。"
-    },
-    {
-      "published_at": "2026-12-18",
-      "source": "The Economic Times",
-      "title": "China likely to keep benchmark lending rates unchanged for 19th straight month",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/china-likely-to-keep-benchmark-lending-rates-unchanged-for-19th-straight-month/articleshow/136845214.cms",
-      "summary": "路透调查显示，26位市场参与者一致预计中国12月21日将1年期LPR维持在3.00%、5年期以上LPR维持在3.50%，为连续第19个月不变；12月18日中美10年期国债利差扩大至350个基点，接近9月361个基点的纪录。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-20 19:26"
+    "updated_at": "2026-12-20 21:26"
   }
 }
