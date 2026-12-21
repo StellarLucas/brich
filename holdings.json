@@ -86,7 +86,7 @@
       "cashflow": "金融股口径：分红被所有者收益覆盖（dividend_covered 为真）；派息率 37.9%，十年分红无削减。",
       "cashflow_flag": "stable",
       "code": "601318",
-      "current_price": 53.69,
+      "current_price": 54.11,
       "daily_check": {
         "date": "2026-12-20",
         "logic": "防守仓（股息）：成本 53.62，股息率约 4.9%，分红连年增长；利润下滑主因投资端公允价值波动，盯营运利润与 NBV 能否企稳。",
@@ -98,7 +98,7 @@
         "next_event": "下次派息：2026 年末期分红，预计 2027 年 3 月随年报公告、6 月除权（暂无公告）；下次财报：2026 年报（预计 2027 年 3 月）",
         "summary": "逻辑正常：周日休市，沿用12-18收盘53.69元，较成本53.62元+0.13%；周末未见本体重大新公告。 DPS不变；PE/PB待核；无卖出预警。"
       },
-      "day_change_pct": 0.43,
+      "day_change_pct": 0.78,
       "dps_3y_avg": 2.56,
       "dps_asof": "2026-11-16",
       "dps_history": [
@@ -117,22 +117,22 @@
       ],
       "dps_source": "公司公告：2025 年末期每股 1.75 元（2025 年报利润分配方案公告 临 2026-006）+ 2026 年中期每股 0.98 元（新浪分红表 2026-08-21）",
       "dps_ttm": 2.73,
-      "drawdown_52w": 25.6,
+      "drawdown_52w": 25.02,
       "earnings": "营运利润 +8.3%（核心业务仍增长）；寿险新业务价值 NBV -13.3%（核心真实下滑）。",
       "high_52w": 72.16,
       "in_q50": true,
       "industry": "保险",
       "low_52w": 46.25,
-      "market_value": 10738.0,
-      "market_value_cny": 10738.0,
+      "market_value": 10822.0,
+      "market_value_cny": 10822.0,
       "moat": "窄（稳定）",
       "name": "中国平安",
       "next_dividend": "下次派息：2026 年末期分红，预计 2027 年 3 月随年报公告、6 月除权（暂无公告）；下次财报：2026 年报（预计 2027 年 3 月）",
       "next_event": "下次派息：2026 年末期分红，预计 2027 年 3 月随年报公告、6 月除权（暂无公告）；下次财报：2026 年报（预计 2027 年 3 月）",
       "pb": 0.98,
       "pe_ttm": 10.38,
-      "pnl_amount": 14.0,
-      "prev_close": 53.46,
+      "pnl_amount": 98.0,
+      "prev_close": 53.69,
       "price_30d": [
         {
           "date": "2026-11-09",
@@ -255,18 +255,18 @@
           "close": 53.69
         }
       ],
-      "return_pct": 0.13,
+      "return_pct": 0.91,
       "sell_warning": {
         "triggered": false,
         "reason": ""
       },
       "shares": 200,
       "since_buy": {
-        "days_held": 34,
+        "days_held": 35,
         "high": 56.2,
-        "low": 53.3,
+        "low": 53.4,
         "max_return_pct": 4.81,
-        "drawdown_from_peak_pct": 4.47
+        "drawdown_from_peak_pct": 3.72
       },
       "valuation_asof": "2026-12-07 18:00（折算）",
       "valuation_source": "按 12-04 数值依收盘价折算（腾讯估值接口不可用）",
@@ -275,7 +275,7 @@
       "watch": "利润下滑主因是投资端公允价值波动，非承保端；跟踪营运利润与 NBV 能否企稳，以及 Q4 投资收益是否修复。",
       "weight_pct": 16.6,
       "yield": 5.05,
-      "yield_live": 4.77,
+      "yield_live": 4.73,
       "yield_note": "股息率 = 过去 3 年平均每股分红 / 现价（2026-12-08 用户定）"
     },
     {
@@ -290,7 +290,7 @@
       "cashflow": "金融股口径：dividend_covered 待核（analysis.json 为空）；分红连续增长。",
       "cashflow_flag": "unknown",
       "code": "600036",
-      "current_price": 42.78,
+      "current_price": 42.89,
       "daily_check": {
         "date": "2026-12-20",
         "logic": "防守仓（股息）：成本 41.90，复利核心，中期分红已决议；盯净息差与零售风险出清。",
@@ -302,7 +302,7 @@
         "next_event": "下次派息：2026 年中期分红每股 1.043 元，董事会已决议通过、除权日待公告（上年中期除权为 2026 年 1 月 16 日）；下次财报：2026 年报（预计 2027 年 3 月）",
         "summary": "逻辑正常：周日休市，沿用12-18收盘42.78元，较成本41.90元+2.10%；周末未见新公告，中期每股1.043元除权日仍待公告。 DPS不变；PE/PB待核；无卖出预警。"
       },
-      "day_change_pct": 1.28,
+      "day_change_pct": 0.26,
       "dps_3y_avg": 1.996,
       "dps_asof": "2026-12-08",
       "dps_history": [
@@ -321,22 +321,22 @@
       ],
       "dps_source": "东方财富分红数据：2025 年中期每股 1.013 元（除权 2026-01-16）+ 2025 年末期每股 1.003 元（除权 2026-07-10）",
       "dps_ttm": 2.016,
-      "drawdown_52w": 3.1,
+      "drawdown_52w": 2.85,
       "earnings": "待核",
       "high_52w": 44.15,
       "in_q50": true,
       "industry": "银行",
       "low_52w": 34.5,
-      "market_value": 8556.0,
-      "market_value_cny": 8556.0,
+      "market_value": 8578.0,
+      "market_value_cny": 8578.0,
       "moat": "窄",
       "name": "招商银行",
       "next_dividend": "下次派息：2026 年中期分红每股 1.043 元，董事会已决议通过、除权日待公告（上年中期除权为 2026 年 1 月 16 日）；下次财报：2026 年报（预计 2027 年 3 月）",
       "next_event": "下次派息：2026 年中期分红每股 1.043 元，董事会已决议通过、除权日待公告（上年中期除权为 2026 年 1 月 16 日）；下次财报：2026 年报（预计 2027 年 3 月）",
       "pb": null,
       "pe_ttm": null,
-      "pnl_amount": 176.0,
-      "prev_close": 42.24,
+      "pnl_amount": 198.0,
+      "prev_close": 42.78,
       "price_30d": [
         {
           "date": "2026-11-09",
@@ -459,18 +459,18 @@
           "close": 42.78
         }
       ],
-      "return_pct": 2.1,
+      "return_pct": 2.36,
       "sell_warning": {
         "triggered": false,
         "reason": ""
       },
       "shares": 200,
       "since_buy": {
-        "days_held": 12,
-        "high": 42.85,
-        "low": 42.01,
-        "max_return_pct": 2.27,
-        "drawdown_from_peak_pct": 0.16
+        "days_held": 13,
+        "high": 43.03,
+        "low": 42.11,
+        "max_return_pct": 2.7,
+        "drawdown_from_peak_pct": 0.33
       },
       "valuation_asof": "待核",
       "valuation_source": "待核",
@@ -479,7 +479,7 @@
       "watch": "待核",
       "weight_pct": 13.2,
       "yield": 4.72,
-      "yield_live": 4.67,
+      "yield_live": 4.65,
       "yield_note": "股息率 = 过去 3 年平均每股分红 / 现价（2026-12-08 用户定）"
     },
     {
@@ -494,7 +494,7 @@
       "cashflow": "待核（今晚 18:00 体检核对）",
       "cashflow_flag": "unknown",
       "code": "300622",
-      "current_price": 15.27,
+      "current_price": 15.48,
       "daily_check": {
         "date": "2026-12-20",
         "logic": "进攻仓（成长）：成本 18.80，不按股息标准考核，25%封顶；盯智能眼镜业务进展与盈利修复。",
@@ -506,7 +506,7 @@
         "next_event": "下次派息：暂无公告；2026 年已派三次（5 月 0.27 元、9 月 0.16 元、11 月 0.08 元），下一次预计为 2026 年末期分红、2027 年 5 月前后除权",
         "summary": "逻辑关注：周日休市，沿用12-18收盘15.27元，较成本18.80元-18.78%，浮亏在20%关注线以内；周末未见重大新公告；进攻仓不按股息标准考核。 DPS不变；PE/PB待核；无卖出预警（进攻仓）。"
       },
-      "day_change_pct": -2.05,
+      "day_change_pct": 1.38,
       "dps_3y_avg": 0.38,
       "dps_asof": "2026-12-08",
       "dps_history": [
@@ -525,22 +525,22 @@
       ],
       "dps_source": "东方财富分红数据：近 12 个月除权分红 0.27（2026-05-29）+ 0.16（2026-09-09）+ 0.08（2026-11-06）元/股",
       "dps_ttm": 0.51,
-      "drawdown_52w": 59.01,
+      "drawdown_52w": 58.44,
       "earnings": "待核",
       "high_52w": 37.25,
       "in_q50": false,
       "industry": "眼镜零售",
       "low_52w": 13.3,
-      "market_value": 7635.0,
-      "market_value_cny": 7635.0,
+      "market_value": 7740.0,
+      "market_value_cny": 7740.0,
       "moat": "待核",
       "name": "博士眼镜",
       "next_dividend": "下次派息：暂无公告；2026 年已派三次（5 月 0.27 元、9 月 0.16 元、11 月 0.08 元），下一次预计为 2026 年末期分红、2027 年 5 月前后除权",
       "next_event": "下次派息：暂无公告；2026 年已派三次（5 月 0.27 元、9 月 0.16 元、11 月 0.08 元），下一次预计为 2026 年末期分红、2027 年 5 月前后除权",
       "pb": null,
       "pe_ttm": null,
-      "pnl_amount": -1765.0,
-      "prev_close": 15.59,
+      "pnl_amount": -1660.0,
+      "prev_close": 15.27,
       "price_30d": [
         {
           "date": "2026-11-09",
@@ -663,27 +663,27 @@
           "close": 15.27
         }
       ],
-      "return_pct": -18.78,
+      "return_pct": -17.66,
       "sell_warning": {
         "triggered": false,
         "reason": ""
       },
       "shares": 500,
       "since_buy": {
-        "days_held": 12,
-        "high": 15.96,
+        "days_held": 13,
+        "high": 15.75,
         "low": 14.89,
-        "max_return_pct": -15.11,
-        "drawdown_from_peak_pct": 4.32
+        "max_return_pct": -16.22,
+        "drawdown_from_peak_pct": 1.71
       },
       "valuation_asof": "待核",
       "valuation_source": "待核",
       "verdict": "无 q50 结论",
       "verdict_reason": "不在 q50 名单，未做五层否决筛查。",
       "watch": "待核",
-      "weight_pct": 11.8,
+      "weight_pct": 11.9,
       "yield": null,
-      "yield_live": 2.49,
+      "yield_live": 2.45,
       "yield_note": "股息率 = 过去 3 年平均每股分红 / 现价（2026-12-08 用户定）"
     },
     {
@@ -698,7 +698,7 @@
       "cashflow": "现金流稳定（cashflow_stable 为真，十年经营现金流 + 自由现金流覆盖分红）。",
       "cashflow_flag": "stable",
       "code": "600938",
-      "current_price": 29.79,
+      "current_price": 29.86,
       "daily_check": {
         "date": "2026-12-20",
         "logic": "防守仓（股息）：成本 30.10，股息率约4.0%；盯油价与分红连续性，集团增持已实施完毕。",
@@ -710,7 +710,7 @@
         "next_event": "下次派息：2026 年末期分红，预计 2027 年 3 月随年报公告、7 月除权（暂无公告）；下次财报：2026 年报（预计 2027 年 3 月）",
         "summary": "逻辑正常：周日休市，沿用12-18收盘29.79元，较成本30.10元-1.03%；周末未见重大新公告，布伦特周五收90.02美元。 DPS不变；PE/PB待核；无卖出预警。"
       },
-      "day_change_pct": 0.0,
+      "day_change_pct": 0.23,
       "dps_3y_avg": 1.1893,
       "dps_asof": "2026-12-08",
       "dps_history": [
@@ -729,21 +729,21 @@
       ],
       "dps_source": "东方财富分红数据：2025 年末期每股 0.47881 元（除权 2026-07-10）+ 2026 年中期每股 0.81324 元（除权 2026-10-16）",
       "dps_ttm": 1.2921,
-      "drawdown_52w": 31.1,
+      "drawdown_52w": 30.94,
       "earnings": "待核",
       "high_52w": 43.24,
       "in_q50": true,
       "industry": "石油天然气",
       "low_52w": 25.46,
-      "market_value": 5958.0,
-      "market_value_cny": 5958.0,
+      "market_value": 5972.0,
+      "market_value_cny": 5972.0,
       "moat": "窄",
       "name": "中国海油",
       "next_dividend": "下次派息：2026 年末期分红，预计 2027 年 3 月随年报公告、7 月除权（暂无公告）；下次财报：2026 年报（预计 2027 年 3 月）",
       "next_event": "下次派息：2026 年末期分红，预计 2027 年 3 月随年报公告、7 月除权（暂无公告）；下次财报：2026 年报（预计 2027 年 3 月）",
       "pb": null,
       "pe_ttm": null,
-      "pnl_amount": -62.0,
+      "pnl_amount": -48.0,
       "prev_close": 29.79,
       "price_30d": [
         {
@@ -867,18 +867,18 @@
           "close": 29.79
         }
       ],
-      "return_pct": -1.03,
+      "return_pct": -0.8,
       "sell_warning": {
         "triggered": false,
-        "reason": "年度分红同比下降 -10.66%，但实时股息率 3.99% ≥ 3.5%，不触发。"
+        "reason": "年度分红同比下降 -10.66%，但实时股息率 3.98% ≥ 3.5%，不触发。"
       },
       "shares": 200,
       "since_buy": {
-        "days_held": 12,
+        "days_held": 13,
         "high": 30.4,
         "low": 28.82,
         "max_return_pct": 1.0,
-        "drawdown_from_peak_pct": 2.01
+        "drawdown_from_peak_pct": 1.78
       },
       "valuation_asof": "待核",
       "valuation_source": "待核",
@@ -887,7 +887,7 @@
       "watch": "待核",
       "weight_pct": 9.2,
       "yield": 4.34,
-      "yield_live": 3.99,
+      "yield_live": 3.98,
       "yield_note": "股息率 = 过去 3 年平均每股分红 / 现价（2026-12-08 用户定）"
     },
     {
@@ -930,7 +930,7 @@
       "industry": "美股 · 互联网",
       "low_52w": 262.51,
       "market_value": 2259.92,
-      "market_value_cny": 15148.24,
+      "market_value_cny": 15152.99,
       "moat": "宽",
       "name": "谷歌 Alphabet",
       "next_dividend": "下次派息：季度股息每股 0.22 美元，2026 年 12 月 7 日已除息、12 月 14 日派发；下一季预计 2027 年 3 月除息",
@@ -945,7 +945,7 @@
       },
       "shares": 8,
       "verdict": "未筛查",
-      "weight_pct": 23.4,
+      "weight_pct": 23.3,
       "yield_live": 0.31
     },
     {
@@ -988,7 +988,7 @@
       "industry": "美股 · 芯片",
       "low_52w": 124.25,
       "market_value": 1412.2,
-      "market_value_cny": 9465.98,
+      "market_value_cny": 9468.94,
       "moat": "宽",
       "name": "英伟达 NVIDIA",
       "next_dividend": "下次派息：季度股息每股 0.25 美元，2026 年 12 月 2 日已除息、12 月 23 日派发；下一季预计 2027 年 3 月除息",
@@ -1033,7 +1033,7 @@
       "industry": "美股 · 存储芯片",
       "low_52w": 24.94,
       "market_value": 92.32,
-      "market_value_cny": 618.82,
+      "market_value_cny": 619.01,
       "moat": "窄",
       "name": "闪迪 SanDisk",
       "next_dividend": "下次派息：暂无派息记录（未实施分红）",
@@ -1061,14 +1061,14 @@
       "cashflow_flag": "unknown",
       "code": "03033",
       "currency": "HKD",
-      "current_price": 3.47,
+      "current_price": 3.53,
       "daily_check": {
         "logic": "港股进攻仓（恒生科技指数，不按股息标准考核）",
         "next_event": "ETF 不派息",
         "updates": [],
         "verdict": ""
       },
-      "day_change_pct": -0.459,
+      "day_change_pct": 1.729,
       "dps_3y_avg": 0,
       "dps_history": [],
       "dps_ttm": 0,
@@ -1077,23 +1077,23 @@
       "in_q50": false,
       "industry": "港股 · 科技ETF",
       "low_52w": 3.3,
-      "market_value": 7634.0,
-      "market_value_cny": 6532.6,
+      "market_value": 7766.0,
+      "market_value_cny": 6647.72,
       "moat": "—",
       "name": "南方恒生科技ETF",
       "next_dividend": "下次派息：ETF 不派息（收益累积于净值）",
       "next_event": "下次派息：ETF 不派息（收益累积于净值）",
-      "pnl_amount": -1826.0,
-      "prev_close": 3.486,
+      "pnl_amount": -1694.0,
+      "prev_close": 3.47,
       "price_30d": [],
-      "return_pct": -19.3,
+      "return_pct": -17.91,
       "sell_warning": {
         "reason": "",
         "triggered": false
       },
       "shares": 2200,
       "verdict": "未筛查",
-      "weight_pct": 10.1,
+      "weight_pct": 10.2,
       "yield_live": 0
     }
   ],
@@ -1104,15 +1104,15 @@
     "market_closed": false,
     "schema_version": 3,
     "update_note": "现价/实时股息率/浮盈亏/波段每天 06/12/18/00 + 10:00/14:00 盘中快照更新；DPS/估值/基本面体检每天 18:00 更新一次；price_30d 为最近 30 个交易日收盘价（601318/600036/600938 来自 prices.db 前复权，300622 来自新浪前复权 K 线），每天随更新滚动",
-    "updated_at": "2026-12-21 06:06"
+    "updated_at": "2026-12-21 09:55"
   },
   "totals": {
-    "fx_usdcny": 6.703,
-    "fx_hkdcny": 0.8557247989,
-    "total_cost_cny": 69209.96,
-    "total_market_value_cny": 64652.64,
-    "pnl_cny": -4557.31,
-    "pnl_pct": -6.58,
+    "fx_usdcny": 6.7051,
+    "fx_hkdcny": 0.8560031501,
+    "total_cost_cny": 69220.92,
+    "total_market_value_cny": 65000.67,
+    "pnl_cny": -4220.25,
+    "pnl_pct": -6.1,
     "note": "美股按实时美元/人民币汇率折算；成本为用户亲告成本价×股数"
   }
 }
