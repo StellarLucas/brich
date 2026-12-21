@@ -2,17 +2,38 @@
   "items": [
     {
       "published_at": "2026-12-21",
+      "source": "Reuters",
+      "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+      "summary": "亚洲股市周一跟随华尔街小幅走高，日经指数涨1.5%、上周已涨5%，韩国股市涨1%，MSCI亚太（除日本）指数涨0.2%；市场预计本周美国通胀报告将强化美联储进一步加息预期，交易员定价1月27日加息概率达83%，美国10年期国债收益率报4.987%，布伦特原油涨0.8%至每桶90.77美元，黄金涨0.5%至每盎司3675美元。"
+    },
+    {
+      "published_at": "2026-12-21",
+      "source": "SWI swissinfo.ch",
+      "title": "Asia Stocks Open Higher Following Wall Street Gain: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/asia-stocks-open-higher-following-wall-street-gain:-markets-wrap/92575480",
+      "summary": "彭博称，亚洲股市周一跟随华尔街走高，MSCI亚太指数涨0.6%，日本、澳大利亚与韩国股市开盘走高，上周五纳斯达克100与标普500各涨约1.5%；市值突破2万亿美元的Anthropic周一加入纳斯达克100指数，布伦特原油站上每桶90美元，美国10年期国债收益率报4.98%，市场同时关注中国周一公布的贷款市场报价利率。"
+    },
+    {
+      "published_at": "2026-12-21",
+      "source": "The Business Times",
+      "title": "Oil extends advance as Iran steps up tanker attacks in Mideast",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-extends-advance-iran-steps-tanker-attacks-mideast",
+      "summary": "新加坡《商业时报》称，伊朗加剧对中东商业航运的袭击后，油价延续涨势，布伦特原油在上周涨逾6%、创10月中旬以来最大单周涨幅后站上每桶90美元，WTI较活跃的2月合约在每桶81美元附近；美伊战争已接近第10个月末。"
+    },
+    {
+      "published_at": "2026-12-21",
+      "source": "Moneycontrol",
+      "title": "Gold prices head for worst year since 2013, down 15% as strong dollar, rate hikes weigh",
+      "url": "https://www.moneycontrol.com/news/business/markets/gold-prices-head-for-worst-year-since-2013-down-15-as-strong-dollar-rate-hikes-weigh-14108030.html",
+      "summary": "金价2026年迄今下跌约15%，料创2013年以来最差年度表现，美元走强与利率上升令黄金承压；周一亚洲早盘现货黄金涨0.3%至每盎司3668.10美元，白银涨1%至43.29美元，投资者等待本周美国通胀数据以判断美联储2027年加息路径。"
+    },
+    {
+      "published_at": "2026-12-21",
       "source": "EnergyReader",
       "title": "Trader Morning Call, Monday December 21, 2026",
       "url": "https://energyreader.io/brief/21919",
       "summary": "欧佩克+联合部长级监督委员会周一开会；布伦特原油上周五结算每桶90.60美元、本周涨6.78%，WTI结算81.59美元、涨5.16%，油轮袭击盖过了全球库存增加与亚洲需求疲弱的预期，美元指数报106.44、美元兑日元161.50。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "SWI swissinfo.ch",
-      "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/stocks-in-asia-may-slip-on-us-chip-export-curbs:-markets-wrap/92575480",
-      "summary": "彭博称，美国参议院通过收紧先进芯片与设备出口管制的措施后，亚洲股市在圣诞缩短交易周面临新的逆风；上周五标普500与纳斯达克100各涨约1.5%，布伦特原油站上每桶90美元，美国10年期国债收益率收于4.98%，市场同时关注中国周一公布的贷款市场报价利率。"
     },
     {
       "published_at": "2026-12-20",
@@ -85,13 +106,6 @@
       "summary": "Anthropic将于12月21日开盘前加入纳斯达克100指数，其股价12月18日涨12.78%至纪录收盘价155.07美元、市值约2.07万亿美元；同期加入的还有通用汽车、希尔顿、金佰利和Medline，CoreWeave等五家公司被移出。"
     },
     {
-      "published_at": "2026-12-18",
-      "source": "The Economic Times",
-      "title": "China likely to keep benchmark lending rates unchanged for 19th straight month",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/china-likely-to-keep-benchmark-lending-rates-unchanged-for-19th-straight-month/articleshow/136845214.cms",
-      "summary": "路透调查显示，26名受访者全部预计中国人民银行12月21日维持一年期贷款市场报价利率3.00%、五年期3.50%不变，为连续第19个月按兵不动；国内需求疲弱与海外主要经济体货币收紧共同限制了进一步宽松空间。"
-    },
-    {
       "published_at": "2026-12-20",
       "source": "Reuters",
       "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
@@ -113,13 +127,6 @@
       "summary": "圣诞缩短交易周日历包括周一中国贷款市场报价利率、周二美国咨商会消费者信心、周三美国三季度GDP终值与11月PCE通胀，周四美股提前至美东时间下午1点收盘、周五圣诞节美欧多数市场休市；上周五欧元兑美元收1.0667、布伦特原油90.50美元、黄金每盎司3657.75美元。"
     },
     {
-      "published_at": "2026-12-18",
-      "source": "Wall Street Journal",
-      "title": "Week Ahead for FX, Bonds: Low Liquidity Over Festive Period Could Bring Increased Volatility",
-      "url": "https://www.wsj.com/articles/week-ahead-for-fx-bonds-low-liquidity-over-festive-period-could-bring-increased-volatility-f8894e10",
-      "summary": "《华尔街日报》称，12月21日中国一年期与五年期贷款市场报价利率预计分别维持3.00%和3.50%不变，中国人民银行已释放暂维持现状的信号，多数经济学家预计关键利率至少到明年一季度或二季度才会变动；节日期间低流动性可能放大汇市与债市波动。"
-    },
-    {
       "published_at": "2026-12-20",
       "source": "Reuters",
       "title": "Most Gulf stocks close higher, Saudi shares extend rebound",
@@ -132,17 +139,10 @@
       "title": "OpenAI faces harsher demands from lenders, FT reports",
       "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/",
       "summary": "路透援引英国《金融时报》报道称，因对OpenAI信用状况担忧上升，其贷款方正提出更严格条件；报道还称该公司2026年预计现金消耗450亿美元、高于此前250亿美元预期，2027年另消耗400亿美元。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "Reuters",
-      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-      "url": "https://www.reuters.com/business/media-telecom/alphabet-pays-362-million-eu-tax-outside-ireland-despite-100-billion-european-2026-12-20/",
-      "summary": "路透称，谷歌母公司Alphabet报告其2025年在爱尔兰以外的欧盟地区缴纳所得税3.62亿美元，尽管其欧洲销售额约1000亿美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-21 07:26"
+    "updated_at": "2026-12-21 09:26"
   }
 }
