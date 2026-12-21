@@ -3,6 +3,34 @@
     {
       "published_at": "2026-12-21",
       "source": "Reuters",
+      "title": "Argentina receives $1.8 billion from China swap, minister says",
+      "url": "https://www.reuters.com/world/americas/argentina-receives-18-billion-china-swap-minister-says-2026-12-21/",
+      "summary": "路透称，阿根廷上周五收到与中国货币互换协议下18亿美元拨款，该协议总额50亿美元、下一笔预计明年6月到账；拉美开发银行CAF另批准2.5亿美元流动性信贷额度，12月28日一次性拨付，IMF上周亦表示将按现有融资协议释放约9亿美元。"
+    },
+    {
+      "published_at": "2026-12-21",
+      "source": "Reuters",
+      "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+      "url": "https://www.reuters.com/business/finance/fate-feds-rate-projection-chart-uncertain-warsh-retools-public-communications-2026-12-21/",
+      "summary": "路透称，美联储主席沃什暗示要修改甚至取消经济预测摘要中的利率点阵图，外部工作组即将就预测摘要、会后记者会与前瞻指引提出建议；沃什表示预计2027年沟通方式将有变化，本月点阵图显示官员预计2027年加息两到三次。"
+    },
+    {
+      "published_at": "2026-12-21",
+      "source": "Reuters",
+      "title": "UK retail sales slide in December following bumper month, CBI says",
+      "url": "https://www.reuters.com/markets/europe/uk-retail-sales-slide-december-following-bumper-month-cbi-says-2026-12-21/",
+      "summary": "路透称，英国工业联合会调查显示，英国12月零售销售量同比平衡指数由11月的+9降至-16，11月读数曾为2022年12月以来最高，通胀上升下家庭可能削减支出；调查基于11月24日至12月11日48家零售连锁的回复。"
+    },
+    {
+      "published_at": "2026-12-21",
+      "source": "The Business Times",
+      "title": "Greenback nudges down as market awaits inflation data, minutes later this week",
+      "url": "https://www.businesstimes.com.sg/international/greenback-nudges-down-market-awaits-inflation-data-minutes-later-week",
+      "summary": "路透称，美元周一小幅走低，美元指数跌0.2%至106.23，上周五刚录得连续第八周上涨、为2023年7月以来最长连涨；欧元涨0.3%至1.069美元、脱离21个月低位，美国10年期国债收益率升1.2个基点至4.991%，市场定价美联储1月加息25个基点概率83.8%，本周将公布核心PCE通胀数据。"
+    },
+    {
+      "published_at": "2026-12-21",
+      "source": "Reuters",
       "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
       "summary": "路透称，亚洲股市周一跟随华尔街涨势小幅走高，日经指数涨1.5%、韩国股市涨1.0%、MSCI亚太（除日本）指数涨0.2%，标普500期货涨0.1%、纳斯达克期货涨0.2%；美国10年期国债收益率报4.987%，市场定价美联储1月27日再加息概率83%，布伦特原油涨0.8%至每桶90.77美元，现货黄金涨0.5%至每盎司3675美元。"
@@ -111,38 +139,10 @@
       "title": "Holiday week begins on a quiet note",
       "url": "https://www.fxstreet.com/analysis/holiday-week-begins-on-a-quiet-note-202612210639",
       "summary": "FXStreet称，假期周数据清淡，欧元区12月消费者信心初值预期由-16.9小幅改善至-16.5，中国1年期与5年期以上LPR维持3.00%与3.50%不变，布伦特原油站上每桶90美元上方；上周五标普500涨1.5%、纳斯达克涨1.9%、Stoxx 600涨1.1%，VIX收于17.4，美国10年期国债收益率逼近5.00%。"
-    },
-    {
-      "published_at": "2026-12-21",
-      "source": "FXStreet",
-      "title": "The year-end rally faces a reality check",
-      "url": "https://www.fxstreet.com/analysis/the-year-end-rally-faces-a-reality-check-202612210617",
-      "summary": "标普500上周反弹3.3%收于7301点、纳斯达克涨5.5%后进入2026年最后交易时段，但美联储、欧洲央行与日本央行12月均已加息，欧洲央行将2026与2027年通胀预期上调至平均3.1%，美国10年期国债收益率由4.88%升至4.98%，周三11月PCE通胀成为关键考验。"
-    },
-    {
-      "published_at": "2026-12-21",
-      "source": "Morningstar",
-      "title": "Week Ahead for FX, Bonds: Low Liquidity Over Festive Period Could Bring Increased Volatility",
-      "url": "https://www.morningstar.com/news/dow-jones/20261220623/week-ahead-for-fx-bonds-low-liquidity-over-festive-period-could-bring-increased-volatility",
-      "summary": "道琼斯称，圣诞与新年两周经济日历相对清淡、交投稀薄可能放大汇市与债市波动；美联储、欧洲央行与日本央行12月均已加息、英国央行维持不变，市场将评估持续通胀风险与高能源价格下央行决策的影响，美国11月PCE与三季度GDP终值周三公布。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "The Economic Times",
-      "title": "Charting the global economy: ECB, BOJ raise interest rate",
-      "url": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/charting-the-global-economy-ecb-boj-raise-interest-rate/articleshow/136889261.cms",
-      "summary": "彭博图表显示，欧洲央行与日本央行在美联储加息一周后相继加息：欧洲央行存款利率上调25个基点至2.75%，称能源冲击更持久；日本央行年内第三次加息、政策利率升至1.5%的1995年以来高位，并暗示可能进一步收紧。"
-    },
-    {
-      "published_at": "2026-12-21",
-      "source": "The Edge Malaysia",
-      "title": "Shares climb in Asia, traders wary on Nvidia, inflation",
-      "url": "https://theedgemalaysia.com/node/830451",
-      "summary": "亚洲股市周一跟随华尔街走高，日经涨1.5%、韩国涨1.9%、MSCI亚太（除日本）涨1.6%，但市场预计本周美国通胀报告将强化美联储再加息预期，交易员定价1月27日加息概率83%，美国10年期国债收益率报4.987%，布伦特原油涨0.6%至每桶90.53美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-21 23:26"
+    "updated_at": "2026-12-22 01:26"
   }
 }
