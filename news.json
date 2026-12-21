@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-21",
+      "source": "FXStreet",
+      "title": "The year-end rally faces a reality check",
+      "url": "https://www.fxstreet.com/analysis/the-year-end-rally-faces-a-reality-check-202612210617",
+      "summary": "标普500上周反弹3.3%收于7301点、纳斯达克涨5.5%后进入2026年最后交易时段，但美联储、欧洲央行与日本央行12月均已加息，欧洲央行将2026与2027年通胀预期上调至平均3.1%，美国10年期国债收益率由4.88%升至4.98%，周三11月PCE通胀成为关键考验。"
+    },
+    {
+      "published_at": "2026-12-21",
+      "source": "Morningstar",
+      "title": "Week Ahead for FX, Bonds: Low Liquidity Over Festive Period Could Bring Increased Volatility",
+      "url": "https://www.morningstar.com/news/dow-jones/20261220623/week-ahead-for-fx-bonds-low-liquidity-over-festive-period-could-bring-increased-volatility",
+      "summary": "道琼斯称，圣诞与新年两周经济日历相对清淡、交投稀薄可能放大汇市与债市波动；美联储、欧洲央行与日本央行12月均已加息、英国央行维持不变，市场将评估持续通胀风险与高能源价格下央行决策的影响，美国11月PCE与三季度GDP终值周三公布。"
+    },
+    {
+      "published_at": "2026-12-20",
+      "source": "The Economic Times",
+      "title": "Charting the global economy: ECB, BOJ raise interest rate",
+      "url": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/charting-the-global-economy-ecb-boj-raise-interest-rate/articleshow/136889261.cms",
+      "summary": "彭博图表显示，欧洲央行与日本央行在美联储加息一周后相继加息：欧洲央行存款利率上调25个基点至2.75%，称能源冲击更持久；日本央行年内第三次加息、政策利率升至1.5%的1995年以来高位，并暗示可能进一步收紧。"
+    },
+    {
+      "published_at": "2026-12-21",
+      "source": "The Edge Malaysia",
+      "title": "Shares climb in Asia, traders wary on Nvidia, inflation",
+      "url": "https://theedgemalaysia.com/node/830451",
+      "summary": "亚洲股市周一跟随华尔街走高，日经涨1.5%、韩国涨1.9%、MSCI亚太（除日本）涨1.6%，但市场预计本周美国通胀报告将强化美联储再加息预期，交易员定价1月27日加息概率83%，美国10年期国债收益率报4.987%，布伦特原油涨0.6%至每桶90.53美元。"
+    },
+    {
+      "published_at": "2026-12-21",
       "source": "Reuters",
       "title": "Another record wave of borrowing could shake global markets in 2027",
       "url": "https://www.reuters.com/business/finance/another-record-wave-borrowing-could-shake-global-markets-2027-2026-12-21/",
@@ -111,38 +139,10 @@
       "title": "US Senate passes export-control legislation amid Nvidia concerns",
       "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
       "summary": "路透称，美国参议院周日凌晨通过出口管制法案，拟赋予国会对先进芯片出口的权力、要求企业追踪芯片以打击走私，并要求美国盟友进一步限制向中国销售芯片制造设备，包括ASML的DUV浸没式光刻机；法案周一将交众议院审议。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "FinPrism",
-      "title": "PCE inflation report: Wall Street's Christmas week ahead",
-      "url": "https://finprism.org/week-ahead-pce-inflation-holiday-week/",
-      "summary": "美股在标普500上周涨3.3%后进入圣诞缩短交易周，12月23日公布的11月PCE通胀是关键考验，FactSet调查预计核心PCE同比涨3.2%；同日还将公布三季度GDP终值，美股周四提前至美东时间下午1点收盘、周五休市。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "Business Recorder",
-      "title": "Oil set for weekly gain on ME tanker attacks",
-      "url": "https://www.brecorder.com/news/40454444",
-      "summary": "布伦特原油期货周五结算每桶90.01美元、涨0.4%，WTI结算81.25美元、跌0.32%，两者本周分别涨逾6%和逾5%；伊朗周四在中东袭击至少八艘油轮，为2月战争爆发以来单日最多，布伦特此前曾跌至四个月低点82.61美元。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "Business News Malaysia",
-      "title": "Central Banks Tighten as Oil Shock Tests Global Banks",
-      "url": "https://businessnews.com.my/central-banks-rate-hikes-basel-ai-fraud-2026/",
-      "summary": "全球主要央行以继续收紧结束2026年：美联储、欧洲央行与日本央行12月均加息，日本央行升至1.5%的1995年以来高位，英国央行以5比4维持4%不变；能源冲击使多国通胀仍高于目标。"
-    },
-    {
-      "published_at": "2026-12-20",
-      "source": "Wall Street Journal",
-      "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
-      "summary": "《华尔街日报》称，美股在消费者与AI情绪改善下延续涨势；美元指数受更多加息前景推动涨0.4%，黄金回落1.49%至每盎司3659.10美元，布伦特原油涨0.4%至每桶90.02美元、本周涨逾6%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-21 13:26"
+    "updated_at": "2026-12-21 15:25"
   }
 }
