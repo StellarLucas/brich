@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Canadian dollar hits 11-day high as Middle East attacks boost oil prices",
+      "url": "https://www.reuters.com/markets/us/canadian-dollar-hits-11-day-high-middle-east-attacks-boost-oil-prices-2026-12-22/",
+      "summary": "路透称，加元周二升至11天高点，因油价上涨，市场等待可能影响加拿大央行进一步加息预期的国内GDP数据；加元兑美元涨0.2%至1.4340，盘中触及12月11日以来最强1.4333，美国原油期货涨3.6%至每桶84.62美元，周三公布的GDP预计10月环比增长0.2%，投资者预计加拿大央行1月再紧缩概率为24%。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "US consumer confidence falls in December amid stock market selloff",
+      "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
+      "summary": "路透称，美国12月消费者信心下降，部分逆转上月跃升，背景是股市抛售与对劳动力市场健康状况的担忧；世界大型企业联合会消费者信心指数本月降至92.2，11月下修为102.4，路透调查经济学家此前预计该指数由初报103.3降至102.0。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Megadeals to drive global M&A surge into 2027, bankers say",
+      "url": "https://www.reuters.com/world/megadeals-drive-global-ma-surge-into-2027-bankers-say-2026-12-22/",
+      "summary": "路透援引银行家称，全球并购热潮将延续至2027年，企业健康状况稳健且向AI转型令企业别无选择；LSEG数据显示，截至12月21日全球并购交易额增长16%至5.1万亿美元，50亿美元以上交易额创历史新高，跨境交易增长27%至1.7万亿美元，高科技交易增长31%至1.09万亿美元。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Oil holds steady as Middle East risks offset rising supply",
+      "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+      "summary": "路透称，油价周二企稳，霍尔木兹海峡船舶遇袭与沙特原油出口激增至2月以来最高相互抵消；布伦特原油期货01:00 GMT涨12美分或0.13%至每桶90.73美元，美国WTI原油期货涨2美分或0.02%至每桶81.69美元，两大基准上周曾触及8月初以来最低，随后因中东航运再遭袭击引发供应担忧而回升。"
+    },
+    {
+      "published_at": "2026-12-22",
       "source": "Investopedia",
       "title": "Stock Market Today: Nasdaq, S&P 500 Tumble as Chip Stocks Plunge After Congress Approves Measure to Curb Exports",
       "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12222026-12405887",
@@ -111,38 +139,10 @@
       "title": "UK GDP growth revised lower to 0.6% in Q3",
       "url": "https://www.tradingview.com/news/seekingalpha:c703ff9d3094b:0-uk-gdp-growth-revised-lower-to-0-6-in-q3/",
       "summary": "TradingView援引Seeking Alpha称，英国2026年第三季度经济环比增长0.6%，较初值0.7%下修，二季度为增长0.5%，同比增长由1.9%下修至1.8%；服务业产出涨0.8%，生产产出涨0.3%，建筑业产出跌1.3%，家庭消费增长0.6%。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "TradingView",
-      "title": "Tom Lee Flags A ‘Massive Disconnect’ Between Fed And Markets Ahead Of Key Inflation Report",
-      "url": "https://www.tradingview.com/news/stocktwits:dad1e64a6094b:0-tom-lee-flags-a-massive-disconnect-between-fed-and-markets-ahead-of-key-inflation-report/",
-      "summary": "TradingView称，Fundstrat的Tom Lee指出美联储推动更高利率与市场定价未来一年CPI仅涨1.65%之间存在巨大分歧；交易员预计美联储1月再加息25个基点的概率为85%，市场等待周三公布的11月PCE通胀数据，经济学家预计核心PCE环比涨0.2%、同比升至3.4%。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "TradingView",
-      "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
-      "url": "https://www.tradingview.com/news/stocktwits:60f1be01c094b:0-dow-s-p-500-futures-climb-nasdaq-futures-slip-overnight-as-markets-hope-for-santa-claus-rally-spcx-pltr-gld-skhy-in-focus/",
-      "summary": "TradingView称，周一晚间美股期货涨跌不一，美东时间22:22道指期货涨0.25%、标普500期货涨0.10%、纳斯达克100期货跌0.12%；周一三大指数收高，道指涨0.45%至49799.83点，标普500涨0.66%至7349.16点，纳斯达克综合指数涨0.52%至25017.28点，市场周二关注12月消费者信心数据。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "TradingView",
-      "title": "SXXP: STOXX 600 Extends Christmas Rally as Defense Stocks Surge, Carmakers Dodge Tariffs",
-      "url": "https://www.tradingview.com/news/tradingview:c1de98a99094b:0-sxxp-stoxx-600-extends-christmas-rally-as-defense-stocks-surge-carmakers-dodge-tariffs/",
-      "summary": "TradingView称，泛欧STOXX 600指数周一涨0.5%至647.10点、连涨三日，航空航天与国防股涨3.5%，汽车股涨2.3%，因英国与欧盟同意将电动车与电池更严格的脱欧后贸易规则推迟两年、避免2027年初生效的10%关税；德国DAX涨约1.3%，欧洲STOXX 50涨0.7%至6161点，欧洲央行上周加息至2.75%及2027年进一步紧缩前景仍受关注。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Congress turns up the heat on the AI trade",
-      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-22/",
-      "summary": "路透称，美国众议院以331票对0票支持收紧先进芯片出口管制，此前参议院已一致通过，法案将送交总统，内容包括收紧中国企业获取境外算力并迫使荷兰、日本等盟友限制对华芯片制造设备销售；亚洲股市走弱，MSCI亚太（除日本）指数跌1.3%、日经225跌0.4%、韩国KOSPI跌逾2%，纳斯达克期货跌0.4%，市场等待周三美国PCE通胀数据，经济学家预计11月核心PCE环比涨0.2%、同比升至3.4%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-22 23:26"
+    "updated_at": "2026-12-23 01:26"
   }
 }
