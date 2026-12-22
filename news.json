@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "FTSE 100 gains as financial and energy stocks advance; Reckitt falls",
+      "url": "https://www.reuters.com/world/uk/ftse-100-gains-financial-energy-stocks-advance-reckitt-falls-2026-12-22/",
+      "summary": "路透称，伦敦富时100指数周二上涨，金融与能源股逆全球股市因AI担忧的跌势而走强，指数在格林尼治时间10:39涨0.39%、富时250涨0.12%，银行股涨0.8%，布伦特原油守在每桶90美元上方带动英国能源股涨1.5%，英国三季度经济增长0.6%。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Shell to sell Silicon Ranch stake to Apollo Global for $1.46 billion",
+      "url": "https://www.reuters.com/business/energy/shell-sell-silicon-ranch-stake-apollo-global-146-billion-2026-12-22/",
+      "summary": "路透称，壳牌已同意将美国太阳能开发商Silicon Ranch的全部股权以14.6亿美元出售给Apollo Global旗下基金，以精简投资组合，交易预计于2027年上半年完成，完成后Apollo基金将成为Silicon Ranch最大股东。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Squeeze threatens LME aluminium benchmark status, sources say",
+      "url": "https://www.reuters.com/world/china/squeeze-threatens-lme-aluminium-benchmark-status-sources-say-2026-12-22/",
+      "summary": "路透援引消息人士称，伦敦金属交易所铝市场极端价格扭曲加剧、威胁其全球基准地位，现货铝对三个月期铝溢价11月23日超过每吨400美元为1988年以来最高，周一收于每吨207美元，LME注册仓库铝库存降至218325吨、接近36年低点。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Abu Dhabi Investment Authority to lead $1 billion Primavera fund targeting China assets",
+      "url": "https://www.reuters.com/markets/asia/abu-dhabi-investment-authority-lead-1-billion-primavera-fund-targeting-china-2026-12-22/",
+      "summary": "路透称，阿布扎比投资局将领投私募股权公司Primavera Capital设立的10亿美元投资工具，收购主要与中国相关的大盘资产组合；该工具将承接Primavera在TikTok母公司字节跳动与蚂蚁集团的部分持股，交易对字节跳动估值3870亿美元、蚂蚁集团估值970亿美元。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Morningstar",
+      "title": "LONDON MARKET CLOSE: Oil majors climb as FTSE 100 extends winning run",
+      "url": "https://www.morningstar.com/news/alliance-news/1797958795636243500/london-market-close-oil-majors-climb-as-ftse-100-extends-winning-run",
+      "summary": "Morningstar援引Alliance News称，富时100指数周二连涨四日、收涨0.5%至10802.32点，石油巨头上涨抵消Reckitt大跌，巴黎CAC 40涨0.5%、法兰克福DAX 40涨0.6%，布伦特原油伦敦尾盘报每桶93.43美元、高于周一的89.85美元，壳牌涨2.4%、BP涨1.6%。"
+    },
+    {
+      "published_at": "2026-12-22",
       "source": "CNBC TV18",
       "title": "Market Pulse: Key triggers to watch before the December 23 trading session",
       "url": "https://www.cnbctv18.com/photos/market/market-pulse-key-triggers-to-watch-before-the-december-23-trading-session-20059163.htm",
@@ -104,45 +139,10 @@
       "title": "Gold steadies as markets await US inflation data for rate clues",
       "url": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/",
       "summary": "路透称，黄金周二亚洲早盘企稳，现货黄金在每盎司3623.94美元附近基本持平，此前触及12月2日以来最低，美国2月黄金期货报3641.10美元；交易员预计美联储1月加息概率85%，美联储12月9日已加息25个基点至4.00%至4.25%，现货白银涨0.5%至每盎司42.24美元。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
-      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
-      "summary": "路透称，美国众议院通过芯片出口管制法案后，标普500与纳斯达克期货周二下跌，美东时间04:43道指期货涨0.17%、标普500期货跌0.28%、纳斯达克100期货跌1%并自五周高点回落；盘前英伟达跌4.3%、AMD跌4.7%、博通跌3.5%、美光跌3.5%，微软与苹果各涨0.7%，市场等待本周PCE通胀报告。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Saudi Arabia affirms 'pivotal role' in supporting energy markets and reliability of supplies",
-      "url": "https://www.reuters.com/world/middle-east/saudi-arabia-affirms-pivotal-role-supporting-energy-markets-reliability-supplies-2026-12-22/",
-      "summary": "路透称，沙特内阁周二重申该国在支持能源市场与确保供应可靠性方面的关键作用；霍尔木兹海峡自2月28日美国与以色列袭击伊朗以来大体受阻，海湾产油国被迫调整出口路线，伊朗支持的也门胡塞武装则日益针对沙特港口与能源基础设施。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Australia's central bank says policy needs to stay restrictive for a time",
-      "url": "https://www.reuters.com/world/asia-pacific/australias-central-bank-says-policy-needs-stay-restrictive-time-2026-12-22/",
-      "summary": "路透称，澳大利亚央行12月会议纪要显示，董事会判断在今年五次加息后政策可能已足够限制通胀，倾向将现金利率维持在18年高点4.85%；核心通胀仍达3.8%、高于2%至3%目标区间，11月失业率升至4.8%，市场定价明年5月降息概率约五成、6月降至4.60%近乎完全定价。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "World's top capacitor maker Murata races to meet AI data centre demand, CEO says",
-      "url": "https://www.reuters.com/markets/commodities/worlds-top-capacitor-maker-murata-races-meet-ai-data-centre-demand-ceo-says-2026-12-22/",
-      "summary": "路透称，全球最大电容器制造商日本村田制作所正加紧应对AI数据中心电子元件需求激增，首席执行官中岛规巨表示订单远超产能；村田多层陶瓷电容器年产量约1.5万亿颗，其股价周二在5500日元附近、今年以来涨约70%。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "FXStreet",
-      "title": "Gold slips below $3,600 as rising Oil prices, elevated US yields weigh",
-      "url": "https://www.fxstreet.com/news/gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112",
-      "summary": "FXStreet称，黄金周二延续跌势并触及12月2日以来最低，撰稿时现货黄金在每盎司3590美元附近、日内跌0.75%，美联储鹰派政策前景、油价上涨与美国收益率上升构成压力；美元指数在106.18附近，WTI原油在每桶82美元附近、连涨五日，美国10年期国债收益率周一重回5%以上。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-23 03:26"
+    "updated_at": "2026-12-23 05:26"
   }
 }
