@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
+      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+      "summary": "路透称，美国众议院通过芯片出口管制法案后，标普500与纳斯达克期货周二下跌，美东时间04:43道指期货涨0.17%、标普500期货跌0.28%、纳斯达克100期货跌1%并自五周高点回落；盘前英伟达跌4.3%、AMD跌4.7%、博通跌3.5%、美光跌3.5%，微软与苹果各涨0.7%，市场等待本周PCE通胀报告。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Saudi Arabia affirms 'pivotal role' in supporting energy markets and reliability of supplies",
+      "url": "https://www.reuters.com/world/middle-east/saudi-arabia-affirms-pivotal-role-supporting-energy-markets-reliability-supplies-2026-12-22/",
+      "summary": "路透称，沙特内阁周二重申该国在支持能源市场与确保供应可靠性方面的关键作用；霍尔木兹海峡自2月28日美国与以色列袭击伊朗以来大体受阻，海湾产油国被迫调整出口路线，伊朗支持的也门胡塞武装则日益针对沙特港口与能源基础设施。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Australia's central bank says policy needs to stay restrictive for a time",
+      "url": "https://www.reuters.com/world/asia-pacific/australias-central-bank-says-policy-needs-stay-restrictive-time-2026-12-22/",
+      "summary": "路透称，澳大利亚央行12月会议纪要显示，董事会判断在今年五次加息后政策可能已足够限制通胀，倾向将现金利率维持在18年高点4.85%；核心通胀仍达3.8%、高于2%至3%目标区间，11月失业率升至4.8%，市场定价明年5月降息概率约五成、6月降至4.60%近乎完全定价。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "World's top capacitor maker Murata races to meet AI data centre demand, CEO says",
+      "url": "https://www.reuters.com/markets/commodities/worlds-top-capacitor-maker-murata-races-meet-ai-data-centre-demand-ceo-says-2026-12-22/",
+      "summary": "路透称，全球最大电容器制造商日本村田制作所正加紧应对AI数据中心电子元件需求激增，首席执行官中岛规巨表示订单远超产能；村田多层陶瓷电容器年产量约1.5万亿颗，其股价周二在5500日元附近、今年以来涨约70%。"
+    },
+    {
+      "published_at": "2026-12-22",
       "source": "FXStreet",
       "title": "Gold slips below $3,600 as rising Oil prices, elevated US yields weigh",
       "url": "https://www.fxstreet.com/news/gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112",
@@ -111,38 +139,10 @@
       "title": "Indian shares eye positive start, but caution persists with crude at $90",
       "url": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/",
       "summary": "路透称，印度股市周二预计小幅高开，GIFT Nifty期货报25625点，基准Nifty 50周一收于25562.55点、为近一个月最低；12月以来Nifty与Sensex均跌逾2%，布伦特原油期货跌0.5%至每桶90.2美元，外国投资者周一净卖出印度股票943亿卢比。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Asian shares drift as US chip curb sours AI mood",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
-      "summary": "路透称，美国众议院通过广泛芯片出口管制立法后AI交易担忧再起，亚洲股市周二走弱，MSCI亚太（除日本）指数跌0.8%、日经225跌0.4%、韩国KOSPI跌2%且SK海力士跌逾3%；纳斯达克期货跌0.1%，美元指数报106.15，美国10年期国债收益率升至5.0196%，现货黄金在每盎司3627美元附近。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Dollar holds ground ahead of key US inflation reading",
-      "url": "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/",
-      "summary": "路透称，美元周二在获利了结后企稳，美元指数微涨0.05%至106.18、接近21个月高点，年内累计涨逾8%为G10货币最佳；欧元报1.0698美元，英镑报1.2771美元，日元报161.76兑1美元，市场定价美联储1月再加息概率85%。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Gold steadies as markets await US inflation data for rate clues",
-      "url": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/",
-      "summary": "路透称，黄金周二亚洲早盘企稳，现货黄金基本持平于每盎司3623.94美元，前一交易日触及12月2日以来最低，美国2月黄金期货报3641.10美元；交易员定价美联储1月加息25个基点概率85%，市场等待周三美国PCE通胀数据，白银涨0.5%至每盎司42.24美元。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Oil holds steady as Middle East risks offset rising supply",
-      "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
-      "summary": "路透称，油价周二基本持稳，霍尔木兹海峡船舶遇袭与沙特原油出口升至2月以来最高相互抵消；布伦特原油期货01:00 GMT涨0.13%至每桶90.73美元，美国WTI原油期货涨0.02%至每桶81.69美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-22 19:26"
+    "updated_at": "2026-12-22 21:27"
   }
 }
