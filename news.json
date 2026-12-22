@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-22",
+      "source": "TradingView",
+      "title": "SXXP: STOXX 600 Extends Christmas Rally as Defense Stocks Surge, Carmakers Dodge Tariffs",
+      "url": "https://www.tradingview.com/news/tradingview:c1de98a99094b:0-sxxp-stoxx-600-extends-christmas-rally-as-defense-stocks-surge-carmakers-dodge-tariffs/",
+      "summary": "TradingView称，泛欧STOXX 600指数周一涨0.5%至647.10点、连涨三日，航空航天与国防股涨3.5%，汽车股涨2.3%，因英国与欧盟同意将电动车与电池更严格的脱欧后贸易规则推迟两年、避免2027年初生效的10%关税；德国DAX涨约1.3%，欧洲STOXX 50涨0.7%至6161点，欧洲央行上周加息至2.75%及2027年进一步紧缩前景仍受关注。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Congress turns up the heat on the AI trade",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-22/",
+      "summary": "路透称，美国众议院以331票对0票支持收紧先进芯片出口管制，此前参议院已一致通过，法案将送交总统，内容包括收紧中国企业获取境外算力并迫使荷兰、日本等盟友限制对华芯片制造设备销售；亚洲股市走弱，MSCI亚太（除日本）指数跌1.3%、日经225跌0.4%、韩国KOSPI跌逾2%，纳斯达克期货跌0.4%，市场等待周三美国PCE通胀数据，经济学家预计11月核心PCE环比涨0.2%、同比升至3.4%。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
+      "url": "https://www.reuters.com/business/finance/inflation-ai-debt-will-test-central-bankers-mettle-2027-2026-12-22/",
+      "summary": "路透称，全球主要央行2027年将面临伊朗战争通胀余波、AI繁荣裂痕与政治施压要求放松货币等挑战，货币市场定价所有主要央行（包括加拿大、英国、欧元区和瑞士）到6月至少加息一次；Apollo估计最大科技公司支出2027年将达美国GDP的3.3%，AI逆转可能波及投资、就业与消费。"
+    },
+    {
+      "published_at": "2026-12-22",
       "source": "Reuters",
       "title": "Megadeals to drive global M&A surge into 2027, bankers say",
       "url": "https://www.reuters.com/world/megadeals-drive-global-ma-surge-into-2027-bankers-say-2026-12-22/",
@@ -118,31 +139,10 @@
       "title": "Canadian dollar hits one-week high as risk appetite improves",
       "url": "https://www.reuters.com/markets/us/canadian-dollar-hits-one-week-high-risk-appetite-improves-2026-12-21/",
       "summary": "路透称，加元周一涨0.3%至1.4381加元兑1美元、连涨三日并创12月14日以来最强，油价上涨与美元回吐近期涨幅提振风险偏好，标普500与纳斯达克升至数周高位，美国原油期货涨0.7%至每桶81.85美元，加拿大10年期国债收益率升4.4个基点至3.745%。"
-    },
-    {
-      "published_at": "2026-12-21",
-      "source": "Reuters",
-      "title": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets",
-      "url": "https://www.reuters.com/legal/litigation/us-shale-deals-top-100-billion-12-18-months-ai-lng-spur-bets-2026-12-21/",
-      "summary": "路透援引分析人士称，美国页岩油气并购交易未来12至18个月可能超过1000亿美元，生产商竞逐有限钻探库存与天然气资产以把握液化天然气出口需求增长及AI带来的电力消费，WTI原油周一在每桶82美元附近，Henry Hub天然气期货接近每百万英热单位3.47美元。"
-    },
-    {
-      "published_at": "2026-12-21",
-      "source": "Morningstar",
-      "title": "Anglo American Suspends Operations at Chilean Copper Mine for 10 Days After Spill — Commodities Roundup",
-      "url": "https://www.morningstar.com/news/dow-jones/202612214320/anglo-american-suspends-operations-at-chilean-copper-mine-for-10-days-after-spill-commodities-roundup",
-      "summary": "道琼斯经Morningstar报道，英美资源因阴极厂径流污染附近河流而暂停智利Los Bronces铜矿运营10天，布伦特原油涨0.4%至每桶90.36美元，铜期货涨0.3%至每吨12013.50美元，黄金期货跌1%至每盎司3640.50美元，欧洲基准天然气跌4.7%至每兆瓦时68.33欧元。"
-    },
-    {
-      "published_at": "2026-12-21",
-      "source": "Investopedia",
-      "title": "Stock Market Today: Major Indexes Rise as Market Extends Rally to Four Days; Anthropic Drops as Stock Is Added to Nasdaq 100",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12212026-12402099",
-      "summary": "Investopedia称，美股在圣诞缩短交易周首日走高，标普500涨0.6%、道指涨0.5%、纳斯达克涨0.3%，有望连涨四日；Anthropic纳入纳斯达克100后跌逾6%，美国10年期国债收益率升至5.02%，WTI原油涨1%至每桶82美元，黄金期货跌1.3%至每盎司3630美元，市场等待周三公布的PCE通胀数据。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-22 13:26"
+    "updated_at": "2026-12-22 15:26"
   }
 }
