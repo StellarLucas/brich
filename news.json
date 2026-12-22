@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "European shares rise as banks, defence stocks gain; tech lags",
+      "url": "https://www.reuters.com/business/aerospace-defense/european-shares-rise-banks-defence-stocks-gain-tech-lags-2026-12-22/",
+      "summary": "路透称，欧洲股市周二高开，泛欧STOXX 600指数08:15 GMT涨0.62%至651.14点，银行股涨1.3%、法国兴业银行涨1.8%，航空航天与国防股涨1%；科技股跌1.1%，因美国众议院批准限制先进AI芯片出口的立法，ASML、Aixtron与BE Semiconductor各跌近3%。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "TradingView",
+      "title": "UK GDP growth revised lower to 0.6% in Q3",
+      "url": "https://www.tradingview.com/news/seekingalpha:c703ff9d3094b:0-uk-gdp-growth-revised-lower-to-0-6-in-q3/",
+      "summary": "TradingView援引Seeking Alpha称，英国2026年第三季度经济环比增长0.6%，较初值0.7%下修，二季度为增长0.5%，同比增长由1.9%下修至1.8%；服务业产出涨0.8%，生产产出涨0.3%，建筑业产出跌1.3%，家庭消费增长0.6%。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "TradingView",
+      "title": "Tom Lee Flags A ‘Massive Disconnect’ Between Fed And Markets Ahead Of Key Inflation Report",
+      "url": "https://www.tradingview.com/news/stocktwits:dad1e64a6094b:0-tom-lee-flags-a-massive-disconnect-between-fed-and-markets-ahead-of-key-inflation-report/",
+      "summary": "TradingView称，Fundstrat的Tom Lee指出美联储推动更高利率与市场定价未来一年CPI仅涨1.65%之间存在巨大分歧；交易员预计美联储1月再加息25个基点的概率为85%，市场等待周三公布的11月PCE通胀数据，经济学家预计核心PCE环比涨0.2%、同比升至3.4%。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "TradingView",
+      "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
+      "url": "https://www.tradingview.com/news/stocktwits:60f1be01c094b:0-dow-s-p-500-futures-climb-nasdaq-futures-slip-overnight-as-markets-hope-for-santa-claus-rally-spcx-pltr-gld-skhy-in-focus/",
+      "summary": "TradingView称，周一晚间美股期货涨跌不一，美东时间22:22道指期货涨0.25%、标普500期货涨0.10%、纳斯达克100期货跌0.12%；周一三大指数收高，道指涨0.45%至49799.83点，标普500涨0.66%至7349.16点，纳斯达克综合指数涨0.52%至25017.28点，市场周二关注12月消费者信心数据。"
+    },
+    {
+      "published_at": "2026-12-22",
       "source": "TradingView",
       "title": "SXXP: STOXX 600 Extends Christmas Rally as Defense Stocks Surge, Carmakers Dodge Tariffs",
       "url": "https://www.tradingview.com/news/tradingview:c1de98a99094b:0-sxxp-stoxx-600-extends-christmas-rally-as-defense-stocks-surge-carmakers-dodge-tariffs/",
@@ -111,38 +139,10 @@
       "title": "Gold holds loss as crude rally revives inflation risks",
       "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-loss-rally-crude-oil-revives-inflation-risks",
       "summary": "《商业时报》称，能源价格近期上涨重燃通胀担忧并推高美国国债收益率，黄金周二维持跌势，金价在每盎司3620美元附近、前一交易日跌1%；布伦特原油已连涨四日，航运与能源基础设施遇袭威胁中东供应，新加坡时间上午7:45现货黄金持平于每盎司3621.07美元。"
-    },
-    {
-      "published_at": "2026-12-21",
-      "source": "Wall Street Journal",
-      "title": "Crude Futures Settle Higher in Choppy Trade",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c",
-      "summary": "《华尔街日报》称，油价期货周一在震荡交易中收高，中东航运袭击增多盖过供应过剩担忧，WTI原油1月合约到期结算于每桶81.94美元、涨0.8%，布伦特原油2月合约涨0.7%至每桶90.61美元。"
-    },
-    {
-      "published_at": "2026-12-21",
-      "source": "The Economic Times",
-      "title": "The Fed's favorite inflation number comes out two days before Christmas. What a 3.3% reading would mean for your loans and savings",
-      "url": "https://economictimes.indiatimes.com/world/money/the-feds-favorite-inflation-number-comes-out-two-days-before-christmas-what-a-3-3-reading-would-mean-for-your-loans-and-savings/articleshow/136920783.cms",
-      "summary": "《经济时报》称，美国11月PCE通胀数据将于周三公布，路透预测核心PCE同比为3.3%、与10月持平，环比预期涨0.2%，整体PCE同比预期由3.8%降至3.7%；这是美联储12月加息至4.00%–4.25%后的首份PCE数据，市场定价1月再加息25个基点概率约85%。"
-    },
-    {
-      "published_at": "2026-12-21",
-      "source": "Reuters",
-      "title": "Critical minerals are still China's trump card with Trump",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/critical-minerals-are-still-chinas-trump-card-with-trump-2026-12-21/",
-      "summary": "路透专栏称，英格兰西南部Hemerdon钨矿本月已向奥地利Wolfram Bergbau und Hütten AG发出首批钨精矿，OECD警告全球关键矿产贸易面临的出口限制已是15年前的五倍，中国关键矿产供应仍是其对美谈判的重要筹码，相关供应安排将于1月10日到期。"
-    },
-    {
-      "published_at": "2026-12-21",
-      "source": "Reuters",
-      "title": "Canadian dollar hits one-week high as risk appetite improves",
-      "url": "https://www.reuters.com/markets/us/canadian-dollar-hits-one-week-high-risk-appetite-improves-2026-12-21/",
-      "summary": "路透称，加元周一涨0.3%至1.4381加元兑1美元、连涨三日并创12月14日以来最强，油价上涨与美元回吐近期涨幅提振风险偏好，标普500与纳斯达克升至数周高位，美国原油期货涨0.7%至每桶81.85美元，加拿大10年期国债收益率升4.4个基点至3.745%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-22 15:26"
+    "updated_at": "2026-12-22 17:26"
   }
 }
