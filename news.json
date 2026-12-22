@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-22",
+      "source": "Investopedia",
+      "title": "Stock Market Today: Nasdaq, S&P 500 Tumble as Chip Stocks Plunge After Congress Approves Measure to Curb Exports",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12222026-12405887",
+      "summary": "Investopedia称，周二早盘科技股承压，纳斯达克综合指数一度跌1.3%、标普500跌0.6%、道指小幅走高；众议院周一晚一致通过《出口管制现代化法案》，禁止向包括中国在内的美国对手出口最先进芯片、较弱芯片出口多需许可，法案送交特朗普总统，英伟达早盘跌逾4%。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "MarketWatch",
+      "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024",
+      "summary": "MarketWatch称，众议院继参议院后一致通过出口限制法案，半导体股周二盘前走低，英伟达跌4%、英特尔与闪迪回落，荷兰芯片设备商ASML盘前跌4%；分析师称北京可能等到2027年下半年才报复，法案规定商务部150天内出台法规且可延长90天，短期内不会影响半导体出货。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Asian shares drift as US chip curb sours AI mood",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+      "summary": "路透称，美国众议院批准广泛的芯片出口管制法案后，AI交易担忧重燃，亚洲股市周二走弱，MSCI亚太（除日本）指数跌0.8%、日经225跌0.4%、韩国KOSPI跌2%、SK海力士跌逾3%；纳斯达克期货跌0.1%，美元指数报106.15、从21个月高点回落，美国10年期国债收益率升至5.0196%，市场等待周三美国11月核心PCE数据。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Dollar holds ground ahead of key US inflation reading",
+      "url": "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/",
+      "summary": "路透称，美元周二在获利了结后企稳、接近21个月高点，美元指数涨0.05%至106.18，今年以来涨逾8%为G10货币中表现最佳；欧元持平于1.0698美元、英镑报1.2771美元、日元报161.76兑美元，市场定价美联储1月再加息概率85%，等待周三核心PCE预计环比涨0.2%、同比升至3.4%。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Gold steadies as markets await US inflation data for rate clues",
+      "url": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/",
+      "summary": "路透称，黄金周二亚洲早盘企稳，现货黄金在每盎司3623.94美元附近基本持平，此前触及12月2日以来最低，美国2月黄金期货报3641.10美元；交易员预计美联储1月加息概率85%，美联储12月9日已加息25个基点至4.00%至4.25%，现货白银涨0.5%至每盎司42.24美元。"
+    },
+    {
+      "published_at": "2026-12-22",
       "source": "Reuters",
       "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
       "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
@@ -104,45 +139,10 @@
       "title": "Congress turns up the heat on the AI trade",
       "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-22/",
       "summary": "路透称，美国众议院以331票对0票支持收紧先进芯片出口管制，此前参议院已一致通过，法案将送交总统，内容包括收紧中国企业获取境外算力并迫使荷兰、日本等盟友限制对华芯片制造设备销售；亚洲股市走弱，MSCI亚太（除日本）指数跌1.3%、日经225跌0.4%、韩国KOSPI跌逾2%，纳斯达克期货跌0.4%，市场等待周三美国PCE通胀数据，经济学家预计11月核心PCE环比涨0.2%、同比升至3.4%。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
-      "url": "https://www.reuters.com/business/finance/inflation-ai-debt-will-test-central-bankers-mettle-2027-2026-12-22/",
-      "summary": "路透称，全球主要央行2027年将面临伊朗战争通胀余波、AI繁荣裂痕与政治施压要求放松货币等挑战，货币市场定价所有主要央行（包括加拿大、英国、欧元区和瑞士）到6月至少加息一次；Apollo估计最大科技公司支出2027年将达美国GDP的3.3%，AI逆转可能波及投资、就业与消费。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Megadeals to drive global M&A surge into 2027, bankers say",
-      "url": "https://www.reuters.com/world/megadeals-drive-global-ma-surge-into-2027-bankers-say-2026-12-22/",
-      "summary": "路透援引LSEG数据称，截至12月21日全球并购交易额增长16%至5.1万亿美元，50亿美元以上大交易额创纪录，跨境交易增长27%至1.7万亿美元；高科技交易增长31%至1.09万亿美元，银行家预计AI驱动的并购热潮将延续至2027年。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil prices steady, gold stabilises as investors await US inflation data",
-      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-prices-steady-gold-stabilises-as-investors-await-us-inflation-data-14108557.html",
-      "summary": "Moneycontrol称，周二亚洲早盘大宗商品走势分化，霍尔木兹海峡船舶遇袭与沙特原油出口激增相互抵消，布伦特原油涨0.13%至每桶90.73美元、WTI涨0.02%至81.69美元；现货黄金在前一交易日触及近三周低点后企稳于每盎司3623.94美元，市场等待美国通胀数据。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Khaleej Times",
-      "title": "Oil prices may defy supply glut as gold, silver face Fed rate pressure",
-      "url": "https://www.khaleejtimes.com/business/oil-prices-may-defy-supply-glut-as-gold-silver-face-fed-rate-pressure",
-      "summary": "《海湾时报》称，布伦特原油上周大涨近6%、周五收于每桶90.01美元，海湾能源基础设施与油轮遇袭加剧供应中断担忧；黄金与白银则连续第二周下跌，现货黄金周一跌0.9%至每盎司3625.57美元，美元走强与美联储进一步加息预期构成压力，市场关注周三美国PCE通胀报告。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Indian shares eye positive start, but caution persists with crude at $90",
-      "url": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/",
-      "summary": "路透称，印度股市周二预计小幅高开，GIFT Nifty期货报25625点，基准Nifty 50周一收于25562.55点、为近一个月最低；12月以来Nifty与Sensex均跌逾2%，布伦特原油期货跌0.5%至每桶90.2美元，外国投资者周一净卖出印度股票943亿卢比。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-22 21:27"
+    "updated_at": "2026-12-22 23:26"
   }
 }
