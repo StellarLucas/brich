@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-22",
+      "source": "FXStreet",
+      "title": "Gold slips below $3,600 as rising Oil prices, elevated US yields weigh",
+      "url": "https://www.fxstreet.com/news/gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112",
+      "summary": "FXStreet称，黄金周二延续跌势并触及12月2日以来最低，撰稿时现货黄金在每盎司3590美元附近、日内跌0.75%，美联储鹰派政策前景、油价上涨与美国收益率上升构成压力；美元指数在106.18附近，WTI原油在每桶82美元附近、连涨五日，美国10年期国债收益率周一重回5%以上。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "FTSE 100 gains as financial and energy stocks advance; Reckitt falls",
+      "url": "https://www.reuters.com/world/uk/ftse-100-gains-financial-energy-stocks-advance-reckitt-falls-2026-12-22/",
+      "summary": "路透称，伦敦FTSE 100指数周二上涨，10:39 GMT涨0.39%，中型股FTSE 250涨0.12%，金融股领涨，银行股涨0.8%、金融服务股涨0.9%；布伦特原油守在每桶90美元上方带动英国能源股涨1.5%，Reckitt下调全年销售预测后跌8.2%，英国第三季度经济环比增长0.6%、低于初值0.7%。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Reuters",
+      "title": "Canada futures little changed as metals ease, oil rises",
+      "url": "https://www.reuters.com/markets/europe/canada-futures-little-changed-metals-ease-oil-rises-2026-12-22/",
+      "summary": "路透称，加拿大股指期货周二基本持平，美东时间05:48标普/多伦多证交所指数3月期货持平，贵金属与基本金属走弱抑制风险情绪、油价上涨提供支撑；黄金连跌三日并触及近三周低点，油价涨逾1.2%，市场等待周三美国PCE通胀数据，并定价美联储1月再加息25个基点概率85%。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "TradingView",
+      "title": "European shares near two-week high on broad gains; tech lags",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X0G7:0-european-shares-near-two-week-high-on-broad-gains-tech-lags/",
+      "summary": "TradingView援引路透称，欧洲股市周二上涨并接近两周高点，泛欧STOXX 600指数涨0.64%至651.25点，广泛上涨提供支撑；科技股承压，因美国众议院批准芯片出口管制立法。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "The Straits Times",
+      "title": "Wall Street closes higher for fourth straight day as Alphabet, Meta climb",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb",
+      "summary": "《海峡时报》援引路透称，标普500与纳斯达克综合指数周一连涨四日，道指涨225.20点或0.45%至49799.83点，标普500涨47.83点或0.66%至7349.16点，纳斯达克综合指数涨129.10点或0.52%至25017.28点；Alphabet与Meta等权重股走强抵消半导体股弱势，美国交易所成交量175.5亿股，低于过去20个交易日日均204亿股。"
+    },
+    {
+      "published_at": "2026-12-22",
       "source": "Reuters",
       "title": "European shares rise as banks, defence stocks gain; tech lags",
       "url": "https://www.reuters.com/business/aerospace-defense/european-shares-rise-banks-defence-stocks-gain-tech-lags-2026-12-22/",
@@ -104,45 +139,10 @@
       "title": "Oil holds steady as Middle East risks offset rising supply",
       "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
       "summary": "路透称，油价周二基本持稳，霍尔木兹海峡船舶遇袭与沙特原油出口升至2月以来最高相互抵消；布伦特原油期货01:00 GMT涨0.13%至每桶90.73美元，美国WTI原油期货涨0.02%至每桶81.69美元。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "South Korea sees stronger economic growth next year, aims to target inequality",
-      "url": "https://www.reuters.com/world/asia-pacific/south-korea-sees-stronger-economic-growth-next-year-aims-target-inequality-2026-12-22/",
-      "summary": "路透称，韩国财政部周二大幅上调经济增长预测，受全球AI芯片繁荣推动，预计经济明年增长3.9%、为2021年以来最强，今年增长3.8%，均高于此前2.2%和3.0%的预测；通胀预计分别为2.7%和2.4%，政府表示必要时将采取市场稳定措施。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "World's top capacitor maker Murata races to meet AI data centre demand, CEO says",
-      "url": "https://www.reuters.com/markets/commodities/worlds-top-capacitor-maker-murata-races-meet-ai-data-centre-demand-ceo-says-2026-12-22/",
-      "summary": "路透称，全球最大多层陶瓷电容器制造商村田制作所首席执行官表示，公司正加紧应对AI数据中心电子元件需求激增，订单远超产能；其MLCC年产量约1.5万亿颗，股价周二在5500日元附近、2026年内涨约70%。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Bloomberg via Swissinfo",
-      "title": "Asian Stocks Muted in Early Trade After US Rally: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/asian-stocks-muted-in-early-trade-after-us-rally:-markets-wrap/92581178",
-      "summary": "彭博称，亚洲股市周二早盘变化不大，MSCI亚太指数微涨0.1%，澳大利亚股市上涨而日本、韩国股市下跌；此前标普500完成2025年4月以来最大四日涨幅，美国10年期国债收益率持稳于5.02%，WTI原油涨0.1%至每桶81.77美元，现货黄金涨0.1%至每盎司3624.83美元。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "The Business Times",
-      "title": "Asian tech stocks may decline as AI rally wavers",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-tech-stocks-may-decline-ai-rally-wavers",
-      "summary": "《商业时报》称，美国芯片股周一下跌令AI反弹持续性再受质疑，亚洲科技股周二可能承压，日本、韩国和台湾股指期货指向小幅下跌；费城半导体指数四日来首次下跌，Anthropic纳入纳斯达克100首日收跌4.2%，美国核心通胀仍在3%以上、10年期国债收益率在5%附近。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "The Business Times",
-      "title": "Gold holds loss as crude rally revives inflation risks",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-loss-rally-crude-oil-revives-inflation-risks",
-      "summary": "《商业时报》称，能源价格近期上涨重燃通胀担忧并推高美国国债收益率，黄金周二维持跌势，金价在每盎司3620美元附近、前一交易日跌1%；布伦特原油已连涨四日，航运与能源基础设施遇袭威胁中东供应，新加坡时间上午7:45现货黄金持平于每盎司3621.07美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-22 17:26"
+    "updated_at": "2026-12-22 19:26"
   }
 }
