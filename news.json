@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "US rare earth miners rally after Reuters report on China export curbs",
+      "url": "https://www.reuters.com/world/china/us-rare-earth-miners-rally-after-reuters-report-china-export-curbs-2026-12-23/",
+      "summary": "路透称，周三美国稀土股大涨，MP Materials涨10.4%、USA Rare Earth涨23%、Critical Metals涨35.7%、NioCorp涨4.9%，此前路透报道中国正考虑更广泛的稀土出口限制；相关暂停措施将于1月10日到期，北京尚未决定是否实施最新措施，限制与否取决于美国立法是否成法。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters via LSE.co.uk",
+      "title": "European shares extend winning run as defence sector leads broad-based gains",
+      "url": "https://www.lse.co.uk/news/european-shares-extend-winning-run-as-defence-sector-leads-broad-based-gains-pg0bmksrvll5750.html",
+      "summary": "路透经LSE.co.uk称，欧洲股市周三连涨五日、普涨，油价下跌提振情绪、科技股从前一交易日抛售中恢复，泛欧Stoxx 600指数涨1%至657.07点，为12月9日以来最高。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
+      "url": "https://www.reuters.com/business/energy/us-crude-stocks-gasoline-distillate-inventories-rise-eia-says-2026-12-23/",
+      "summary": "路透援引美国能源信息署称，截至12月18日当周美国原油库存增加82.8万桶至4.233亿桶，路透调查预期为减少76.4万桶；库欣库存增加120万桶，汽油库存增加90万桶至2.272亿桶，馏分油库存增加170万桶至1.15亿桶。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "US third-quarter GDP growth unrevised at 4.3%",
+      "url": "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/",
+      "summary": "路透称，美国三季度GDP终值确认按年率增长4.3%、为三年最快增速、未作修正；占经济逾三分之二的消费者支出增速由此前公布的4.2%下修至3.9%。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+      "summary": "路透援引知情人士称，中国正考虑出台广泛的稀土出口新限制、包括可能全面禁止，以回应美国芯片法案，并考虑将管制扩大至含中国稀土的外国制造芯片设备；此前暂停的措施将于1月10日到期，中美正讨论延长休战，路透尚无法确认北京是否已决定实施。"
+    },
+    {
+      "published_at": "2026-12-23",
       "source": "SWI swissinfo.ch",
       "title": "US Stocks Climb Following Inflation Report: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/us-stocks-climb-following-inflation-report%3a-markets-wrap/92586361",
@@ -104,45 +139,10 @@
       "title": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran",
       "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52",
       "summary": "《华尔街日报》称，周三油价回落、部分回吐前一交易日涨幅，特朗普淡化对伊朗立即军事行动的前景，布伦特原油跌2%至每桶92.06美元、WTI跌1.7%至82.92美元；美国能源信息署估计四季度全球石油库存日均增加逾120万桶，投资者等待周三晚些时候公布的美国原油库存数据。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "SWI swissinfo.ch",
-      "title": "Stocks Fall on Concern Over Chip Curbs, Oil Drops: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/stocks-fall-on-concern-over-chip-curbs,-oil-drops:-markets-wrap/92586361",
-      "summary": "SWI swissinfo.ch援引彭博称，周三亚洲基准股指与美股期货下跌，美国收紧芯片出口限制的担忧盖过特朗普对法案的保留态度，MSCI亚太指数跌0.6%、纳斯达克100期货跌0.5%，恒生指数逆势上涨；布伦特原油跌1.4%至每桶92.57美元，10年期美债收益率升至5.03%，市场等待美国核心PCE数据。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "European shares rise on strength in banks, defence stocks",
-      "url": "https://www.reuters.com/business/finance/european-shares-rise-strength-banks-defence-stocks-2026-12-23/",
-      "summary": "路透称，欧洲股市周三高开，银行与防务股领涨，油价回落也提振情绪；泛欧Stoxx 600指数在格林尼治时间08:12涨0.57%至654.22点，欧洲银行指数涨1.2%，科技股反弹0.5%。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Wall Street Journal",
-      "title": "Treasurys Steady, European Bond Yields Mostly Higher Ahead of U.S. Data",
-      "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a",
-      "summary": "《华尔街日报》称，美国国债收益率基本持平、欧洲债市收益率多数小幅走高，投资者等待美国11月PCE通胀数据判断美联储1月加息预期是否合理；10年期美债收益率报5.016%，市场定价1月再加息25个基点概率为85%，整体PCE同比预计3.7%、核心PCE预计3.3%。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "Oil prices fall slightly after Trump says no Iran attack plan",
-      "url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
-      "summary": "路透称，特朗普表示无攻击伊朗计划后，周三油价小幅回落，布伦特原油期货跌0.5%至每桶93.42美元、WTI跌0.2%至84.17美元；此前一天，沙特能源设施遇袭与霍尔木兹海峡油轮遇袭消息推动油价涨逾3%，美国能源信息署将于周三公布周度库存报告。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "Dollar may wrong-foot bears again in 2027, investors say",
-      "url": "https://www.reuters.com/business/dollar-may-wrong-foot-bears-again-2027-investors-say-2026-12-23/",
-      "summary": "路透称，部分外汇专家预计美元2027年仍可能保持强势，受美国经济稳健增长、美联储鹰派立场以及避险资金流入支撑，尽管油价回落与AI股票热度降温可能削弱美元需求。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-24 01:27"
+    "updated_at": "2026-12-24 03:26"
   }
 }
