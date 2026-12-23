@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "Asia stocks edge higher as Trump casts doubts on sweeping chip curbs",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
+      "summary": "路透称，周三亚洲股市上涨，特朗普对全面收紧AI芯片出口限制的保留态度缓解市场担忧，MSCI亚太指数涨0.36%、韩国KOSPI涨逾1%、日经指数跌0.4%、恒生指数早盘涨1.8%，纳斯达克期货涨0.18%、欧洲股指期货涨0.4%，美元指数报106.16，布伦特原油报每桶93.9美元。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "CNBC TV18",
+      "title": "Gold, silver prices: What's behind the latest correction and will bullion recover",
+      "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-what-is-behind-latest-correction-will-bullion-recover-20059225.htm",
+      "summary": "CNBC TV18称，周三国际金银价格承压，COMEX黄金报每盎司3620美元、白银报每盎司41.735美元，此前现货黄金曾跌近1%至3590.36美元；特朗普表示无意对伊朗采取进一步军事行动后，布伦特原油跌0.5%至每桶93.42美元、WTI跌0.2%至84.17美元，市场等待美国PCE通胀数据。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil steadies after five-day rally, gold holds decline on Fed rate hike concerns",
+      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-steadies-after-five-day-rally-gold-holds-decline-on-fed-rate-hike-concerns-14109429.html",
+      "summary": "Moneycontrol称，周三早盘油价在连涨五日后企稳，中东航运遇袭威胁能源供应，布伦特原油接近每桶94美元、较上周三上涨约13%，WTI守在84美元上方；黄金在每盎司3605美元附近连续第三个交易日走低，10年期美债收益率高于5%，美元指数基本持平于106.11。"
+    },
+    {
+      "published_at": "2026-12-22",
+      "source": "Trading Economics",
+      "title": "US Futures Edge Higher Ahead of Key Inflation Data",
+      "url": "https://tradingeconomics.com/united-states/stock-market/news/611933",
+      "summary": "Trading Economics称，周三美股期货小幅走高，投资者等待美联储偏好的11月PCE通胀数据，核心PCE同比预计维持3.3%、远高于美联储2%目标，市场定价1月加息概率为85%；周二标普500跌0.4%终结四连涨，纳斯达克综合指数跌1.1%。"
+    },
+    {
+      "published_at": "2026-12-23",
       "source": "Channel News Asia",
       "title": "Dollar slips ahead of PCE inflation data",
       "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941",
@@ -111,38 +139,10 @@
       "title": "Why did Nasdaq fall again? US chip stocks slide on fresh China export curbs",
       "url": "https://www.cnbctv18.com/market/nasdaq-falls-as-chip-stocks-slide-on-fresh-us-export-curbs-on-china-20059158.htm",
       "summary": "CNBC TV18称，美股周二下跌，纳斯达克综合指数跌1.1%、标普500跌0.5%、道指基本持平，AMD跌7%、美光跌5%、英伟达与英特尔各跌约4%，因国会通过限制中国获取先进AI技术的法案，美国12月消费者信心降至92.2。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Barchart",
-      "title": "Stocks Decline as US Export Restrictions Weigh on Chipmakers",
-      "url": "https://www.barchart.com/story/news/9397568/stocks-decline-as-us-export-restrictions-weigh-on-chipmakers",
-      "summary": "Barchart称，标普500跌0.58%、纳斯达克100跌1.64%，iShares半导体ETF跌逾5%，因国会通过更严厉的对华AI芯片出口限制；美国12月消费者信心降10.2点至92.2，市场聚焦周三三季度GDP与11月核心PCE数据。"
-    },
-    {
-      "published_at": "2026-12-21",
-      "source": "FXStreet",
-      "title": "The year-end rally faces a reality check",
-      "url": "https://www.fxstreet.com/analysis/the-year-end-rally-faces-a-reality-check-202612210617",
-      "summary": "FXStreet称，标普500上周反弹3.3%收于7301点、纳斯达克涨5.5%，但美联储、欧洲央行与日本央行12月均加息，欧洲央行预计2026与2027年通胀均达3.1%，市场等待12月23日公布的美国11月PCE数据，10月核心PCE同比为3.3%。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Canadian dollar hits 11-day high as Middle East attacks boost oil prices",
-      "url": "https://www.reuters.com/markets/us/canadian-dollar-hits-11-day-high-middle-east-attacks-boost-oil-prices-2026-12-22/",
-      "summary": "路透称，加元周二升至11天高点，因油价上涨，市场等待可能影响加拿大央行进一步加息预期的国内GDP数据；加元兑美元涨0.2%至1.4340，盘中触及12月11日以来最强1.4333，美国原油期货涨3.6%至每桶84.62美元，周三公布的GDP预计10月环比增长0.2%，投资者预计加拿大央行1月再紧缩概率为24%。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "US consumer confidence falls in December amid stock market selloff",
-      "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
-      "summary": "路透称，美国12月消费者信心下降，部分逆转上月跃升，背景是股市抛售与对劳动力市场健康状况的担忧；世界大型企业联合会消费者信心指数本月降至92.2，11月下修为102.4，路透调查经济学家此前预计该指数由初报103.3降至102.0。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-23 09:25"
+    "updated_at": "2026-12-23 11:26"
   }
 }
