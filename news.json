@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "published_at": "2026-12-23",
+      "source": "Channel News Asia",
+      "title": "Dollar slips ahead of PCE inflation data",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941",
+      "summary": "CNA援引路透称，周二美元兑欧元小幅走低，圣诞节前交易清淡，市场等待周三美国11月PCE通胀报告，该报告预计为今年判断美联储政策路径的最后一个重要线索；整体PCE同比预计降至3.7%、核心PCE预计升至3.4%，联邦基金期货定价明年两次25个基点加息并有第三次可能，美元指数跌0.02%至106.11、今年以来涨8%。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "CNBC TV18",
+      "title": "Nasdaq leads Wall Street losses to end four-day rally - Here are key reasons behind the fall",
+      "url": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-four-day-wall-street-rally-ends-key-triggers-behind-fall-explained-20059198.htm",
+      "summary": "CNBC TV18称，华尔街主要指数周二结束四连涨，标普500跌0.4%、纳斯达克综合指数跌1.1%、纳斯达克100跌1.3%，国会通过严格的AI芯片出口限制法案引发全球供应链担忧，英特尔、AMD、闪迪等芯片股跌3%至6%，标普全球将英伟达信用评级下调至AA-，英伟达收跌4.6%，原油WTI逼近每桶84美元、布伦特逼近94美元。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "The Business Times",
+      "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade",
+      "summary": "《The Business Times》称，标普500周二跌0.42%至7318.09点、纳斯达克综合指数跌1.08%至24745.98点、道指跌0.04%至49781.58点，众议院通过芯片出口管制立法令半导体承压并终结四连涨，英伟达因出口管制与标普全球下调评级至AA-收跌4.6%，AMD跌5.8%、博通跌2.7%、芯片指数跌4.6%。"
+    },
+    {
+      "published_at": "2026-12-21",
+      "source": "Plus500",
+      "title": "21 Dec Week Ahead: PCE Inflation, GDP & Yields",
+      "url": "https://us.plus500.com/en/newsandmarketinsights/21-dec-week-ahead-pce-inflation-gdp-yields",
+      "summary": "Plus500称，标普500上周涨3.33%收于7301.33点，10年期美债收益率周一接近4.98%，市场等待12月23日公布的美国11月PCE通胀，核心PCE同比预测介于3.3%至3.4%、整体PCE预计由3.8%降至3.7%；美联储12月9日已加息至4%至4.25%，欧洲央行存款利率升至2.75%、日本央行升至1.50%。"
+    },
+    {
       "published_at": "2026-12-22",
       "source": "FXStreet",
       "title": "Gold climbs back above $3,600 as US Dollar rally stalls, US PCE inflation looms",
@@ -111,38 +139,10 @@
       "title": "US consumer confidence falls in December amid stock market selloff",
       "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
       "summary": "路透称，美国12月消费者信心下降，部分逆转上月跃升，背景是股市抛售与对劳动力市场健康状况的担忧；世界大型企业联合会消费者信心指数本月降至92.2，11月下修为102.4，路透调查经济学家此前预计该指数由初报103.3降至102.0。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Megadeals to drive global M&A surge into 2027, bankers say",
-      "url": "https://www.reuters.com/world/megadeals-drive-global-ma-surge-into-2027-bankers-say-2026-12-22/",
-      "summary": "路透援引银行家称，全球并购热潮将延续至2027年，企业健康状况稳健且向AI转型令企业别无选择；LSEG数据显示，截至12月21日全球并购交易额增长16%至5.1万亿美元，50亿美元以上交易额创历史新高，跨境交易增长27%至1.7万亿美元，高科技交易增长31%至1.09万亿美元。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "Oil holds steady as Middle East risks offset rising supply",
-      "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
-      "summary": "路透称，油价周二企稳，霍尔木兹海峡船舶遇袭与沙特原油出口激增至2月以来最高相互抵消；布伦特原油期货01:00 GMT涨12美分或0.13%至每桶90.73美元，美国WTI原油期货涨2美分或0.02%至每桶81.69美元，两大基准上周曾触及8月初以来最低，随后因中东航运再遭袭击引发供应担忧而回升。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Investopedia",
-      "title": "Stock Market Today: Nasdaq, S&P 500 Tumble as Chip Stocks Plunge After Congress Approves Measure to Curb Exports",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12222026-12405887",
-      "summary": "Investopedia称，周二早盘科技股承压，纳斯达克综合指数一度跌1.3%、标普500跌0.6%、道指小幅走高；众议院周一晚一致通过《出口管制现代化法案》，禁止向包括中国在内的美国对手出口最先进芯片、较弱芯片出口多需许可，法案送交特朗普总统，英伟达早盘跌逾4%。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "MarketWatch",
-      "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024",
-      "summary": "MarketWatch称，众议院继参议院后一致通过出口限制法案，半导体股周二盘前走低，英伟达跌4%、英特尔与闪迪回落，荷兰芯片设备商ASML盘前跌4%；分析师称北京可能等到2027年下半年才报复，法案规定商务部150天内出台法规且可延长90天，短期内不会影响半导体出货。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-23 07:25"
+    "updated_at": "2026-12-23 09:25"
   }
 }
