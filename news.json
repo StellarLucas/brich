@@ -3,6 +3,34 @@
     {
       "published_at": "2026-12-23",
       "source": "Reuters",
+      "title": "Brazil annual inflation tops 5% in mid-December as food prices climb",
+      "url": "https://www.reuters.com/world/americas/brazil-annual-inflation-tops-5-mid-december-food-prices-climb-2026-12-23/",
+      "summary": "路透称，巴西12月中旬IPCA-15消费者价格指数同比升至5.08%，为2025年9月以来最高，高于此前一个月的4.64%，基本符合路透调查预期的5.07%；月率升至0.67%，巴西央行通胀目标为3%、容忍区间上下1.5个百分点。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "Japan raises FY2027 growth outlook, banking on food tax cut, investment push",
+      "url": "https://www.reuters.com/world/japan-raises-fy2027-growth-outlook-banking-food-tax-cut-investment-push-2026-12-23/",
+      "summary": "路透称，日本政府周三上调2027财年实际GDP增长预期至1.4%，并将截至2027年3月的本财年增长预期由0.9%上调至1.0%，寄望食品消费税下调提振实际工资、政府投资激励推高企业资本开支；2027财年消费通胀预计降至1.2%。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "Singapore's core inflation rate rises to 1.9% in November, above forecast",
+      "url": "https://www.reuters.com/markets/asia/singapores-core-inflation-rate-rises-19-november-above-forecast-2026-12-23/",
+      "summary": "路透称，新加坡11月核心通胀同比升至1.9%，高于路透调查预期的1.7%和10月的1.5%；整体通胀同比为2.3%，也高于预期的2.0%，官方预计2027年整体与核心通胀中值均为1.9%。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "The Business Times",
+      "title": "Gold holds three-day drop as higher oil fans inflation risks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-three-day-drop-higher-oil-fans-inflation-risks",
+      "summary": "《The Business Times》称，周三金价维持三日跌势、现货金在每盎司3600美元附近交易，油价周二涨逾3%加剧通胀担忧，10年期美债收益率高于5%削弱无息资产黄金吸引力，市场等待周三晚些时候公布的美国11月PCE通胀数据。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
       "title": "US stock futures steady before inflation data; AI worries in focus",
       "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
       "summary": "路透称，周三美股股指期货基本企稳，投资者等待11月PCE通胀数据以判断利率预期与年末反弹前景，整体PCE同比预计3.7%、核心PCE预计3.4%；美东时间5:27道指期货涨0.32%、标普500期货涨0.12%、纳斯达克100期货涨0.04%，英伟达盘前涨0.7%，稀土矿商股盘前走高。"
@@ -111,38 +139,10 @@
       "title": "US consumer confidence falls in December amid stock market selloff",
       "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
       "summary": "路透称，美国12月消费者信心指数降至92.2，低于路透调查预期的102.0和11月修正后的102.4，股市抛售与劳动力市场担忧抵消了汽油价格回落带来的缓解，部分扭转上月升势。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Bernama",
-      "title": "European Stocks Close Higher Despite US AI Chip Restrictions On China",
-      "url": "https://www.bernama.com/en/world/news.php?id=2651148",
-      "summary": "Bernama援引dpa-AFX称，欧洲股市周二连涨四日，泛欧Stoxx 600涨0.53%、英国富时100涨0.45%、德国DAX涨0.59%、法国CAC 40涨0.55%、瑞士SMI涨0.78%，尽管美国议员推进限制中国获取先进AI芯片引发担忧；英国三季度GDP环比增长0.6%，低于此前估计的0.7%。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "Asia stocks edge higher as Trump casts doubts on sweeping chip curbs",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
-      "summary": "路透称，周三亚洲股市上涨，特朗普对全面收紧AI芯片出口限制的保留态度缓解市场担忧，MSCI亚太指数涨0.36%、韩国KOSPI涨逾1%、日经指数跌0.4%、恒生指数早盘涨1.8%，纳斯达克期货涨0.18%、欧洲股指期货涨0.4%，美元指数报106.16，布伦特原油报每桶93.9美元。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "CNBC TV18",
-      "title": "Gold, silver prices: What's behind the latest correction and will bullion recover",
-      "url": "https://www.cnbctv18.com/market/commodities/gold-silver-prices-what-is-behind-latest-correction-will-bullion-recover-20059225.htm",
-      "summary": "CNBC TV18称，周三国际金银价格承压，COMEX黄金报每盎司3620美元、白银报每盎司41.735美元，此前现货黄金曾跌近1%至3590.36美元；特朗普表示无意对伊朗采取进一步军事行动后，布伦特原油跌0.5%至每桶93.42美元、WTI跌0.2%至84.17美元，市场等待美国PCE通胀数据。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil steadies after five-day rally, gold holds decline on Fed rate hike concerns",
-      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-steadies-after-five-day-rally-gold-holds-decline-on-fed-rate-hike-concerns-14109429.html",
-      "summary": "Moneycontrol称，周三早盘油价在连涨五日后企稳，中东航运遇袭威胁能源供应，布伦特原油接近每桶94美元、较上周三上涨约13%，WTI守在84美元上方；黄金在每盎司3605美元附近连续第三个交易日走低，10年期美债收益率高于5%，美元指数基本持平于106.11。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-23 19:26"
+    "updated_at": "2026-12-23 21:26"
   }
 }
