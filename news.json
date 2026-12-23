@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-23",
       "source": "Reuters",
+      "title": "Traders bet on further Fed rate hikes in 2027",
+      "url": "https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/",
+      "summary": "路透称，美国11月PCE价格指数环比升0.1%、核心PCE环比升0.2%，基础通胀仍具黏性，交易员周三小幅加码押注美联储2027年1月和3月继续加息。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "Monthly US inflation slows as expected in November",
+      "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+      "summary": "路透称，美国11月PCE通胀环比升0.1%、符合预期，同比升3.8%（10月为3.9%），核心PCE环比升0.2%、同比升3.4%（10月为3.3%），消费者支出环比增0.4%；数据公布前市场定价美联储1月26-27日会议加息25个基点概率约82.7%，当前政策利率区间为4.00%-4.25%。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "AP",
+      "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+      "url": "https://www.reflector.com/news/national/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target/article_01b2212a-40d1-5aae-baa1-88f79cdc02f2.html",
+      "summary": "美联社称，美国11月PCE通胀同比升3.8%、高于美联储2%目标但低于10月的3.9%，核心PCE同比升3.4%；同日公布的三季度GDP终值确认增长4.3%，消费者支出增3.9%，11月失业率为4%。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
       "title": "Brazil annual inflation tops 5% in mid-December as food prices climb",
       "url": "https://www.reuters.com/world/americas/brazil-annual-inflation-tops-5-mid-december-food-prices-climb-2026-12-23/",
       "summary": "路透称，巴西12月中旬IPCA-15消费者价格指数同比升至5.08%，为2025年9月以来最高，高于此前一个月的4.64%，基本符合路透调查预期的5.07%；月率升至0.67%，巴西央行通胀目标为3%、容忍区间上下1.5个百分点。"
@@ -118,31 +139,10 @@
       "title": "BOJ board agreed to keep hiking rates, October minutes show",
       "url": "https://www.reuters.com/markets/us/boj-board-agreed-keep-hiking-rates-october-minutes-show-2026-12-23/",
       "summary": "路透称，日本央行10月会议纪要显示，委员一致认为需继续加息，部分委员主张迅速升至中性水平，个别委员提议每隔几个月加息一次；日本央行10月维持政策利率1.25%后，已于12月升至1.5%，接近其估计的1.1%至2.5%中性利率区间中部。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "Dollar steadies near 21-month high as US inflation test looms",
-      "url": "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/",
-      "summary": "路透称，周三美元在21个月高位附近企稳，美元指数基本持平于106.11、今年以来涨8%，市场等待美国11月PCE通胀数据，整体PCE同比预计降至3.7%、核心PCE预计升至3.4%，联邦基金期货定价1月加息25个基点概率为82.7%，10年期美债收益率升1个基点至5.0236%。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "Gold holds ground as markets await US inflation data",
-      "url": "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/",
-      "summary": "路透称，周三现货黄金基本持平于每盎司3602.99美元、2月期金涨0.3%至3617.20美元，投资者等待美国PCE通胀数据以判断美联储政策，交易员定价1月加息概率为83%；黄金今年以来跌逾16%，料创2013年以来最大年度跌幅，现货白银企稳于每盎司41.59美元。"
-    },
-    {
-      "published_at": "2026-12-22",
-      "source": "Reuters",
-      "title": "US consumer confidence falls in December amid stock market selloff",
-      "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
-      "summary": "路透称，美国12月消费者信心指数降至92.2，低于路透调查预期的102.0和11月修正后的102.4，股市抛售与劳动力市场担忧抵消了汽油价格回落带来的缓解，部分扭转上月升势。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-23 21:26"
+    "updated_at": "2026-12-23 23:26"
   }
 }
