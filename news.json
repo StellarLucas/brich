@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "US, China trade truce lends Christmas lift to stocks",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/",
+      "summary": "路透称，圣诞前夕股市小幅走高，中美贸易休战延长至7月10日提振情绪，台湾股市涨1.5%、韩国KOSPI与日本日经各涨约0.5%；隔夜英伟达涨4.4%带动标普500涨0.8%、纳斯达克涨1.1%，但美国通胀粘性与加息押注使美元有望创四年来最大年涨幅，10年期美债收益率约4.86%、年内升近140个基点。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+      "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/",
+      "summary": "路透称，周四油价延续跌势，特朗普排除对伊朗立即军事行动后供应担忧缓解，布伦特期货格林尼治时间01:04跌0.3%至每桶90.34美元，WTI跌0.1%至81.18美元，两大基准周三均跌超3%。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
+      "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
+      "summary": "路透称，周四金价低迷，美国通胀粘性强化美联储明年进一步加息预期，现货金格林尼治时间02:07基本持平于每盎司3622.24美元，美国2月期金涨0.5%至3637.10美元；交易员定价1月加息概率升至86%，现货银守在42.04美元。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+      "url": "https://www.reuters.com/world/china/nissan-shares-surge-most-2-years-reports-toyota-tie-up-talks-2026-12-24/",
+      "summary": "路透称，日产股价周四飙升近15%、有望创两年来最大单日涨幅，因有报道称其正与丰田就发动机合作谈判；日产盘中最高涨14.55%至292.8日元，丰田早盘跌0.5%。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil extends losses, gold edges down in early trade",
+      "url": "https://www.moneycontrol.com/news/business/stocks/commodity-corner-oil-extends-losses-gold-edges-down-in-early-trade-14110226.html",
+      "summary": "Moneycontrol称，周四早盘大宗商品走弱，油价延续跌势、布伦特期货跌0.3%至每桶90.34美元、WTI跌0.1%至81.18美元，金价亦走低、现货金在新加坡基本持平于每盎司3622.86美元，交易员评估美国11月消费支出回升后的美联储利率前景。"
+    },
+    {
+      "published_at": "2026-12-24",
       "source": "SWI swissinfo.ch",
       "title": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-on-tech-rebound,-trade-truce:-markets-wrap/92591270",
@@ -104,45 +139,10 @@
       "title": "5 Things Investors Need to Know About Wednesday’s Markets",
       "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-23-2026-12405915",
       "summary": "Investopedia称，周三股指期货显示主要指数开盘或走高，11月PCE通胀高于预期，特朗普对限制芯片出口法案存疑，标普全球下调英伟达信用评级，油价因特朗普表示暂无对伊朗立即攻击计划而下跌，金价在每盎司3616美元附近。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "US rare earth miners rally after Reuters report on China export curbs",
-      "url": "https://www.reuters.com/world/china/us-rare-earth-miners-rally-after-reuters-report-china-export-curbs-2026-12-23/",
-      "summary": "路透称，周三美国稀土股大涨，MP Materials涨10.4%、USA Rare Earth涨23%、Critical Metals涨35.7%、NioCorp涨4.9%，此前路透报道中国正考虑更广泛的稀土出口限制；相关暂停措施将于1月10日到期，北京尚未决定是否实施最新措施，限制与否取决于美国立法是否成法。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters via LSE.co.uk",
-      "title": "European shares extend winning run as defence sector leads broad-based gains",
-      "url": "https://www.lse.co.uk/news/european-shares-extend-winning-run-as-defence-sector-leads-broad-based-gains-pg0bmksrvll5750.html",
-      "summary": "路透经LSE.co.uk称，欧洲股市周三连涨五日、普涨，油价下跌提振情绪、科技股从前一交易日抛售中恢复，泛欧Stoxx 600指数涨1%至657.07点，为12月9日以来最高。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "US crude stocks, gasoline and distillate inventories rise, the EIA says",
-      "url": "https://www.reuters.com/business/energy/us-crude-stocks-gasoline-distillate-inventories-rise-eia-says-2026-12-23/",
-      "summary": "路透援引美国能源信息署称，截至12月18日当周美国原油库存增加82.8万桶至4.233亿桶，路透调查预期为减少76.4万桶；库欣库存增加120万桶，汽油库存增加90万桶至2.272亿桶，馏分油库存增加170万桶至1.15亿桶。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "US third-quarter GDP growth unrevised at 4.3%",
-      "url": "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/",
-      "summary": "路透称，美国三季度GDP终值确认按年率增长4.3%、为三年最快增速、未作修正；占经济逾三分之二的消费者支出增速由此前公布的4.2%下修至3.9%。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-      "summary": "路透援引知情人士称，中国正考虑出台广泛的稀土出口新限制、包括可能全面禁止，以回应美国芯片法案，并考虑将管制扩大至含中国稀土的外国制造芯片设备；此前暂停的措施将于1月10日到期，中美正讨论延长休战，路透尚无法确认北京是否已决定实施。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-24 09:26"
+    "updated_at": "2026-12-24 11:26"
   }
 }
