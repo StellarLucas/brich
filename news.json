@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-24",
+      "source": "Bloomberg via Swissinfo",
+      "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/us-stock-recovery-holds-up-as-oil-prices-fall:-markets-wrap/92591270",
+      "summary": "彭博经Swissinfo报道称，标普500期货涨0.2%、有望连续两周上涨，AI股复苏在圣诞前延续；泛欧STOXX 600涨0.3%，MSCI亚太指数涨0.8%，布伦特原油跌0.7%至每桶90美元，现货金涨0.8%至每盎司3655.02美元，10年期美债收益率持稳于5.01%。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "Most Gulf shares fall as investors retreat from regional risk; ENBD boosts Dubai stocks",
+      "url": "https://www.reuters.com/world/middle-east/most-gulf-shares-fall-investors-retreat-regional-risk-enbd-boosts-dubai-stocks-2026-12-24/",
+      "summary": "路透称，周四海湾多数主要股市早盘下跌，海上安全风险与沙特—胡塞敌对行动拖累情绪，沙特基准指数跌0.2%、阿布扎比跌0.1%、卡塔尔跌0.2%，迪拜指数在阿联酋国民银行涨3.3%带动下涨0.7%；布伦特期货跌0.8%至每桶89.89美元。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "South African rand inches up in thin holiday trade",
+      "url": "https://www.reuters.com/world/africa/south-african-rand-inches-up-thin-holiday-trade-2026-12-24/",
+      "summary": "路透称，南非兰特周四在清淡假期交投中走高，格林尼治时间06:58报17.7550兑美元、较前收涨约0.2%，受大宗商品走强与油价下跌支撑；金价涨1%、铂金涨近3%，约翰内斯堡Top-40指数早盘涨0.3%。"
+    },
+    {
+      "published_at": "2026-12-24",
       "source": "Reuters",
       "title": "US stock futures edge higher as US-China trade truce lifts sentiment",
       "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
@@ -118,31 +139,10 @@
       "title": "Three key reasons why Wall Street rallied on Wednesday despite high inflation print",
       "url": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-santa-rally-continues-three-key-reasons-why-levels-inflation-christmas-holiday-20059905.htm",
       "summary": "CNBC TV18称，华尔街周三延续圣诞行情，道指涨325点并收于50000点上方，标普500涨0.8%至三周高位，纳斯达克综合与100指数各涨最高1.2%，英伟达涨4.5%；低成交量与空头回补、中美贸易休战延长六个月、油价回落是三大因素，美国11月PCE通胀同比升3.8%。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
-      "url": "https://www.reuters.com/world/india/indian-shares-may-open-lower-us-inflation-data-reinforces-fed-rate-hike-bets-2026-12-24/",
-      "summary": "路透称，印度股市周四或低开，美国最新通胀数据强化美联储加息押注且原油价格偏高拖累情绪；GIFT Nifty期货报25472.5点，预示Nifty 50在周三收于25526点后负面开局，布伦特原油期货在每桶90.6美元附近，印度市场周五因圣诞节休市。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "US, China trade truce lends Christmas lift to stocks",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/",
-      "summary": "路透称，圣诞前夕股市小幅走高，中美贸易休战延长至7月10日提振情绪，台湾股市涨1.5%、韩国KOSPI与日本日经各涨约0.5%；隔夜英伟达涨4.4%带动标普500涨0.8%、纳斯达克涨1.1%，但美国通胀粘性与加息押注使美元有望创四年来最大年涨幅，10年期美债收益率约4.86%、年内升近140个基点。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-      "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/",
-      "summary": "路透称，周四油价延续跌势，特朗普排除对伊朗立即军事行动后供应担忧缓解，布伦特期货格林尼治时间01:04跌0.3%至每桶90.34美元，WTI跌0.1%至81.18美元，两大基准周三均跌超3%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-24 19:26"
+    "updated_at": "2026-12-24 21:26"
   }
 }
