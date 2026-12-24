@@ -2,6 +2,20 @@
   "items": [
     {
       "published_at": "2026-12-24",
+      "source": "The Business Times",
+      "title": "US: Wall Street ends higher on Nvidia but trade choppy as inflation data spurs caution",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution",
+      "summary": "《商业时报》称，华尔街周三收高，英伟达涨4.4%、博通涨2.8%带动标普500科技股涨1.4%，标普500涨0.8%至7378.44点、纳斯达克涨1.1%至25028.96点、道指涨0.7%至50106.46点，但最新通胀数据强化美联储明年进一步紧缩押注，交投震荡。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Swiss Financial Time",
+      "title": "STOXX 600 Rises 1% for Fifth Day as DAX Leads; Zurich and Frankfurt Shut for Christmas",
+      "url": "https://www.swissfinancialtime.ch/2026/12/stoxx-600-rises-1-for-fifth-day-as-dax.html",
+      "summary": "Swiss Financial Time称，欧洲股市周三连涨五日，泛欧STOXX 600涨1.00%至657.07点、为12月9日以来最高，德国DAX涨1.41%至26305.62点，法国CAC 40涨1.07%、英国富时100涨0.97%，油价回落与科技股反弹提振情绪，苏黎世与法兰克福圣诞节休市。"
+    },
+    {
+      "published_at": "2026-12-24",
       "source": "Reuters",
       "title": "US, China trade truce lends Christmas lift to stocks",
       "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
@@ -85,20 +99,6 @@
       "summary": "《华尔街日报》称，周四亚洲货币对美元盘整，但美联储加息前景可能构成压力；隔夜美国核心与整体PCE通胀均略高于《华尔街日报》调查预期，支持2027年进一步加息，圣诞假期临近交投料清淡，美元对韩元跌0.1%至1335.80、对日元持平于161.80。"
     },
     {
-      "published_at": "2026-12-23",
-      "source": "Virginia Business",
-      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-      "url": "https://virginiabusiness.com/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/",
-      "summary": "Virginia Business援引路透称，美国11月PCE通胀同比升3.8%、核心PCE升3.4%至三年高位，交易员定价美联储1月加息25个基点概率约85%、3月再加息概率过半；美联储本月已将政策利率升至4.00%-4.25%，几乎所有决策者预计2027年至少再加息两次。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
-      "summary": "路透称，特朗普须在1月1日前决定签署、否决或搁置AI芯片出口限制法案，该法案于12月21日送达白宫；若成法将扩大国会对AI芯片出口的监督、要求企业追踪芯片防走私，并施压盟友限制对华芯片设备出口，特朗普尚未表明立场。"
-    },
-    {
       "published_at": "2026-12-24",
       "source": "Guardian Gold",
       "title": "Overnight Summary - Precious Metals Prices 24/12/2026",
@@ -115,34 +115,34 @@
     {
       "published_at": "2026-12-23",
       "source": "Reuters",
-      "title": "US stock futures steady before inflation data; AI worries in focus",
-      "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
-      "summary": "路透称，周三美股股指期货企稳，投资者等待可能影响利率预期的关键通胀数据，道指期货涨163点或0.32%、标普500期货涨0.12%、纳斯达克100期货涨0.04%，稀土股在盘前跳涨，英伟达涨0.7%。"
+      "title": "US rare earth miners rally after Reuters report on China export curbs",
+      "url": "https://www.reuters.com/world/china/us-rare-earth-miners-rally-after-reuters-report-china-export-curbs-2026-12-23/",
+      "summary": "路透称，美国稀土股周三飙升，此前路透报道中国考虑扩大关键矿产出口限制以回应美国收紧芯片限制，MP Materials涨10.4%、USA Rare Earth涨23%、Critical Metals涨35.7%、NioCorp涨4.9%。"
     },
     {
       "published_at": "2026-12-23",
-      "source": "The Edge Singapore",
-      "title": "Gold holds three-day drop as higher oil fans inflation risks",
-      "url": "https://www.theedgesingapore.com/news/gold/gold-holds-three-day-drop-higher-oil-fans-inflation-risks",
-      "summary": "The Edge Singapore称，周三金价在连跌三日后企稳于每盎司约3605美元，油价走高推升通胀风险并强化美联储进一步加息担忧，10年期美债收益率高于5%，现货金新加坡早盘涨0.2%至3606.57美元。"
+      "source": "Reuters",
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+      "summary": "路透援引知情人士称，中国考虑出台广泛的新稀土出口限制、包括可能全面禁止，以报复美国限制其获取先进AI芯片与芯片制造设备的立法，并可能将管制扩大到含中国稀土的外国制造芯片设备；路透无法确定北京是否已决定实施。"
     },
     {
       "published_at": "2026-12-23",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil steadies after five-day rally, gold holds decline on Fed rate hike concerns",
-      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-steadies-after-five-day-rally-gold-holds-decline-on-fed-rate-hike-concerns-14109429.html",
-      "summary": "Moneycontrol称，周三早盘油价在五日连涨后企稳，布伦特原油在每桶94美元附近、五日累计涨约13%，WTI守在84美元上方；金价在每盎司3605美元附近维持跌势，市场担忧油价推升通胀并促使美联储进一步加息。"
+      "source": "Virginia Business",
+      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+      "url": "https://virginiabusiness.com/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/",
+      "summary": "Virginia Business援引路透称，美国11月PCE通胀同比升3.8%、核心PCE升3.4%至三年高位，交易员定价美联储1月加息25个基点概率约85%、3月再加息概率过半；美联储本月已将政策利率升至4.00%-4.25%，几乎所有决策者预计2027年至少再加息两次。"
     },
     {
       "published_at": "2026-12-23",
-      "source": "Wall Street Journal",
-      "title": "Oil Futures Retreat on Trump Comments, U.S. Stock Build",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a",
-      "summary": "《华尔街日报》称，周三油期货回落，WTI结算跌3.6%至每桶81.29美元、布伦特跌3.5%至90.65美元，特朗普表示美国与以色列暂无对伊朗立即军事行动计划，地缘风险溢价消退，美国库存增加亦构成压力。"
+      "source": "Reuters",
+      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+      "summary": "路透称，特朗普须在1月1日前决定签署、否决或搁置AI芯片出口限制法案，该法案于12月21日送达白宫；若成法将扩大国会对AI芯片出口的监督、要求企业追踪芯片防走私，并施压盟友限制对华芯片设备出口，特朗普尚未表明立场。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-24 13:26"
+    "updated_at": "2026-12-24 15:26"
   }
 }
