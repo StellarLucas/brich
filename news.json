@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-24",
+      "source": "Wall Street Journal",
+      "title": "Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce",
+      "url": "https://www.wsj.com/finance/jgbs-edge-lower-tracking-declines-in-u-s-treasurys-11192d65",
+      "summary": "《华尔街日报》称，周四美债收益率在中美贸易休战提振情绪后回落，圣诞前交投清淡中欧元区债息基本持平；10年期美债收益率跌1.5个基点至5.013%，10年期德国国债收益率持稳于3.256%，布伦特原油在特朗普排除立即攻击伊朗后跌1%至每桶89.68美元。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Wall Street Journal",
+      "title": "U.S. Stocks Rise as AI Optimism Returns",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+      "summary": "《华尔街日报》称，美股周三上涨，交易员摆脱利率与通胀担忧重返AI押注，道指涨325.23点至50106.46点，英伟达涨4.4%至140.81美元；油价跌3.6%至每桶81.29美元，2年期美债收益率升至4.865%、10年期升至5.027%。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "Monthly US inflation slows as expected in November",
+      "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+      "summary": "路透称，美国11月PCE物价指数环比升0.1%、同比升3.8%，核心PCE同比升3.4%至三年高位，消费支出升0.4%；数据支持市场预期美联储1月再加息25个基点，报告前定价概率约82.7%，当前政策利率为4.00%-4.25%。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "Traders bet on further Fed rate hikes in 2027",
+      "url": "https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/",
+      "summary": "路透称，周三通胀数据显示底层价格压力仍粘后，交易员小幅加码押注美联储1月与3月再加息；11月PCE环比升0.1%，剔除食品与能源的核心PCE环比升0.2%。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "Sterling holds at multi-month lows against dollar ahead of US inflation data",
+      "url": "https://www.reuters.com/world/uk/sterling-holds-multi-month-lows-against-dollar-ahead-us-inflation-data-2026-12-23/",
+      "summary": "路透称，英镑周三在对美元逾20个月低位附近徘徊、跌0.2%至1.276美元，有望创2022年以来最差年度表现；交易员预计英国央行到9月至少再加息两次，英国央行上周意外维持利率不变并警告2月可能加息。"
+    },
+    {
+      "published_at": "2026-12-24",
       "source": "The Business Times",
       "title": "US: Wall Street ends higher on Nvidia but trade choppy as inflation data spurs caution",
       "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution",
@@ -104,45 +139,10 @@
       "title": "Overnight Summary - Precious Metals Prices 24/12/2026",
       "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-24-12-2026/",
       "summary": "Guardian Gold称，周三金价上涨、终结三日连跌，现货金纽约下午5时报每盎司3624.90美元、涨26.40美元；布伦特原油结算跌3.46%至每桶90.65美元，此前特朗普表示暂无对伊朗采取新行动的立即计划。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "EnergyReader.io",
-      "title": "Daily Briefing - December 24, 2026",
-      "url": "https://energyreader.io/brief/22148",
-      "summary": "EnergyReader.io称，周四简报显示布伦特原油近月合约周三晚报每桶90.32美元、跌0.76%，WTI近月涨0.67%至81.43美元，现货金微涨0.12%至每盎司3611.52美元，美元指数持平于106.35，VIX跌8.76%至15.84。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "US rare earth miners rally after Reuters report on China export curbs",
-      "url": "https://www.reuters.com/world/china/us-rare-earth-miners-rally-after-reuters-report-china-export-curbs-2026-12-23/",
-      "summary": "路透称，美国稀土股周三飙升，此前路透报道中国考虑扩大关键矿产出口限制以回应美国收紧芯片限制，MP Materials涨10.4%、USA Rare Earth涨23%、Critical Metals涨35.7%、NioCorp涨4.9%。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-      "summary": "路透援引知情人士称，中国考虑出台广泛的新稀土出口限制、包括可能全面禁止，以报复美国限制其获取先进AI芯片与芯片制造设备的立法，并可能将管制扩大到含中国稀土的外国制造芯片设备；路透无法确定北京是否已决定实施。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Virginia Business",
-      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-      "url": "https://virginiabusiness.com/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/",
-      "summary": "Virginia Business援引路透称，美国11月PCE通胀同比升3.8%、核心PCE升3.4%至三年高位，交易员定价美联储1月加息25个基点概率约85%、3月再加息概率过半；美联储本月已将政策利率升至4.00%-4.25%，几乎所有决策者预计2027年至少再加息两次。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
-      "summary": "路透称，特朗普须在1月1日前决定签署、否决或搁置AI芯片出口限制法案，该法案于12月21日送达白宫；若成法将扩大国会对AI芯片出口的监督、要求企业追踪芯片防走私，并施压盟友限制对华芯片设备出口，特朗普尚未表明立场。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-24 15:26"
+    "updated_at": "2026-12-24 17:26"
   }
 }
