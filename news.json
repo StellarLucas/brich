@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-24",
+      "source": "SWI swissinfo.ch",
+      "title": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-on-tech-rebound,-trade-truce:-markets-wrap/92591270",
+      "summary": "SWI swissinfo.ch援引彭博称，周四亚洲股市高开，MSCI亚太指数涨0.5%，日本、韩国和澳大利亚基准指数走高，美股科技股反弹与中美贸易休战延长六个月盖过芯片出口限制收紧担忧；标普500周三涨0.8%、纳斯达克100涨1.2%，英伟达涨4.4%，美国原油守在每桶81美元附近，现货金跌0.2%至每盎司3618.92美元。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Wall Street Journal",
+      "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2",
+      "summary": "《华尔街日报》称，周四亚洲货币对美元盘整，但美联储加息前景可能构成压力；隔夜美国核心与整体PCE通胀均略高于《华尔街日报》调查预期，支持2027年进一步加息，圣诞假期临近交投料清淡，美元对韩元跌0.1%至1335.80、对日元持平于161.80。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Virginia Business",
+      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+      "url": "https://virginiabusiness.com/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/",
+      "summary": "Virginia Business援引路透称，美国11月PCE通胀同比升3.8%、核心PCE升3.4%至三年高位，交易员定价美联储1月加息25个基点概率约85%、3月再加息概率过半；美联储本月已将政策利率升至4.00%-4.25%，几乎所有决策者预计2027年至少再加息两次。"
+    },
+    {
+      "published_at": "2026-12-23",
+      "source": "Reuters",
+      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+      "summary": "路透称，特朗普须在1月1日前决定签署、否决或搁置AI芯片出口限制法案，该法案于12月21日送达白宫；若成法将扩大国会对AI芯片出口的监督、要求企业追踪芯片防走私，并施压盟友限制对华芯片设备出口，特朗普尚未表明立场。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Guardian Gold",
+      "title": "Overnight Summary - Precious Metals Prices 24/12/2026",
+      "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-24-12-2026/",
+      "summary": "Guardian Gold称，周三金价上涨、终结三日连跌，现货金纽约下午5时报每盎司3624.90美元、涨26.40美元；布伦特原油结算跌3.46%至每桶90.65美元，此前特朗普表示暂无对伊朗采取新行动的立即计划。"
+    },
+    {
+      "published_at": "2026-12-24",
       "source": "EnergyReader.io",
       "title": "Daily Briefing - December 24, 2026",
       "url": "https://energyreader.io/brief/22148",
@@ -104,45 +139,10 @@
       "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
       "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
       "summary": "路透援引知情人士称，中国正考虑出台广泛的稀土出口新限制、包括可能全面禁止，以回应美国芯片法案，并考虑将管制扩大至含中国稀土的外国制造芯片设备；此前暂停的措施将于1月10日到期，中美正讨论延长休战，路透尚无法确认北京是否已决定实施。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "SWI swissinfo.ch",
-      "title": "US Stocks Climb Following Inflation Report: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/us-stocks-climb-following-inflation-report%3a-markets-wrap/92586361",
-      "summary": "SWI swissinfo.ch援引彭博称，周三美股小幅走高，标普500涨0.1%、纳斯达克100涨0.3%，美国消费支出与基础通胀数据显示经济仍强、也强化美联储继续加息的理由；10年期美债收益率稳于5.02%附近，布伦特原油跌向每桶91美元，现货金跌0.5%、连跌四日。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "CNBC TV18",
-      "title": "US stocks edge higher as Wall Street brushes off three-year high in core inflation",
-      "url": "https://www.cnbctv18.com/market/us-stocks-edge-higher-as-wall-street-brushes-off-three-year-high-in-core-inflation-20059867.htm",
-      "summary": "CNBC TV18称，周三美股高开、年末反弹延续，标普500涨0.1%、纳斯达克综合指数涨0.2%、道指涨54点，投资者基本忽略核心PCE升至3.4%的三年高位；11月PCE同比升3.8%，三季度GDP终值确认增长4.3%。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "FTSE 100 rises as banks rally; losses in energy cap gains",
-      "url": "https://www.reuters.com/world/uk/ftse-100-rises-banks-rally-losses-energy-cap-gains-2026-12-23/",
-      "summary": "路透称，周三英国富时100指数涨0.63%、有望连涨五日，银行股随欧洲金融股走强涨1.7%至近两周高位，英国企业信心12月升至46%；油价有望终结五日连涨，能源股跌1.1%限制涨幅。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "Asia stocks edge higher as Trump casts doubts on sweeping chip curbs",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
-      "summary": "路透称，周三亚洲股市走高，特朗普不愿支持大范围AI芯片出口新限制缓解市场紧张，MSCI亚太指数涨0.36%、韩国KOSPI涨逾1%、日经指数跌0.4%、恒生指数早盘涨1.8%；美元指数报106.16，接近21个月高位，布伦特原油报每桶93.9美元。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "Dollar steadies near 21-month high as US inflation test looms",
-      "url": "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/",
-      "summary": "路透称，周三美元在21个月高位附近企稳，美元指数报106.11、今年以来涨8%，市场等待11月PCE通胀数据；联邦基金期货定价美联储1月26-27日会议加息25个基点概率为82.7%，10年期美债收益率升至5.0236%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-24 07:26"
+    "updated_at": "2026-12-24 09:26"
   }
 }
