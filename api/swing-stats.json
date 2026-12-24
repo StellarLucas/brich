@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T08:37:08+00:00",
+  "generated_at": "2026-12-24T09:13:21+00:00",
   "disclaimer": "本结果是按既定规则自动筛选的结果，不是投资建议。",
   "indexes": {
     "q50": {
-      "data_date": "2026-12-23",
-      "computed_at": "2026-12-23T08:37:04+00:00",
+      "data_date": "2026-12-24",
+      "computed_at": "2026-12-24T09:13:16+00:00",
       "stats": {
         "up_gain": {
           "n": 210,
@@ -105,97 +105,97 @@
       }
     },
     "h100": {
-      "data_date": "2026-12-23",
-      "computed_at": "2026-12-23T08:37:05+00:00",
+      "data_date": "2026-12-24",
+      "computed_at": "2026-12-24T09:13:17+00:00",
       "stats": {
         "up_gain": {
-          "n": 991,
-          "mean": 0.7557,
-          "median": 0.4803,
-          "q1": 0.2997,
-          "q3": 0.8118
+          "n": 994,
+          "mean": 0.7548,
+          "median": 0.4796,
+          "q1": 0.2996,
+          "q3": 0.811
         },
         "down_loss": {
-          "n": 968,
-          "mean": 0.3454,
+          "n": 969,
+          "mean": 0.3455,
           "median": 0.3179,
           "q1": 0.2563,
-          "q3": 0.4167
+          "q3": 0.4166
         },
         "up_duration_weeks": {
-          "n": 991,
-          "mean": 11.2388,
+          "n": 994,
+          "mean": 11.2131,
           "median": 7.4,
           "q1": 3.9,
-          "q3": 15.0
+          "q3": 14.975
         },
         "down_duration_weeks": {
-          "n": 968,
-          "mean": 11.5818,
+          "n": 969,
+          "mean": 11.5906,
           "median": 8.4,
           "q1": 4.7,
-          "q3": 14.925
+          "q3": 15.0
         },
         "drawdown_at_swing_start": {
-          "n": 972,
-          "mean": 0.3841,
-          "median": 0.3667,
-          "q1": 0.2752,
-          "q3": 0.4813
+          "n": 975,
+          "mean": 0.3851,
+          "median": 0.3676,
+          "q1": 0.2753,
+          "q3": 0.4823
         },
         "four_week_drop_at_swing_start": {
-          "n": 927,
-          "mean": -0.1714,
-          "median": -0.1732,
-          "q1": -0.2427,
+          "n": 930,
+          "mean": -0.172,
+          "median": -0.1733,
+          "q1": -0.2433,
           "q3": -0.116
         },
         "adverse_move_after_entry": {
-          "n": 991,
+          "n": 994,
           "mean": -0.0001,
           "median": 0.0,
           "q1": 0.0,
           "q3": 0.0
         },
         "entry_to_high_gain": {
-          "n": 991,
-          "mean": 0.6245,
+          "n": 994,
+          "mean": 0.6234,
           "median": 0.3713,
           "q1": 0.2009,
-          "q3": 0.6869
+          "q3": 0.6825
         },
         "entry_to_high_duration_weeks": {
-          "n": 991,
-          "mean": 10.6888,
+          "n": 994,
+          "mean": 10.6633,
           "median": 6.8571,
           "q1": 3.4286,
           "q3": 14.0
         },
         "mae_after_entry": {
-          "n": 991,
+          "n": 994,
           "mean": -0.0201,
           "median": -0.0108,
           "q1": -0.034,
           "q3": 0.0
         },
         "large_up_duration_weeks": {
-          "n": 592,
-          "mean": 14.998,
-          "median": 11.6,
-          "q1": 6.3,
-          "q3": 22.6
+          "n": 594,
+          "mean": 14.9537,
+          "median": 11.5,
+          "q1": 6.15,
+          "q3": 22.55
         },
         "n_stocks": 100,
-        "n_completed_swings": 1959,
-        "n_up": 991,
-        "n_down": 968
+        "n_completed_swings": 1963,
+        "n_up": 994,
+        "n_down": 969
       },
       "rules": {
         "derived_from": {
           "n_stocks": 100,
-          "n_completed_swings": 1959,
-          "n_up": 991,
-          "n_down": 968
+          "n_completed_swings": 1963,
+          "n_up": 994,
+          "n_down": 969
         },
         "stop_loss_pct": 0.08,
         "stop_loss_note": "p90 of the adverse move after a 5%-confirmation entry + 2.5pp margin, rounded to the nearest 1%",
@@ -207,8 +207,8 @@
       }
     },
     "etf": {
-      "data_date": "2026-12-23",
-      "computed_at": "2026-12-23T08:37:05+00:00",
+      "data_date": "2026-12-24",
+      "computed_at": "2026-12-24T09:13:17+00:00",
       "stats": {
         "up_gain": {
           "n": 36,
