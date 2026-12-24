@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-24 18:30",
+    "generated": "2026-12-24 19:08",
     "data_date": "2026-12-24",
     "method": "ZigZag 12% on forward-adjusted daily closes; pooled across the 30 ETFs; only completed swings counted",
     "n_up_swings": 303,
@@ -272,6 +272,31 @@
       "initial_stop_price": 0.361,
       "trailing_rule": "移动止损：初始止损入场价×(1−4.5%)，跟随距离 6.75%（1.5×止损），随最高收盘上移，收盘跌破出场，12 周上限。",
       "reason": "近四周跌 -26.5%，超过 12% 门槛，但反转未确认：较近期低点仅反弹 0.5%（需 ≥5%）；低点距今仅 1 日（需 ≥10 日盘整）。仅观察，不入场；等底部盘整 + 反转确认后再评估。",
+      "outlook": "等反转确认（反弹 ≥5% 且 10 日内未创新低）后再评估入场；未确认前不入场。",
+      "trend": {
+        "theme": "通信/5G",
+        "direction": "中性",
+        "confidence": "中",
+        "headline": "未找到明确的近期催化剂；6G 标准 2029 年，商用约 2030 年"
+      }
+    },
+    {
+      "code": "515050",
+      "name": "华夏中证5G通信主题ETF",
+      "theme": "5G通信",
+      "price_trigger": "weekly",
+      "stage": "关注",
+      "entry": false,
+      "recent_low": 0.586,
+      "recent_low_date": "2026-12-23",
+      "days_since_low": 1,
+      "bounce_pct": 0.68,
+      "reversal_confirmed": false,
+      "stop_pct": 4.0,
+      "trail_pct": 6.0,
+      "initial_stop_price": 0.566,
+      "trailing_rule": "移动止损：初始止损入场价×(1−4%)，跟随距离 6%（1.5×止损），随最高收盘上移，收盘跌破出场，12 周上限。",
+      "reason": "近四周跌 -26.0%，超过 12% 门槛，但反转未确认：较近期低点仅反弹 0.7%（需 ≥5%）；低点距今仅 1 日（需 ≥10 日盘整）。仅观察，不入场；等底部盘整 + 反转确认后再评估。",
       "outlook": "等反转确认（反弹 ≥5% 且 10 日内未创新低）后再评估入场；未确认前不入场。",
       "trend": {
         "theme": "通信/5G",
