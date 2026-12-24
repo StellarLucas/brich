@@ -2,6 +2,48 @@
   "items": [
     {
       "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "US stock futures edge higher as US-China trade truce lifts sentiment",
+      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+      "summary": "路透称，周四圣诞前夕交投清淡中美股期货小幅走高，中美贸易休战延长提振情绪，道指期货涨150点或0.3%、标普500期货涨0.22%、纳斯达克100期货涨0.3%；交易员已基本定价美联储1月加息25个基点，美股周四提前于美东时间下午1时收盘、周五休市。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "TSX futures rise as precious and base metals advance ahead of shortened Christmas trading session",
+      "url": "https://www.reuters.com/markets/europe/tsx-futures-rise-precious-base-metals-advance-ahead-shortened-christmas-trading-2026-12-24/",
+      "summary": "路透称，周四圣诞假期缩短交易时段前，加拿大多伦多股指期货涨0.2%，金银各涨约1%、美元小幅走弱；加拿大主要股指周三创两周高位、年内涨超11%，货币市场显示交易员预计美联储明年至少再加息两次、每次25个基点。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "FTSE 100 set to end two-week losing streak as miners, banks gain",
+      "url": "https://www.reuters.com/world/uk/ftse-100-set-end-two-week-losing-streak-miners-banks-gain-2026-12-24/",
+      "summary": "路透称，周四伦敦富时100指数涨0.36%、有望终结两周连跌并连涨六日，银行股涨1.1%，中美贸易休战延长带动全球股市反弹；铜涨1.3%、金涨0.8%、银涨1.4%，贵金属矿商涨2.3%。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
+      "summary": "路透称，投资者下周将审视美联储12月8日至9日会议纪要寻找2027年利率路径线索，标普500近一周反弹7%、年内有望涨近8%，但仍较10月6日历史高位低逾5%；市场按LSEG数据定价2027年至少再加息两次，11月核心PCE同比升3.4%。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "European shares gain on US-China trade truce optimism, lower oil",
+      "url": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/",
+      "summary": "路透称，周四欧洲股市在假期缩短交易中上涨，泛欧STOXX 600涨0.21%至658.42点、为11月17日以来最高，法国CAC 40涨0.2%，银行股涨0.5%、科技股涨0.4%；中美贸易休战延长六个月至7月10日、油价回落提振情绪，德国、瑞士与意大利市场休市。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "The Times",
+      "title": "US core inflation at 3.8% in November, making rate rise likely",
+      "url": "https://www.thetimes.com/business/economics/article/us-core-inflation-at-38-percent-in-november-making-rate-rise-likely-wdvbtmdt3",
+      "summary": "《泰晤士报》称，美国11月PCE通胀同比升3.8%、核心PCE同比升3.4%，数据公布后交易员定价美联储1月27日再加息25个基点概率为85%；美联储本月已将联邦基金利率升至4%至4.25%，官员预计2027年还需再加息两次，10年期美债收益率约5.02%。"
+    },
+    {
+      "published_at": "2026-12-24",
       "source": "Wall Street Journal",
       "title": "Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce",
       "url": "https://www.wsj.com/finance/jgbs-edge-lower-tracking-declines-in-u-s-treasurys-11192d65",
@@ -97,52 +139,10 @@
       "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
       "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/",
       "summary": "路透称，周四油价延续跌势，特朗普排除对伊朗立即军事行动后供应担忧缓解，布伦特期货格林尼治时间01:04跌0.3%至每桶90.34美元，WTI跌0.1%至81.18美元，两大基准周三均跌超3%。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
-      "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
-      "summary": "路透称，周四金价低迷，美国通胀粘性强化美联储明年进一步加息预期，现货金格林尼治时间02:07基本持平于每盎司3622.24美元，美国2月期金涨0.5%至3637.10美元；交易员定价1月加息概率升至86%，现货银守在42.04美元。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-      "url": "https://www.reuters.com/world/china/nissan-shares-surge-most-2-years-reports-toyota-tie-up-talks-2026-12-24/",
-      "summary": "路透称，日产股价周四飙升近15%、有望创两年来最大单日涨幅，因有报道称其正与丰田就发动机合作谈判；日产盘中最高涨14.55%至292.8日元，丰田早盘跌0.5%。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil extends losses, gold edges down in early trade",
-      "url": "https://www.moneycontrol.com/news/business/stocks/commodity-corner-oil-extends-losses-gold-edges-down-in-early-trade-14110226.html",
-      "summary": "Moneycontrol称，周四早盘大宗商品走弱，油价延续跌势、布伦特期货跌0.3%至每桶90.34美元、WTI跌0.1%至81.18美元，金价亦走低、现货金在新加坡基本持平于每盎司3622.86美元，交易员评估美国11月消费支出回升后的美联储利率前景。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "SWI swissinfo.ch",
-      "title": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/asian-stocks-gain-on-tech-rebound,-trade-truce:-markets-wrap/92591270",
-      "summary": "SWI swissinfo.ch援引彭博称，周四亚洲股市高开，MSCI亚太指数涨0.5%，日本、韩国和澳大利亚基准指数走高，美股科技股反弹与中美贸易休战延长六个月盖过芯片出口限制收紧担忧；标普500周三涨0.8%、纳斯达克100涨1.2%，英伟达涨4.4%，美国原油守在每桶81美元附近，现货金跌0.2%至每盎司3618.92美元。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Wall Street Journal",
-      "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2",
-      "summary": "《华尔街日报》称，周四亚洲货币对美元盘整，但美联储加息前景可能构成压力；隔夜美国核心与整体PCE通胀均略高于《华尔街日报》调查预期，支持2027年进一步加息，圣诞假期临近交投料清淡，美元对韩元跌0.1%至1335.80、对日元持平于161.80。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Guardian Gold",
-      "title": "Overnight Summary - Precious Metals Prices 24/12/2026",
-      "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-24-12-2026/",
-      "summary": "Guardian Gold称，周三金价上涨、终结三日连跌，现货金纽约下午5时报每盎司3624.90美元、涨26.40美元；布伦特原油结算跌3.46%至每桶90.65美元，此前特朗普表示暂无对伊朗采取新行动的立即计划。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-24 17:26"
+    "updated_at": "2026-12-24 19:26"
   }
 }
