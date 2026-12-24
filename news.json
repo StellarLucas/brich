@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "European shares gain on US-China trade truce optimism, lower oil",
+      "url": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/",
+      "summary": "路透称，欧洲股市周四在假期缩短的交易时段上涨，中美贸易休战乐观情绪与油价下跌带动普遍上涨，泛欧STOXX 600涨0.21%至658.42点、为11月17日以来最高，法国CAC 40涨0.2%；中美同意将贸易休战延长六个月至7月10日，关税上限与中国关键矿产供应保持。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
+      "summary": "路透称，投资者下周将审视美联储12月8日至9日会议纪要、寻找2027年进一步加息信号，以结束动荡的一年；标普500过去一周反弹7%、仍较10月6日历史高点低逾5%，年内涨幅约8%，11月核心PCE同比升3.4%，市场定价2027年至少再加息两次。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Channel NewsAsia",
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236",
+      "summary": "Channel NewsAsia称，油价周四基本持平，特朗普排除对伊朗立即军事行动、缓解中东供应担忧，布伦特期货收涨0.17%至每桶90.80美元、WTI跌0.44%至80.93美元；布伦特年内有望涨48%、WTI涨40%，美国截至12月18日当周原油库存意外增加82.8万桶至4.233亿桶。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Kitco News",
+      "title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
+      "summary": "Kitco称，周四圣诞前夕美国午盘现货金涨0.30%至每盎司3635.80美元、白银涨1.23%至42.50美元，美元走弱且原油连续第二日下跌；WTI期货收于每桶80.63美元、跌0.81%，布伦特约90.59美元、跌约0.1%，中东地缘不确定性仍存。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "TSX futures rise as precious and base metals advance ahead of shortened Christmas trading session",
+      "url": "https://www.reuters.com/markets/europe/tsx-futures-rise-precious-base-metals-advance-ahead-shortened-christmas-trading-2026-12-24/",
+      "summary": "路透称，加拿大资源型股指期货周四上涨，贵金属与基本金属走强支撑假期缩短的交易时段，标普/TSX 3月期货涨0.2%，金银各涨约1%；加拿大主要股指周三创两周高位、年内涨逾11%，市场周四提前收盘、周五圣诞节休市。"
+    },
+    {
+      "published_at": "2026-12-24",
       "source": "Wall Street Journal",
       "title": "U.S. Stocks Climb as Santa Rally Window Opens",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde",
@@ -13,13 +48,6 @@
       "title": "Canadian dollar edges higher, clawing back some of its annual decline",
       "url": "https://www.reuters.com/markets/us/canadian-dollar-edges-higher-clawing-back-some-its-annual-decline-2026-12-24/",
       "summary": "路透称，加元周四升至两周高位，兑美元涨0.2%至1.4345、盘中触及1.4310为12月10日以来最强，美元在清淡交投中普跌且加拿大预算赤字数据改善；美国原油期货跌0.5%至每桶80.91美元，加拿大10年期国债收益率跌1个基点至3.707%。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "Burry of 'Big Short' fame takes stake in UK's largest housebuilder Barratt",
-      "url": "https://www.reuters.com/business/finance/burry-big-short-fame-takes-stake-uks-largest-housebuilder-barratt-2026-12-24/",
-      "summary": "路透称，因《大空头》成名的迈克尔·伯里入股英国最大建房商Barratt Redrow，称预期其走出当前市场疲软后更强；Barratt年内已跌23%，周四在缩短的圣诞前交易中收涨2.6%，英国建房商指数涨1.4%。"
     },
     {
       "published_at": "2026-12-24",
@@ -111,38 +139,10 @@
       "title": "Canadian dollar weakens as GDP data supports bets on rate-hike pause",
       "url": "https://www.reuters.com/markets/us/canadian-dollar-weakens-gdp-data-supports-bets-rate-hike-pause-2026-12-23/",
       "summary": "路透称，加元周三兑美元跌0.2%至1.4370，月度GDP数据显示加拿大经济放缓迹象，投资者预计加拿大央行1月暂停加息概率约75%；加央行本月早些时候已加息25个基点至2.75%。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "US, China trade truce lends Christmas lift to stocks",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/",
-      "summary": "路透称，圣诞前夕全球股市小幅走高，中美将关税上限的釜山贸易协议延长至7月10日，台湾股市涨1.5%、韩国KOSPI与日本日经各涨约0.5%，隔夜英伟达涨4.4%带动标普500涨0.8%、纳斯达克涨1.1%；美国11月核心通胀同比升3.4%至三年高位，10年期美债收益率约4.86%、年内升近140个基点。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Bloomberg via Swissinfo",
-      "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/us-stock-recovery-holds-up-as-oil-prices-fall:-markets-wrap/92591270",
-      "summary": "彭博经Swissinfo报道称，标普500期货涨0.2%、有望连续两周上涨，AI股复苏在圣诞前延续；泛欧STOXX 600涨0.3%，MSCI亚太指数涨0.8%，布伦特原油跌0.7%至每桶90美元，现货金涨0.8%至每盎司3655.02美元，10年期美债收益率持稳于5.01%。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "Most Gulf shares fall as investors retreat from regional risk; ENBD boosts Dubai stocks",
-      "url": "https://www.reuters.com/world/middle-east/most-gulf-shares-fall-investors-retreat-regional-risk-enbd-boosts-dubai-stocks-2026-12-24/",
-      "summary": "路透称，周四海湾多数主要股市早盘下跌，海上安全风险与沙特—胡塞敌对行动拖累情绪，沙特基准指数跌0.2%、阿布扎比跌0.1%、卡塔尔跌0.2%，迪拜指数在阿联酋国民银行涨3.3%带动下涨0.7%；布伦特期货跌0.8%至每桶89.89美元。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "South African rand inches up in thin holiday trade",
-      "url": "https://www.reuters.com/world/africa/south-african-rand-inches-up-thin-holiday-trade-2026-12-24/",
-      "summary": "路透称，南非兰特周四在清淡假期交投中走高，格林尼治时间06:58报17.7550兑美元、较前收涨约0.2%，受大宗商品走强与油价下跌支撑；金价涨1%、铂金涨近3%，约翰内斯堡Top-40指数早盘涨0.3%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-25 05:26"
+    "updated_at": "2026-12-25 07:26"
   }
 }
