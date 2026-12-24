@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-24",
+      "source": "Morningstar / Dow Jones",
+      "title": "Stocks Advance After U.S., China Extend Trade Truce — 2nd Update",
+      "url": "https://www.morningstar.com/news/dow-jones/202612242354/stocks-advance-after-us-china-extend-trade-truce-2nd-update",
+      "summary": "道琼斯经Morningstar报道称，圣诞前夕缩短交易时段中美股开盘走高，中美同意将贸易休战延长至夏季，纳斯达克综合指数涨0.80%至25230点、标普500涨0.7%至7430.2点、道指涨0.74%至50477.7点；10年期美债收益率约5.030%，黄金期货涨1.1%至每盎司约3660美元，布伦特原油基本持平于每桶约90.60美元。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Gulf Times",
+      "title": "Asian stocks track Wall Street higher as tech enjoys bounce",
+      "url": "https://www.gulf-times.com/article/740838/business/asian-stocks-track-wall-street-higher-as-tech-enjoys-bounce",
+      "summary": "《海湾时报》称，周四亚洲股市跟随华尔街上涨，日本日经225涨0.7%收于60615.39点、韩国KOSPI涨0.4%至5246.43点、香港恒生指数涨0.5%至22697.41点，上海综合指数跌0.1%至3583.72点；日产汽车在与丰田就混合动力发动机合作的报道后大涨逾14%。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Swiss Financial Time",
+      "title": "Asian Stocks Edge Up on Christmas Eve as US-China Trade Truce Is Extended to 10 July",
+      "url": "https://www.swissfinancialtime.ch/2026/12/asian-stocks-edge-up-on-christmas-eve.html",
+      "summary": "Swiss Financial Time称，周四圣诞前夕清淡交投中亚洲股市多数小涨，中美将关税上限的釜山贸易协议延长六个月至7月10日，日经225午间涨0.5%至60517.11点、恒生指数半日收涨103点至22697点；涨幅受美国芯片出口法案不确定性与中国考虑扩大稀土限制的报道限制。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil extends losses, gold edges down in early trade",
+      "url": "https://www.moneycontrol.com/news/business/stocks/commodity-corner-oil-extends-losses-gold-edges-down-in-early-trade-14110226.html",
+      "summary": "Moneycontrol称，周四早盘大宗商品走弱，布伦特期货跌31美分或0.3%至每桶90.34美元、WTI期货跌11美分或0.1%至81.18美元；金价回落、盘中跌幅达0.5%至每盎司3610美元下方，现货金在新加坡基本持平于3622.86美元，交易员评估美国11月消费支出上升后的美联储利率路径。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "Wall Street's 2027 reckoning",
+      "url": "https://www.reuters.com/podcasts/reuters-morning-bid/wall-streets-2027-reckoning-2026-12-24/",
+      "summary": "路透称，华尔街在动荡的2026年后能否于2027年反弹，将受美元走强、美联储可能进一步加息与能源不确定性持续影响，新一届民主党控制的国会也可能影响AI交易。"
+    },
+    {
+      "published_at": "2026-12-24",
       "source": "Reuters",
       "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
       "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
@@ -104,45 +139,10 @@
       "title": "U.S. Stocks Rise as AI Optimism Returns",
       "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
       "summary": "《华尔街日报》称，美股周三上涨，交易员摆脱利率与通胀担忧重返AI押注，道指涨325.23点至50106.46点，英伟达涨4.4%至140.81美元；油价跌3.6%至每桶81.29美元，2年期美债收益率升至4.865%、10年期升至5.027%。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "Monthly US inflation slows as expected in November",
-      "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
-      "summary": "路透称，美国11月PCE物价指数环比升0.1%、同比升3.8%，核心PCE同比升3.4%至三年高位，消费支出升0.4%；数据支持市场预期美联储1月再加息25个基点，报告前定价概率约82.7%，当前政策利率为4.00%-4.25%。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "Traders bet on further Fed rate hikes in 2027",
-      "url": "https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/",
-      "summary": "路透称，周三通胀数据显示底层价格压力仍粘后，交易员小幅加码押注美联储1月与3月再加息；11月PCE环比升0.1%，剔除食品与能源的核心PCE环比升0.2%。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "Reuters",
-      "title": "Sterling holds at multi-month lows against dollar ahead of US inflation data",
-      "url": "https://www.reuters.com/world/uk/sterling-holds-multi-month-lows-against-dollar-ahead-us-inflation-data-2026-12-23/",
-      "summary": "路透称，英镑周三在对美元逾20个月低位附近徘徊、跌0.2%至1.276美元，有望创2022年以来最差年度表现；交易员预计英国央行到9月至少再加息两次，英国央行上周意外维持利率不变并警告2月可能加息。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "The Business Times",
-      "title": "US: Wall Street ends higher on Nvidia but trade choppy as inflation data spurs caution",
-      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution",
-      "summary": "《商业时报》称，华尔街周三收高，英伟达涨4.4%、博通涨2.8%带动标普500科技股涨1.4%，标普500涨0.8%至7378.44点、纳斯达克涨1.1%至25028.96点、道指涨0.7%至50106.46点，但最新通胀数据强化美联储明年进一步紧缩押注，交投震荡。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Swiss Financial Time",
-      "title": "STOXX 600 Rises 1% for Fifth Day as DAX Leads; Zurich and Frankfurt Shut for Christmas",
-      "url": "https://www.swissfinancialtime.ch/2026/12/stoxx-600-rises-1-for-fifth-day-as-dax.html",
-      "summary": "Swiss Financial Time称，欧洲股市周三连涨五日，泛欧STOXX 600涨1.00%至657.07点、为12月9日以来最高，德国DAX涨1.41%至26305.62点，法国CAC 40涨1.07%、英国富时100涨0.97%，油价回落与科技股反弹提振情绪，苏黎世与法兰克福圣诞节休市。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-24 23:26"
+    "updated_at": "2026-12-25 01:26"
   }
 }
