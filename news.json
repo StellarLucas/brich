@@ -3,6 +3,20 @@
     {
       "published_at": "2026-12-25",
       "source": "Reuters",
+      "title": "Russian government says new equipment at oil plants will boost fuel supply",
+      "url": "https://www.reuters.com/business/energy/russian-government-says-new-equipment-oil-plants-will-boost-fuel-supply-2026-12-25/",
+      "summary": "路透称，俄罗斯政府周五表示，一些炼油厂已安装新设备以改善燃料供应，此前乌克兰无人机袭击扰乱炼油厂运营，政府承诺增加燃料进口并推迟炼油厂维护，12月电机燃料供应预计环比增长13%至约44万吨。"
+    },
+    {
+      "published_at": "2026-12-25",
+      "source": "Channel NewsAsia",
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
+      "summary": "Channel NewsAsia称，华尔街周四在圣诞前夕缩短交易时段收高，道指涨0.86%至50538.62点、标普500涨0.71%至7431.10点、纳斯达克涨0.63%至25187.15点，大型科技股上涨与中美贸易休战延长提振情绪，市场大体定价美联储1月加息25个基点。"
+    },
+    {
+      "published_at": "2026-12-25",
+      "source": "Reuters",
       "title": "UAE markets subdued as US interest rate expectations weigh",
       "url": "https://www.reuters.com/world/middle-east/uae-markets-subdued-us-interest-rate-expectations-weigh-2026-12-25/",
       "summary": "路透称，阿联酋股市周五表现低迷，美国周三通胀数据推高1月加息预期；迪拜基准指数跌0.3%至6841点，阿布扎比指数持平于10116点且周跌0.4%、终结六周连涨。"
@@ -13,20 +27,6 @@
       "title": "Brent Closes at $90.80 as Gold Recovers Ahead of Christmas",
       "url": "https://www.businesschronicleng.com/news/brent-closes-at-9080-as-gold-recovers-ahead-of-christmas-vrQQr",
       "summary": "Business Chronicle称，布伦特原油周四结算涨0.17%至每桶90.80美元、WTI跌0.44%至80.93美元，现货金涨约0.8%至每盎司3654美元，油市周五因圣诞节休市。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "The Times",
-      "title": "US core inflation at 3.8% in November, making rate rise likely",
-      "url": "https://www.thetimes.com/business/economics/article/us-core-inflation-at-38-percent-in-november-making-rate-rise-likely-wdvbtmdt3",
-      "summary": "《泰晤士报》称，美国11月PCE通胀同比涨3.8%、高于预期3.7%，核心PCE涨3.4%高于10月的3.3%，交易员定价美联储1月再加息25个基点概率85%；美联储12月已将利率升至4%至4.25%。"
-    },
-    {
-      "published_at": "2026-12-23",
-      "source": "CFO Dive",
-      "title": "Fed’s inflation gauge rises to three-year high, odds of rate hike grow",
-      "url": "https://www.cfodive.com/news/fed-inflation-gauge-rises-three-year-high-odds-rate-hike-grow-unemployment-Bostic/886751/",
-      "summary": "CFO Dive称，美国11月核心PCE同比涨3.4%、为三年高位且高于10月0.1个百分点，数据后交易员将美联储1月加息25个基点概率由82.7%升至85%，美联储12月9日已第二次加息至4%至4.25%。"
     },
     {
       "published_at": "2026-12-25",
@@ -41,13 +41,6 @@
       "title": "US Stock Market Holiday on Christmas: Dow Jones, Nasdaq, S&P 500 Post 2nd Weekly Gains; Are Futures Open Today, December 25?",
       "url": "https://www.goodreturns.in/news/us-stock-market-holiday-december-25-christmas-dow-jones-nasdaq-s-p-500-post-2nd-weekly-gains-futures-1556495.html",
       "summary": "Goodreturns称，美股12月25日圣诞节休市，此前道指、标普500与纳斯达克录得连续第二周上涨，周涨幅分别约2%、近2%与逾1.2%，期货12月27日晚间恢复交易；市场定价美联储1月加息25个基点概率85%，12月会议纪要定于12月30日公布。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "FX Blue",
-      "title": "December Market Review: Rate Hikes, AI Rebound and January Outlook",
-      "url": "https://www.fxblue.com/news/vtmarkets/december-market-review-rate-hikes-ai-rebound-and-january-outlook",
-      "summary": "FX Blue回顾称，12月美联储加息25个基点至4.00%–4.25%、欧洲央行将存款利率升至2.75%，美元指数升破106为2025年3月以来最高，美股在英伟达与AI股情绪改善下反弹，但美国10年期国债收益率接近5%仍压制估值。"
     },
     {
       "published_at": "2026-12-25",
@@ -106,20 +99,6 @@
       "summary": "Channel NewsAsia称，东京12月核心CPI同比涨3.1%、为一年半最快且连续四个月高于日本央行2%目标，剔除生鲜食品与燃料的指数涨2.6%，能源成本同比涨12.9%；日本央行政策利率现为31年高位1.5%，路透调查显示经济学家预计其到明年3月底升至1.75%、2028年前再升至2%。"
     },
     {
-      "published_at": "2026-12-24",
-      "source": "Wall Street Journal",
-      "title": "Stocks Rise After U.S., China Extend Trade Truce",
-      "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4",
-      "summary": "《华尔街日报》称，中美延长贸易休战后美股在圣诞前夕缩短交易时段走高，黄金期货涨1.1%至每盎司约3660美元、比特币涨2.4%至48000美元上方，布伦特原油基本持平于每桶约90.60美元、WTI跌0.25%至约81美元。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "Trump to sign chip export controls into law 'soon,' NBC News reports",
-      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
-      "summary": "路透引述NBC称，特朗普周四表示将很快签署全面改革美国出口管制的法案，收紧中国获取先进AI芯片及芯片制造设备的渠道；此举预计加剧华盛顿与北京紧张关系，中国已威胁报复，美方官员称中美贸易休战延长范围狭窄、不涵盖出口管制。"
-    },
-    {
       "published_at": "2026-12-25",
       "source": "Moneycontrol",
       "title": "Tokyo inflation exceeds 3%, keeping BOJ on track for hikes",
@@ -139,10 +118,31 @@
       "title": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
       "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/",
       "summary": "路透称，东京12月核心CPI同比涨3.1%、高于11月的2.9%（市场预期3.2%），为2025年6月以来最快且连续四个月高于日本央行2%目标；剔除生鲜食品与燃料的指数涨2.6%，日本央行政策利率现为31年高位1.5%，下次会议在1月21日至22日。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
+      "summary": "路透称，投资者下周将审视美联储12月8日至9日会议纪要，以寻找2027年进一步加息的信号；标普500过去一周反弹7%、仍较10月6日纪录高位低逾5%，2026年全年涨幅有望接近8%，市场定价2027年至少再加息两次、每次25个基点。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "The Times",
+      "title": "US core inflation at 3.8% in November, making rate rise likely",
+      "url": "https://www.thetimes.com/business/economics/article/us-core-inflation-at-38-percent-in-november-making-rate-rise-likely-wdvbtmdt3",
+      "summary": "《泰晤士报》称，美国11月PCE通胀同比涨3.8%、高于预期3.7%，核心PCE涨3.4%高于10月的3.3%，交易员定价美联储1月再加息25个基点概率85%；美联储12月已将利率升至4%至4.25%。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "FX Blue",
+      "title": "December Market Review: Rate Hikes, AI Rebound and January Outlook",
+      "url": "https://www.fxblue.com/news/vtmarkets/december-market-review-rate-hikes-ai-rebound-and-january-outlook",
+      "summary": "FX Blue回顾称，12月美联储加息25个基点至4.00%–4.25%、欧洲央行将存款利率升至2.75%，美元指数升破106为2025年3月以来最高，美股在英伟达与AI股情绪改善下反弹，但美国10年期国债收益率接近5%仍压制估值。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-25 21:25"
+    "updated_at": "2026-12-25 23:26"
   }
 }
