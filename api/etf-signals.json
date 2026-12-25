@@ -1,13 +1,13 @@
 {
   "index": "etf",
-  "generated_at": "2026-12-24T09:13:20+00:00",
-  "data_date": "2026-12-24",
+  "generated_at": "2026-12-25T09:11:18+00:00",
+  "data_date": "2026-12-25",
   "disclaimer": "本结果是按既定规则自动筛选的结果，不是投资建议。",
   "rules": {
     "derived_from": {
       "n_stocks": 3,
-      "n_completed_swings": 73,
-      "n_up": 36,
+      "n_completed_swings": 75,
+      "n_up": 38,
       "n_down": 37
     },
     "stop_loss_pct": 0.06,
