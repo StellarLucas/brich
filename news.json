@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "published_at": "2026-12-25",
+      "source": "Malay Mail",
+      "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+      "url": "https://www.malaymail.com/news/money/2026/12/25/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions/248426",
+      "summary": "Malay Mail称，12月25日亚洲股市涨跌不一，投资者在中美贸易休战延长与半导体出口紧张再起之间权衡，圣诞假期交投清淡、香港与首尔休市；格林尼治时间02:30左右日经225跌0.4%至60347.82点、上证综合指数跌0.1%至3581.30点，欧元兑美元跌至1.0697、美元兑日元升至161.91。"
+    },
+    {
+      "published_at": "2026-12-25",
+      "source": "Reuters",
+      "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
+      "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+      "summary": "路透梳理称，特朗普12月24日表示将签署国会一致通过的收紧中国获取美国AI芯片法案，并称当晚会先阅读法案，签署或否决期限为1月1日；此前他12月22日曾对签署表示犹豫、称该法案可能损害美国芯片业，而中美刚同意将贸易休战延长六个月。"
+    },
+    {
+      "published_at": "2026-12-25",
+      "source": "Channel NewsAsia",
+      "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+      "url": "https://www.channelnewsasia.com/east-asia/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
+      "summary": "Channel NewsAsia称，东京12月核心CPI同比涨3.1%、为一年半最快且连续四个月高于日本央行2%目标，剔除生鲜食品与燃料的指数涨2.6%，能源成本同比涨12.9%；日本央行政策利率现为31年高位1.5%，路透调查显示经济学家预计其到明年3月底升至1.75%、2028年前再升至2%。"
+    },
+    {
+      "published_at": "2026-12-24",
+      "source": "Wall Street Journal",
+      "title": "Stocks Rise After U.S., China Extend Trade Truce",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4",
+      "summary": "《华尔街日报》称，中美延长贸易休战后美股在圣诞前夕缩短交易时段走高，黄金期货涨1.1%至每盎司约3660美元、比特币涨2.4%至48000美元上方，布伦特原油基本持平于每桶约90.60美元、WTI跌0.25%至约81美元。"
+    },
+    {
       "published_at": "2026-12-24",
       "source": "Reuters",
       "title": "Trump to sign chip export controls into law 'soon,' NBC News reports",
@@ -111,38 +139,10 @@
       "title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
       "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
       "summary": "Kitco称，周四圣诞前夕美国午盘现货金涨0.30%至每盎司3635.80美元、白银涨1.23%至42.50美元，美元走弱且原油连续第二日下跌；WTI期货收于每桶80.63美元、跌0.81%，布伦特约90.59美元、跌约0.1%，中东地缘不确定性仍存。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "TSX futures rise as precious and base metals advance ahead of shortened Christmas trading session",
-      "url": "https://www.reuters.com/markets/europe/tsx-futures-rise-precious-base-metals-advance-ahead-shortened-christmas-trading-2026-12-24/",
-      "summary": "路透称，加拿大资源型股指期货周四上涨，贵金属与基本金属走强支撑假期缩短的交易时段，标普/TSX 3月期货涨0.2%，金银各涨约1%；加拿大主要股指周三创两周高位、年内涨逾11%，市场周四提前收盘、周五圣诞节休市。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Wall Street Journal",
-      "title": "U.S. Stocks Climb as Santa Rally Window Opens",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde",
-      "summary": "《华尔街日报》称，美股在缩短的圣诞前夕交易时段收高，中美贸易休战延长六个月提振情绪，标普500涨0.71%至7430.93点、道指涨0.86%至50539.15点、纳斯达克综合指数涨0.63%至25187.15点，标普500近六个交易日涨6.6%、为圣诞前同期有记录以来最佳表现。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "Canadian dollar edges higher, clawing back some of its annual decline",
-      "url": "https://www.reuters.com/markets/us/canadian-dollar-edges-higher-clawing-back-some-its-annual-decline-2026-12-24/",
-      "summary": "路透称，加元周四升至两周高位，兑美元涨0.2%至1.4345、盘中触及1.4310为12月10日以来最强，美元在清淡交投中普跌且加拿大预算赤字数据改善；美国原油期货跌0.5%至每桶80.91美元，加拿大10年期国债收益率跌1个基点至3.707%。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
-      "url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
-      "summary": "路透称，Ares Management周四表示其关联方将以约10.4亿美元现金收购XPLR Infrastructure的公众单位，股东每股获11美元、约为前收盘价5.51美元的两倍，XPLR盘前涨93%，交易已获其董事会一致批准、预计2027年第二季度完成。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-25 13:26"
+    "updated_at": "2026-12-25 15:27"
   }
 }
