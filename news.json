@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-25",
+      "source": "StarTrader",
+      "title": "Dow Tops 50,000 as Hot Core PCE Keeps Fed Hike in Play",
+      "url": "https://www.startrader.com/weekly-market-analysis/weekly-market-recap-and-forecast-25-december-2026/",
+      "summary": "StarTrader称，道指本周首次收于50000点上方、标普500假期缩短的一周涨约1.8%并距10月纪录不到5%，11月核心PCE同比涨3.4%为约三年最高，市场定价美联储1月26日至27日再加息25个基点概率约85%，美国10年期国债收益率本周每天收于5%上方，布伦特原油周涨0.9%至每桶90.80美元。"
+    },
+    {
+      "published_at": "2026-12-25",
+      "source": "Report.az",
+      "title": "Key indicators of world commodity, stock, and currency markets (25.12.2026)",
+      "url": "https://report.az/en/finance/key-indicators-of-world-commodity-stock-and-currency-markets-25-12-2026",
+      "summary": "Report.az 12月25日指标显示，布伦特原油每桶90.80美元、WTI每桶80.93美元，黄金每盎司3646.70美元，较前一交易日涨28.10美元。"
+    },
+    {
+      "published_at": "2026-12-25",
+      "source": "NRB",
+      "title": "Global markets face a fragile Christmas reality check",
+      "url": "https://nrb.bg/en/2026-12-25-global-markets-barometer-global-markets-face-a-fragile-christmas/",
+      "summary": "NRB称，布伦特原油结算于每桶90.80美元、WTI结算于80.93美元，现货金报每盎司3635.80美元、白银42.50美元，智利一座大型铜矿停产延长加深供应担忧，铜价约每吨11946美元。"
+    },
+    {
+      "published_at": "2026-12-25",
       "source": "Malay Mail",
       "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
       "url": "https://www.malaymail.com/news/money/2026/12/25/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions/248426",
@@ -118,31 +139,10 @@
       "title": "European shares gain on US-China trade truce optimism, lower oil",
       "url": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/",
       "summary": "路透称，欧洲股市周四在假期缩短的交易时段上涨，中美贸易休战乐观情绪与油价下跌带动普遍上涨，泛欧STOXX 600涨0.21%至658.42点、为11月17日以来最高，法国CAC 40涨0.2%；中美同意将贸易休战延长六个月至7月10日，关税上限与中国关键矿产供应保持。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
-      "summary": "路透称，投资者下周将审视美联储12月8日至9日会议纪要、寻找2027年进一步加息信号，以结束动荡的一年；标普500过去一周反弹7%、仍较10月6日历史高点低逾5%，年内涨幅约8%，11月核心PCE同比升3.4%，市场定价2027年至少再加息两次。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Channel NewsAsia",
-      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236",
-      "summary": "Channel NewsAsia称，油价周四基本持平，特朗普排除对伊朗立即军事行动、缓解中东供应担忧，布伦特期货收涨0.17%至每桶90.80美元、WTI跌0.44%至80.93美元；布伦特年内有望涨48%、WTI涨40%，美国截至12月18日当周原油库存意外增加82.8万桶至4.233亿桶。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Kitco News",
-      "title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
-      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
-      "summary": "Kitco称，周四圣诞前夕美国午盘现货金涨0.30%至每盎司3635.80美元、白银涨1.23%至42.50美元，美元走弱且原油连续第二日下跌；WTI期货收于每桶80.63美元、跌0.81%，布伦特约90.59美元、跌约0.1%，中东地缘不确定性仍存。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-25 15:27"
+    "updated_at": "2026-12-25 17:26"
   }
 }
