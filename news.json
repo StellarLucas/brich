@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "published_at": "2026-12-24",
+      "source": "Reuters",
+      "title": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "summary": "路透引述NBC称，特朗普周四表示将很快签署全面改革美国出口管制的法案，收紧中国获取先进AI芯片及芯片制造设备的渠道；此举预计加剧华盛顿与北京紧张关系，中国已威胁报复，美方官员称中美贸易休战延长范围狭窄、不涵盖出口管制。"
+    },
+    {
+      "published_at": "2026-12-25",
+      "source": "Moneycontrol",
+      "title": "Tokyo inflation exceeds 3%, keeping BOJ on track for hikes",
+      "url": "https://www.moneycontrol.com/world/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-hikes-article-14111212.html",
+      "summary": "Moneycontrol称，东京12月剔除生鲜食品的CPI同比涨3.1%、为2025年6月以来最快，剔除生鲜食品与能源的指数涨2.6%，电力价格同比涨11.6%；日本11月失业率升至2.5%，服务价格涨2.2%，日本央行上周已将基准利率升至31年高位1.5%。"
+    },
+    {
+      "published_at": "2026-12-25",
+      "source": "NewsMaker",
+      "title": "Nikkei Weakens Following Rise in Tokyo Inflation",
+      "url": "https://www.newsmaker.id/en/news/index/nikkei/25122026-nikkei-melemah-usai-inflasi-tokyo-meningkat",
+      "summary": "NewsMaker称，日经225指数周五开盘跌0.20%至60493.36点，东京通胀升至3.1%强化日本央行进一步加息预期，半导体股承压，爱德万测试跌1.5%、东京电子跌1.4%；日元兑美元在161.60至161.80区间交易。"
+    },
+    {
       "published_at": "2026-12-25",
       "source": "Reuters",
       "title": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
@@ -118,31 +139,10 @@
       "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
       "url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
       "summary": "路透称，Ares Management周四表示其关联方将以约10.4亿美元现金收购XPLR Infrastructure的公众单位，股东每股获11美元、约为前收盘价5.51美元的两倍，XPLR盘前涨93%，交易已获其董事会一致批准、预计2027年第二季度完成。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "CNBC TV18",
-      "title": "'Biggest problem isn't China, it's the Fed': Trump slams interest rate hikes",
-      "url": "https://www.cnbctv18.com/world/biggest-problem-isnt-china-its-the-fed-trump-slams-interest-rate-hikes-20060011.htm",
-      "summary": "CNBC TV18称，特朗普12月23日在Truth Social批评美联储利率政策，称美国最大问题不是中国、而是美联储及其加息，并呼吁美国拥有全球最低借贷成本；美联储12月9日已加息25个基点至4%至4.25%，为2026年第二次加息。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Economic Times",
-      "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-      "summary": "《经济时报》称，华尔街周四在缩短的圣诞前夕交易时段收高，主要指数周线上涨，中美贸易休战延长与大型科技股上涨提供支撑；道指涨432.16点或0.86%至50538.62点，标普500涨0.71%至7431.10点，纳斯达克综合指数涨0.63%至25187.15点，美股周五圣诞节休市。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "Reuters",
-      "title": "LME further cuts aluminium backwardation cap in response to squeeze",
-      "url": "https://www.reuters.com/markets/commodities/lme-further-cuts-aluminium-backwardation-cap-response-squeeze-2026-12-24/",
-      "summary": "路透称，伦敦金属交易所周四在一个月内第四次收紧规则，应对持续数周的铝市场逼仓，将现货升水上限与交割递延机制再削减50%；LME铝库存处于36年低位，11月现货升水曾触及1988年以来最高，相关上限即时降至现金价的0.25%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-25 11:27"
+    "updated_at": "2026-12-25 13:26"
   }
 }
