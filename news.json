@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-26",
+      "source": "InsightBriefNews",
+      "title": "3.4%, 4.6% and 161.9 yen — the last inflation print before the January vote",
+      "url": "https://insightbriefnews.com/a/pce-3-4-4-6-161-9-yen-january-27-20261226.html",
+      "summary": "InsightBriefNews称，美国11月核心PCE通胀同比升至3.4%、为2023年11月以来最高，期货定价美联储1月26至27日会议加息25个基点概率85%，美联储12月预测显示2027年底联邦基金利率中值为4.6%，日元在日本央行加息至1.50%后仍报161.9。"
+    },
+    {
+      "published_at": "2026-12-26",
+      "source": "CommodityTrader",
+      "title": "Weekly Commodity Update: Crude Edges Up, Copper Rebounds, Metals Slide",
+      "url": "https://www.commoditytrader.com/weekly-commodity-update-crude-edges-up-copper-rebounds-metals-slide/",
+      "summary": "CommodityTrader称，截至12月25日一周，2月布伦特原油结算于每桶90.80美元、涨0.87%，2月WTI原油报80.93美元、涨0.30%；12月COMEX黄金跌0.77%至每盎司3631.10美元、连续第三周下跌，白银跌0.75%至42.424美元，铜涨1.34%至每磅5.4550美元。"
+    },
+    {
+      "published_at": "2026-12-26",
+      "source": "MetalAPI",
+      "title": "Precious metals weekly recap: December 21–25, 2026",
+      "url": "https://metalapi.com/news/metals-weekly-recap-2026-week-52",
+      "summary": "MetalAPI称，12月21至25日一周金价收于每盎司3636.39美元、周跌0.59%，周内区间3568.51至3688.29美元；WTI原油报每桶80.93美元、布伦特原油报88.22美元，铜报每磅5.5135美元。"
+    },
+    {
+      "published_at": "2026-12-26",
       "source": "Dawn",
       "title": "Wall Street higher, dollar dips",
       "url": "https://www.dawn.com/news/2053856",
@@ -72,6 +93,13 @@
     },
     {
       "published_at": "2026-12-25",
+      "source": "Reuters",
+      "title": "UAE markets subdued as US interest rate expectations weigh",
+      "url": "https://www.reuters.com/world/middle-east/uae-markets-subdued-us-interest-rate-expectations-weigh-2026-12-25/",
+      "summary": "Reuters称，美国周三通胀数据抬升1月加息预期后，阿联酋股市周五表现低迷，迪拜基准指数跌0.3%至6841点、连续第二周下跌，阿布扎比指数收平于10116点、本周跌0.4%终结六周连涨。"
+    },
+    {
+      "published_at": "2026-12-25",
       "source": "Swiss Financial Time",
       "title": "Nikkei Slips in Christmas Trade as Tokyo Core Inflation Climbs to 3.1%",
       "url": "http://www.swissfinancialtime.ch/2026/12/nikkei-slips-in-christmas-trade-as.html",
@@ -111,38 +139,10 @@
       "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
       "url": "https://trade-news.uk/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week-the-new-indian-express/",
       "summary": "Trade News UK称，圣诞节清淡交易中日经225跌0.6%至60247.34点、上证综合指数跌0.4%至3568.51点，美国10年期国债收益率维持5.03%，布伦特原油回落至每桶88.22美元。"
-    },
-    {
-      "published_at": "2026-12-25",
-      "source": "The Edge Singapore",
-      "title": "US stocks close higher as tech recovery rolls on",
-      "url": "https://www.theedgesingapore.com/news/us-stocks/us-stocks-close-higher-tech-recovery-rolls",
-      "summary": "The Edge Singapore称，标普500周四涨0.7%至近六周高位、纳斯达克100涨0.5%，英伟达涨0.7%而费城半导体指数跌0.9%，比特币涨4.8%至49190.74美元，10年期美债收益率升1个基点至5.03%。"
-    },
-    {
-      "published_at": "2026-12-25",
-      "source": "TheStreet",
-      "title": "Fed gets another warning as inflation reaches a 3-year high",
-      "url": "https://www.thestreet.com/fed/federal-reserve-warning-inflation-3-year-high",
-      "summary": "TheStreet称，美国11月PCE通胀同比涨3.8%、核心PCE涨3.4%为三年高位，美联储12月9日已加息至4.00%至4.25%，官员预计明年再加息两至三次、投资者预期下一次在1月。"
-    },
-    {
-      "published_at": "2026-12-25",
-      "source": "Report.az",
-      "title": "Key indicators of world commodity, stock, and currency markets (25.12.2026)",
-      "url": "https://report.az/en/finance/key-indicators-of-world-commodity-stock-and-currency-markets-25-12-2026",
-      "summary": "Report.az称，12月25日布伦特原油报每桶90.80美元、WTI原油报80.93美元，黄金报每盎司3646.70美元。"
-    },
-    {
-      "published_at": "2026-12-25",
-      "source": "Schwab Network",
-      "title": "Week in Review: Christmas Week Rally Defies Inflation, Chip Concerns",
-      "url": "https://schwabnetwork.com/articles/week-in-review-christmas-week-rally-defies-inflation-ai-chip-concerns",
-      "summary": "Schwab Network称，假期缩短的一周道指涨1.95%、标普500涨1.78%、罗素2000涨0.53%、纳斯达克100涨0.64%，费城半导体指数跌4.43%；11月PCE通胀同比涨3.8%、核心PCE涨3.4%为三年高位，三季度GDP年化增长4.3%，CME FedWatch显示1月美联储加息概率85%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-26 13:25"
+    "updated_at": "2026-12-26 15:25"
   }
 }
