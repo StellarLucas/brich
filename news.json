@@ -2,6 +2,20 @@
   "items": [
     {
       "published_at": "2026-12-26",
+      "source": "Business Chronicle",
+      "title": "Brent Closes at $90.80 as Gold Recovers Ahead of Christmas",
+      "url": "https://businesschronicleng.com/news/brent-closes-at-9080-as-gold-recovers-ahead-of-christmas-vrQQr",
+      "summary": "Business Chronicle称，截至12月24日一周，布伦特原油周四结算于每桶90.80美元、涨0.17%，WTI原油收于80.93美元、跌0.44%；现货金周四涨约0.8%至每盎司3654美元，美国原油库存截至12月18日一周增加82.8万桶至4.233亿桶。"
+    },
+    {
+      "published_at": "2026-12-26",
+      "source": "Outmetric",
+      "title": "Commodities weekly recap: December 21–25, 2026",
+      "url": "https://outmetric.com/news/commodities-weekly-recap-2026-week-52",
+      "summary": "Outmetric称，12月21至25日一周WTI原油收于每桶80.93美元、周跌0.17%，布伦特原油报88.22美元、基本持平；黄金收于每盎司3636.39美元、周跌0.59%，为连续第三周下跌，天然气周跌12.61%。"
+    },
+    {
+      "published_at": "2026-12-26",
       "source": "InsightBriefNews",
       "title": "3.4%, 4.6% and 161.9 yen — the last inflation print before the January vote",
       "url": "https://insightbriefnews.com/a/pce-3-4-4-6-161-9-yen-january-27-20261226.html",
@@ -125,24 +139,10 @@
       "title": "Nikkei, Shanghai Slip as Most Markets Shut for Christmas",
       "url": "https://businessnews.com.my/nikkei-shanghai-slip-christmas-markets-shut/",
       "summary": "Business News Malaysia称，圣诞节多数市场休市之际，日经225周五跌0.61%至60245.04点、上证综合指数跌0.73%至3557.74点，芯片股领跌，东京12月核心通胀同比涨3.1%为一年半最快。"
-    },
-    {
-      "published_at": "2026-12-25",
-      "source": "Capitalist Labs",
-      "title": "Market Wrap for Friday, December 25, 2026: Wall Street Rests for Christmas as China Warns It Will Hit Back Over the Chip Bill",
-      "url": "https://capitalistlabs.com/2026/12/25/market-wrap-december-25-2026/",
-      "summary": "Capitalist Labs称，美股周五因圣诞节休市、周一恢复交易，中国商务部警告若美国芯片出口法案成法将采取坚决反制；标普500周四收于7430.93点、周涨1.8%，比特币周五一度突破50000美元。"
-    },
-    {
-      "published_at": "2026-12-25",
-      "source": "Trade News UK",
-      "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
-      "url": "https://trade-news.uk/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week-the-new-indian-express/",
-      "summary": "Trade News UK称，圣诞节清淡交易中日经225跌0.6%至60247.34点、上证综合指数跌0.4%至3568.51点，美国10年期国债收益率维持5.03%，布伦特原油回落至每桶88.22美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-26 15:25"
+    "updated_at": "2026-12-26 17:27"
   }
 }
