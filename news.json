@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-26",
+      "source": "Seeking Alpha",
+      "title": "What Moved Markets This Week",
+      "url": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week",
+      "summary": "Seeking Alpha称，圣诞周华尔街收高，道指周涨1.98%至50539点、标普500涨1.78%至7430点、纳斯达克涨1.20%至25187点；美国11月核心PCE通胀同比涨3.4%，中美贸易休战延长六个月至2027年7月10日。"
+    },
+    {
+      "published_at": "2026-12-26",
+      "source": "DailyAlpha",
+      "title": "Stock market today, 26 December 2026: the day’s news explained",
+      "url": "https://www.dailyalpha.pt/en/news/2026-12-26/",
+      "summary": "DailyAlpha称，伊朗称至少六艘油轮在霍尔木兹海峡附近触雷起火，布伦特原油本周收于每桶90.80美元；欧洲Stoxx 600周涨2.17%至658.29点，美国10年期国债收益率周收于5.04%。"
+    },
+    {
+      "published_at": "2026-12-26",
+      "source": "ShortStop Media",
+      "title": "Market News — December 26, 2026",
+      "url": "https://www.shortstopmedia.com/market-news-december-26-2026/",
+      "summary": "ShortStop Media称，美股圣诞前夕收于标普500 7430.93点、道指50539.15点、纳斯达克25187.15点，VIX收于14.82；布伦特原油结算于每桶90.80美元、WTI原油80.93美元，现货金约每盎司3636美元。"
+    },
+    {
+      "published_at": "2026-12-26",
+      "source": "FinancialMarkets.com",
+      "title": "Saturday Recap (Dec 26, 2026) | Traders & Quants",
+      "url": "https://finanacialmarkets-web.lovable.app/article/traders-quants-saturday-recap-8fc6",
+      "summary": "FinancialMarkets.com称，圣诞周标普500周涨1.8%、10年期美债收益率周三收于5.03%，美国11月核心PCE通胀同比涨3.4%为2023年以来最高；美国众议院以331比0通过新的芯片出口限制法案。"
+    },
+    {
+      "published_at": "2026-12-26",
       "source": "Report.az",
       "title": "Key indicators of world commodity, stock, and currency markets (26.12.2026)",
       "url": "https://report.az/en/finance/key-indicators-of-world-commodity-stock-and-currency-markets-26-12-2026",
@@ -111,38 +139,10 @@
       "title": "Beijing warns again over US chip curbs",
       "url": "https://vaultwealth.com/resources/daily-pour/26-december/",
       "summary": "Vault Wealth称，中国商务部周五警告若美国芯片出口法案成法将采取坚决反制；圣诞节美欧市场休市，东京日经225跌0.61%、上证综合指数跌0.72%，东京12月核心通胀同比涨3.1%，本周美国芯片指数跌4.43%、标普500涨1.78%。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "BelajarGold",
-      "title": "Gold (XAU/USD) Weekly Recap 26 Dec 2026: $3,638 Recovery & FOMC Minutes Outlook",
-      "url": "https://www.belajargold.com/en/rekap-mingguan-emas-xauusd-26-desember-2026-bangkit-3638-dxy-10611-jelang-fomc-minutes",
-      "summary": "BelajarGold称，现货金圣诞周三跌破3600美元至3567.98美元后反弹，圣诞前夕高见3662.57美元、收于每盎司3636.86至3638.64美元；布伦特原油周四收于每桶90.80美元，美元指数约106.06至106.11，10年期美债收益率5.03%。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "Goodman Macro",
-      "title": "December 26 | Commodities: Another Tanker Attack Reported in the Persian Gulf; Shanghai Spot Gold Gives Back Nearly Half Its Previous Gain",
-      "url": "https://www.goodman-macro.com/en/articles/20261226-commodities/",
-      "summary": "Goodman Macro称，12月25日波斯湾一艘油轮据报遭不明投射物击中起火，美欧原油期货因圣诞节休市；此前布伦特原油收于每桶90.80美元、WTI原油收于80.93美元，上海现货金12月25日跌0.43%。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "MQLFix",
-      "title": "Dec 26 Market Outlook: Gold Parked at $3,637 Over Christmas as Bitcoin Holds Above $50,000 After Options Expiry",
-      "url": "https://mqlfix.top/news/market-outlook-2026-12-26",
-      "summary": "MQLFix称，圣诞节西方市场休市，金价停留在每盎司约3637美元附近，比特币在约110亿美元期权到期后周五收于50000美元上方、周六回落至该关口下方；布伦特原油报每桶90.80美元、WTI原油报80.93美元。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "Kim Kyung-jin AI Institute",
-      "title": "Global Commodity and Agriculture Weekly Review 2026-12-26",
-      "url": "https://kimkj.com/en/economy-board/?mod=document&uid=26135",
-      "summary": "Kim Kyung-jin AI Institute称，圣诞假期前一周布伦特原油收于每桶90.80美元、周涨0.9%，WTI原油收于80.93美元、周跌0.4%；黄金期货周跌0.77%至每盎司3631.10美元，连续第三周下跌。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-26 21:26"
+    "updated_at": "2026-12-26 23:25"
   }
 }
