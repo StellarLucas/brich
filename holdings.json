@@ -256,7 +256,7 @@
       },
       "shares": 200,
       "since_buy": {
-        "days_held": 39,
+        "days_held": 40,
         "high": 56.2,
         "low": 53.4,
         "max_return_pct": 4.81,
@@ -460,7 +460,7 @@
       },
       "shares": 200,
       "since_buy": {
-        "days_held": 17,
+        "days_held": 18,
         "high": 44.25,
         "low": 42.11,
         "max_return_pct": 5.61,
@@ -664,7 +664,7 @@
       },
       "shares": 500,
       "since_buy": {
-        "days_held": 17,
+        "days_held": 18,
         "high": 15.8,
         "low": 14.11,
         "max_return_pct": -15.96,
@@ -868,7 +868,7 @@
       },
       "shares": 200,
       "since_buy": {
-        "days_held": 17,
+        "days_held": 18,
         "high": 30.88,
         "low": 28.82,
         "max_return_pct": 2.59,
@@ -1098,7 +1098,7 @@
     "market_closed": false,
     "schema_version": 3,
     "update_note": "现价/实时股息率/浮盈亏/波段每天 06/12/18/00 + 10:00/14:00 盘中快照更新；DPS/估值/基本面体检每天 18:00 更新一次；price_30d 为最近 30 个交易日收盘价（601318/600036/600938 来自 prices.db 前复权，300622 来自新浪前复权 K 线），每天随更新滚动",
-    "updated_at": "2026-12-26 02:06"
+    "updated_at": "2026-12-26 09:56"
   },
   "totals": {
     "fx_usdcny": 6.6808,
