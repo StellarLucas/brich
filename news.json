@@ -2,6 +2,20 @@
   "items": [
     {
       "published_at": "2026-12-26",
+      "source": "Report.az",
+      "title": "Key indicators of world commodity, stock, and currency markets (26.12.2026)",
+      "url": "https://report.az/en/finance/key-indicators-of-world-commodity-stock-and-currency-markets-26-12-2026",
+      "summary": "Report.az称，12月26日全球市场指标显示布伦特原油报每桶90.80美元、WTI原油报80.93美元，黄金报每盎司3646.70美元，三者较前一交易日收盘均持平。"
+    },
+    {
+      "published_at": "2026-12-26",
+      "source": "GetLeveraged",
+      "title": "Financial Market Review | 26.12.26",
+      "url": "https://getleveraged.com/reviews/26-12-26/",
+      "summary": "GetLeveraged称，截至12月25日一周美元终结八周连涨，黄金跌0.77%至每盎司3631.10美元、连续第三周下跌，WTI原油周跌至每桶80.93美元，布伦特原油涨0.9%至约90.26美元。"
+    },
+    {
+      "published_at": "2026-12-26",
       "source": "Money Simplified",
       "title": "Weekly market update: US-China truce extended to July 2027, chip export bill passes 331 to 0, inflation at a three-year high, mortgages back at 7.21%",
       "url": "https://www.moneysimplified.uk/p/truce-the-us-and-china-buy-six-more-months-congress-votes-331-to-0-on-chip-exports-and-inflation-cli",
@@ -27,20 +41,6 @@
       "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
       "url": "https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/",
       "summary": "Reuters称，中国实验室培育钻石产能扩张与本土天然钻石需求走弱正挤压全球钻石行业，培育钻石现较天然钻石折价90%至95%，中国钻石需求仍较此前水平低约50%。"
-    },
-    {
-      "published_at": "2026-12-25",
-      "source": "Reuters",
-      "title": "China's central bank vows to maintain financial market stability",
-      "url": "https://www.reuters.com/world/chinas-central-bank-vows-maintain-financial-market-stability-2026-12-25/",
-      "summary": "Reuters称，中国人民银行货币政策委员会在12月19日会议后于周五发表声明，承诺维护金融市场稳定并确保流动性供应充足。"
-    },
-    {
-      "published_at": "2026-12-25",
-      "source": "Reuters",
-      "title": "Russian government says new equipment at oil plants will boost fuel supply",
-      "url": "https://www.reuters.com/business/energy/russian-government-says-new-equipment-oil-plants-will-boost-fuel-supply-2026-12-25/",
-      "summary": "Reuters称，俄罗斯政府周五表示部分炼油厂已安装新生产装置，将有助于改善燃料供应，此前乌克兰无人机袭击燃料生产设施曾扰乱供应，俄罗斯12月燃料进口预计环比增长13%至约44万吨。"
     },
     {
       "published_at": "2026-12-26",
@@ -143,6 +143,6 @@
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-26 19:26"
+    "updated_at": "2026-12-26 21:26"
   }
 }
