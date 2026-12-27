@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "published_at": "2026-12-24",
+      "source": "TheStreet",
+      "title": "Fed gets another warning as inflation reaches a 3-year high",
+      "url": "https://www.thestreet.com/fed/federal-reserve-warning-inflation-3-year-high",
+      "summary": "TheStreet称，美国11月PCE价格指数同比涨3.8%、核心PCE涨3.4%创三年新高，12月23日公布的数据显示通胀已连续近六年高于美联储2%目标。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "GoldDollarDaily",
+      "title": "Oil Price Today Sunday: Brent Thursday Close, Monday Watch",
+      "url": "https://www.golddollardaily.com/2026/12/oil-price-today-sunday-brent-thursday-close-monday-watch.html",
+      "summary": "GoldDollarDaily称，周日油价沿用周四结算价，布伦特原油涨0.17%至每桶90.80美元、WTI原油跌0.44%至80.93美元，能源期货将于周日晚间美国时间重开。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "Gold Lens",
+      "title": "Gold Advances Above $3,645 as Geopolitical Fractures Offset Elevated Treasury Yields",
+      "url": "https://goldlens.us/en/article/gold-advances-above-3-645-as-geopolitical-fractures-offset-elevated-tr-2026-12-27",
+      "summary": "Gold Lens称，现货金涨0.78%至每盎司3646.70美元，美元指数跌0.23%至106.12，布伦特原油跌2.99%至每桶87.94美元。"
+    },
+    {
       "published_at": "2026-12-27",
       "source": "Business Chronicle",
       "title": "Brent Closes at $90.80 as Gold Recovers Ahead of Christmas",
@@ -118,31 +139,10 @@
       "title": "Gold and silver edge higher as oil slips on the day",
       "url": "https://www.ieconomy.io/en/gold-and-oil-today-2026-12-26",
       "summary": "iEconomy称，12月26日现货金涨0.31%至每盎司3636.59美元、白银涨1.28%至42.61美元，布伦特原油跌0.26%至每桶88.22美元、WTI原油跌0.44%至80.93美元。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "InsightBriefNews",
-      "title": "3.4%, 4.6% and 161.9 yen — the last inflation print before the January vote",
-      "url": "https://insightbriefnews.com/a/pce-3-4-4-6-161-9-yen-january-27-20261226.html",
-      "summary": "InsightBriefNews称，美国11月核心PCE通胀同比涨3.4%为2023年11月以来最高，期货定价美联储1月26至27日会议加息25个基点概率85.0%；美联储12月预测2027年底联邦基金利率中值为4.6%，日本央行加息至1.50%后日元仍报161.9。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "Vorpp",
-      "title": "The Fed Is Hiking Again, Not Cutting",
-      "url": "https://www.vorpp.com/blog/episode-157",
-      "summary": "Vorpp称，美联储12月9日一致投票加息25个基点至4.00%至4.25%，为2026年第二次加息；11月PCE通胀同比涨3.8%、核心PCE涨3.4%，点阵图显示2027年底利率中值4.6%。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "CommodityTrader",
-      "title": "Weekly Commodity Update: Crude Edges Up, Copper Rebounds, Metals Slide",
-      "url": "https://www.commoditytrader.com/weekly-commodity-update-crude-edges-up-copper-rebounds-metals-slide/",
-      "summary": "CommodityTrader称，截至12月25日一周2月布伦特原油结算于每桶90.80美元、周涨0.87%，2月WTI原油报80.93美元；12月COMEX黄金周跌0.77%至每盎司3631.10美元，连续第三周下跌。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-27 13:25"
+    "updated_at": "2026-12-27 15:26"
   }
 }
