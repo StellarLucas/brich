@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-27",
+      "source": "AnalystMarkets",
+      "title": "Daily Market Report — December 27, 2026",
+      "url": "https://www.analystmarkets.com/reports/daily/2026-12-27/",
+      "summary": "AnalystMarkets称，12月27日市场休市，上一交易日标普500 ETF涨0.79%至740.23，黄金报每盎司3646.70美元，原油跌0.37%至每桶80.63美元，比特币跌1.36%至49276美元。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "Pitwire",
+      "title": "Update: Gold, silver gain as dollar eases; trade truce lifts sentiment",
+      "url": "https://www.pitwire.io/news/clusters/59206348-9e6e-456f-a0d4-57d3ab90af5d",
+      "summary": "Pitwire称，平安夜交易中现货金涨0.49%至每盎司3642.60美元、白银涨1.33%至42.540美元，美元指数约106.30；道指收于50539.15点、标普500收于7430.93点、纳斯达克收于25187.15点。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "GoldDollarDaily",
+      "title": "Gold Price Today Sunday: Thursday Close, Monday Levels",
+      "url": "https://www.golddollardaily.com/2026/12/gold-price-today-sunday-thursday-close-monday-levels.html",
+      "summary": "GoldDollarDaily称，周日金价沿用周四收盘每盎司3636.10美元、涨0.31%，白银收于42.50美元；布伦特原油周四结算涨0.17%至每桶90.80美元，WTI原油跌0.44%至80.93美元，美元指数收于106.06。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "WellsTrack",
+      "title": "CRUDE OIL: Brent Crude at $87.94 (-0.32%)",
+      "url": "https://wellstrack.com/news/article/57624/crude-oil-brent-crude-at-88-04-0-46",
+      "summary": "WellsTrack称，12月27日布伦特原油报每桶87.94美元、跌0.32%，黄金期货报每盎司3646.70美元，美国10年期国债收益率报5.03%，美元指数报106.12、跌0.23%。"
+    },
+    {
+      "published_at": "2026-12-27",
       "source": "Reuters",
       "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
       "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
@@ -111,38 +139,10 @@
       "title": "Global Financial Markets Pulse: Fed, RBI, ECB, and Geopolitics Shape Markets in December 2026",
       "url": "https://assetmaster.in/blogs/global-financial-markets-december-2026",
       "summary": "AssetMaster称，美联储12月9日加息25个基点至4.00%至4.25%，欧洲央行12月17日加息25个基点至2.75%，日本央行将政策利率升至1.50%；美国11月PCE通胀同比涨3.8%，10年期美债收益率升破5%。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "GlobeNow",
-      "title": "Wall Street's Christmas rally collides with hot inflation and a likely January rate rise",
-      "url": "https://globenowdaily.com/article/wall-street-s-christmas-rally-collides-with-hot-inflation-and-a-likely-january-r/",
-      "summary": "GlobeNow称，圣诞周标普500收于7430.93点、创六周高位，美国11月PCE通胀同比涨3.8%、核心PCE涨3.4%，三季度GDP年化增长4.3%，10年期美债收益率收于5.028%，市场定价美联储1月加息概率85%至88%。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "Kim Kyung-jin AI Institute",
-      "title": "Global Commodity and Agriculture Weekly Review 2026-12-26",
-      "url": "https://kimkj.com/en/economy-board/?mod=document&uid=26135",
-      "summary": "Kim Kyung-jin AI Institute称，12月24日布伦特原油结算于每桶90.80美元、周涨0.9%，WTI原油报80.93美元、周跌0.4%；黄金期货周跌0.77%至每盎司3631.10美元，连续第三周下跌。"
-    },
-    {
-      "published_at": "2026-12-25",
-      "source": "Haru Insights",
-      "title": "Daily Rates Pulse — December 25, 2026",
-      "url": "https://www.haruinsights.com/briefing/2026-12-25/daily-rates-pulse",
-      "summary": "Haru Insights称，假期清淡交易中10年期美债收益率维持在5.03%附近，美国11月核心PCE通胀同比涨3.4%，美联储政策利率区间为4.00%至4.25%，日本央行利率升至1.50%为31年高位。"
-    },
-    {
-      "published_at": "2026-12-25",
-      "source": "Tickers.live",
-      "title": "Forex Today: EUR/USD Steady at 1.0704 as Oil Moves",
-      "url": "https://tickers.live/blog/market-update-2026-12-25",
-      "summary": "Tickers.live称，12月25日国际金价报每盎司3636.99美元、跌0.37%，WTI原油报每桶80.63美元、跌0.81%，布伦特原油报90.59美元，欧元兑美元报1.0704。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-27 09:26"
+    "updated_at": "2026-12-27 11:25"
   }
 }
