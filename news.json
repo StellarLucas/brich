@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-27",
+      "source": "The Business Times",
+      "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "summary": "The Business Times称，美联储周三将公布12月会议纪要，该次会议一致投票加息并暗示新年可能进一步加息，华尔街预期2027年1月再加息；美国通胀仍高于3%，距2%目标仍有距离。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "SBS News",
+      "title": "Bank of Korea Says It Will Weigh Inflation, Growth and Financial Stability in Setting Next Year's Interest Rate",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911242",
+      "summary": "SBS称，韩国央行12月27日发布2027年货币与信贷政策方向，预计明年通胀将较长时间高于目标、经济增长保持稳健，基准利率将综合考虑通胀、增长与金融稳定决定。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "The Daily Consensus",
+      "title": "Santa Claus Rally Hopes Clash with Chip Export Fears as Markets Rally on Trade Truce",
+      "url": "https://thedailyconsensus.us/article/santa-claus-rally-hopes-clash-with-chip-export-fears-as-markets-rally-on-trade-truce",
+      "summary": "The Daily Consensus称，截至12月27日的假期缩短交易周道指涨1.95%、标普500涨1.78%、纳斯达克涨1.2%；美国11月PCE同比涨3.8%、核心PCE涨3.4%创三年新高，三季度实际GDP年化增长4.3%。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "Seeer AI",
+      "title": "PCE Shock and Trade Truce Extension Define a Holiday Week With Lasting Consequences",
+      "url": "https://www.seeerai.com/daily/2026-12-27/",
+      "summary": "Seeer AI称，标普500本周收于7430.93点、纳斯达克收于25187.15点；11月核心PCE同比涨3.4%、整体PCE涨3.8%，中美贸易休战延长六个月至2027年7月10日。"
+    },
+    {
+      "published_at": "2026-12-27",
       "source": "Reuters",
       "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
       "url": "https://www.reuters.com/world/middle-east/most-gulf-markets-fall-tanker-attacks-saudi-houthi-hostilities-iran-risks-weigh-2026-12-27/",
@@ -111,38 +139,10 @@
       "title": "Dec 27 Market Outlook: Gold Parked at $3,637 Into Final Week as Bitcoin Slips Below $50,000",
       "url": "https://mqlfix.top/news/market-outlook-2026-12-27",
       "summary": "MQLFix称，周日休市使现货金停在每盎司约3637美元、周跌约0.6%至0.8%连续第三周下跌，比特币周六收于49276美元附近、跌破50000美元。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "CALWIRE",
-      "title": "CALWIRE Stock Market Close Roundup (Saturday, December 26, 2026)",
-      "url": "https://calwire.org/article-calwire-stock-market-close-roundup-saturday-december-26-2026.html",
-      "summary": "CALWIRE称，道指收于50539.15点涨0.86%、标普500收于7430.93点涨0.71%、纳斯达克收于25187.15点涨0.63%。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "AnalystMarkets",
-      "title": "Daily Market Report — December 27, 2026",
-      "url": "https://www.analystmarkets.com/reports/daily/2026-12-27/",
-      "summary": "AnalystMarkets称，12月27日市场休市，上一交易日标普500 ETF涨0.79%至740.23，黄金报每盎司3646.70美元，原油跌0.37%至每桶80.63美元，比特币跌1.36%至49276美元。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "Pitwire",
-      "title": "Update: Gold, silver gain as dollar eases; trade truce lifts sentiment",
-      "url": "https://www.pitwire.io/news/clusters/59206348-9e6e-456f-a0d4-57d3ab90af5d",
-      "summary": "Pitwire称，平安夜交易中现货金涨0.49%至每盎司3642.60美元、白银涨1.33%至42.540美元，美元指数约106.30；道指收于50539.15点、标普500收于7430.93点、纳斯达克收于25187.15点。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "GoldDollarDaily",
-      "title": "Gold Price Today Sunday: Thursday Close, Monday Levels",
-      "url": "https://www.golddollardaily.com/2026/12/gold-price-today-sunday-thursday-close-monday-levels.html",
-      "summary": "GoldDollarDaily称，周日金价沿用周四收盘每盎司3636.10美元、涨0.31%，白银收于42.50美元；布伦特原油周四结算涨0.17%至每桶90.80美元，WTI原油跌0.44%至80.93美元，美元指数收于106.06。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-27 21:26"
+    "updated_at": "2026-12-27 23:26"
   }
 }
