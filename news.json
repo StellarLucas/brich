@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "published_at": "2026-12-27",
+      "source": "Reuters",
+      "title": "China's industrial profits rise 14.8% in January-November",
+      "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/",
+      "summary": "Reuters称，官方数据周日显示，中国工业企业2026年1至11月利润同比增长14.8%，此前1至10月增幅为16%。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "Reuters",
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+      "summary": "Reuters称，黑客利用AI入侵中国50多家第三方支付企业的结算账户，其中一家损失数百万元人民币，金融监管机构周五已发出警告。"
+    },
+    {
+      "published_at": "2026-12-26",
+      "source": "Rube Finance",
+      "title": "Brent Holds at $90.80 and Gold at $3,636.39 as Tanker Report Keeps Risk Premium Alive",
+      "url": "https://rubefinance.com/news/brent-9080-gold-3637-december-26-2026-tanker-risk/",
+      "summary": "Rube Finance称，12月24日布伦特原油结算于每桶90.80美元、WTI原油收于80.93美元，黄金周收于每盎司3636.39美元、周跌0.59%，波斯湾油轮报告使假期风险溢价未消。"
+    },
+    {
       "published_at": "2026-12-24",
       "source": "TheStreet",
       "title": "Fed gets another warning as inflation reaches a 3-year high",
@@ -118,31 +139,10 @@
       "title": "Weekly market update: US-China truce extended to July 2027, chip export bill passes 331 to 0, inflation at a three-year high, mortgages back at 7.21%",
       "url": "https://www.moneysimplified.uk/p/truce-the-us-and-china-buy-six-more-months-congress-votes-331-to-0-on-chip-exports-and-inflation-cli",
       "summary": "Money Simplified称，截至12月24日收盘标普500周涨1.8%至7430.93点，布伦特原油报每桶90.80美元、黄金报每盎司3639美元，10年期美债收益率收于5.03%，美国30年期抵押贷款利率升至7.21%。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "The Diaspora News",
-      "title": "Markets Close the Christmas Week Higher: Bitcoin Back Above $50,000, a Chip Bill Advances and the US-China Truce Is Extended",
-      "url": "https://www.thediasporanews.com/news/markets-christmas-week-bitcoin-50000-chip-bill-truce-extension/",
-      "summary": "The Diaspora News称，圣诞周标普500涨1.78%至7430.93点、道指涨1.95%至50539.15点、纳斯达克涨1.2%至25187.15点；美国11月PCE通胀同比涨3.8%、核心PCE涨3.4%，10年期美债收益率约5.04%。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "Report.az",
-      "title": "Key indicators of world commodity, stock, and currency markets (26.12.2026)",
-      "url": "https://report.az/en/finance/key-indicators-of-world-commodity-stock-and-currency-markets-26-12-2026",
-      "summary": "Report.az称，12月26日布伦特原油报每桶90.80美元、WTI原油报80.93美元、黄金报每盎司3646.70美元。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "iEconomy",
-      "title": "Gold and silver edge higher as oil slips on the day",
-      "url": "https://www.ieconomy.io/en/gold-and-oil-today-2026-12-26",
-      "summary": "iEconomy称，12月26日现货金涨0.31%至每盎司3636.59美元、白银涨1.28%至42.61美元，布伦特原油跌0.26%至每桶88.22美元、WTI原油跌0.44%至80.93美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-27 15:26"
+    "updated_at": "2026-12-27 17:26"
   }
 }
