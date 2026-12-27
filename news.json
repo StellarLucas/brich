@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-27",
+      "source": "Business Day",
+      "title": "Wall Street Week Ahead | Fed minutes to close out volatile year for US stocks",
+      "url": "https://www.businessday.co.za/markets/2026-12-27-wall-street-week-ahead-fed-minutes-to-close-out-volatile-year-for-us-stocks/",
+      "summary": "Business Day称，投资者将在假期缩短的一周审视美联储周三公布的12月8日至9日会议纪要，以寻找2027年进一步加息的信号；市场已计入2027年至少两次25个基点加息，包括1月下旬一次。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "CrisisWatch",
+      "title": "Tanker Explosions Reported in Strait of Hormuz",
+      "url": "https://www.crisiswatch.ca/brief/2026-12-27",
+      "summary": "CrisisWatch称，12月27日有两艘油轮在霍尔木兹海峡发生爆炸的报告，伊朗媒体称其触雷但尚无独立证实；布伦特原油报每桶87.94美元、WTI原油80.63美元，黄金涨0.1%至每盎司3651.50美元。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "KenMacro",
+      "title": "Strait of Hormuz Mines: Why Oil Is Still Near $90",
+      "url": "https://kenmacro.com/strait-of-hormuz-mines-iran-oil-price-december-2026/",
+      "summary": "KenMacro称，伊朗称两天内14艘船在霍尔木兹触雷，但布伦特原油平安夜仍结算于每桶90.80美元、周涨约0.9%；Kpler统计截至12月22日一周经霍尔木兹油运平均每日1190万桶，约为战前70%。"
+    },
+    {
+      "published_at": "2026-12-27",
+      "source": "MarketIntelLabs",
+      "title": "CME FedWatch January Hike Odds at 85%: Week in Review",
+      "url": "https://marketintellabs.com/research/wall-street-week-in-review-sticky-inflation-and-rising-january-hike-odds-set-up-a",
+      "summary": "MarketIntelLabs称，美国10年期国债收益率周四收于5.03%、连续第三个收盘高于5%，11月核心PCE同比涨3.4%为2026年最高月度读数，CME FedWatch显示1月加息25个基点概率约85%。"
+    },
+    {
+      "published_at": "2026-12-27",
       "source": "Short Stop Media",
       "title": "Market News — December 27, 2026",
       "url": "https://www.shortstopmedia.com/market-news-december-27-2026/",
@@ -111,38 +139,10 @@
       "title": "China's industrial profits rise 14.8% in January-November",
       "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/",
       "summary": "Reuters称，官方数据周日显示，中国工业企业2026年1至11月利润同比增长14.8%，此前1至10月增幅为16%。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "Reuters",
-      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-      "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
-      "summary": "Reuters称，黑客利用AI入侵中国50多家第三方支付企业的结算账户，其中一家损失数百万元人民币，金融监管机构周五已发出警告。"
-    },
-    {
-      "published_at": "2026-12-26",
-      "source": "Rube Finance",
-      "title": "Brent Holds at $90.80 and Gold at $3,636.39 as Tanker Report Keeps Risk Premium Alive",
-      "url": "https://rubefinance.com/news/brent-9080-gold-3637-december-26-2026-tanker-risk/",
-      "summary": "Rube Finance称，12月24日布伦特原油结算于每桶90.80美元、WTI原油收于80.93美元，黄金周收于每盎司3636.39美元、周跌0.59%，波斯湾油轮报告使假期风险溢价未消。"
-    },
-    {
-      "published_at": "2026-12-24",
-      "source": "TheStreet",
-      "title": "Fed gets another warning as inflation reaches a 3-year high",
-      "url": "https://www.thestreet.com/fed/federal-reserve-warning-inflation-3-year-high",
-      "summary": "TheStreet称，美国11月PCE价格指数同比涨3.8%、核心PCE涨3.4%创三年新高，12月23日公布的数据显示通胀已连续近六年高于美联储2%目标。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "GoldDollarDaily",
-      "title": "Oil Price Today Sunday: Brent Thursday Close, Monday Watch",
-      "url": "https://www.golddollardaily.com/2026/12/oil-price-today-sunday-brent-thursday-close-monday-watch.html",
-      "summary": "GoldDollarDaily称，周日油价沿用周四结算价，布伦特原油涨0.17%至每桶90.80美元、WTI原油跌0.44%至80.93美元，能源期货将于周日晚间美国时间重开。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-28 01:26"
+    "updated_at": "2026-12-28 03:26"
   }
 }
