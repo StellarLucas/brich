@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-28",
+      "source": "CNBC TV18",
+      "title": "US stock futures see modest losses to start final week of 2026 - Watch out for this important trigger",
+      "url": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-key-wall-street-triggers-this-week-trump-cuba-fomc-minutes-tech-ai-chip-curbs-law-china-iran-20061168.htm",
+      "summary": "CNBC TV18称，美股期货在2026年最后四个交易日开局小幅走低，道指期货跌70至80点、标普500期货跌10至20点、纳斯达克100期货跌100至150点；本周最重要触发因素是周三公布的美联储12月会议纪要，美股1月1日休市。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-28/",
+      "summary": "Reuters称，投资者将在假期缩短的一周审视美联储12月8日至9日会议纪要，以寻找2027年进一步加息信号；标普500过去一周反弹7%、全年有望涨近8%，但仍较10月6日历史高点低逾5%，市场已计入2027年至少两次25个基点加息。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Euro set for worst year since 2015; yen on intervention watch",
+      "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/",
+      "summary": "Reuters称，欧元周一涨0.2%至1.0705美元，但全年对美元仍料跌8.9%、为2015年以来最差年份；美元指数报106.13、全年涨近8%，日元报161.955附近、接近今年曾触发官方干预的162关口，市场计入美联储1月加息25个基点概率85%。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "ET Now",
+      "title": "Trump calls US Fed America's biggest enemy, demands lowest interest rate",
+      "url": "https://www.etnownews.com/news/donald-trump-us-federal-reserve-biggest-enemy-lowest-interest-rate-article-156731604/amp",
+      "summary": "ET Now称，特朗普在社交媒体上称美联储是美国“最大、最危险的敌人”，指责其以高利率侵蚀美国财富并要求美国保持全球最低利率；美联储12月9日一致加息25个基点至4.00%至4.25%，最新预测暗示2027年至少再加息50个基点。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Indian shares likely to open higher on steady oil",
+      "url": "https://www.reuters.com/world/india/indian-shares-likely-open-higher-steady-oil-2026-12-28/",
+      "summary": "Reuters称，印度股市在经历两个月来最差一周后料高开，中东紧张缓和降低油供中断担忧，布伦特原油自上周四以来守在每桶约90美元；GIFT Nifty期货报25410.5点，预示Nifty 50高开，该指数上周四收于25280.4点。"
+    },
+    {
+      "published_at": "2026-12-28",
       "source": "Reuters",
       "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
@@ -104,45 +139,10 @@
       "title": "FOMC Minutes December 2026: What to Watch on 30 December",
       "url": "https://kenmacro.com/fomc-minutes-december-2026-preview-gold-dollar/",
       "summary": "KenMacro称，美联储将于12月30日纽约时间14时公布12月8日至9日会议纪要，该次会议以12比0加息25个基点至4.00%至4.25%，点阵图将2027年末利率中值上调至4.6%，CME FedWatch显示1月27日再加息概率约86.1%。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "Business Chronicle",
-      "title": "Brent Closes at $90.80 as Gold Recovers Ahead of Christmas",
-      "url": "https://www.businesschronicleng.com/news/brent-closes-at-9080-as-gold-recovers-ahead-of-christmas-vrQQr",
-      "summary": "Business Chronicle称，截至12月24日的交易周布伦特原油结算于每桶90.80美元、WTI原油80.93美元，现货黄金周四涨约0.8%至每盎司3654美元附近；布伦特原油2026年全年有望涨约48%。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "Business Day",
-      "title": "Wall Street Week Ahead | Fed minutes to close out volatile year for US stocks",
-      "url": "https://www.businessday.co.za/markets/2026-12-27-wall-street-week-ahead-fed-minutes-to-close-out-volatile-year-for-us-stocks/",
-      "summary": "Business Day称，投资者将在假期缩短的一周审视美联储周三公布的12月8日至9日会议纪要，以寻找2027年进一步加息的信号；市场已计入2027年至少两次25个基点加息，包括1月下旬一次。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "CrisisWatch",
-      "title": "Tanker Explosions Reported in Strait of Hormuz",
-      "url": "https://www.crisiswatch.ca/brief/2026-12-27",
-      "summary": "CrisisWatch称，12月27日有两艘油轮在霍尔木兹海峡发生爆炸的报告，伊朗媒体称其触雷但尚无独立证实；布伦特原油报每桶87.94美元、WTI原油80.63美元，黄金涨0.1%至每盎司3651.50美元。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "KenMacro",
-      "title": "Strait of Hormuz Mines: Why Oil Is Still Near $90",
-      "url": "https://kenmacro.com/strait-of-hormuz-mines-iran-oil-price-december-2026/",
-      "summary": "KenMacro称，伊朗称两天内14艘船在霍尔木兹触雷，但布伦特原油平安夜仍结算于每桶90.80美元、周涨约0.9%；Kpler统计截至12月22日一周经霍尔木兹油运平均每日1190万桶，约为战前70%。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "MarketIntelLabs",
-      "title": "CME FedWatch January Hike Odds at 85%: Week in Review",
-      "url": "https://marketintellabs.com/research/wall-street-week-in-review-sticky-inflation-and-rising-january-hike-odds-set-up-a",
-      "summary": "MarketIntelLabs称，美国10年期国债收益率周四收于5.03%、连续第三个收盘高于5%，11月核心PCE同比涨3.4%为2026年最高月度读数，CME FedWatch显示1月加息25个基点概率约85%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-28 09:26"
+    "updated_at": "2026-12-28 11:26"
   }
 }
