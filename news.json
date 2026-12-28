@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-28",
+      "source": "Wall Street Journal",
+      "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
+      "url": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0",
+      "summary": "WSJ称，周一亚洲股市因美国对华芯片出口限制担忧再起而下跌，香港恒生指数跌1.0%、上证综指跌0.1%、韩国Kospi跌1.6%、日本日经指数跌0.4%。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "CoinEdition",
+      "title": "Asia Market Recap: China’s Industrial Profits Climb 14.8%",
+      "url": "https://coinedition.com/asia-market-recap-chinas-industrial-profits-climb-14-8/",
+      "summary": "CoinEdition称，中国工业利润增长14.8%，但亚洲股市周一普遍走低，日经225跌0.35%至60035.98点、恒生指数跌1.04%至22462.31点、韩国Kospi跌1.36%。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Business Today",
+      "title": "Gold, silver prices slide again: Rising crude, rate hike fears weigh on bullion; expert weighs in",
+      "url": "https://www.businesstoday.in/markets/story/gold-silver-prices-slide-again-rising-crude-rate-hike-fears-weigh-on-bullion-expert-weighs-in-575863-2026-12-28",
+      "summary": "Business Today称，国际金价期货跌1.15%至每盎司3604.77美元、白银期货跌1.93%至41.93美元，油价上涨与美联储加息担忧共同压制贵金属。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Thailand approves $400 million in new investment by Delta Electronics",
+      "url": "https://www.reuters.com/world/asia-pacific/thailand-approves-400-million-new-investment-by-delta-electronics-2026-12-28/",
+      "summary": "Reuters称，泰国周一批准台达电子136亿泰铢（约4亿美元）新投资，用于扩充其在泰制造业务。"
+    },
+    {
+      "published_at": "2026-12-28",
       "source": "Reuters",
       "title": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
       "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
@@ -111,38 +139,10 @@
       "title": "Week Ahead, Dec 28, 2026–Jan 1, 2027: Fed Minutes and $183B in Notes",
       "url": "https://houndcreekresearch.com/desk/read/week-ahead-2026-12-28",
       "summary": "HoundCreek Research称，2026年最后四个交易日无标普500成分股财报，周三美东时间14时公布的美联储12月会议纪要与1830亿美元国债拍卖为主要事件；交易员此前计入1月26日至27日会议再加息25个基点概率约85%。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "Bloomberg via Swissinfo",
-      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/asian-stocks-set-for-cautious-start,-bitcoin-gains:-markets-wrap/92602665",
-      "summary": "Bloomberg称，亚洲股市在假期缩短的一周开局料谨慎，投资者仍担忧美国收紧对华芯片出口限制的影响，比特币周日涨向50000美元；MSCI亚洲基准指数将录得连续第四个月下跌，为2022年初以来最长连跌。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "Gold Dollar Daily",
-      "title": "Oil Price Today: Iran Claims 4 Tankers Hit Hormuz Mines Sunday",
-      "url": "https://www.golddollardaily.com/2026/12/blog-post_48.html",
-      "summary": "Gold Dollar Daily称，伊朗称周日有四艘油轮在霍尔木兹海峡附近触雷爆炸起火，伊朗海军副司令称逾112艘船只曾在海峡以东受水雷损坏；原油与黄金期货圣诞周末休市，周一重开时布伦特上周四结算价为每桶90.80美元。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "TerraWorldNews",
-      "title": "Oil heads into year-end with Brent up nearly 50%, new tanker reports from Hormuz",
-      "url": "https://terraworldnews.com/en/news/2026/12/27/energie-oel-hormus-jahresbilanz-2026-12-27",
-      "summary": "TerraWorldNews援引Reuters称，布伦特原油平安夜涨15美分至每桶90.80美元、WTI跌36美分至80.93美元，全年布伦特有望涨约48%、WTI涨约40%；周末伊朗再报霍尔木兹附近油轮起火，市场周日晚间才恢复交易。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "BelajarGold",
-      "title": "Gold (XAU/USD) Pre-Open 27 Dec 2026: Monday Gap Risk, Hormuz & FOMC Minutes",
-      "url": "https://belajargold.com/en/outlook-emas-xauusd-27-desember-2026-eskalasi-selat-hormuz-risiko-gap-senin-fomc-minutes",
-      "summary": "BelajarGold称，现货黄金圣诞假期后将于12月28日亚洲早盘从每盎司3636至3640美元附近重开，12月25至26日霍尔木兹局势升温抬高原油与黄金周一跳空风险，市场随后聚焦12月30日美联储会议纪要。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-28 13:26"
+    "updated_at": "2026-12-28 15:26"
   }
 }
