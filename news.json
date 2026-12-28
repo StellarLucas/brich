@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
+      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "summary": "Reuters称，周一美股期货下跌，美国打击古巴引发地缘紧张、针对中国的芯片限制临近；美东时间05:22道指期货跌141点或0.28%、标普500期货跌0.45%、纳斯达克100期货跌0.91%，英伟达盘前跌2.7%、英特尔跌2.8%、美光跌3.4%、Alphabet跌1.6%。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Wall Street Journal",
+      "title": "Stocks to Watch: Nvidia, Strategy, Carnival",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026/card/stocks-to-watch-nvidia-strategy-carnival-s6abES05BE7cW7Y8MzbL",
+      "summary": "WSJ称，英伟达盘前跌2%，特朗普表示不会否决收紧对华芯片出口管制的两党法案，超微电脑跌6%；SK海力士跌逾3%，Strategy因比特币一度跌破48000美元盘前跌逾4%，嘉年华邮轮在美国宣布打击古巴后盘后跌逾4%。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "US equity funds record their largest weekly inflow in five weeks",
+      "url": "https://www.reuters.com/business/us-equity-funds-record-their-largest-weekly-inflow-five-weeks-2026-12-28/",
+      "summary": "Reuters援引LSEG Lipper数据称，截至12月23日的一周美股基金净流入344.5亿美元，为11月18日以来最大单周净买入；标普500自12月16日八个月低点6885.91以来涨约7.9%，大盘股基金流入561.9亿美元，科技行业基金则流出59.8亿美元。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "European shares muted as energy gains offset tech losses",
+      "url": "https://www.reuters.com/markets/europe/european-shares-muted-energy-gains-offset-tech-losses-2026-12-28/",
+      "summary": "Reuters称，周一欧洲股市基本持平，能源股领涨抵消科技股下跌；泛欧STOXX 600指数格林尼治时间08:19涨0.09%至659.18点，能源股涨0.4%、科技股跌0.6%，ASML跌1.7%为STOXX最大跌幅股，意大利Prysmian将以2.25亿欧元企业价值收购TKH集团光纤业务。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Gold slips as firm dollar, Fed rate-hike bets weigh",
+      "url": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/",
+      "summary": "Reuters称，周一金价跌1%，美国通胀持续强化美联储明年进一步加息预期；现货黄金格林尼治时间02:33跌1%至每盎司3602.04美元，美国2月黄金期货跌0.9%至3614.90美元，现货白银跌1.2%至41.92美元，交易员预计美联储1月加息概率为85%。"
+    },
+    {
+      "published_at": "2026-12-28",
       "source": "Bloomberg",
       "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/dollar-gains%2c-equity-futures-fall-as-us-hits-cuba%3a-markets-wrap/92602665",
@@ -104,45 +139,10 @@
       "title": "US stock futures see modest losses to start final week of 2026 - Watch out for this important trigger",
       "url": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-key-wall-street-triggers-this-week-trump-cuba-fomc-minutes-tech-ai-chip-curbs-law-china-iran-20061168.htm",
       "summary": "CNBC TV18称，美股期货在2026年最后四个交易日开局小幅走低，道指期货跌70至80点、标普500期货跌10至20点、纳斯达克100期货跌100至150点；本周最重要触发因素是周三公布的美联储12月会议纪要，美股1月1日休市。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-28/",
-      "summary": "Reuters称，投资者将在假期缩短的一周审视美联储12月8日至9日会议纪要，以寻找2027年进一步加息信号；标普500过去一周反弹7%、全年有望涨近8%，但仍较10月6日历史高点低逾5%，市场已计入2027年至少两次25个基点加息。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Euro set for worst year since 2015; yen on intervention watch",
-      "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/",
-      "summary": "Reuters称，欧元周一涨0.2%至1.0705美元，但全年对美元仍料跌8.9%、为2015年以来最差年份；美元指数报106.13、全年涨近8%，日元报161.955附近、接近今年曾触发官方干预的162关口，市场计入美联储1月加息25个基点概率85%。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "ET Now",
-      "title": "Trump calls US Fed America's biggest enemy, demands lowest interest rate",
-      "url": "https://www.etnownews.com/news/donald-trump-us-federal-reserve-biggest-enemy-lowest-interest-rate-article-156731604/amp",
-      "summary": "ET Now称，特朗普在社交媒体上称美联储是美国“最大、最危险的敌人”，指责其以高利率侵蚀美国财富并要求美国保持全球最低利率；美联储12月9日一致加息25个基点至4.00%至4.25%，最新预测暗示2027年至少再加息50个基点。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Indian shares likely to open higher on steady oil",
-      "url": "https://www.reuters.com/world/india/indian-shares-likely-open-higher-steady-oil-2026-12-28/",
-      "summary": "Reuters称，印度股市在经历两个月来最差一周后料高开，中东紧张缓和降低油供中断担忧，布伦特原油自上周四以来守在每桶约90美元；GIFT Nifty期货报25410.5点，预示Nifty 50高开，该指数上周四收于25280.4点。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
-      "summary": "Reuters称，周一亚洲股市谨慎，韩国KOSPI早盘跌逾1%、日经225跌0.1%、MSCI亚太指数跌0.1%，纳指期货跌0.56%、标普500期货跌0.3%；美元指数报106.11，日元报161.98，市场聚焦周三美联储会议纪要。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-28 19:25"
+    "updated_at": "2026-12-28 21:26"
   }
 }
