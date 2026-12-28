@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-28",
+      "source": "Wall Street Journal",
+      "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
+      "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180",
+      "summary": "WSJ称，美东时间09:10美元升至106.37，投资者在美国打击哈瓦那军事设施与海军造船厂后寻求避险；美国10年期国债收益率升至5.017%、2年期收益率约4.849%，当日稍晚还将拍卖2年期与5年期国债。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Investopedia",
+      "title": "Stock Market Today: Major Indexes Fall After U.S. Launches Strikes Against Cuba; Nvidia Leads Chip Stocks Lower",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12282026-12423672",
+      "summary": "Investopedia称，周一美股主要指数下跌，纳斯达克综合指数一度跌0.8%、道指跌0.3%、标普500跌0.5%；英伟达、AMD与美光均跌约2%，特斯拉跌3%领跌大型科技股。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Investor risk aversion flares after US attacks on Cuba",
+      "url": "https://www.reuters.com/world/americas/investor-risk-aversion-flares-after-us-attacks-cuba-2026-12-28/",
+      "summary": "Reuters称，美国打击古巴哈瓦那军事与武器设施为金融市场增添地缘风险，全球股市此前已因AI交易担忧承压；有分析人士认为，古巴局势变化的宏观影响除古巴自身经济外可能仍然有限。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Three factors shaping money markets in 2027: Deborah Cunningham",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/three-factors-shaping-money-markets-2027-deborah-cunningham-2026-12-28/",
+      "summary": "Reuters评论称，货币市场2027年仍将现金充裕，期货市场预计美联储在当前4%的联邦基金目标区间下限基础上、到4月再加息两到三次25个基点；作者预计美联储大部分紧缩将发生在2027年上半年。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "US stock bull market under pressure as 2027 kicks off",
+      "url": "https://www.reuters.com/business/finance/us-stock-bull-market-under-pressure-2027-kicks-off-2026-12-28/",
+      "summary": "Reuters称，标普500在2026年仅剩几个交易日时全年涨约8%、自2022年10月牛市开始以来涨逾100%，但AI交易不确定性、利率上升与企业利润增速放缓将挑战2027年表现；该指数远期市盈率已从年初约22倍降至17.3倍。"
+    },
+    {
+      "published_at": "2026-12-28",
       "source": "Reuters",
       "title": "Oil stocks in US strategic petroleum reserve fall to lowest level on record",
       "url": "https://www.reuters.com/business/energy/oil-stocks-us-strategic-petroleum-reserve-fall-lowest-level-record-2026-12-28/",
@@ -104,45 +139,10 @@
       "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
       "url": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0",
       "summary": "WSJ称，周一亚洲股市因美国对华芯片出口限制担忧再起而下跌，香港恒生指数跌1.0%、上证综指跌0.1%、韩国Kospi跌1.6%、日本日经指数跌0.4%。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "CoinEdition",
-      "title": "Asia Market Recap: China’s Industrial Profits Climb 14.8%",
-      "url": "https://coinedition.com/asia-market-recap-chinas-industrial-profits-climb-14-8/",
-      "summary": "CoinEdition称，中国工业利润增长14.8%，但亚洲股市周一普遍走低，日经225跌0.35%至60035.98点、恒生指数跌1.04%至22462.31点、韩国Kospi跌1.36%。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Business Today",
-      "title": "Gold, silver prices slide again: Rising crude, rate hike fears weigh on bullion; expert weighs in",
-      "url": "https://www.businesstoday.in/markets/story/gold-silver-prices-slide-again-rising-crude-rate-hike-fears-weigh-on-bullion-expert-weighs-in-575863-2026-12-28",
-      "summary": "Business Today称，国际金价期货跌1.15%至每盎司3604.77美元、白银期货跌1.93%至41.93美元，油价上涨与美联储加息担忧共同压制贵金属。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Thailand approves $400 million in new investment by Delta Electronics",
-      "url": "https://www.reuters.com/world/asia-pacific/thailand-approves-400-million-new-investment-by-delta-electronics-2026-12-28/",
-      "summary": "Reuters称，泰国周一批准台达电子136亿泰铢（约4亿美元）新投资，用于扩充其在泰制造业务。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
-      "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
-      "summary": "Reuters称，周一油价下跌，美国推动与伊朗直接对话降低了中东紧张局势；布伦特原油期货跌55美分或0.61%至每桶90.25美元，WTI原油期货跌50美分或0.62%至每桶80.43美元。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "GoldLens",
-      "title": "Gold Eases Toward Key Support as Robust Yields and Dollar Counter Geopolitical Friction",
-      "url": "https://goldlens.us/en/article/gold-eases-toward-key-support-as-robust-yields-and-dollar-counter-geop-2026-12-28",
-      "summary": "GoldLens称，黄金跌破每盎司3610美元、跌1.17%至3604.20美元，美元指数涨0.23%至106.30，美国10年期国债收益率报5.028%，布伦特原油跌2.94%至每桶88.13美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-28 23:26"
+    "updated_at": "2026-12-29 01:26"
   }
 }
