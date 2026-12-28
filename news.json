@@ -3,6 +3,48 @@
     {
       "published_at": "2026-12-28",
       "source": "Wall Street Journal",
+      "title": "U.S. Stocks Decline Slightly After Cuba Strike",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a",
+      "summary": "WSJ称，周一美股小幅收低，道指跌57.23点或0.11%至50481.92点、标普500跌11.96点或0.16%至7418.97点、纳斯达克综合指数跌96.52点或0.38%至25090.63点；芯片出口管制趋严对戴尔、超微电脑和美光构成压力，新加坡当局另对涉嫌走私英伟达芯片的Megaspeed提出刑事指控。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Associated Press",
+      "title": "US stocks lower following US strikes on Cuba, pullback in big tech stocks",
+      "url": "https://www.wvirtv.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/",
+      "summary": "AP称，周一美股回吐近期涨幅，标普500跌0.2%、道指跌0.1%、纳斯达克综合指数跌0.4%且盘中曾跌1.2%；大型科技与旅游股走低，10年期美债收益率降至5.03%，布伦特原油结算跌0.7%至每桶90.15美元，欧洲股市多数上涨。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Bloomberg",
+      "title": "Dollar Gains as US Announces Cuba Strike: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/dollar-gains-as-us-announces-cuba-strike:-markets-wrap/92602665",
+      "summary": "Bloomberg称，美国宣布打击古巴后美元走强、美股期货跌幅扩大，彭博美元即期指数一度涨0.3%，标普500期货跌0.6%、纳斯达克100期货跌1.2%；此前亚洲股市已因美国收紧对华芯片出口限制承压，MSCI亚太指数跌0.7%、韩国股市领跌约2%。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Wall Street Journal",
+      "title": "Oil Settles Lower With Little Impact From U.S. Strikes on Cuba",
+      "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff",
+      "summary": "WSJ称，周一油价结算走低，美国打击古巴军事设施除增添地缘风险外对油市影响有限，WTI原油跌1.3%至每桶79.89美元、布伦特原油跌0.7%至每桶90.15美元。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Morningstar",
+      "title": "U.S. 2-Year Treasury Auction Draws Slightly Weaker-Than-Expected Demand",
+      "url": "https://www.morningstar.com/news/dow-jones/202612283495/us-2-year-treasury-auction-draws-slightly-weaker-than-expected-demand",
+      "summary": "Morningstar援引道琼斯消息称，美国财政部周一以4.864%的高收益率售出690亿美元2年期国债，略高于拍卖时4.863%的发行前收益率；投标倍数为2.47，低于上次的2.65，含外国买家在内的间接投标者获配56%。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "TradingView",
+      "title": "European indexes gain modestly as year-end trading volumes thin",
+      "url": "https://www.tradingview.com/news/seekingalpha:3f5a0a01e094b:0-european-indexes-gain-modestly-as-year-end-trading-volumes-thin/",
+      "summary": "TradingView称，周一欧洲股市在年末清淡成交中温和上涨，伦敦市场休市，德国DAX指数涨0.30%实现六连涨并触及六周高点，法国CAC 40指数涨0.14%，泛欧Stoxx 600指数涨0.09%至659.2点。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Wall Street Journal",
       "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
       "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905",
       "summary": "WSJ称，周一美股收窄早盘跌幅，道指午间近乎持平、标普500跌幅较盘中最多0.7%收窄，纳斯达克跌幅更深；特朗普表示不会否决加强对华芯片出口限制的法案，新加坡当局对英伟达芯片走私案核心公司Megaspeed提出刑事指控，美亚芯片股下跌。"
@@ -97,52 +139,10 @@
       "title": "Investor risk aversion flares after US attacks on Cuba",
       "url": "https://www.reuters.com/world/americas/investor-risk-aversion-flares-after-us-attacks-cuba-2026-12-28/",
       "summary": "Reuters称，美国打击古巴哈瓦那军事与武器设施为金融市场增添地缘风险，全球股市此前已因AI交易担忧承压；有分析人士认为，古巴局势变化的宏观影响除古巴自身经济外可能仍然有限。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Three factors shaping money markets in 2027: Deborah Cunningham",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/three-factors-shaping-money-markets-2027-deborah-cunningham-2026-12-28/",
-      "summary": "Reuters评论称，货币市场2027年仍将现金充裕，期货市场预计美联储在当前4%的联邦基金目标区间下限基础上、到4月再加息两到三次25个基点；作者预计美联储大部分紧缩将发生在2027年上半年。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "US stock bull market under pressure as 2027 kicks off",
-      "url": "https://www.reuters.com/business/finance/us-stock-bull-market-under-pressure-2027-kicks-off-2026-12-28/",
-      "summary": "Reuters称，标普500在2026年仅剩几个交易日时全年涨约8%、自2022年10月牛市开始以来涨逾100%，但AI交易不确定性、利率上升与企业利润增速放缓将挑战2027年表现；该指数远期市盈率已从年初约22倍降至17.3倍。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Oil stocks in US strategic petroleum reserve fall to lowest level on record",
-      "url": "https://www.reuters.com/business/energy/oil-stocks-us-strategic-petroleum-reserve-fall-lowest-level-record-2026-12-28/",
-      "summary": "Reuters援引美国能源部数据称，上周美国战略石油储备原油库存减少约370万桶至2.557亿桶，为1982年有记录以来最低水平；近期释放是美国同意从该储备释放1.72亿桶协议的一部分。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
-      "summary": "Reuters称，周一全球股市走势犹豫，限制中国获取芯片的美国法案令投资者情绪脆弱；韩国Kospi早盘跌逾1%、日经指数跌0.1%、MSCI亚太指数跌0.1%，纳斯达克期货跌0.56%、标普500期货跌0.3%，本周焦点为周三公布的美联储会议纪要。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-28/",
-      "summary": "Reuters称，投资者将在假期缩短的交易周仔细研判美联储最新会议纪要以寻找利率路径信号；标普500过去一周反弹7%，但仍较10月6日历史高点低逾5%，2026年全年有望涨近8%，市场目前定价2027年至少再加息两次。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Euro set for worst year since 2015; yen on intervention watch",
-      "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/",
-      "summary": "Reuters称，欧元周一涨0.2%至1.0705美元，但今年对美元跌8.9%，势将创2015年以来最差年度表现；美元指数报106.13、2026年涨近8%为2022年以来最佳，日元报161.955兑1美元，交易员定价美联储1月加息概率为85%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-29 05:26"
+    "updated_at": "2026-12-29 07:27"
   }
 }
