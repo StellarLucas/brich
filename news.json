@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+      "summary": "Reuters称，周一亚洲股市谨慎，韩国KOSPI早盘跌逾1%、日经225跌0.1%、MSCI亚太指数跌0.1%，纳指期货跌0.56%、标普500期货跌0.3%；美元指数报106.11，日元报161.98，市场聚焦周三美联储会议纪要。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "The Business Times",
+      "title": "Oil edges lower with Hormuz flows and tanker attacks in focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-edges-lower-hormuz-flows-and-tanker-attacks-focus",
+      "summary": "The Business Times称，周一布伦特原油跌破每桶90美元、WTI原油在每桶80美元附近，周末伊朗再称油轮在霍尔木兹海峡触雷起火，英国海上贸易行动办公室称12月25日和27日均有船只在该水道受袭；伊朗外长称与华盛顿没有严肃谈判轨道。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "NDTV Profit",
+      "title": "Oil Prices Today: Brent Crude Falls Below $90, But Tanker Attacks Keep Middle East Supply Fears Alive",
+      "url": "https://www.ndtvprofit.com/markets/oil-prices-today-december-28-brent-crude-oil-falls-below-90-but-tanker-attacks-keep-middle-east-supply-fears-alive-wti-crude-commodity-prices-12519379/amp/1",
+      "summary": "NDTV Profit称，周一布伦特原油期货跌约1%至每桶89.90美元、跌破90美元关口，中东油轮袭击持续令供应风险居高不下，经霍尔木兹海峡的油运仍较冲突前低约30%。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Japan November factory output edges up 0.2% month-on-month",
+      "url": "https://www.reuters.com/markets/asia/japan-november-factory-output-edges-up-02-month-on-month-2026-12-28/",
+      "summary": "Reuters援引日本政府数据称，日本11月工厂产出环比仅增0.2%，低于市场预期的1.2%；受访制造商预计12月产出环比增2.4%、明年1月增13.6%。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Gold Dollar Daily",
+      "title": "Gold Price Today Monday: Reopen After Christmas, First Levels",
+      "url": "https://www.golddollardaily.com/2026/12/gold-price-today-monday-reopen-after-christmas.html",
+      "summary": "Gold Dollar Daily称，黄金圣诞假期后周一早盘重开报每盎司3623.70美元，较上周四收盘3636.10美元跌12.40美元；布伦特原油报每桶89.86美元、WTI原油80.10美元，均较上周四收盘跌约1%。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "HoundCreek Research",
+      "title": "Week Ahead, Dec 28, 2026–Jan 1, 2027: Fed Minutes and $183B in Notes",
+      "url": "https://houndcreekresearch.com/desk/read/week-ahead-2026-12-28",
+      "summary": "HoundCreek Research称，2026年最后四个交易日无标普500成分股财报，周三美东时间14时公布的美联储12月会议纪要与1830亿美元国债拍卖为主要事件；交易员此前计入1月26日至27日会议再加息25个基点概率约85%。"
+    },
+    {
       "published_at": "2026-12-27",
       "source": "Bloomberg via Swissinfo",
       "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
@@ -97,52 +139,10 @@
       "title": "CME FedWatch January Hike Odds at 85%: Week in Review",
       "url": "https://marketintellabs.com/research/wall-street-week-in-review-sticky-inflation-and-rising-january-hike-odds-set-up-a",
       "summary": "MarketIntelLabs称，美国10年期国债收益率周四收于5.03%、连续第三个收盘高于5%，11月核心PCE同比涨3.4%为2026年最高月度读数，CME FedWatch显示1月加息25个基点概率约85%。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "Short Stop Media",
-      "title": "Market News — December 27, 2026",
-      "url": "https://www.shortstopmedia.com/market-news-december-27-2026/",
-      "summary": "Short Stop Media称，标普500平安夜收于7430.93点创六周最高、道指收于50539.15点，海湾油轮袭击周末持续，布伦特原油上周四结算于每桶90.80美元、WTI原油80.93美元，油价周日晚间恢复交易。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "Gold Dollar Daily",
-      "title": "Oil Price Today: Houthis Say Saudi Strike Killed 11 in Taiz Sunday",
-      "url": "https://www.golddollardaily.com/2026/12/oil-price-today-houthis-say-saudi-strike-killed-11-taiz-sunday.html",
-      "summary": "Gold Dollar Daily援引Reuters称，胡塞武装旗下媒体周日称沙特对也门塔伊兹一处市场的袭击造成11人死亡、21人受伤，该说法尚未独立证实；原油与黄金期货圣诞周末休市，周日晚间美国东部时间恢复电子交易。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "AInvest",
-      "title": "Wall Street Week Ahead: The Fed Minutes, a Chip-Bill Deadline, and a Santa Rally That Waits for January",
-      "url": "https://www.ainvest.com/news/wall-street-week-ahead-the-fed-minutes-a-chip-bill-deadline-and-a-santa-rally-that-waits-for-january-2612/",
-      "summary": "AInvest称，美股2026年最后一周为12月28日至31日四个交易日，美联储12月8日至9日会议纪要将于周三公布，此前美联储已将基准利率上调25个基点至4.00%至4.25%，市场预期1月27日可能再加息。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "learn2.trade",
-      "title": "Strait of Hormuz Oil: Iran Mine Claims Raise Gap Risk",
-      "url": "https://learn2.trade/iran-tankers-mines-hormuz-oil-monday-open",
-      "summary": "learn2.trade称，伊朗称周日有四艘油轮在霍尔木兹海峡附近触雷，沙特基准指数周日跌0.66%至9765点；布伦特原油上周四结算于每桶90.80美元，周一重开为首个定价时点。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "The Business Times",
-      "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
-      "summary": "The Business Times称，美联储周三将公布12月会议纪要，该次会议一致投票加息并暗示新年可能进一步加息，华尔街预期2027年1月再加息；美国通胀仍高于3%，距2%目标仍有距离。"
-    },
-    {
-      "published_at": "2026-12-27",
-      "source": "SBS News",
-      "title": "Bank of Korea Says It Will Weigh Inflation, Growth and Financial Stability in Setting Next Year's Interest Rate",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911242",
-      "summary": "SBS称，韩国央行12月27日发布2027年货币与信贷政策方向，预计明年通胀将较长时间高于目标、经济增长保持稳健，基准利率将综合考虑通胀、增长与金融稳定决定。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-28 07:26"
+    "updated_at": "2026-12-28 09:26"
   }
 }
