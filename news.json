@@ -2,6 +2,20 @@
   "items": [
     {
       "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Global equity funds draw largest weekly inflow in five weeks",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-28/",
+      "summary": "Reuters援引LSEG Lipper数据称，截至12月23日的一周全球股票基金净流入543.9亿美元，为11月18日以来最大单周净买入；MSCI全球指数自12月16日八个月低点1017.9以来涨逾6%，美股基金流入344.5亿美元，全球债券基金则流出73.4亿美元、连续第七周流出。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Most Gulf bourses gain on US-Iran hopes as Saudi shares slip",
+      "url": "https://www.reuters.com/world/middle-east/most-gulf-bourses-gain-us-iran-hopes-saudi-shares-slip-2026-12-28/",
+      "summary": "Reuters称，周一海湾主要股市多数上涨，投资者权衡美国与伊朗对话前景；迪拜主要股指涨0.7%、阿布扎比指数涨0.2%、卡塔尔指数涨0.2%，沙特基准指数则跌0.1%。"
+    },
+    {
+      "published_at": "2026-12-28",
       "source": "Wall Street Journal",
       "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
       "url": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0",
@@ -125,24 +139,10 @@
       "title": "Japan November factory output edges up 0.2% month-on-month",
       "url": "https://www.reuters.com/markets/asia/japan-november-factory-output-edges-up-02-month-on-month-2026-12-28/",
       "summary": "Reuters援引日本政府数据称，日本11月工厂产出环比仅增0.2%，低于市场预期的1.2%；受访制造商预计12月产出环比增2.4%、明年1月增13.6%。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Gold Dollar Daily",
-      "title": "Gold Price Today Monday: Reopen After Christmas, First Levels",
-      "url": "https://www.golddollardaily.com/2026/12/gold-price-today-monday-reopen-after-christmas.html",
-      "summary": "Gold Dollar Daily称，黄金圣诞假期后周一早盘重开报每盎司3623.70美元，较上周四收盘3636.10美元跌12.40美元；布伦特原油报每桶89.86美元、WTI原油80.10美元，均较上周四收盘跌约1%。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "HoundCreek Research",
-      "title": "Week Ahead, Dec 28, 2026–Jan 1, 2027: Fed Minutes and $183B in Notes",
-      "url": "https://houndcreekresearch.com/desk/read/week-ahead-2026-12-28",
-      "summary": "HoundCreek Research称，2026年最后四个交易日无标普500成分股财报，周三美东时间14时公布的美联储12月会议纪要与1830亿美元国债拍卖为主要事件；交易员此前计入1月26日至27日会议再加息25个基点概率约85%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-28 15:26"
+    "updated_at": "2026-12-28 17:25"
   }
 }
