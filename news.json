@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-28",
+      "source": "MarketWatch",
+      "summary": "MarketWatch称，周一午盘美股跌幅明显收窄，道指跌51点或0.1%至50488点，此前盘中低点曾跌229.42点或0.5%；标普500跌0.4%、纳斯达克综合指数跌0.7%，早盘两者曾分别跌0.7%和1.2%。",
+      "title": "Stocks are declining but are well off earlier lows, with the Dow inching closer to positive territory",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-and-nasdaq-poised-for-weaker-start-in-last-trading-week-of-2027/card/stocks-are-declining-but-well-off-earlier-lows-with-the-dow-inching-closer-to-positive-territory-FxLeD38bGBtD1GSyItX6"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "MarketWatch",
+      "summary": "MarketWatch称，美国打击古巴后国债收益率基本持平，显示投资者避险需求有限；10年期国债收益率微跌0.1个基点至5.025%，30年期收益率微涨0.2个基点至5.436%。",
+      "title": "Treasury yields are little changed, as investors see little need to seek safety",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-and-nasdaq-poised-for-weaker-start-in-last-trading-week-of-2027/card/treasury-yields-are-little-changed-as-investors-see-little-need-to-seek-safety-bGpaf8u88GAJpehKuCEi"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "TradingView",
+      "summary": "TradingView称，美联储12月会议纪要将于周三美东时间14:00公布；美联储12月9日以12比0投票加息25个基点至4.00%—4.25%，官员对2027年底利率的中位预测为4.6%，市场定价1月再加息25个基点的概率约85%。",
+      "title": "Fed's December Minutes Land Wednesday With January Hike Pricing Near 85%",
+      "url": "https://www.tradingview.com/news/binance_news:dc418a538094b:0-fed-s-december-minutes-land-wednesday-with-january-hike-pricing-near-85/"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "CNBC TV18",
+      "summary": "CNBC TV18称，周一油价下跌，布伦特原油在亚洲早盘跌破每桶90美元至89.86美元，WTI原油在每桶80美元附近；特朗普表示将重点放在伊朗冲突的经济代价上，而油轮袭击仍在持续。",
+      "title": "Brent slips below $90; Oil falls as Trump focuses on economic pressure on Iran",
+      "url": "https://www.cnbctv18.com/market/commodities/crude-oil-prices-brent-wti-west-asia-trump-economic-pressure-iran-hormuz-tanker-attacks-20061174.htm"
+    },
+    {
+      "published_at": "2026-12-28",
       "source": "Wall Street Journal",
       "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
       "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180",
@@ -111,38 +139,10 @@
       "title": "World shares are mixed and US futures slip after US launches strikes on Cuba",
       "url": "https://isp.netscape.com/pf/story/0001/20261228/a810c9f2147ee8a8e9b1cfc45771f3fe",
       "summary": "AP称，美国宣布打击古巴无人机与导弹项目后，周一美股期货走低、油价上涨，标普500期货跌0.6%、道指期货跌0.3%；欧洲股市高开，德国DAX涨0.3%、法国CAC 40涨0.1%，日经225跌0.5%、韩国Kospi跌2.1%、恒生指数跌1.4%。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "News18",
-      "title": "US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions",
-      "url": "https://www.news18.com/business/markets/us-strikes-cuba-how-crude-oil-gold-sensex-rupee-bitcoin-reacted-to-fresh-geopolitical-tensions-10486034.html",
-      "summary": "News18称，特朗普12月28日宣布美军打击古巴哈瓦那军事设施与海军造船厂后，布伦特原油守在每桶90.81美元附近，黄金跌0.99%、白银跌1.81%、比特币跌2.75%，印度Sensex与Nifty当日收涨。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Global equity funds draw largest weekly inflow in five weeks",
-      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-28/",
-      "summary": "Reuters援引LSEG Lipper数据称，截至12月23日的一周全球股票基金净流入543.9亿美元，为11月18日以来最大单周净买入；MSCI全球指数自12月16日八个月低点1017.9以来涨逾6%，美股基金流入344.5亿美元，全球债券基金则流出73.4亿美元、连续第七周流出。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Most Gulf bourses gain on US-Iran hopes as Saudi shares slip",
-      "url": "https://www.reuters.com/world/middle-east/most-gulf-bourses-gain-us-iran-hopes-saudi-shares-slip-2026-12-28/",
-      "summary": "Reuters称，周一海湾主要股市多数上涨，投资者权衡美国与伊朗对话前景；迪拜主要股指涨0.7%、阿布扎比指数涨0.2%、卡塔尔指数涨0.2%，沙特基准指数则跌0.1%。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Wall Street Journal",
-      "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
-      "url": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0",
-      "summary": "WSJ称，周一亚洲股市因美国对华芯片出口限制担忧再起而下跌，香港恒生指数跌1.0%、上证综指跌0.1%、韩国Kospi跌1.6%、日本日经指数跌0.4%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-29 01:26"
+    "updated_at": "2026-12-29 03:29"
   }
 }
