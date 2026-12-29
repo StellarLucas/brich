@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
+      "title": "Asia shares gain on hopes Cuba tensions will be brief",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+      "summary": "Reuters称，周二亚洲股市小幅走高，因美国打击古巴未引发报复、市场希望事态受控；日经指数涨0.8%、韩国股市涨1.1%、MSCI除日本外亚太指数涨0.2%，标普500期货跌0.2%、纳斯达克期货持平，美元指数报106.37、美元兑日元报162.65。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "The Business Times",
+      "title": "Asian stocks set to advance as Cuba concerns fade",
+      "url": "https://www.businesstimes.com.sg/companies-markets/asian-stocks-set-advance-cuba-concerns-fade",
+      "summary": "The Business Times称，周二亚洲股市有望普遍上涨，日本、韩国和台湾股指期货开盘前均指向至少1%的涨幅；周一标普500在清淡成交中收跌0.2%、纳斯达克100跌0.3%，彭博美元即期指数盘中一度涨0.4%，日元一度跌至162.91兑1美元，黄金跌1.2%至每盎司3600美元下方。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
+      "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013982/world-stocks-under-pressure-dollar-gains-after-us-strike-on-cuba/story/",
+      "summary": "Reuters终版称，周一全球股市下跌，MSCI全球股指跌0.21%至1082.73点，道指跌0.11%至50481.92点、标普500跌0.16%至7418.97点、纳斯达克综合指数跌0.38%至25090.63点；美元指数涨0.26%至106.41，布伦特原油结算跌0.7%至每桶90.15美元，现货黄金跌1.4%。"
+    },
+    {
       "published_at": "2026-12-28",
       "source": "Wall Street Journal",
       "title": "U.S. Stocks Decline Slightly After Cuba Strike",
@@ -118,31 +139,10 @@
       "summary": "CNBC TV18称，周一油价下跌，布伦特原油在亚洲早盘跌破每桶90美元至89.86美元，WTI原油在每桶80美元附近；特朗普表示将重点放在伊朗冲突的经济代价上，而油轮袭击仍在持续。",
       "title": "Brent slips below $90; Oil falls as Trump focuses on economic pressure on Iran",
       "url": "https://www.cnbctv18.com/market/commodities/crude-oil-prices-brent-wti-west-asia-trump-economic-pressure-iran-hormuz-tanker-attacks-20061174.htm"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Wall Street Journal",
-      "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
-      "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180",
-      "summary": "WSJ称，美东时间09:10美元升至106.37，投资者在美国打击哈瓦那军事设施与海军造船厂后寻求避险；美国10年期国债收益率升至5.017%、2年期收益率约4.849%，当日稍晚还将拍卖2年期与5年期国债。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Investopedia",
-      "title": "Stock Market Today: Major Indexes Fall After U.S. Launches Strikes Against Cuba; Nvidia Leads Chip Stocks Lower",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12282026-12423672",
-      "summary": "Investopedia称，周一美股主要指数下跌，纳斯达克综合指数一度跌0.8%、道指跌0.3%、标普500跌0.5%；英伟达、AMD与美光均跌约2%，特斯拉跌3%领跌大型科技股。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "Investor risk aversion flares after US attacks on Cuba",
-      "url": "https://www.reuters.com/world/americas/investor-risk-aversion-flares-after-us-attacks-cuba-2026-12-28/",
-      "summary": "Reuters称，美国打击古巴哈瓦那军事与武器设施为金融市场增添地缘风险，全球股市此前已因AI交易担忧承压；有分析人士认为，古巴局势变化的宏观影响除古巴自身经济外可能仍然有限。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-29 07:27"
+    "updated_at": "2026-12-29 09:26"
   }
 }
