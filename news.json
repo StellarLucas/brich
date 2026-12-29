@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-29",
+      "source": "Bloomberg",
+      "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/s&p-500-sends-death-cross-signal-on-ai-selloff:-markets-wrap/92608019",
+      "summary": "Bloomberg称，周二清淡成交中标普500发出“死亡交叉”看跌技术信号，截至纽约时间14:50标普500跌0.4%、纳斯达克100跌0.7%、道指基本持平，10年期美债收益率升4个基点至5.06%，WTI原油跌1.3%至每桶78.87美元，现货黄金跌1.4%至每盎司3542.10美元，投资者等待美联储最新政策会议纪要。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Bloomberg",
+      "title": "S&P 500 Falls on Google Breach as Bond Yields Rise: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/s&p-500-falls-on-google-breach-as-bond-yields-rise:-markets-wrap/92608019",
+      "summary": "Bloomberg称，周二标普500在清淡成交中下跌，截至纽约时间12:27跌0.4%，纳斯达克100跌0.3%、道指跌0.1%，Alphabet因黑客入侵托管Google Gemini模型的云测试环境并窃取代码副本而领跌巨头股，10年期美债收益率升4个基点至5.06%，WTI原油跌0.8%至每桶79.27美元，现货黄金跌1%至每盎司3557.44美元。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
+      "title": "Wall St slips as AI jitters, rising yields curb risk appetite",
+      "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/1564753/",
+      "summary": "Reuters称，周二华尔街主要指数下跌，科技巨头领跌，AI交易担忧、美债收益率上升与美国对古巴军事打击共同压制风险偏好；截至美东时间11:45，道指跌0.12%至50419.30点，标普500跌0.27%至7398.94点，纳斯达克综合指数跌0.23%至25033.00点，Alphabet因Gemini AI模型代码副本被窃跌1.4%，10年期美债收益率升至5%以上、为12月4日以来最高。"
+    },
+    {
+      "published_at": "2026-12-29",
       "source": "Reuters",
       "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
       "url": "https://live.euronext.com/en/financial-news/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns",
@@ -118,31 +139,10 @@
       "title": "Energy stocks lift FTSE 100 as markets weigh US strikes",
       "url": "https://www.reuters.com/world/uk/energy-stocks-lift-ftse-100-markets-weigh-us-strikes-2026-12-29/",
       "summary": "Reuters称，周二伦敦富时100指数涨0.10%、富时250指数涨0.48%，能源股BP、Ithaca与Shell涨1.2%至3.2%并提供主要支撑，布伦特原油在海湾紧张下站上每桶90美元上方，富时100今年涨近10%、正走向连续第六年上涨。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Reuters",
-      "title": "TSX futures slip as investors weigh Cuba tensions",
-      "url": "https://www.reuters.com/markets/europe/tsx-futures-slip-investors-weigh-cuba-tensions-2026-12-29/",
-      "summary": "Reuters称，周二加拿大主要股指期货在长周末后下跌，投资者权衡美国对古巴军事打击的后续影响并等待进一步进展；投资者同时等待本周稍晚公布的美联储最新政策会议纪要，CME FedWatch显示交易员预计美联储1月再加息的概率约为83%。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Bloomberg",
-      "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/treasuries-fall,-stocks-waver-as-crude-oil-rises:-markets-wrap/92608019",
-      "summary": "Bloomberg称，周二美股期货小幅走低、美国国债下跌，投资者评估美国芯片出口限制与古巴空袭后的地缘风险，原油上涨；10年期美债收益率升7个基点至5.1%，标普500期货跌0.1%、纳斯达克100期货跌0.3%，欧洲Stoxx 600微涨0.1%，布伦特原油涨0.8%至每桶90.90美元，现货黄金涨0.5%至每盎司3609.68美元。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Barron's",
-      "title": "Stock Futures Drop as Bond Yields Keep Rising",
-      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/stock-futures-drop-as-bond-yields-keep-rising-SX7icUhuLGuwEGPn4gJp",
-      "summary": "Barron's称，周二债券突然抛售令圣诞行情希望承压，道指期货跌92点或0.2%、标普500期货跌0.1%、纳斯达克100期货跌0.2%；10年期美债收益率早盘跳升7个基点至5.10%，有望连续第九个交易日上升、为2017年9月以来最长连升。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-30 03:26"
+    "updated_at": "2026-12-30 05:26"
   }
 }
