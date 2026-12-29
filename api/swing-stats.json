@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T09:08:09+00:00",
+  "generated_at": "2026-12-29T08:56:54+00:00",
   "disclaimer": "本结果是按既定规则自动筛选的结果，不是投资建议。",
   "indexes": {
     "q50": {
-      "data_date": "2026-12-28",
-      "computed_at": "2026-12-28T09:08:03+00:00",
+      "data_date": "2026-12-29",
+      "computed_at": "2026-12-29T08:56:50+00:00",
       "stats": {
         "up_gain": {
           "n": 210,
@@ -105,15 +105,15 @@
       }
     },
     "h100": {
-      "data_date": "2026-12-28",
-      "computed_at": "2026-12-28T09:08:04+00:00",
+      "data_date": "2026-12-29",
+      "computed_at": "2026-12-29T08:56:51+00:00",
       "stats": {
         "up_gain": {
-          "n": 1001,
-          "mean": 0.7521,
+          "n": 1002,
+          "mean": 0.7517,
           "median": 0.4728,
           "q1": 0.2996,
-          "q3": 0.8094
+          "q3": 0.8093
         },
         "down_loss": {
           "n": 969,
@@ -123,8 +123,8 @@
           "q3": 0.4166
         },
         "up_duration_weeks": {
-          "n": 1001,
-          "mean": 11.1536,
+          "n": 1002,
+          "mean": 11.1469,
           "median": 7.3,
           "q1": 3.9,
           "q3": 14.7
@@ -137,64 +137,64 @@
           "q3": 15.0
         },
         "drawdown_at_swing_start": {
-          "n": 982,
+          "n": 983,
           "mean": 0.3866,
-          "median": 0.3694,
-          "q1": 0.2761,
-          "q3": 0.4848
+          "median": 0.37,
+          "q1": 0.2762,
+          "q3": 0.4846
         },
         "four_week_drop_at_swing_start": {
-          "n": 936,
-          "mean": -0.1727,
-          "median": -0.1736,
-          "q1": -0.2449,
+          "n": 937,
+          "mean": -0.1728,
+          "median": -0.1738,
+          "q1": -0.2447,
           "q3": -0.1161
         },
         "adverse_move_after_entry": {
-          "n": 1001,
+          "n": 1002,
           "mean": -0.0001,
           "median": 0.0,
           "q1": 0.0,
           "q3": 0.0
         },
         "entry_to_high_gain": {
-          "n": 1001,
-          "mean": 0.6203,
-          "median": 0.3668,
-          "q1": 0.2,
-          "q3": 0.6774
+          "n": 1002,
+          "mean": 0.62,
+          "median": 0.3664,
+          "q1": 0.2001,
+          "q3": 0.677
         },
         "entry_to_high_duration_weeks": {
-          "n": 1001,
-          "mean": 10.6058,
+          "n": 1002,
+          "mean": 10.5991,
           "median": 6.7143,
           "q1": 3.4286,
           "q3": 14.0
         },
         "mae_after_entry": {
-          "n": 1001,
+          "n": 1002,
           "mean": -0.0202,
           "median": -0.0107,
-          "q1": -0.0342,
+          "q1": -0.0341,
           "q3": 0.0
         },
         "large_up_duration_weeks": {
-          "n": 596,
-          "mean": 14.9144,
-          "median": 11.35,
+          "n": 597,
+          "mean": 14.8968,
+          "median": 11.3,
           "q1": 6.1,
-          "q3": 22.45
+          "q3": 22.4
         },
         "n_stocks": 100,
-        "n_completed_swings": 1970,
-        "n_up": 1001,
+        "n_completed_swings": 1971,
+        "n_up": 1002,
         "n_down": 969
       },
       "rules": {
         "derived_from": {
           "n_stocks": 100,
-          "n_completed_swings": 1970,
-          "n_up": 1001,
+          "n_completed_swings": 1971,
+          "n_up": 1002,
           "n_down": 969
         },
         "stop_loss_pct": 0.08,
@@ -207,8 +207,8 @@
       }
     },
     "etf": {
-      "data_date": "2026-12-28",
-      "computed_at": "2026-12-28T09:08:04+00:00",
+      "data_date": "2026-12-29",
+      "computed_at": "2026-12-29T08:56:51+00:00",
       "stats": {
         "up_gain": {
           "n": 38,
