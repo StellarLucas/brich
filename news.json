@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-29",
       "source": "Reuters",
+      "title": "Saudi Arabia's Kingdom Holding sells $2 billion in foreign stakes",
+      "url": "https://www.reuters.com/legal/transactional/saudi-arabias-kingdom-holding-sells-2-billion-foreign-stakes-2026-12-29/",
+      "summary": "Reuters称，沙特王国控股公司周二表示，已出售12家国际公司价值20.7亿美元的股份，包括花旗集团、Meta Platforms和Uber；该公司本月早些时候签署非约束性协议，可能以约38亿美元从主权财富基金PIF收购利雅得银行17%股份，相关出售在11月18日至12月28日期间进行。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
+      "title": "European shares climb as Cuba does not retaliate to US strikes",
+      "url": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/",
+      "summary": "Reuters称，周二欧洲股市小幅走高，投资者因古巴未报复美国军事打击而感到宽慰、希望冲突不会升级；泛欧STOXX 600指数截至格林尼治时间08:06涨0.2%至663.13点，能源股涨1%领涨各板块，科技股涨0.9%，旅游休闲股跌幅居前。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
+      "title": "Major Gulf bourses mixed as regional tensions mount",
+      "url": "https://www.reuters.com/world/middle-east/major-gulf-bourses-mixed-regional-tensions-mount-2026-12-29/",
+      "summary": "Reuters称，周二海湾主要股市早盘涨跌互现，投资者权衡美国与伊朗对峙、关键航运路线再度受袭及沙特与胡塞武装敌对升级；沙特基准指数跌0.2%、卡塔尔指数跌0.1%，迪拜主要股指涨0.1%，阿布扎比指数涨0.2%。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
       "title": "Fed wins war of independence, but brickbats keep coming",
       "url": "https://www.reuters.com/commentary/reuters-open-interest/fed-wins-war-independence-brickbats-keep-coming-mike-dolan-2026-12-29/",
       "summary": "Reuters专栏称，美联储本月一致投票完成今年第二次加息，明确不愿容忍美国通胀连续第六年高于目标；美元指数自9月以来跳涨约7%、正走向十多年来最佳年度表现，黄金价格第四季度以来跌逾10%、比特币跌逾40%。"
@@ -118,31 +139,10 @@
       "title": "US stocks lower following US strikes on Cuba, pullback in big tech stocks",
       "url": "https://www.wvirtv.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/",
       "summary": "AP称，周一美股回吐近期涨幅，标普500跌0.2%、道指跌0.1%、纳斯达克综合指数跌0.4%且盘中曾跌1.2%；大型科技与旅游股走低，10年期美债收益率降至5.03%，布伦特原油结算跌0.7%至每桶90.15美元，欧洲股市多数上涨。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Bloomberg",
-      "title": "Dollar Gains as US Announces Cuba Strike: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/dollar-gains-as-us-announces-cuba-strike:-markets-wrap/92602665",
-      "summary": "Bloomberg称，美国宣布打击古巴后美元走强、美股期货跌幅扩大，彭博美元即期指数一度涨0.3%，标普500期货跌0.6%、纳斯达克100期货跌1.2%；此前亚洲股市已因美国收紧对华芯片出口限制承压，MSCI亚太指数跌0.7%、韩国股市领跌约2%。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Wall Street Journal",
-      "title": "Oil Settles Lower With Little Impact From U.S. Strikes on Cuba",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff",
-      "summary": "WSJ称，周一油价结算走低，美国打击古巴军事设施除增添地缘风险外对油市影响有限，WTI原油跌1.3%至每桶79.89美元、布伦特原油跌0.7%至每桶90.15美元。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Morningstar",
-      "title": "U.S. 2-Year Treasury Auction Draws Slightly Weaker-Than-Expected Demand",
-      "url": "https://www.morningstar.com/news/dow-jones/202612283495/us-2-year-treasury-auction-draws-slightly-weaker-than-expected-demand",
-      "summary": "Morningstar援引道琼斯消息称，美国财政部周一以4.864%的高收益率售出690亿美元2年期国债，略高于拍卖时4.863%的发行前收益率；投标倍数为2.47，低于上次的2.65，含外国买家在内的间接投标者获配56%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-29 15:26"
+    "updated_at": "2026-12-29 17:26"
   }
 }
