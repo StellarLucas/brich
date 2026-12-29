@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-29",
       "source": "Reuters",
+      "title": "Sterling edges up as market reaction to Cuba strike eases",
+      "url": "https://www.reuters.com/markets/europe/sterling-edges-up-market-reaction-cuba-strike-eases-2026-12-29/",
+      "summary": "Reuters称，周二英镑兑美元涨0.2%至1.2795美元、从周一低点1.2771回升，30年期英国国债收益率较圣诞夜收盘跳升逾10个基点至5.67%、为12月4日以来最高，交易员预计美联储明年至少再加息两次、英国央行2月加息25个基点的概率为70%。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
+      "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "summary": "Reuters称，周二美股期货小幅走低，道指期货跌105点或0.21%、标普500期货跌0.12%、纳斯达克100期货跌0.23%，10年期美债收益率升破5%、为12月4日以来首次，芯片出口限制、AI交易持续性担忧与古巴紧张共同压制情绪，投资者等待周三公布的美联储会议纪要。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
+      "title": "Energy stocks lift FTSE 100 as markets weigh US strikes",
+      "url": "https://www.reuters.com/world/uk/energy-stocks-lift-ftse-100-markets-weigh-us-strikes-2026-12-29/",
+      "summary": "Reuters称，周二伦敦富时100指数涨0.10%、富时250指数涨0.48%，能源股BP、Ithaca与Shell涨1.2%至3.2%并提供主要支撑，布伦特原油在海湾紧张下站上每桶90美元上方，富时100今年涨近10%、正走向连续第六年上涨。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
       "title": "TSX futures slip as investors weigh Cuba tensions",
       "url": "https://www.reuters.com/markets/europe/tsx-futures-slip-investors-weigh-cuba-tensions-2026-12-29/",
       "summary": "Reuters称，周二加拿大主要股指期货在长周末后下跌，投资者权衡美国对古巴军事打击的后续影响并等待进一步进展；投资者同时等待本周稍晚公布的美联储最新政策会议纪要，CME FedWatch显示交易员预计美联储1月再加息的概率约为83%。"
@@ -118,31 +139,10 @@
       "title": "Indian shares likely to see muted start as Hormuz attacks lift oil prices",
       "url": "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/",
       "summary": "Reuters称，周二印度股市预计平淡开盘，霍尔木兹海峡附近油轮袭击推高油价，布伦特原油涨1.1%至每桶91.2美元；GIFT Nifty期货报25392.50点、指向Nifty 50平开，投资者等待美联储会议纪要，印度基准股指正走向11年来首次年度下跌。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "CNBC TV18",
-      "title": "Dow Jones, Nasdaq shrug off US attack on Cuba, but Dollar rally impacts asset classes",
-      "url": "https://www.cnbctv18.com/market/dow-jones-snp-500-nasdaq-reaction-to-us-attack-on-cuba-usd-strength-impact-yen-gold-oil-20061780.htm",
-      "summary": "CNBC TV18称，美股大体摆脱美国打击古巴的影响，但美元走强冲击其他资产，美元指数重返106.5附近、日元弱至163附近这一此前曾引发日美官员干预的水平；黄金跌逾1%，布伦特原油盘中短暂升破每桶91美元后回落，10年期美债收益率仍在5%附近。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Reuters",
-      "title": "Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts",
-      "url": "https://www.reuters.com/markets/asia/chinese-chip-designer-alkaidsemi-battery-materials-maker-kunlun-rise-hong-kong-2026-12-29/",
-      "summary": "Reuters称，中国芯片设计商Alkaidsemi与电池材料商Kunlun周二在香港上市首日上涨，两家公司IPO合计募资9.034亿港元；Alkaidsemi开盘报52.80港元、较发行价翻倍，Kunlun开盘涨1.9%，恒生指数涨0.7%、恒生科技指数涨0.9%。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Reuters",
-      "title": "Asia shares gain on hopes Cuba tensions will be brief",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
-      "summary": "Reuters称，周二亚洲股市小幅走高，因美国打击古巴未引发报复、市场希望事态受控；日经指数涨0.8%、韩国股市涨1.1%、MSCI除日本外亚太指数涨0.2%，标普500期货跌0.2%、纳斯达克期货持平，美元指数报106.37、美元兑日元报162.65。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-29 19:26"
+    "updated_at": "2026-12-29 21:26"
   }
 }
