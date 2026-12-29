@@ -3,6 +3,41 @@
     {
       "published_at": "2026-12-29",
       "source": "Reuters",
+      "title": "Fed wins war of independence, but brickbats keep coming",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/fed-wins-war-independence-brickbats-keep-coming-mike-dolan-2026-12-29/",
+      "summary": "Reuters专栏称，美联储本月一致投票完成今年第二次加息，明确不愿容忍美国通胀连续第六年高于目标；美元指数自9月以来跳涨约7%、正走向十多年来最佳年度表现，黄金价格第四季度以来跌逾10%、比特币跌逾40%。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
+      "title": "Russia's manufacturing grows in December for first time in five months - PMI",
+      "url": "https://www.reuters.com/markets/europe/russias-manufacturing-grows-december-first-time-five-months-pmi-2026-12-29/",
+      "summary": "Reuters援引企业调查称，俄罗斯制造业12月五个月来首次恢复增长，产出与新订单增速为2025年1月以来最快；S&P Global俄罗斯制造业PMI从11月的48.9升至51.9，但投入价格通胀为今年以来最弱。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
+      "title": "India's high FX hedging costs weigh on overseas borrowing, foreign inflows",
+      "url": "https://www.reuters.com/world/india/indias-high-fx-hedging-costs-weigh-overseas-borrowing-foreign-inflows-2026-12-29/",
+      "summary": "Reuters援引五位银行人士称，印度高企的外汇对冲成本正阻碍企业海外借款，并可能抑制外国组合资金流入；一年期美元兑卢比远期溢价12月早些时候升至逾4.5%的多年高位，外国投资者10月至12月净卖出约4亿美元完全可投资政府债券。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
+      "title": "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
+      "url": "https://www.reuters.com/world/india/rupee-may-deepen-slide-with-year-end-dollar-bids-oil-prices-focus-2026-12-29/",
+      "summary": "Reuters称，卢比周二预计在93.45—93.55兑1美元区间开盘，此前周一收于93.4950、为一个多月来最弱水平，年末企业美元需求与更强美元构成压力；布伦特原油周二涨0.8%至每桶90.8美元。"
+    },
+    {
+      "published_at": "2026-12-28",
+      "source": "Reuters",
+      "title": "Investor risk aversion flares after US attacks on Cuba",
+      "url": "https://www.reuters.com/world/americas/investor-risk-aversion-flares-after-us-attacks-cuba-2026-12-28/",
+      "summary": "Reuters称，美国打击古巴后投资者风险厌恶情绪升温，全球股市此前已因AI交易担忧承压；受访分析人士称，古巴政权更迭的宏观影响可能主要限于古巴自身经济，因该岛在全球舞台上作用有限。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Reuters",
       "title": "Oil edges up as Hormuz attacks stoke supply concern",
       "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
       "summary": "Reuters称，周二亚洲早盘油价小幅走高，霍尔木兹海峡航运袭击使投资者聚焦海湾供应风险，美国打击古巴带来的短暂提振消退；布伦特原油期货涨41美分或0.5%至每桶90.56美元，WTI原油期货涨44美分或0.6%至80.33美元，布伦特周一结算跌0.7%至90.15美元，今年以来涨幅已超过48%。"
@@ -104,45 +139,10 @@
       "title": "U.S. 2-Year Treasury Auction Draws Slightly Weaker-Than-Expected Demand",
       "url": "https://www.morningstar.com/news/dow-jones/202612283495/us-2-year-treasury-auction-draws-slightly-weaker-than-expected-demand",
       "summary": "Morningstar援引道琼斯消息称，美国财政部周一以4.864%的高收益率售出690亿美元2年期国债，略高于拍卖时4.863%的发行前收益率；投标倍数为2.47，低于上次的2.65，含外国买家在内的间接投标者获配56%。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "TradingView",
-      "title": "European indexes gain modestly as year-end trading volumes thin",
-      "url": "https://www.tradingview.com/news/seekingalpha:3f5a0a01e094b:0-european-indexes-gain-modestly-as-year-end-trading-volumes-thin/",
-      "summary": "TradingView称，周一欧洲股市在年末清淡成交中温和上涨，伦敦市场休市，德国DAX指数涨0.30%实现六连涨并触及六周高点，法国CAC 40指数涨0.14%，泛欧Stoxx 600指数涨0.09%至659.2点。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Wall Street Journal",
-      "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
-      "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905",
-      "summary": "WSJ称，周一美股收窄早盘跌幅，道指午间近乎持平、标普500跌幅较盘中最多0.7%收窄，纳斯达克跌幅更深；特朗普表示不会否决加强对华芯片出口限制的法案，新加坡当局对英伟达芯片走私案核心公司Megaspeed提出刑事指控，美亚芯片股下跌。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Wall Street Journal",
-      "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844",
-      "summary": "WSJ称，周一油价回吐美国打击古巴军事设施后的早盘涨幅并收低，布伦特原油结算跌0.7%至每桶90.15美元，WTI原油跌1.3%至79.89美元；分析人士称古巴并非主要产油国，市场真正焦点仍在中东。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Wall Street Journal",
-      "title": "Dollar Strengthens After Cuba Strike",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026/card/dollar-strengthens-after-cuba-strike-p7EmP57recKyMaDFGzND",
-      "summary": "WSJ称，美国打击古巴后美元进一步走强，对日元一度触及162.91，为7月下旬以来最高，并对欧元、瑞士法郎和英镑上涨；WSJ美元指数涨0.3%，今年以来涨近5%。"
-    },
-    {
-      "published_at": "2026-12-28",
-      "source": "Reuters",
-      "title": "GLOBAL MARKETS-World stocks under pressure, dollar gains after US strike on Cuba",
-      "url": "https://www.lse.co.uk/news/global-markets-world-stocks-under-pressure-dollar-gains-after-us-strike-on-cuba-kmdtv0um3ztxyb8.html",
-      "summary": "Reuters称，周一全球股市下跌，MSCI全球股指跌0.29%至1081.83点，道指跌0.09%至50495.73点、标普500跌0.27%至7411.22点、纳斯达克综合指数跌0.57%至25044.59点；美元指数涨0.25%至106.40，布伦特原油期货跌0.85%至每桶90.01美元，现货黄金跌1.38%至每盎司3589.19美元，投资者聚焦周三美联储会议纪要。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-29 13:27"
+    "updated_at": "2026-12-29 15:26"
   }
 }
