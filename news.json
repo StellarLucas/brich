@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-30",
+      "source": "MarketWatch",
+      "title": "Stocks turn mostly lower, as market breadth deteriorates ahead of the release of Fed minutes",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-up-dow-sp500-flat-tech-stronger-treasury-yield-up-fed-minutes/card/stocks-turn-mostly-lower-as-market-breadth-deteriorates-ahead-of-the-release-of-fed-minutes-gjbyKAUVLkqFDENJs30W",
+      "summary": "MarketWatch称，周三美股由涨转跌、多数走低，投资者在美联储会议纪要公布前保持谨慎；道指跌75点或0.2%，标普500小幅下跌、成分股中364只或72%下跌，纳斯达克综合指数仍涨20点或0.1%，但涨幅较盘中0.3%的高点收窄。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "The Business Times",
+      "title": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-open-higher-ai-stocks-recover-fed-minutes",
+      "summary": "The Business Times称，周三标普500与纳斯达克指数高开，AI交易企稳，但其持续性疑虑与地缘政治紧张使投资者在美联储会议纪要公布前保持谨慎；道指开盘跌7.3点或0.01%至50448.66点，标普500涨3.9点或0.05%至7397.32点，纳斯达克综合指数涨36.7点或0.15%至24973.02点。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Channel News Asia",
+      "title": "Oil falls more than 2% on rising US inventories",
+      "url": "https://www.channelnewsasia.com/business/oil-falls-more-2-rising-us-inventories-6742266",
+      "summary": "Channel News Asia援引Reuters称，周三油价跌逾2%，美国原油库存意外上升盖过胡塞武装袭击沙特与美国袭击古巴的影响，但油价仍有望创2021年以来最大年度涨幅；截至格林尼治时间13:27，布伦特原油期货跌1.94美元或2.2%至每桶87.43美元，WTI期货跌1.81美元或2.3%至每桶77.12美元，美国石油协会数据显示截至12月25日一周美国原油库存增加850万桶。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "Canada futures flat as investors await Fed minutes",
+      "url": "https://www.reuters.com/markets/europe/canada-futures-flat-investors-await-fed-minutes-2026-12-30/",
+      "summary": "Reuters称，周三加拿大蓝筹股指期货走势平淡，金价走强带来的乐观被油价下跌抵消，投资者等待美联储会议纪要并关注涉及古巴的紧张局势；截至美东时间05:50，标普/多伦多证券交易所指数3月期货涨0.05%，布伦特原油跌约2.5%，市场预计美联储1月加息25个基点的概率为85%。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "The Business Times",
+      "title": "Gold hovers near more than one-month low ahead of Fed minutes",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-hovers-near-more-one-month-low-ahead-fed-minutes",
+      "summary": "The Business Times援引Reuters称，周三金价在触及逾一个月低点后企稳，投资者等待当天稍晚公布的美联储会议纪要寻找美国利率前景线索；截至格林尼治时间03:49，现货黄金基本持平于每盎司3549.53美元，此前触及11月25日以来最低的3530.70美元，市场预计美联储1月加息25个基点的概率为85%。"
+    },
+    {
+      "published_at": "2026-12-30",
       "source": "Reuters",
       "title": "Markets in 2026: Bombs, bonds and bots",
       "url": "https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/",
@@ -104,45 +139,10 @@
       "title": "China's factory sector expected to extend declines in December",
       "url": "https://www.reuters.com/markets/asia/chinas-factory-sector-expected-extend-declines-december-2026-12-30/",
       "summary": "Reuters调查称，中国12月官方制造业PMI预计为49.5、略高于11月的49.4但仍低于50荣枯线，工厂活动料连续第三个月收缩；国家统计局将于周四公布制造业、非制造业与综合PMI，前11个月新增贷款11.64万亿元、低于去年同期的15.36万亿元。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "investingLive",
-      "title": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
-      "summary": "investingLive称，周三亚洲市场分化，韩国Kospi跌1.7%至5152点附近、SK海力士跌3.5%、三星电子跌2.8%，恒生指数涨0.9%至22700点附近，日经指数涨0.4%至60970点附近、全年料涨约20%，上证综指跌0.1%。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "The Business Times",
-      "title": "Europe's Stoxx 600 closes flat, extends winning streak to 19 months",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-stoxx-600-closes-flat-marks-longest-winning-streak-19-months",
-      "summary": "The Business Times称，欧洲Stoxx 600指数周二涨0.1%至662.01点、连涨八个交易日，为19个月来最长连涨，能源股涨1.5%抵消食品饮料股跌0.8%与医疗股跌0.6%的影响，旅游休闲股跌约0.3%。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
-      "summary": "Reuters称，周三亚洲股市下跌、科技股领跌，全球一系列网络攻击加剧市场对AI交易持久性的担忧；MSCI除日本外亚太指数早盘跌0.55%，日经指数跌0.23%，韩国Kospi跌1.3%，美元守在22个月高位附近，布伦特原油跌0.9%至每桶88.57美元，现货黄金跌0.15%至每盎司3536.30美元。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "Dollar perched near 22-month high ahead of Fed minutes",
-      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
-      "summary": "Reuters称，周三美元守在22个月高位附近、有望创十余年来最大年度涨幅，交易员等待当天稍晚公布的美联储12月8日至9日会议纪要；美元指数报106.78附近、今年有望涨近9%，欧元报1.0627美元，日元报162.745兑1美元，10年期美债收益率在5.06%附近，交易员预计美联储1月加息概率为83.8%。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
-      "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
-      "summary": "Reuters称，周三早盘油价下跌，美国原油库存上升的数据盖过胡塞武装袭击沙特能源设施与美国袭击古巴的影响；截至格林尼治时间01:27，布伦特原油期货跌75美分或0.84%至每桶88.62美元，WTI期货跌47美分或0.60%至每桶78.46美元，美国石油协会数据显示上周美国原油库存增加850万桶，市场等待美国能源信息署周三的库存报告。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-30 21:26"
+    "updated_at": "2026-12-30 23:26"
   }
 }
