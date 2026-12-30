@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2026-12-30",
+      "source": "Cedar Global Markets",
+      "title": "Fed Minutes Show Almost All Officials Expect More Rate Hikes, and a Couple Weighed a Half-Point Increase in December",
+      "url": "https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/",
+      "summary": "12月30日公布的美联储12月8日至9日会议纪要显示，几乎所有官员预计还需进一步加息，个别官员曾考虑12月加息50个基点；当时联邦基金利率目标区间以12比0投票上调25个基点至4%至4.25%，11月核心PCE通胀升至3.4%，纪要公布后标普500指数变化不大、当日仍跌约1.0%。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+      "summary": "Reuters称，周三亚洲股市下跌，科技股疲弱与全球网络攻击事件加剧AI交易可持续性担忧；MSCI亚太（除日本）指数早盘跌0.55%，日经指数跌0.23%，韩国Kospi跌1.3%，美元维持在22个月高点附近，布伦特原油期货跌0.9%至每桶88.57美元，现货黄金跌0.15%至每盎司3536.30美元。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "The Business Times",
+      "title": "US equities end lower as AI worries and yields rise",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-equities-end-lower-ai-worries-rising-yields-stir-caution",
+      "summary": "The Business Times称，周二（12月29日）美股收跌，AI交易担忧拖累科技巨头，美债收益率上升与美国对古巴的军事打击亦抑制股市；道指跌25.98点或0.1%至50455.94点，标普500跌25.57点或0.3%至7393.40点，纳斯达克综合指数跌154.30点或0.6%至24936.33点。"
+    },
+    {
+      "published_at": "2026-12-30",
       "source": "Wall Street Journal",
       "title": "U.S. Stocks Drop on SpaceX Report",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026/card/u-s-stocks-drop-on-spacex-report-y7B0zkCRc1szISNUjnF2",
@@ -118,31 +139,10 @@
       "title": "European shares set for best month since April; Fed minutes eyed",
       "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
       "summary": "Reuters称，周三欧洲股市小幅走高、有望创4月以来最大单月涨幅，医疗与化工股领涨，投资者等待美联储上次政策会议纪要并评估涉及古巴的紧张局势；泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，美联储12月会议纪要定于格林尼治时间19:00公布，市场预计下月加息25个基点的概率为85%，旅游休闲股涨0.4%。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "The Straits Times",
-      "title": "Nikkei set for 20% annual gain as yen and JGBs tumble",
-      "url": "https://www.straitstimes.com/business/japans-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble",
-      "summary": "The Straits Times称，日本日经指数周三完成逾20%的年度涨幅，尽管该国债券与货币在央行鹰派政策与AI情绪转变的一年中大幅走弱；2026年最后一个交易日日经225指数涨0.5%至61060.46点、创年末收盘纪录，Topix指数涨0.63%至3981.45点、全年涨16.8%，10年期日本国债收益率今年升逾70个基点至2.785%、为1995年以来最高年末水平，日元今年贬值约3.7%。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Bloomberg",
-      "title": "Stocks Edge Up as 2026 Nears End, Yen Advances: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end%2c-yen-advances%3a-markets-wrap/92612489",
-      "summary": "Bloomberg称，周三为今年倒数第二个交易日，股市与美国股指期货走高，买盘在AI限制不确定性下回流，日元走强；MSCI亚太指数涨0.3%，恒生指数领涨约1%，韩国Kospi跌1.4%，标普500期货涨0.2%、纳斯达克100期货涨0.5%，10年期美债收益率在5.06%附近，布伦特原油跌0.7%至每桶89美元下方，现货黄金涨0.6%至每盎司3565.39美元。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "Russia's services sector contracts at fastest pace since September 2025, PMI shows",
-      "url": "https://www.reuters.com/markets/europe/russias-services-sector-contracts-fastest-pace-since-september-2025-pmi-shows-2026-12-30/",
-      "summary": "Reuters称，周三公布的调查显示，俄罗斯服务业12月收缩加剧，需求疲弱导致新业务以四年来最快速度下降；标普全球俄罗斯服务业PMI商业活动指数从11月的49.2降至12月的47.6，为2025年9月以来最快收缩。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-31 01:26"
+    "updated_at": "2026-12-31 03:26"
   }
 }
