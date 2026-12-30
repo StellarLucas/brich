@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-30",
+      "source": "Bloomberg",
+      "title": "Stocks Edge Up as 2026 Nears End, Yen Advances: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end%2c-yen-advances%3a-markets-wrap/92612489",
+      "summary": "Bloomberg称，周三为今年倒数第二个交易日，股市与美国股指期货走高，买盘在AI限制不确定性下回流，日元走强；MSCI亚太指数涨0.3%，恒生指数领涨约1%，韩国Kospi跌1.4%，标普500期货涨0.2%、纳斯达克100期货涨0.5%，10年期美债收益率在5.06%附近，布伦特原油跌0.7%至每桶89美元下方，现货黄金涨0.6%至每盎司3565.39美元。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "Russia's services sector contracts at fastest pace since September 2025, PMI shows",
+      "url": "https://www.reuters.com/markets/europe/russias-services-sector-contracts-fastest-pace-since-september-2025-pmi-shows-2026-12-30/",
+      "summary": "Reuters称，周三公布的调查显示，俄罗斯服务业12月收缩加剧，需求疲弱导致新业务以四年来最快速度下降；标普全球俄罗斯服务业PMI商业活动指数从11月的49.2降至12月的47.6，为2025年9月以来最快收缩。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "UK house prices fell in annual terms during December, Nationwide says",
+      "url": "https://www.reuters.com/world/uk/uk-house-prices-fell-annual-terms-during-december-nationwide-says-2026-12-30/",
+      "summary": "Reuters称，抵押贷款机构Nationwide周三表示，英国房价12月同比下跌0.1%，为2024年1月以来首次同比下降，12月单月下跌0.4%。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "Super-sized global trade imbalances are a ticking time bomb",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/super-sized-global-trade-imbalances-are-ticking-time-bomb-2026-12-30/",
+      "summary": "Reuters评论称，全球贸易失衡重新进入政策制定者视野，带来显著的经济、金融乃至地缘政治风险；国际货币基金组织预计2026年贸易赤字将达GDP的3.9%，为2008年以来最宽。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "CNBC TV18",
+      "title": "Kospi, Taiwan's TAIEX slip: Asian markets fall as US AI curbs weigh on investor sentiment",
+      "url": "https://www.cnbctv18.com/market/kospi-taiwans-taiex-slip-asian-markets-fall-as-us-ai-curbs-weigh-on-investor-sentiment-20062418.htm",
+      "summary": "CNBC TV18称，周三亚洲股市多数走弱，美国可能限制AI开发者再度引发对AI交易的担忧；MSCI亚太指数跌0.2%，韩国Kospi跌1.49%、SK海力士与三星电子均跌逾2%，台湾加权指数跌0.6%，日经225涨0.29%，投资者等待美联储12月会议纪要。"
+    },
+    {
+      "published_at": "2026-12-30",
       "source": "Reuters",
       "title": "China's factory sector expected to extend declines in December",
       "url": "https://www.reuters.com/markets/asia/chinas-factory-sector-expected-extend-declines-december-2026-12-30/",
@@ -104,45 +139,10 @@
       "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/s&p-500-sends-death-cross-signal-on-ai-selloff:-markets-wrap/92608019",
       "summary": "Bloomberg称，周二清淡成交中标普500发出“死亡交叉”看跌技术信号，截至纽约时间14:50标普500跌0.4%、纳斯达克100跌0.7%、道指基本持平，10年期美债收益率升4个基点至5.06%，WTI原油跌1.3%至每桶78.87美元，现货黄金跌1.4%至每盎司3542.10美元，投资者等待美联储最新政策会议纪要。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Bloomberg",
-      "title": "S&P 500 Falls on Google Breach as Bond Yields Rise: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/s&p-500-falls-on-google-breach-as-bond-yields-rise:-markets-wrap/92608019",
-      "summary": "Bloomberg称，周二标普500在清淡成交中下跌，截至纽约时间12:27跌0.4%，纳斯达克100跌0.3%、道指跌0.1%，Alphabet因黑客入侵托管Google Gemini模型的云测试环境并窃取代码副本而领跌巨头股，10年期美债收益率升4个基点至5.06%，WTI原油跌0.8%至每桶79.27美元，现货黄金跌1%至每盎司3557.44美元。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Reuters",
-      "title": "Wall St slips as AI jitters, rising yields curb risk appetite",
-      "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/1564753/",
-      "summary": "Reuters称，周二华尔街主要指数下跌，科技巨头领跌，AI交易担忧、美债收益率上升与美国对古巴军事打击共同压制风险偏好；截至美东时间11:45，道指跌0.12%至50419.30点，标普500跌0.27%至7398.94点，纳斯达克综合指数跌0.23%至25033.00点，Alphabet因Gemini AI模型代码副本被窃跌1.4%，10年期美债收益率升至5%以上、为12月4日以来最高。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Reuters",
-      "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
-      "url": "https://live.euronext.com/en/financial-news/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns",
-      "summary": "Reuters称，周二油价在清淡成交中企稳，尽管霍尔木兹海峡航运再遭袭击、伊朗表示除非满足特定条件否则不与美国谈判；截至格林尼治时间13:20，布伦特原油期货跌23美分或0.3%至每桶89.92美元，美国WTI期货跌8美分或0.1%至每桶79.81美元。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Bloomberg",
-      "title": "Treasuries Decline, Stocks Steady as Tech Leads: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/treasuries-decline,-stocks-steady-as-tech-leads:-markets-wrap/92608019",
-      "summary": "Bloomberg称，周二美股期货波动、美国国债下跌，投资者淡化美国芯片出口限制与古巴空袭后的地缘风险；10年期美债收益率升5个基点至5.08%，纳斯达克100期货涨0.2%、标普500期货基本持平，MSCI亚太指数涨1.1%，布伦特原油涨0.2%至每桶90.35美元，现货黄金涨0.7%至每盎司3618.64美元。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Bloomberg",
-      "title": "Stocks Advance as Tech Leads, Treasuries Decline: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/stocks-advance-as-tech-leads%2c-treasuries-decline%3a-markets-wrap/92608019",
-      "summary": "Bloomberg称，周二亚洲股市与纳斯达克期货走高，投资者淡化美国芯片出口限制与古巴空袭引发的地缘紧张，美国国债下跌；MSCI亚太指数涨1.1%、由台湾与韩国领涨，区域半导体股指数涨2.2%，布伦特原油涨0.4%至每桶90.55美元，黄金涨约0.5%至每盎司3610美元附近。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-30 13:26"
+    "updated_at": "2026-12-30 15:26"
   }
 }
