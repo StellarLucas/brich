@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-30",
       "source": "Reuters",
+      "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+      "summary": "Reuters称，周三亚洲股市下跌、科技股领跌，全球一系列网络攻击加剧市场对AI交易持久性的担忧；MSCI除日本外亚太指数早盘跌0.55%，日经指数跌0.23%，韩国Kospi跌1.3%，美元守在22个月高位附近，布伦特原油跌0.9%至每桶88.57美元，现货黄金跌0.15%至每盎司3536.30美元。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "Dollar perched near 22-month high ahead of Fed minutes",
+      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
+      "summary": "Reuters称，周三美元守在22个月高位附近、有望创十余年来最大年度涨幅，交易员等待当天稍晚公布的美联储12月8日至9日会议纪要；美元指数报106.78附近、今年有望涨近9%，欧元报1.0627美元，日元报162.745兑1美元，10年期美债收益率在5.06%附近，交易员预计美联储1月加息概率为83.8%。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+      "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+      "summary": "Reuters称，周三早盘油价下跌，美国原油库存上升的数据盖过胡塞武装袭击沙特能源设施与美国袭击古巴的影响；截至格林尼治时间01:27，布伦特原油期货跌75美分或0.84%至每桶88.62美元，WTI期货跌47美分或0.60%至每桶78.46美元，美国石油协会数据显示上周美国原油库存增加850万桶，市场等待美国能源信息署周三的库存报告。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
       "title": "Gold holds steady as markets await Fed minutes for rate clues",
       "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/",
       "summary": "Reuters称，周三亚洲早盘金价企稳，此前一交易日跌逾1%，投资者等待当天稍晚公布的美联储最新政策会议纪要寻找利率前景线索；截至格林尼治时间00:03，现货黄金基本持平于每盎司3541.93美元，交易员预计美联储1月加息概率为84%。"
@@ -118,31 +139,10 @@
       "title": "Chinese state buyers snap up US soybeans despite concerns about AI chip bill",
       "url": "https://www.reuters.com/world/china/chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill-2026-12-29/",
       "summary": "Reuters援引三位交易商称，中国国有买家周二趁价格下跌买入至多11船、逾70万吨美国大豆，计划于1月至4月装运，尽管市场担忧新的AI芯片出口限制可能引发中方反制；中国正接近完成2026/27销售年度采购2500万吨美国大豆的承诺，交易商估计此前还剩250万至300万吨待购。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Reuters",
-      "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
-      "url": "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/",
-      "summary": "Reuters称，周二美元保持强势、日元徘徊在五个月低点附近，美国对古巴的打击加剧地缘紧张并支撑避险需求；美元指数报106.38、接近21个月高位并有望创2022年以来最佳年度表现，日元报162.58兑1美元，欧元报1.0672美元。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Reuters",
-      "title": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll",
-      "url": "https://www.reuters.com/world/asia-pacific/south-korea-december-exports-seen-rising-879-chip-boom-endures-2026-12-29/",
-      "summary": "Reuters调查显示，韩国12月出口预计同比增长87.9%，半导体繁荣继续支撑增长；经济学家预计进口增长35.0%、低于11月的42.4%，当月贸易顺差预计为530.5亿美元、高于上月的486.5亿美元，韩国将于1月1日公布12月贸易数据。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Reuters",
-      "title": "Indian shares likely to see muted start as Hormuz attacks lift oil prices",
-      "url": "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/",
-      "summary": "Reuters称，印度股市周二预计平淡开盘，霍尔木兹海峡油轮遇袭推高油价，投资者等待美联储会议纪要寻找利率线索；GIFT Nifty期货报25392.50点，布伦特原油涨1.1%至每桶91.2美元，印度基准指数在连续两周下跌后进入2026年最后一周、正走向11年来首次年度下跌。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-30 09:26"
+    "updated_at": "2026-12-30 11:26"
   }
 }
