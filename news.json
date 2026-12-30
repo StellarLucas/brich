@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-30",
+      "source": "Wall Street Journal",
+      "title": "Stock Market Today: Stocks Continue Slide as Investors Digest Fed Minutes",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026",
+      "summary": "WSJ称，周三假期清淡交易中美股下跌，道指跌约500点或约1%，标普500与纳斯达克综合指数均跌0.8%；美联储12月会议纪要印证明年加息预期，利率期货显示交易员预计1月和3月各加息25个基点的概率约60%，高于一个月前的约40%。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "The Korea Times",
+      "title": "Fed minutes signal more rate hikes, heightened inflation concerns",
+      "url": "https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns",
+      "summary": "The Korea Times称，美联储12月8日至9日会议纪要显示，绝大多数官员认为2027年还需进一步加息，通胀仍处高位、货币政策尚未紧到足以抑制需求；该次会议一致批准加息25个基点至4.00%至4.25%，官员对还需两次还是三次加息看法分歧，11月核心PCE通胀为3.4%，失业率维持在4%附近。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "MarketWatch",
+      "title": "Fed officials backed December rate hike, signaled support for future increases after inflation 'stalled,' minutes show",
+      "url": "https://www.morningstar.com/news/marketwatch/20261230146/fed-officials-backed-december-rate-hike-signaled-support-for-future-increases-after-inflation-stalled-minutes-show",
+      "summary": "MarketWatch称，美联储12月8日至9日会议以12比0投票今年第二次加息25个基点至4%至4.25%，官员预计2027年再加息两次甚至三次；截至11月的12个月PCE通胀升至3.8%、高于年初的2.7%，多数官员认为通胀向2%目标回落的进展已经停滞。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
+      "url": "https://www.reuters.com/markets/europe/emerging-market-investor-mood-2-year-low-fed-ai-fears-mount-hsbc-survey-shows-2026-12-30/",
+      "summary": "Reuters援引汇丰调查称，投资者对新兴市场的信心降至两年来最低，净情绪降至25%、为2024年12月以来最低且远低于3月68%的峰值；调查于10月26日至12月9日覆盖101家机构的103名投资者、管理新兴市场资产4410亿美元，仅三分之一预计AI发展明年利好新兴市场资产，低于此前的63%，亚洲净仓位由46%骤降至12%。"
+    },
+    {
+      "published_at": "2026-12-30",
       "source": "Cedar Global Markets",
       "title": "Fed Minutes Show Almost All Officials Expect More Rate Hikes, and a Couple Weighed a Half-Point Increase in December",
       "url": "https://cedarglobalmarkets.com/2026/12/30/fed-minutes-more-rate-hikes/",
@@ -111,38 +139,10 @@
       "title": "Fed minutes to detail debate over inflation, longer-term economic changes",
       "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
       "summary": "Reuters称，美联储周三公布的12月会议纪要可能进一步塑造利率前景，官员将阐述通胀为何仍高企及经济变化为何使控通胀更难；美联储在12月8日至9日会议上加息25个基点，新预测显示决策者对明年年底前还需两次还是三次加息看法近乎均分，投资者预计1月加息、3月或4月再加息，11月核心通胀率为3.4%、远高于2%目标。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Bloomberg",
-      "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/stocks-drift-toward-year-end-as-fed-minutes-loom:-markets-wrap/92612489",
-      "summary": "Bloomberg称，周三为今年倒数第二个交易日，全球市场走势平淡，投资者等待当天稍晚公布的美联储12月政策会议纪要寻找美国利率前景线索；纳斯达克100期货涨0.3%、标普500期货持平，欧洲股市基准指数涨0.3%、有望创收盘纪录并连涨第四年，10年期美债收益率在5.07%附近，美元基本持平、今年有望创2024年以来最佳年度表现，交易员预计下月加息25个基点的概率近90%，布伦特原油跌1.6%至每桶87.92美元。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "FTSE 100 set for best month since August on bank gains",
-      "url": "https://www.reuters.com/business/finance/ftse-100-set-best-month-since-august-bank-gains-2026-12-30/",
-      "summary": "Reuters称，伦敦富时100指数周三有望创8月以来最佳单月表现，受银行股上涨支撑，投资者在2026年最后几个交易日权衡英国住房数据疲弱与地缘政治紧张；富时100指数截至格林尼治时间10:17涨0.23%、有望连涨八个交易日，富时250指数跌0.23%，市场参与者预计美联储2027年至少加息两次25个基点、利率升至4.75%至5%区间。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Bloomberg",
-      "title": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489",
-      "summary": "Bloomberg称，周三美债收益率与美元企稳、股市小幅走高，投资者等待美联储12月政策会议纪要寻找美国利率前景线索；10年期美债收益率在5.07%附近，美元指数基本持平、今年有望创2024年以来最佳年度表现，纳斯达克100期货涨0.2%、标普500期货持平，欧洲股市基准指数涨0.2%，布伦特原油跌1.4%至每桶88.15美元，现货黄金涨0.5%至每盎司3560.11美元。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "European shares set for best month since April; Fed minutes eyed",
-      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
-      "summary": "Reuters称，周三欧洲股市小幅走高、有望创4月以来最大单月涨幅，医疗与化工股领涨，投资者等待美联储上次政策会议纪要并评估涉及古巴的紧张局势；泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，美联储12月会议纪要定于格林尼治时间19:00公布，市场预计下月加息25个基点的概率为85%，旅游休闲股涨0.4%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-31 03:26"
+    "updated_at": "2026-12-31 05:26"
   }
 }
