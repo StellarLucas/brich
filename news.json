@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "Gold holds steady as markets await Fed minutes for rate clues",
+      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/",
+      "summary": "Reuters称，周三亚洲早盘金价企稳，此前一交易日跌逾1%，投资者等待当天稍晚公布的美联储最新政策会议纪要寻找利率前景线索；截至格林尼治时间00:03，现货黄金基本持平于每盎司3541.93美元，交易员预计美联储1月加息概率为84%。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "China could rescue oil again in 2027. OPEC+ may not want it to",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/china-could-rescue-oil-again-2027-opec-may-not-want-it-2026-12-30/",
+      "summary": "Reuters评论称，2027年原油市场将取决于分析师预测的供应过剩是否成真以及中国如何应对，过剩预测最高达每日500万桶；中国今年在伊朗冲突供应中断高峰期削减进口，其海运原油进口在5月至7月降至平均每日675万桶、较2月底前三个月下降41%。"
+    },
+    {
+      "published_at": "2026-12-29",
+      "source": "Wall Street Journal",
+      "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b",
+      "summary": "WSJ称，周二美股在收益率上升、年末最后一周成交清淡中下跌，道指跌25.98点或0.05%至50455.94点，标普500跌25.57点或0.34%至7393.40点，纳斯达克综合指数跌154.29点或0.61%至24936.33点，三大指数今年仍保持上涨。"
+    },
+    {
       "published_at": "2026-12-29",
       "source": "Reuters",
       "title": "A year of thrills and spills leaves LME metals floored",
@@ -118,31 +139,10 @@
       "title": "Indian shares likely to see muted start as Hormuz attacks lift oil prices",
       "url": "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/",
       "summary": "Reuters称，印度股市周二预计平淡开盘，霍尔木兹海峡油轮遇袭推高油价，投资者等待美联储会议纪要寻找利率线索；GIFT Nifty期货报25392.50点，布伦特原油涨1.1%至每桶91.2美元，印度基准指数在连续两周下跌后进入2026年最后一周、正走向11年来首次年度下跌。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Reuters",
-      "title": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
-      "url": "https://www.reuters.com/business/retail-consumer/china-renews-consumer-goods-trade-in-scheme-leaves-out-smartphones-petrol-cars-2026-12-29/",
-      "summary": "Reuters称，中国将消费品以旧换新补贴延续至2027年，但新名单剔除家电、智能手机与燃油车，保留新能源汽车、清洁机器人、节水卫浴与厨房燃气器具；官方数据显示11月零售销售同比仅增0.5%，今年该计划获2500亿元超长期特别国债资金支持、截至12月22日带动销售逾2.4万亿元。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Bloomberg",
-      "title": "US Equity Futures Waver as Treasury Yields Rise: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/us-equity-futures-waver-as-treasury-yields-rise:-markets-wrap/92608019",
-      "summary": "Bloomberg称，周二美股期货小幅走低、国债收益率上升，投资者评估美国芯片出口限制与地缘紧张对全球市场的影响；10年期美债收益率升6个基点至5.08%，标普500期货基本持平、纳斯达克100期货跌0.3%，布伦特原油回吐涨幅至每桶90美元附近，现货黄金跌0.1%至每盎司3589.39美元。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Reuters",
-      "title": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-      "url": "https://www.reuters.com/legal/transactional/ai-trade-faces-tougher-test-investors-seek-winners-beyond-tech-2027-2026-12-29/",
-      "summary": "Reuters称，投资者2027年将更挑剔地寻找科技股之外的AI赢家，关注能用AI降本、提效并增厚利润的劳动密集型低毛利企业；截至12月18日科技板块在标普500权重近36%，高盛预计超大规模云厂商2027年资本开支达1.2万亿美元、高于2026年约8000亿美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-30 07:26"
+    "updated_at": "2026-12-30 09:26"
   }
 }
