@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-30",
+      "source": "Wall Street Journal",
+      "title": "U.S. Stocks Drop on SpaceX Report",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026/card/u-s-stocks-drop-on-spacex-report-y7B0zkCRc1szISNUjnF2",
+      "summary": "WSJ称，周三上午美股下跌，《纽约时报》报道称特斯拉与SpaceX工程师上月停止使用Anthropic产品，此前被指曾用Anthropic的AI模型训练自有模型；SpaceX股价跌约3%，拖累主要股指，标普500跌0.6%、纳斯达克综合指数跌0.7%，分析师称本周交易量较低放大了价格波动。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Bloomberg",
+      "title": "Stocks Weaken Into Year-End With Fed Minutes Ahead: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/stocks-weaken-into-year-end-with-fed-minutes-ahead:-markets-wrap/92612489",
+      "summary": "Bloomberg称，周三为今年倒数第二个交易日，股市下跌，投资者等待当天稍晚公布的美联储最近一次政策会议纪要寻找美国利率前景线索；标普500跌0.4%、纳斯达克100跌0.3%、道指跌0.4%，美元走强并有望创2024年以来最佳年度表现，10年期美债收益率升至5.07%附近，交易员预计下月加息25个基点的概率近90%，英伟达跌1.9%，布伦特原油跌逾2%。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Advisor Perspectives",
+      "title": "Chicago PMI Expands for Fourth Consecutive Month",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
+      "summary": "Advisor Perspectives称，芝加哥采购经理人指数12月下降3.5点至53.9，显示该地区商业活动连续第四个月扩张，但低于56.2的预期。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "Dollar perched near 22-month high ahead of Fed minutes",
+      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
+      "summary": "Reuters称，周三美元维持在22个月高点附近、有望创十多年来最大年度涨幅，交易员等待美联储上次会议纪要，日元徘徊在五个月低点附近并引发干预担忧；美元指数基本持平于106.78、全年有望涨近9%，欧元报1.0627美元、今年跌约9.5%，10年期美债收益率在5.06%附近、为近一个月最高。"
+    },
+    {
+      "published_at": "2026-12-30",
       "source": "MarketWatch",
       "title": "Stocks turn mostly lower, as market breadth deteriorates ahead of the release of Fed minutes",
       "url": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-up-dow-sp500-flat-tech-stronger-treasury-yield-up-fed-minutes/card/stocks-turn-mostly-lower-as-market-breadth-deteriorates-ahead-of-the-release-of-fed-minutes-gjbyKAUVLkqFDENJs30W",
@@ -111,38 +139,10 @@
       "title": "Russia's services sector contracts at fastest pace since September 2025, PMI shows",
       "url": "https://www.reuters.com/markets/europe/russias-services-sector-contracts-fastest-pace-since-september-2025-pmi-shows-2026-12-30/",
       "summary": "Reuters称，周三公布的调查显示，俄罗斯服务业12月收缩加剧，需求疲弱导致新业务以四年来最快速度下降；标普全球俄罗斯服务业PMI商业活动指数从11月的49.2降至12月的47.6，为2025年9月以来最快收缩。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "UK house prices fell in annual terms during December, Nationwide says",
-      "url": "https://www.reuters.com/world/uk/uk-house-prices-fell-annual-terms-during-december-nationwide-says-2026-12-30/",
-      "summary": "Reuters称，抵押贷款机构Nationwide周三表示，英国房价12月同比下跌0.1%，为2024年1月以来首次同比下降，12月单月下跌0.4%。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "Super-sized global trade imbalances are a ticking time bomb",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/super-sized-global-trade-imbalances-are-ticking-time-bomb-2026-12-30/",
-      "summary": "Reuters评论称，全球贸易失衡重新进入政策制定者视野，带来显著的经济、金融乃至地缘政治风险；国际货币基金组织预计2026年贸易赤字将达GDP的3.9%，为2008年以来最宽。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "CNBC TV18",
-      "title": "Kospi, Taiwan's TAIEX slip: Asian markets fall as US AI curbs weigh on investor sentiment",
-      "url": "https://www.cnbctv18.com/market/kospi-taiwans-taiex-slip-asian-markets-fall-as-us-ai-curbs-weigh-on-investor-sentiment-20062418.htm",
-      "summary": "CNBC TV18称，周三亚洲股市多数走弱，美国可能限制AI开发者再度引发对AI交易的担忧；MSCI亚太指数跌0.2%，韩国Kospi跌1.49%、SK海力士与三星电子均跌逾2%，台湾加权指数跌0.6%，日经225涨0.29%，投资者等待美联储12月会议纪要。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "China's factory sector expected to extend declines in December",
-      "url": "https://www.reuters.com/markets/asia/chinas-factory-sector-expected-extend-declines-december-2026-12-30/",
-      "summary": "Reuters调查称，中国12月官方制造业PMI预计为49.5、略高于11月的49.4但仍低于50荣枯线，工厂活动料连续第三个月收缩；国家统计局将于周四公布制造业、非制造业与综合PMI，前11个月新增贷款11.64万亿元、低于去年同期的15.36万亿元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-30 23:26"
+    "updated_at": "2026-12-31 01:26"
   }
 }
