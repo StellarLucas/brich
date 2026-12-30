@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-30",
       "source": "Bloomberg",
+      "title": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489",
+      "summary": "Bloomberg称，周三美债收益率与美元企稳、股市小幅走高，投资者等待美联储12月政策会议纪要寻找美国利率前景线索；10年期美债收益率在5.07%附近，美元指数基本持平、今年有望创2024年以来最佳年度表现，纳斯达克100期货涨0.2%、标普500期货持平，欧洲股市基准指数涨0.2%，布伦特原油跌1.4%至每桶88.15美元，现货黄金涨0.5%至每盎司3560.11美元。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "European shares set for best month since April; Fed minutes eyed",
+      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
+      "summary": "Reuters称，周三欧洲股市小幅走高、有望创4月以来最大单月涨幅，医疗与化工股领涨，投资者等待美联储上次政策会议纪要并评估涉及古巴的紧张局势；泛欧STOXX 600指数截至格林尼治时间08:07涨0.2%至663.63点，美联储12月会议纪要定于格林尼治时间19:00公布，市场预计下月加息25个基点的概率为85%，旅游休闲股涨0.4%。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "The Straits Times",
+      "title": "Nikkei set for 20% annual gain as yen and JGBs tumble",
+      "url": "https://www.straitstimes.com/business/japans-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble",
+      "summary": "The Straits Times称，日本日经指数周三完成逾20%的年度涨幅，尽管该国债券与货币在央行鹰派政策与AI情绪转变的一年中大幅走弱；2026年最后一个交易日日经225指数涨0.5%至61060.46点、创年末收盘纪录，Topix指数涨0.63%至3981.45点、全年涨16.8%，10年期日本国债收益率今年升逾70个基点至2.785%、为1995年以来最高年末水平，日元今年贬值约3.7%。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Bloomberg",
       "title": "Stocks Edge Up as 2026 Nears End, Yen Advances: Markets Wrap",
       "url": "https://www.swissinfo.ch/eng/stocks-edge-up-as-2026-nears-end%2c-yen-advances%3a-markets-wrap/92612489",
       "summary": "Bloomberg称，周三为今年倒数第二个交易日，股市与美国股指期货走高，买盘在AI限制不确定性下回流，日元走强；MSCI亚太指数涨0.3%，恒生指数领涨约1%，韩国Kospi跌1.4%，标普500期货涨0.2%、纳斯达克100期货涨0.5%，10年期美债收益率在5.06%附近，布伦特原油跌0.7%至每桶89美元下方，现货黄金涨0.6%至每盎司3565.39美元。"
@@ -118,31 +139,10 @@
       "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
       "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/",
       "summary": "Reuters称，曼哈顿联邦法官周二叫停美国监管机构上月允许Kalshi、Bitnomial与Coinbase提供所谓股票永续合约的决定，认定CFTC将单股永续合约错误归类为股票期货，可能使个人投资者面临远超直接持有股票的杠杆；法院命令封锁CFTC的批准并要求其在7天内合规。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Investopedia",
-      "title": "Markets News, Dec. 29, 2026: S&P 500, Nasdaq Fall for 2nd Straight Day as Tech Stocks Slide; Treasury Yields Rise, Gold Drops",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12292026-12426897",
-      "summary": "Investopedia称，周二纳斯达克综合指数跌0.6%、标普500跌0.3%、道指跌0.1%，科技股连续第二日下滑；黄金跌1.4%至每盎司3555美元附近、接近18个月低点，美元指数升至106.79、为2025年初以来最高，WTI原油期货跌1.2%至每桶78.90美元，比特币报47900美元。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Kitco",
-      "title": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb",
-      "url": "https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens",
-      "summary": "Kitco称，周二美股尾盘现货黄金与白银大幅走低、回吐早盘涨幅，美元升至年内最高、10年期美债收益率维持在5%以上；现货黄金报每盎司3542.20美元、跌50.70美元或1.41%，白银报每盎司41.070美元、跌1.70%，WTI原油期货结算价每桶78.93美元、跌1.20%，布伦特原油结算价每桶89.37美元、跌0.87%。"
-    },
-    {
-      "published_at": "2026-12-29",
-      "source": "Bloomberg",
-      "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/s&p-500-sends-death-cross-signal-on-ai-selloff:-markets-wrap/92608019",
-      "summary": "Bloomberg称，周二清淡成交中标普500发出“死亡交叉”看跌技术信号，截至纽约时间14:50标普500跌0.4%、纳斯达克100跌0.7%、道指基本持平，10年期美债收益率升4个基点至5.06%，WTI原油跌1.3%至每桶78.87美元，现货黄金跌1.4%至每盎司3542.10美元，投资者等待美联储最新政策会议纪要。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-30 15:26"
+    "updated_at": "2026-12-30 17:27"
   }
 }
