@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-30",
       "source": "Wall Street Journal",
+      "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+      "url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b",
+      "summary": "WSJ称，美联储最新会议纪要确认明年还将加息后，美股周三明显下跌，年末反弹希望消退；道指跌493.43点或0.98%至49962.51点，标普500跌61.96点或0.84%至7331.44点，纳斯达克综合指数跌206.51点或0.83%至24729.82点。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "TradingView",
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "url": "https://www.tradingview.com/news/cointelegraph:811aa0d9d094b:0-fed-officials-float-larger-rate-hikes-as-inflation-progress-stalls/",
+      "summary": "TradingView称，美联储12月8日至9日会议纪要显示，几乎所有官员预计还需进一步加息，两名官员曾考虑加息50个基点；11月PCE通胀同比升3.8%、核心PCE升3.4%，9名官员预计2027年加息两次、8名预计三次，市场预计1月再加息25个基点的概率为85%。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "European shares set for best month since April; Fed minutes eyed",
+      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
+      "summary": "Reuters称，欧洲股市周三小幅走高、有望创4月以来最大月度涨幅，医疗保健与化工股领涨，投资者等待美联储会议纪要并评估涉及古巴的紧张局势；泛欧STOXX 600指数在格林尼治时间08:07涨0.2%至663.63点，市场预计美联储下月加息25个基点的概率为85%。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Wall Street Journal",
       "title": "Stock Market Today: Stocks Continue Slide as Investors Digest Fed Minutes",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026",
       "summary": "WSJ称，周三假期清淡交易中美股下跌，道指跌约500点或约1%，标普500与纳斯达克综合指数均跌0.8%；美联储12月会议纪要印证明年加息预期，利率期货显示交易员预计1月和3月各加息25个基点的概率约60%，高于一个月前的约40%。"
@@ -118,31 +139,10 @@
       "title": "Markets in 2026: Bombs, bonds and bots",
       "url": "https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/",
       "summary": "Reuters回顾2026年全球市场称，中东战争、AI交易由盈转痛与债市压力考验投资者；全球股市今年仍涨7%、为2016年以来最小年度波动，美元涨9%重申避险地位，金价随利率上升下跌18%，纳斯达克指数涨8%、为2022年以来最弱表现，标普500涨幅相近，油价全年大涨50%、为2021年以来最强年度涨幅，10年期美债收益率升95个基点至5%附近。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "Sterling slips as dollar firms ahead of Fed minutes",
-      "url": "https://www.reuters.com/world/uk/sterling-slips-dollar-firms-ahead-fed-minutes-2026-12-30/",
-      "summary": "Reuters称，周三英镑兑走强的美元小幅走低、有望创2022年以来最差年度表现，交易员等待当天稍晚公布的美联储会议纪要；英镑跌0.14%至1.27115美元、为2025年3月以来最低，交易员预计英国央行2月4日下次会议加息25个基点的概率为78%，Nationwide数据显示英国房价截至12月的12个月下跌0.1%、为2024年1月以来首次同比下降。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
-      "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
-      "summary": "Reuters称，周三美股股指期货走势平淡，科技股在连跌两个交易日后企稳，AI交易疑虑与地缘政治紧张使投资者在美联储会议纪要公布前保持谨慎；美东时间05:46道指期货跌35点或0.07%、标普500期货涨0.5点或0.01%、纳斯达克100期货涨83.25点或0.3%，费城半导体指数今年涨36%、跑赢标普500的8%涨幅，市场预计美联储1月加息25个基点的概率为85%。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "Fed minutes to detail debate over inflation, longer-term economic changes",
-      "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
-      "summary": "Reuters称，美联储周三公布的12月会议纪要可能进一步塑造利率前景，官员将阐述通胀为何仍高企及经济变化为何使控通胀更难；美联储在12月8日至9日会议上加息25个基点，新预测显示决策者对明年年底前还需两次还是三次加息看法近乎均分，投资者预计1月加息、3月或4月再加息，11月核心通胀率为3.4%、远高于2%目标。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-31 05:26"
+    "updated_at": "2026-12-31 07:26"
   }
 }
