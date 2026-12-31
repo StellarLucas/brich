@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2026-12-31",
+      "source": "Reuters",
+      "title": "Stocks dip, dollar stands tall as AI worries loom over 2027",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/",
+      "summary": "Reuters称，全球股市在2026年最后一个交易日走低，布伦特原油期货全年有望涨约43%、为2021年以来最大年度涨幅，周四报每桶86.34美元、涨近3%；MSCI亚太指数跌0.4%但全年涨约7%，日经指数全年涨21%、韩国KOSPI涨23%、台湾加权指数涨逾33%，沪深300指数全年跌15%、恒生指数跌12%；美元指数报106.97、全年涨近9%，交易员预计美联储明年至少加息两次，1月加息概率为85%。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "The Business Times",
+      "title": "Federal Reserve's December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/federal-reserves-december-meeting-minutes-show-strong-lean-more-rate-hikes-heightened-inflation",
+      "summary": "The Business Times称，美联储12月8日至9日会议纪要显示，几乎所有官员认为2027年需进一步加息，会议一致批准加息25个基点至4%至4.25%，官员对还需两到三次类似加息存在分歧；11月核心PCE通胀同比升3.4%，失业率维持在4%左右，投资者预计美联储将在1月26日至27日会议再次加息。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Dow Jones",
+      "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 — Update",
+      "url": "https://www.morningstar.com/news/dow-jones/202612311789/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-update",
+      "summary": "Dow Jones称，美股期货在2026年最后一天走低，纳斯达克期货跌0.55%、标普500与道指期货各跌约0.5%，泛欧STOXX 600指数跌0.1%；3月交割布伦特原油涨5.9%至每桶89.30美元上方，WTI原油涨5.9%至接近81美元，10年期美债收益率升8个基点至5.14%附近，黄金涨1%至每盎司3570美元附近，伦敦铜期货涨1.85%至每吨12226美元。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil rises over 2% on Middle East tensions; gold subdued on hawkish Fed outlook",
+      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-rises-over-2-on-middle-east-tensions-gold-subdued-on-hawkish-fed-outlook-14113582.html",
+      "summary": "Moneycontrol称，12月31日早盘大宗商品涨跌不一，胡塞武装再次袭击利雅得后布伦特原油期货涨2.4%至每桶86.33美元，WTI原油涨2.4%至78.18美元；现货黄金跌0.2%至每盎司3518.75美元，鹰派美联储纪要强化进一步加息预期，黄金有望创2013年以来最大年度跌幅。"
+    },
+    {
+      "published_at": "2026-12-31",
       "source": "Wall Street Journal",
       "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
       "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e",
@@ -111,38 +139,10 @@
       "title": "Reaction to US imposing import tariffs on refined copper",
       "url": "https://www.reuters.com/world/americas/reaction-us-imposing-import-tariffs-refined-copper-2026-12-31/",
       "summary": "Reuters称，美国自周五起对精炼铜进口征收15%关税、一年后升至30%，分析师预计智利等国将寻求豁免；美国精炼铜库存约170万吨、相当于一年消费量，智利、秘鲁、加拿大等阴极铜出口国首当其冲，2028年30%关税料继续激励精炼铜流向美国。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
-      "url": "https://www.reuters.com/world/china/wars-hacks-ai-race-top-investors-2027-geopolitical-risk-watchlist-2026-12-31/",
-      "summary": "Reuters称，投资者展望2027年最担忧战争、网络攻击与AI相关冲击，美伊战争仍在持续、中美科技竞争加剧；策略师称市场需保留地缘政治溢价，并担忧美国收紧对华先进技术出口后北京以稀土反制、贸易休战破裂。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Trump signs proclamation imposing 15% import duty on refined copper from January 1",
-      "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
-      "summary": "Reuters称，美国总统特朗普周三签署公告，自2027年1月1日起对精炼铜进口征收15%关税，自2028年1月1日起升至30%，并称有必要与贸易伙伴谈判调整铜制品进口。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "China's factory sector extends contraction in December, PMI shows",
-      "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/",
-      "summary": "Reuters称，中国12月官方制造业采购经理人指数为49.5、与路透调查中值一致，高于11月的49.4，但工厂状况连续第三个月恶化，消费需求疲软拖累制造业并削弱企业信心。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "China state investment firms pledge to help stabilise stock market",
-      "url": "https://www.reuters.com/markets/europe/china-state-investment-firms-pledge-help-stabilise-stock-market-2026-12-31/",
-      "summary": "Reuters称，中国国新与中国诚通两家国有投资公司承诺加大股票增持以稳定市场；中国国新称自2025年4月以来旗下子公司已增持700亿元，诚通称已使用央行再贷款工具逾600亿元增持股票，并将加大对上市科技企业的支持。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-31 21:29"
+    "updated_at": "2026-12-31 23:26"
   }
 }
