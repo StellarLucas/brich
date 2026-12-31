@@ -3,6 +3,41 @@
     {
       "published_at": "2026-12-31",
       "source": "Reuters",
+      "title": "Stocks dip, dollar stands tall as AI worries loom over 2027",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/",
+      "summary": "Reuters称，2026年最后一个交易日全球股市走低，MSCI亚太（除日本）指数周四跌0.4%、全年有望涨约7%，日经指数全年涨21%，韩国Kospi涨23%，台湾加权指数周四跌逾1%但全年涨逾33%、为主要市场最佳；布伦特原油期货涨近3%至每桶86.34美元、全年有望涨约43%，美元指数报106.97、全年有望涨近9%，比特币涨逾4%至50973.83美元但全年仍跌42%。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Bloomberg",
+      "title": "Asian Stocks Drop in Thin Trading, Oil Advances: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-drop-in-thin-trading,-oil-advances:-markets-wrap/92616744",
+      "summary": "Bloomberg称，亚洲股市在清淡交易中下跌，原油因地缘政治紧张上涨近3%至每桶86.80美元，WTI原油涨2.7%至78.42美元；比特币在最后一个交易日重返50000美元上方，现货黄金连续第四天下跌、约报每盎司3510美元。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Moneycontrol",
+      "title": "Commodity Corner: Oil rises over 2% on Middle East tensions; gold subdued on hawkish Fed outlook",
+      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-rises-over-2-on-middle-east-tensions-gold-subdued-on-hawkish-fed-outlook-14113582.html",
+      "summary": "Moneycontrol称，12月31日早盘原油因胡塞武装袭击利雅得涨逾2%，布伦特原油期货涨2.01美元或2.4%至每桶86.33美元，WTI涨1.82美元或2.4%至78.18美元；现货黄金跌0.2%至每盎司3518.75美元、有望创2013年以来最大年度跌幅，美国2月黄金期货基本持平于3529.50美元。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Reuters",
+      "title": "Indian shares to rise on last day of 2026 on steady bank asset outlook",
+      "url": "https://www.reuters.com/world/india/indian-shares-rise-last-day-2026-steady-bank-asset-outlook-2026-12-31/",
+      "summary": "Reuters称，印度股市2026年最后一天料高开，央行称银行资产质量应保持稳定；GIFT Nifty期货报25156点，Nifty 50周三收于25078.65点，Nifty与Sensex指数全年跌约4%、有望十年来首次年度下跌，外资流出107亿美元；日本三井住友银行将以最高75亿美元控股Yes Bank。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "Markets in 2026: Bombs, bonds and bots",
+      "url": "https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/",
+      "summary": "Reuters回顾2026年市场称，全球股市全年仍涨7%、为2016年以来最小年度波动，美元涨9%，黄金跌18%；纳斯达克指数涨8%、为2022年以来最弱，标普500涨幅相近，沪深300跌17%，欧洲STOXX 600涨近12%，原油涨50%、为2021年以来最强年度涨幅，比特币由97000美元上方跌至48000美元。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Reuters",
       "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
       "url": "https://www.reuters.com/business/finance/australian-shares-set-smallest-annual-gain-since-2014-inflation-rate-hikes-bite-2026-12-31/",
       "summary": "Reuters称，澳洲股市周四下跌，S&P/ASX 200指数在2026年最后一个缩短交易时段跌0.5%至9024.60点，全年涨约3.5%、有望创2014年以来最小年度涨幅；能源股全年涨近32%，矿业股全年涨约5.7%，新西兰S&P/NZX 50指数跌0.6%至14587.42点、全年涨7.8%。"
@@ -104,45 +139,10 @@
       "title": "U.S. Stocks Drop on SpaceX Report",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026/card/u-s-stocks-drop-on-spacex-report-y7B0zkCRc1szISNUjnF2",
       "summary": "WSJ称，周三上午美股下跌，《纽约时报》报道称特斯拉与SpaceX工程师上月停止使用Anthropic产品，此前被指曾用Anthropic的AI模型训练自有模型；SpaceX股价跌约3%，拖累主要股指，标普500跌0.6%、纳斯达克综合指数跌0.7%，分析师称本周交易量较低放大了价格波动。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Bloomberg",
-      "title": "Stocks Weaken Into Year-End With Fed Minutes Ahead: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/stocks-weaken-into-year-end-with-fed-minutes-ahead:-markets-wrap/92612489",
-      "summary": "Bloomberg称，周三为今年倒数第二个交易日，股市下跌，投资者等待当天稍晚公布的美联储最近一次政策会议纪要寻找美国利率前景线索；标普500跌0.4%、纳斯达克100跌0.3%、道指跌0.4%，美元走强并有望创2024年以来最佳年度表现，10年期美债收益率升至5.07%附近，交易员预计下月加息25个基点的概率近90%，英伟达跌1.9%，布伦特原油跌逾2%。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Advisor Perspectives",
-      "title": "Chicago PMI Expands for Fourth Consecutive Month",
-      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
-      "summary": "Advisor Perspectives称，芝加哥采购经理人指数12月下降3.5点至53.9，显示该地区商业活动连续第四个月扩张，但低于56.2的预期。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "Dollar perched near 22-month high ahead of Fed minutes",
-      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
-      "summary": "Reuters称，周三美元维持在22个月高点附近、有望创十多年来最大年度涨幅，交易员等待美联储上次会议纪要，日元徘徊在五个月低点附近并引发干预担忧；美元指数基本持平于106.78、全年有望涨近9%，欧元报1.0627美元、今年跌约9.5%，10年期美债收益率在5.06%附近、为近一个月最高。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "MarketWatch",
-      "title": "Stocks turn mostly lower, as market breadth deteriorates ahead of the release of Fed minutes",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-up-dow-sp500-flat-tech-stronger-treasury-yield-up-fed-minutes/card/stocks-turn-mostly-lower-as-market-breadth-deteriorates-ahead-of-the-release-of-fed-minutes-gjbyKAUVLkqFDENJs30W",
-      "summary": "MarketWatch称，周三美股由涨转跌、多数走低，投资者在美联储会议纪要公布前保持谨慎；道指跌75点或0.2%，标普500小幅下跌、成分股中364只或72%下跌，纳斯达克综合指数仍涨20点或0.1%，但涨幅较盘中0.3%的高点收窄。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "The Business Times",
-      "title": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-open-higher-ai-stocks-recover-fed-minutes",
-      "summary": "The Business Times称，周三标普500与纳斯达克指数高开，AI交易企稳，但其持续性疑虑与地缘政治紧张使投资者在美联储会议纪要公布前保持谨慎；道指开盘跌7.3点或0.01%至50448.66点，标普500涨3.9点或0.05%至7397.32点，纳斯达克综合指数涨36.7点或0.15%至24973.02点。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-31 09:26"
+    "updated_at": "2026-12-31 11:26"
   }
 }
