@@ -3,6 +3,27 @@
     {
       "published_at": "2026-12-31",
       "source": "Reuters",
+      "title": "European stocks muted in year-end trade; set for yearly gain",
+      "url": "https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/",
+      "summary": "Reuters称，欧洲股市周四在年末交易中基本持平，泛欧STOXX 600指数在格林尼治时间08:04跌0.1%至662.29点，但全年仍涨约12%、有望连续第四年上涨；油价因特朗普考虑对伊朗发动新打击的报道涨逾1%，能源股涨0.6%，旅游休闲股跌0.7%，基础资源股因铜价飙升9%涨0.9%。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Bloomberg",
+      "title": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/oil-jumps-on-iran-report%2c-copper-surges-on-tariffs%3a-markets-wrap/92616744",
+      "summary": "Bloomberg称，特朗普正考虑恢复对伊朗大规模军事打击的报道后，布伦特原油涨4.2%至每桶87.90美元，WTI原油涨4.5%至79.76美元；美国宣布自1月1日起对精炼铜进口征收15%关税后，伦敦金属交易所铜价一度涨8.5%至每吨13029.50美元，现货黄金涨1.3%至每盎司3571.14美元。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "MarketWatch",
+      "title": "Fed officials backed December rate hike, signaled support for future increases after inflation 'stalled,' minutes show",
+      "url": "https://www.morningstar.com/news/marketwatch/20261230146/fed-officials-backed-december-rate-hike-signaled-support-for-future-increases-after-inflation-stalled-minutes-show",
+      "summary": "MarketWatch称，美联储12月8日至9日会议纪要显示，官员以12比0投票将基准利率上调25个基点至4%至4.25%，并预计2027年还将加息两到三次；11月PCE通胀同比升3.8%、核心PCE升3.4%，多数官员认为通胀向2%目标回落的进展已停滞。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Reuters",
       "title": "Reaction to US imposing import tariffs on refined copper",
       "url": "https://www.reuters.com/world/americas/reaction-us-imposing-import-tariffs-refined-copper-2026-12-31/",
       "summary": "Reuters称，美国自周五起对精炼铜进口征收15%关税、一年后升至30%，分析师预计智利等国将寻求豁免；美国精炼铜库存约170万吨、相当于一年消费量，智利、秘鲁、加拿大等阴极铜出口国首当其冲，2028年30%关税料继续激励精炼铜流向美国。"
@@ -118,31 +139,10 @@
       "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
       "url": "https://economictimes.indiatimes.com/news/international/world-news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/articleshow/137185329.cms",
       "summary": "The Economic Times称，美联储12月8日至9日会议纪要显示，绝大多数官员认为2027年还需进一步加息，通胀停滞在高位、经济预计增长、货币政策尚未紧到足以抑制需求；该次会议一致批准加息25个基点至4.00%至4.25%，11月核心PCE通胀同比升3.4%，投资者预计美联储1月26日至27日会议再加息、3月或4月再加息一次。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Wall Street Journal",
-      "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
-      "url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b",
-      "summary": "WSJ称，美联储最新会议纪要确认明年还将加息后，美股周三明显下跌，年末反弹希望消退；道指跌493.43点或0.98%至49962.51点，标普500跌61.96点或0.84%至7331.44点，纳斯达克综合指数跌206.51点或0.83%至24729.82点。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "TradingView",
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
-      "url": "https://www.tradingview.com/news/cointelegraph:811aa0d9d094b:0-fed-officials-float-larger-rate-hikes-as-inflation-progress-stalls/",
-      "summary": "TradingView称，美联储12月8日至9日会议纪要显示，几乎所有官员预计还需进一步加息，两名官员曾考虑加息50个基点；11月PCE通胀同比升3.8%、核心PCE升3.4%，9名官员预计2027年加息两次、8名预计三次，市场预计1月再加息25个基点的概率为85%。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "European shares set for best month since April; Fed minutes eyed",
-      "url": "https://www.reuters.com/markets/europe/european-shares-set-best-month-since-april-fed-minutes-eyed-2026-12-30/",
-      "summary": "Reuters称，欧洲股市周三小幅走高、有望创4月以来最大月度涨幅，医疗保健与化工股领涨，投资者等待美联储会议纪要并评估涉及古巴的紧张局势；泛欧STOXX 600指数在格林尼治时间08:07涨0.2%至663.63点，市场预计美联储下月加息25个基点的概率为85%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-31 15:26"
+    "updated_at": "2026-12-31 17:26"
   }
 }
