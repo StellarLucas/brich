@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "published_at": "2026-12-31",
+      "source": "Reuters",
+      "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
+      "url": "https://www.reuters.com/business/finance/australian-shares-set-smallest-annual-gain-since-2014-inflation-rate-hikes-bite-2026-12-31/",
+      "summary": "Reuters称，澳洲股市周四下跌，S&P/ASX 200指数在2026年最后一个缩短交易时段跌0.5%至9024.60点，全年涨约3.5%、有望创2014年以来最小年度涨幅；能源股全年涨近32%，矿业股全年涨约5.7%，新西兰S&P/NZX 50指数跌0.6%至14587.42点、全年涨7.8%。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Devdiscourse",
+      "title": "GLOBAL MARKETS-World shares stay down after hawkish Fed minutes, oil drops",
+      "url": "https://www.devdiscourse.com/article/international/4027256-global-markets-world-shares-stay-down-after-hawkish-fed-minutes-oil-drops",
+      "summary": "Devdiscourse援引Reuters称，鹰派美联储会议纪要后全球股市维持跌势，油价因美国原油库存意外上升跌约3%，但仍有望创2021年以来最大年度涨幅；布伦特原油期货收跌2.34美元或2.62%至每桶87.03美元，美国原油跌2.57美元或3.26%至76.36美元，现货黄金跌0.53%至每盎司3522.69美元、全年跌逾18%。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "The Straits Times",
+      "title": "US Fed minutes signal more rate hikes, inflation concern",
+      "url": "https://www.straitstimes.com/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
+      "summary": "The Straits Times称，美联储12月8日至9日会议纪要显示，几乎所有官员认为2027年还需进一步加息，通胀仍处高位、货币政策尚未紧到足以抑制需求；该次会议一致批准加息25个基点至4%至4.25%，官员对还需两次还是三次加息看法分歧，11月核心PCE通胀同比升3.4%，10年期美债收益率约5.06%。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "The Economic Times",
+      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/articleshow/137185329.cms",
+      "summary": "The Economic Times称，美联储12月8日至9日会议纪要显示，绝大多数官员认为2027年还需进一步加息，通胀停滞在高位、经济预计增长、货币政策尚未紧到足以抑制需求；该次会议一致批准加息25个基点至4.00%至4.25%，11月核心PCE通胀同比升3.4%，投资者预计美联储1月26日至27日会议再加息、3月或4月再加息一次。"
+    },
+    {
       "published_at": "2026-12-30",
       "source": "Wall Street Journal",
       "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
@@ -111,38 +139,10 @@
       "title": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
       "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-open-higher-ai-stocks-recover-fed-minutes",
       "summary": "The Business Times称，周三标普500与纳斯达克指数高开，AI交易企稳，但其持续性疑虑与地缘政治紧张使投资者在美联储会议纪要公布前保持谨慎；道指开盘跌7.3点或0.01%至50448.66点，标普500涨3.9点或0.05%至7397.32点，纳斯达克综合指数涨36.7点或0.15%至24973.02点。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Channel News Asia",
-      "title": "Oil falls more than 2% on rising US inventories",
-      "url": "https://www.channelnewsasia.com/business/oil-falls-more-2-rising-us-inventories-6742266",
-      "summary": "Channel News Asia援引Reuters称，周三油价跌逾2%，美国原油库存意外上升盖过胡塞武装袭击沙特与美国袭击古巴的影响，但油价仍有望创2021年以来最大年度涨幅；截至格林尼治时间13:27，布伦特原油期货跌1.94美元或2.2%至每桶87.43美元，WTI期货跌1.81美元或2.3%至每桶77.12美元，美国石油协会数据显示截至12月25日一周美国原油库存增加850万桶。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "Canada futures flat as investors await Fed minutes",
-      "url": "https://www.reuters.com/markets/europe/canada-futures-flat-investors-await-fed-minutes-2026-12-30/",
-      "summary": "Reuters称，周三加拿大蓝筹股指期货走势平淡，金价走强带来的乐观被油价下跌抵消，投资者等待美联储会议纪要并关注涉及古巴的紧张局势；截至美东时间05:50，标普/多伦多证券交易所指数3月期货涨0.05%，布伦特原油跌约2.5%，市场预计美联储1月加息25个基点的概率为85%。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "The Business Times",
-      "title": "Gold hovers near more than one-month low ahead of Fed minutes",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-hovers-near-more-one-month-low-ahead-fed-minutes",
-      "summary": "The Business Times援引Reuters称，周三金价在触及逾一个月低点后企稳，投资者等待当天稍晚公布的美联储会议纪要寻找美国利率前景线索；截至格林尼治时间03:49，现货黄金基本持平于每盎司3549.53美元，此前触及11月25日以来最低的3530.70美元，市场预计美联储1月加息25个基点的概率为85%。"
-    },
-    {
-      "published_at": "2026-12-30",
-      "source": "Reuters",
-      "title": "Markets in 2026: Bombs, bonds and bots",
-      "url": "https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/",
-      "summary": "Reuters回顾2026年全球市场称，中东战争、AI交易由盈转痛与债市压力考验投资者；全球股市今年仍涨7%、为2016年以来最小年度波动，美元涨9%重申避险地位，金价随利率上升下跌18%，纳斯达克指数涨8%、为2022年以来最弱表现，标普500涨幅相近，油价全年大涨50%、为2021年以来最强年度涨幅，10年期美债收益率升95个基点至5%附近。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-31 07:26"
+    "updated_at": "2026-12-31 09:26"
   }
 }
