@@ -2,6 +2,48 @@
   "items": [
     {
       "published_at": "2026-12-31",
+      "source": "Wall Street Journal",
+      "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
+      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e",
+      "summary": "Wall Street Journal称，3月交割布伦特原油涨5.9%至每桶89.30美元上方，WTI原油涨5.9%至接近81美元，黄金涨1%至每盎司3570美元附近；伦敦铜期货涨幅收窄至1.85%、报每吨12226美元，此前一度涨近7%，精炼铜进口关税将于2028年1月1日升至30%。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Reuters",
+      "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+      "summary": "Reuters称，美股主要指数有望录得四年来最小年度涨幅，标普500指数有望在9月至12月连续下跌、为1957年推出以来首次；美东时间06:03道指期货跌0.46%、标普500期货跌0.37%、纳斯达克100期货跌0.38%，布伦特原油涨6%至每桶89美元上方，英伟达周四跌0.7%、市值降至3.2万亿美元上方，美联储今年已两次加息25个基点并暗示2027年还将加息。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Reuters",
+      "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+      "url": "https://www.reuters.com/markets/asia/india-bonds-indian-bonds-suffer-worst-year-since-2022-oil-shock-rate-hikes-2026-12-31/",
+      "summary": "Reuters称，印度政府债券以四年来最差年度表现结束2026年，基准6.94% 2036年债券收益率收于7.3040%，10年期收益率全年升71个基点、5年期升89个基点；布伦特原油2026年涨47%至每桶90美元附近，美国10年期收益率全年升近100个基点，美联储今年加息50个基点，分析师预计2027年至少再加息同样幅度。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "The Straits Times",
+      "title": "US Fed minutes signal more rate hikes, inflation concern",
+      "url": "https://WWW.STRAITSTIMES.COM/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
+      "summary": "The Straits Times称，美联储12月8日至9日会议纪要显示，几乎所有官员认为2027年需进一步加息，会议一致批准加息25个基点至4%至4.25%，官员对还需两到三次类似加息存在分歧，少数官员在通胀未明显向2%回落时愿考虑更大幅度加息；11月核心PCE通胀同比升3.4%，失业率维持在4%左右，纪要公布后标普500指数跌近1%。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Moneycontrol",
+      "title": "Fed minutes show inflation progress has stalled, policymakers warn of persistent price pressures in 2027",
+      "url": "https://www.moneycontrol.com/news/business/fed-minutes-show-inflation-progress-has-stalled-policymakers-warn-of-persistent-price-pressures-in-2027-14114144.html",
+      "summary": "Moneycontrol称，美联储12月8日至9日会议纪要显示，多数官员认为通胀向2%目标回落的进展已停滞，会议一致批准加息25个基点，并暗示2027年至少再加息两次；关税、能源价格与AI投资热潮继续推高价格，失业率稳定在4.0%。"
+    },
+    {
+      "published_at": "2026-12-30",
+      "source": "Reuters",
+      "title": "Markets in 2026: Bombs, bonds and bots",
+      "url": "https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/",
+      "summary": "Reuters称，2026年全球股市涨7%、为2016年以来最小年度波动，美元涨9%，金价自每盎司5500美元上方的纪录高点跌36%至3580美元附近、有望创2013年以来最差年度表现；沪深300指数跌17%，纳斯达克指数涨8%、为2022年以来最弱表现，泛欧STOXX 600指数涨近12%，美国10年期国债收益率升95个基点至5%，原油涨50%、为2021年以来最强年度涨幅。"
+    },
+    {
+      "published_at": "2026-12-31",
       "source": "Reuters",
       "title": "TSX futures flat despite commodity gains ahead of year-end session",
       "url": "https://www.reuters.com/markets/europe/tsx-futures-flat-despite-commodity-gains-ahead-year-end-session-2026-12-31/",
@@ -97,52 +139,10 @@
       "title": "China state investment firms pledge to help stabilise stock market",
       "url": "https://www.reuters.com/markets/europe/china-state-investment-firms-pledge-help-stabilise-stock-market-2026-12-31/",
       "summary": "Reuters称，中国国新与中国诚通两家国有投资公司承诺加大股票增持以稳定市场；中国国新称自2025年4月以来旗下子公司已增持700亿元，诚通称已使用央行再贷款工具逾600亿元增持股票，并将加大对上市科技企业的支持。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-      "url": "https://www.reuters.com/business/energy/oil-top-gainer-among-commodities-2026-precious-metals-take-beating-2026-12-31/",
-      "summary": "Reuters称，2026年原油有望成为大宗商品最大赢家，布伦特与WTI原油全年涨幅分别约43%和37%、为2021年以来最大年度涨幅；金价较1月每盎司5594.82美元的纪录高点跌约37%，有望创2013年以来最大年度跌幅，钯金与白银全年均跌约43%，美元指数全年有望涨近9%。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "China's yuan poised for best year since 2020 as exports, FX inflows fuel gains",
-      "url": "https://www.reuters.com/markets/asia/chinas-yuan-poised-best-year-since-2020-exports-fx-inflows-fuel-gains-2026-12-31/",
-      "summary": "Reuters称，人民币周四对美元小幅走弱，但有望创2020年以来最佳年度表现，强劲出口、大额贸易顺差与出口商结汇构成支撑；中国人民银行将中间价设为6.6988、为2022年7月11日以来最强，在岸人民币格林尼治时间02:53报6.6646、跌0.04%、全年涨4.94%，CFETS人民币篮子指数升至106.76、为2022年3月14日以来最高、全年涨约9%。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Bloomberg",
-      "title": "Oil Gains on Iran Report, Copper Jumps on Tariff: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/oil-gains-on-iran-report,-copper-jumps-on-tariff:-markets-wrap/92616744",
-      "summary": "Bloomberg称，《纽约时报》报道美国总统特朗普正认真考虑恢复对伊朗的大规模军事打击后，布伦特原油涨3.2%至每桶87.05美元，WTI原油涨3.6%至79.10美元；美国宣布自1月1日起对精炼铜进口征收15%关税后，伦敦金属交易所铜价一度涨8.1%至每吨12974.50美元，现货黄金涨1.3%至每盎司3571.50美元。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Stocks dip, dollar stands tall as AI worries loom over 2027",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/",
-      "summary": "Reuters称，2026年最后一个交易日全球股市走低，MSCI亚太（除日本）指数周四跌0.4%、全年有望涨约7%，日经指数全年涨21%，韩国Kospi涨23%，台湾加权指数周四跌逾1%但全年涨逾33%、为主要市场最佳；布伦特原油期货涨近3%至每桶86.34美元、全年有望涨约43%，美元指数报106.97、全年有望涨近9%，比特币涨逾4%至50973.83美元但全年仍跌42%。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Bloomberg",
-      "title": "Asian Stocks Drop in Thin Trading, Oil Advances: Markets Wrap",
-      "url": "https://www.swissinfo.ch/eng/asian-stocks-drop-in-thin-trading,-oil-advances:-markets-wrap/92616744",
-      "summary": "Bloomberg称，亚洲股市在清淡交易中下跌，原油因地缘政治紧张上涨近3%至每桶86.80美元，WTI原油涨2.7%至78.42美元；比特币在最后一个交易日重返50000美元上方，现货黄金连续第四天下跌、约报每盎司3510美元。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil rises over 2% on Middle East tensions; gold subdued on hawkish Fed outlook",
-      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-rises-over-2-on-middle-east-tensions-gold-subdued-on-hawkish-fed-outlook-14113582.html",
-      "summary": "Moneycontrol称，12月31日早盘原油因胡塞武装袭击利雅得涨逾2%，布伦特原油期货涨2.01美元或2.4%至每桶86.33美元，WTI涨1.82美元或2.4%至78.18美元；现货黄金跌0.2%至每盎司3518.75美元、有望创2013年以来最大年度跌幅，美国2月黄金期货基本持平于3529.50美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2026-12-31 19:26"
+    "updated_at": "2026-12-31 21:29"
   }
 }
