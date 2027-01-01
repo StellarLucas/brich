@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2026-12-31",
+      "source": "The Business Times",
+      "title": "Fed rate hike outlook: UOB sees two hikes in early 2027",
+      "url": "https://www.businesstimes.com.sg/singapore/economy-policy/uob-sees-2-fed-rate-hikes-first-quarter-2027-pause-second-half",
+      "summary": "The Business Times称，美联储12月会议纪要公布后，市场对2027年一季度两次加息的预期升温，CME FedWatch显示1月加息概率为85%、3月再加息25个基点概率为64.1%；大华银行预计美联储2027年1月和3月各加息一次、之后全年按兵不动，华侨银行维持1月和4月各加息25个基点的预测。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "The Economic Times",
+      "title": "Fed officials saw further rate hikes in 2027 as inflation remains elevated, meeting minutes reveal",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-officials-saw-further-rate-hikes-in-2027-as-inflation-remains-elevated-meeting-minutes-reveal/articleshow/137193861.cms",
+      "summary": "The Economic Times援引Reuters称，美联储12月8日至9日会议纪要显示，绝大多数官员认为2027年需进一步加息，会议一致批准加息25个基点至4.00%至4.25%，官员对还需两到三次类似加息存在分歧；11月核心PCE通胀同比升3.4%，投资者预计美联储将在1月26日至27日会议再次加息、并在3月或4月再加息。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "BusinessDay",
+      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+      "url": "https://www.businessday.co.za/markets/2026-12-31-oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/",
+      "summary": "BusinessDay援引Reuters称，原油有望成为2026年涨幅最大的大宗商品，布伦特与WTI原油全年分别涨约43%和37%、均为2021年以来最大年度涨幅；金价自1月每盎司5594.82美元纪录高点跌约37%、有望创2013年以来最大年度跌幅，Reuters 10月调查预计金价2027年均价为每盎司4650美元。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Moneycontrol",
+      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+      "url": "https://www.moneycontrol.com/news/business/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating-14114551.html",
+      "summary": "Moneycontrol称，伊朗战争扰乱霍尔木兹海峡运输后，原油有望成为2026年涨幅最大的大宗商品，布伦特与WTI原油全年分别涨约43%和37%；金价自1月每盎司5594.82美元纪录高点跌约37%，Reuters 10月调查预计金价2027年均价为每盎司4650美元，高于2026年估计的4495美元。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Mining.com.au",
+      "title": "Oil leads 2026 commodity gains as precious metals tumble",
+      "url": "https://mining.com.au/oil-leads-2026-commodity-gains-as-precious-metals-tumble/",
+      "summary": "Mining.com.au称，布伦特与WTI原油2026年有望分别涨约47%和41%、均为2021年以来最大年度涨幅，霍尔木兹海峡运输受扰曾推动实物原油4月涨至每桶160美元上方；金价自1月每盎司5594.82美元纪录高点跌约37%，分析师称能源供应改善可能限制2027年油价、通胀压力缓解可能支撑金价。"
+    },
+    {
+      "published_at": "2026-12-31",
       "source": "USA Today",
       "title": "The stock market was supposed to soar in 2026. What went wrong?",
       "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/31/stock-market-performance-2026-sp500-nasdaq-nvidia/93440020007/",
@@ -104,45 +139,10 @@
       "title": "Stocks dip, dollar stands tall as AI worries loom over 2027",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/",
       "summary": "Reuters称，全球股市在2026年最后一个交易日走低，布伦特原油期货全年有望涨约43%、为2021年以来最大年度涨幅，周四报每桶86.34美元、涨近3%；MSCI亚太指数跌0.4%但全年涨约7%，日经指数全年涨21%、韩国KOSPI涨23%、台湾加权指数涨逾33%，沪深300指数全年跌15%、恒生指数跌12%；美元指数报106.97、全年涨近9%，交易员预计美联储明年至少加息两次，1月加息概率为85%。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "The Business Times",
-      "title": "Federal Reserve's December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/federal-reserves-december-meeting-minutes-show-strong-lean-more-rate-hikes-heightened-inflation",
-      "summary": "The Business Times称，美联储12月8日至9日会议纪要显示，几乎所有官员认为2027年需进一步加息，会议一致批准加息25个基点至4%至4.25%，官员对还需两到三次类似加息存在分歧；11月核心PCE通胀同比升3.4%，失业率维持在4%左右，投资者预计美联储将在1月26日至27日会议再次加息。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Dow Jones",
-      "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 — Update",
-      "url": "https://www.morningstar.com/news/dow-jones/202612311789/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-update",
-      "summary": "Dow Jones称，美股期货在2026年最后一天走低，纳斯达克期货跌0.55%、标普500与道指期货各跌约0.5%，泛欧STOXX 600指数跌0.1%；3月交割布伦特原油涨5.9%至每桶89.30美元上方，WTI原油涨5.9%至接近81美元，10年期美债收益率升8个基点至5.14%附近，黄金涨1%至每盎司3570美元附近，伦敦铜期货涨1.85%至每吨12226美元。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Moneycontrol",
-      "title": "Commodity Corner: Oil rises over 2% on Middle East tensions; gold subdued on hawkish Fed outlook",
-      "url": "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-rises-over-2-on-middle-east-tensions-gold-subdued-on-hawkish-fed-outlook-14113582.html",
-      "summary": "Moneycontrol称，12月31日早盘大宗商品涨跌不一，胡塞武装再次袭击利雅得后布伦特原油期货涨2.4%至每桶86.33美元，WTI原油涨2.4%至78.18美元；现货黄金跌0.2%至每盎司3518.75美元，鹰派美联储纪要强化进一步加息预期，黄金有望创2013年以来最大年度跌幅。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Wall Street Journal",
-      "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
-      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e",
-      "summary": "Wall Street Journal称，3月交割布伦特原油涨5.9%至每桶89.30美元上方，WTI原油涨5.9%至接近81美元，黄金涨1%至每盎司3570美元附近；伦敦铜期货涨幅收窄至1.85%、报每吨12226美元，此前一度涨近7%，精炼铜进口关税将于2028年1月1日升至30%。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
-      "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
-      "summary": "Reuters称，美股主要指数有望录得四年来最小年度涨幅，标普500指数有望在9月至12月连续下跌、为1957年推出以来首次；美东时间06:03道指期货跌0.46%、标普500期货跌0.37%、纳斯达克100期货跌0.38%，布伦特原油涨6%至每桶89美元上方，英伟达周四跌0.7%、市值降至3.2万亿美元上方，美联储今年已两次加息25个基点并暗示2027年还将加息。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2027-01-01 07:26"
+    "updated_at": "2027-01-01 09:25"
   }
 }
