@@ -2,6 +2,41 @@
   "items": [
     {
       "published_at": "2027-01-01",
+      "source": "The Economic Times",
+      "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
+      "url": "http://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hikes-likely-in-early-2027-as-oil-surge-fuels-inflation-concerns/articleshow/137217031.cms",
+      "summary": "The Economic Times援引Reuters称，油价飙升与通胀压力下，交易员预计美联储2027年上半年可能在1月、3月和6月各加息25个基点；11月核心PCE通胀同比升3.4%，美联储12月已将利率目标区间升至4.00%至4.25%。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "TalkMarkets",
+      "title": "Morgan Stanley Sees Three Fed Rate Hikes By April As Inflation Fears Grow",
+      "url": "https://talkmarkets.com/article/morgan-stanley-sees-three-fed-rate-hikes-by-april-as-inflation-fears-grow",
+      "summary": "TalkMarkets称，摩根士丹利预计美联储2027年1月、3月和4月各加息25个基点、联邦基金利率升至4.75%至5%；CME FedWatch显示交易员对1月27日会议加息25个基点的概率定价为87.3%，11月核心PCE通胀同比升3.4%。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Reuters",
+      "title": "Dollar may wrong-foot bears again in 2027, investors say",
+      "url": "https://www.reuters.com/business/dollar-may-wrong-foot-bears-again-2027-investors-say-2026-12-31/",
+      "summary": "Reuters称，美元指数2026年涨逾8%、有望创2015年以来最佳年度表现，部分外汇专家认为强劲的美国增长、鹰派美联储与避险资金可能使美元2027年继续保持强势；Reuters 11月底调查预计欧元2027年底升至1.14美元、高于当时的1.07美元。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "SWI swissinfo.ch",
+      "title": "Oil Gains on Iran Report, Copper Jumps on Tariff: Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/oil-gains-on-iran-report,-copper-jumps-on-tariff:-markets-wrap/92616744",
+      "summary": "SWI swissinfo.ch援引Bloomberg称，有报道称美国总统特朗普正考虑对伊朗恢复重大军事打击后，布伦特原油一度涨3.2%至每桶87.05美元；美国宣布自1月1日起对精炼铜进口征收15%关税后，伦敦金属交易所铜价一度涨8.1%至每吨12974.50美元，金价涨逾1%至每盎司3570美元。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "The Wall Street Journal",
+      "title": "Basic Materials Roundup: Market Talk",
+      "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-6926a429",
+      "summary": "The Wall Street Journal称，纽约金期货12月31日涨1.8%至每盎司3584.70美元，但全年跌17%、录得2013年以来最大年度百分比跌幅；银期货涨5.4%至每盎司42.442美元、全年跌39%，美国自1月1日起对精炼铜及合金征收15%关税、2028年升至30%。"
+    },
+    {
+      "published_at": "2027-01-01",
       "source": "Al Jazeera",
       "title": "Trump announces 15 percent tariff on copper imports to US",
       "url": "https://www.aljazeera.com/amp/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us",
@@ -104,45 +139,10 @@
       "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
       "url": "https://www.businessday.co.za/markets/2026-12-31-oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/",
       "summary": "BusinessDay援引Reuters称，原油有望成为2026年涨幅最大的大宗商品，布伦特与WTI原油全年分别涨约43%和37%、均为2021年以来最大年度涨幅；金价自1月每盎司5594.82美元纪录高点跌约37%、有望创2013年以来最大年度跌幅，Reuters 10月调查预计金价2027年均价为每盎司4650美元。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Moneycontrol",
-      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-      "url": "https://www.moneycontrol.com/news/business/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating-14114551.html",
-      "summary": "Moneycontrol称，伊朗战争扰乱霍尔木兹海峡运输后，原油有望成为2026年涨幅最大的大宗商品，布伦特与WTI原油全年分别涨约43%和37%；金价自1月每盎司5594.82美元纪录高点跌约37%，Reuters 10月调查预计金价2027年均价为每盎司4650美元，高于2026年估计的4495美元。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Mining.com.au",
-      "title": "Oil leads 2026 commodity gains as precious metals tumble",
-      "url": "https://mining.com.au/oil-leads-2026-commodity-gains-as-precious-metals-tumble/",
-      "summary": "Mining.com.au称，布伦特与WTI原油2026年有望分别涨约47%和41%、均为2021年以来最大年度涨幅，霍尔木兹海峡运输受扰曾推动实物原油4月涨至每桶160美元上方；金价自1月每盎司5594.82美元纪录高点跌约37%，分析师称能源供应改善可能限制2027年油价、通胀压力缓解可能支撑金价。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "USA Today",
-      "title": "The stock market was supposed to soar in 2026. What went wrong?",
-      "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/31/stock-market-performance-2026-sp500-nasdaq-nvidia/93440020007/",
-      "summary": "USA Today称，美股三大指数在2026年最后四个交易日连续下跌，标普500指数12月31日收于7266点、全年涨约6%，道指收于49521点、全年涨约3%，纳斯达克指数全年涨约5%；该报称通胀顽固、利率上升及AI增长放缓担忧拖累了年末行情。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "The Hindu BusinessLine",
-      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece",
-      "summary": "The Hindu BusinessLine称，布伦特与WTI原油2026年分别涨约43%和37%、有望成为全年涨幅最大的大宗商品；金价自1月每盎司5594.82美元纪录高点跌约37%、有望创2013年以来最大年度跌幅，分析师预计2027年供应改善将限制油价、通胀压力缓解可能支撑金价。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Moneywise",
-      "title": "Fed signals more rate hikes into 2027 — here's why",
-      "url": "https://moneywise.com/news/economy/fed-rate-hikes-2026-2027-inflation-minutes",
-      "summary": "Moneywise称，美联储12月8日至9日会议纪要显示，几乎所有官员认为2027年需进一步加息，会议一致批准加息25个基点至4%至4.25%，官员对还需两到三次类似加息存在分歧；11月核心PCE通胀同比升3.4%，投资者预计美联储将在1月26日至27日会议再次加息、并在3月或4月再加息。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2027-01-01 15:28"
+    "updated_at": "2027-01-01 17:26"
   }
 }
