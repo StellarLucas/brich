@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2027-01-01",
+      "source": "Reuters",
+      "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+      "url": "https://www.reuters.com/world/middle-east/saudi-arabia-approves-67-billion-borrowing-plan-2027-economy-comes-under-2027-01-01/",
+      "summary": "Reuters称，沙特财政部长已批准2027年借款计划，融资需求约2530亿里亚尔（674.2亿美元），将通过国内外债券、伊斯兰债券与贷款筹资；财政部此前预计实际GDP在2026年因石油产量下降收缩2.1%后，2027年增长10.9%。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "Reuters",
+      "title": "Sales of Chinese cars in Norway rise in 2026",
+      "url": "https://www.reuters.com/world/china/sales-chinese-cars-norway-rise-2026-2027-01-01/",
+      "summary": "Reuters援引挪威道路联合会数据称，2026年挪威新车销量中20.1%由中国车企生产、高于2025年的13.8%，挪威全年新车中98.2%为纯电动车；相比之下，中国汽车在2026年1至11月欧洲销量中占11.3%。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "Gold Eagle",
+      "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan",
+      "url": "https://www.gold-eagle.com/gold-price-will-rise-4500oz-2027-silver-will-reach-56oz-inflation-cools-and-fed-pauses-%E2%80%93-jp-morgan",
+      "summary": "Gold Eagle援引摩根大通2027年市场展望称，尽管预计美联储一季度再加息两次，随着油价回落、通胀降温，金价有望在四季度回升至每盎司4500美元、2027年平均4100美元，银价年底有望达每盎司56美元；该行预计2027年全球GDP年化增长2.7%。"
+    },
+    {
+      "published_at": "2027-01-01",
       "source": "The Hindu BusinessLine",
       "title": "Sensex today | Stock Market Highlights: Markets end first trading session of 2027 on bearish note",
       "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-1st-january-2027/article71877680.ece/amp/",
@@ -101,6 +122,13 @@
     {
       "published_at": "2026-12-31",
       "source": "Reuters",
+      "title": "Dollar heads for best year since 2015",
+      "url": "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/",
+      "summary": "Reuters称，美元周四有望创十多年来最佳年度表现，美元指数涨0.11%至107.10、全年料涨9%，欧元跌0.15%至1.0582美元、全年料跌9.9%，均为2015年以来最大年度变动；比特币涨4.19%至50868美元、全年跌42%。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Reuters",
       "title": "South African rand ends year on sour note with worst annual loss in five years",
       "url": "https://www.reuters.com/world/africa/south-african-rand-ends-year-sour-note-with-worst-annual-loss-five-years-2026-12-31/",
       "summary": "Reuters称，南非兰特2026年兑美元贬值近9%、为2021年以来最大年度跌幅，约翰内斯堡证券交易所Top-40指数自2月下旬纪录高位回落、全年料跌逾5%，强势美元与美联储2027年料再加息两至三次令新兴市场货币承压。"
@@ -111,38 +139,10 @@
       "title": "TSX futures flat despite commodity gains ahead of year-end session",
       "url": "https://www.reuters.com/markets/europe/tsx-futures-flat-despite-commodity-gains-ahead-year-end-session-2026-12-31/",
       "summary": "Reuters称，加拿大S&P/TSX指数3月期货周四早盘跌0.03%、在2026年最后一个交易日前基本持平，尽管布伦特原油涨6%、现货金价涨逾0.8%，加拿大主要股指周三受能源与矿业股拖累下跌。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
-      "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
-      "summary": "Reuters称，美股投资者新年首周将聚焦劳动力市场，12月就业报告将于1月8日公布、LSEG调查预计非农就业增加6.7万人且失业率4.1%，1月13日公布的CPI通胀数据亦可能影响美联储1月晚些时候的加息决定。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "url": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/",
-      "summary": "Reuters称，交易员周四押注美联储2027年上半年三次加息25个基点（1月、3月及6月可能性上升），油价单日涨7%推高通胀风险，11月核心PCE通胀同比升3.4%，美联储12月已将利率目标区间升至4.00%至4.25%。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
-      "url": "https://www.reuters.com/world/china/copper-miners-rise-trump-announces-tariffs-refined-copper-imports-2026-12-31/",
-      "summary": "Reuters称，美国自2027年1月1日起对精炼铜进口征收15%关税、一年后升至30%，伦敦金属交易所基准铜价一度涨9%、盘中涨2.6%至每吨12321美元，Freeport-McMoRan股价跳涨近13%、南方铜业涨6.7%。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "S&P 500 advances for 2026 despite losses in final four months",
-      "url": "https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/",
-      "summary": "Reuters称，标普500、纳斯达克综合与道琼斯工业平均指数2026年均上涨、连续第四年录得年度涨幅，其中标普500涨6.14%、纳斯达克涨5.38%、道指涨3.03%，为四年来最小年度涨幅。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2027-01-02 03:25"
+    "updated_at": "2027-01-02 05:25"
   }
 }
