@@ -2,6 +2,20 @@
   "items": [
     {
       "published_at": "2027-01-01",
+      "source": "The Hindu BusinessLine",
+      "title": "Stock Market Today Live: Sensex, Nifty slip at start of 2027 as Brent crude tops $90 amid Iran tensions",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece",
+      "summary": "The Hindu BusinessLine称，印度股市2027年首个交易日走弱，Sensex指数早盘一度跌318.07点或0.39%至81931.12点，Nifty 50指数跌123.25点或0.49%至25186.65点，布伦特原油突破每桶90美元、伊朗冲突担忧升温。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "NDTV Profit",
+      "title": "Stock Market Today: Gift Nifty, Fiscal Deficit To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On January 1",
+      "url": "https://www.ndtvprofit.com/markets/stock-market-today-gift-nifty-fiscal-deficit-to-oil-prices-five-key-factors-that-may-drive-sensex-nifty-50-on-january-1-12536789/amp/1",
+      "summary": "NDTV Profit称，布伦特原油期货2026年最后交易日涨7.13%至每桶90.33美元、WTI原油涨5.91%至每桶80.87美元，金价涨1.4%至每盎司3573.42美元但录得2013年以来最大年度跌幅，银价涨4.4%至每盎司42.27美元。"
+    },
+    {
+      "published_at": "2027-01-01",
       "source": "Reuters",
       "title": "Indian shares to open lower as Mideast worries push oil above $90",
       "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
@@ -34,6 +48,13 @@
       "title": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
       "url": "https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/",
       "summary": "Reuters称，印度卢比预计周五小幅走弱开盘，多数主要市场因新年假期休市，交易员认为卢比若滑向94可能引发印度央行干预；卢比预计开于93.55至93.60区间，周四收于93.46兑1美元。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Reuters",
+      "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
+      "summary": "Reuters称，美国12月就业报告将于1月8日公布，LSEG调查预计非农就业增加6.7万人、失业率4.1%，数据可能影响美联储利率政策；标普500指数截至周三2026年涨7.1%，1月13日还将公布消费者价格指数。"
     },
     {
       "published_at": "2026-12-31",
@@ -118,31 +139,10 @@
       "title": "European stocks muted in year-end trade; set for yearly gain",
       "url": "https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/",
       "summary": "Reuters称，欧洲股市在2026年最后一个交易日变化不大，泛欧STOXX 600指数格林尼治时间08:04跌0.1%至662.29点，但全年涨约12%、有望连续第四年上涨；油价涨逾1%，能源板块涨0.6%，旅游休闲板块跌0.7%，基本资源板块涨0.9%，铜价涨9%。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-      "url": "https://www.reuters.com/business/energy/oil-top-gainer-among-commodities-2026-precious-metals-take-beating-2026-12-31/",
-      "summary": "Reuters称，原油有望成为2026年涨幅最大的大宗商品，布伦特与WTI原油全年分别涨约43%和37%、均为2021年以来最大年度涨幅；金价自1月每盎司5594.82美元纪录高点跌约37%、有望创2013年以来最大年度跌幅，钯金与白银全年跌约43%，铜价周四涨逾8%。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
-      "summary": "Reuters称，胡塞武装再次袭击利雅得后油价周四涨逾2%，布伦特原油期货格林尼治时间01:15涨2.01美元或2.4%至每桶86.33美元，WTI原油期货涨1.82美元或2.4%至每桶78.18美元。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Business Standard",
-      "title": "Fed December minutes signal more rate hikes in 2027 amid inflation concern",
-      "url": "https://www.business-standard.com/amp/world-news/fed-december-minutes-signal-more-rate-hikes-in-2027-amid-inflation-concern-126123100141_1.html",
-      "summary": "Business Standard称，美联储12月8日至9日会议纪要显示几乎所有官员认为2027年需进一步加息，会议一致批准加息25个基点至4.00%至4.25%，官员对还需两到三次类似加息存在分歧；11月核心PCE通胀同比升3.4%，投资者预计美联储将在1月26日至27日会议再次加息。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2027-01-01 11:26"
+    "updated_at": "2027-01-01 13:26"
   }
 }
