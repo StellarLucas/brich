@@ -2,6 +2,27 @@
   "items": [
     {
       "published_at": "2027-01-01",
+      "source": "The National",
+      "title": "Brent posts biggest annual gain in five years as Iran looms over 2027",
+      "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
+      "summary": "The National称，布伦特原油3月合约周四结算于每桶90.33美元、单日涨6.01美元（7.1%），2026年全年涨约48%、为五年来最大年度涨幅；美国能源信息署预计布伦特2027年平均每桶85美元，国际能源署预计供应过剩约每日250万桶。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "bdnews24",
+      "title": "Oil surges 7%  as Trump weighs resuming Iran strikes",
+      "url": "https://bdnews24.com/business/vffw7a1k3j",
+      "summary": "bdnews24称，布伦特原油期货周四涨6.01美元（7.1%）至每桶90.33美元，WTI原油涨4.51美元（5.9%）至每桶80.87美元；布伦特2026年全年涨约48%、美国原油涨41%，霍尔木兹海峡航运中断仍是主要担忧。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "FinFlash",
+      "title": "Will the Fed Raise Rates in January? Three Paths After Oil's 7% Jump",
+      "url": "https://www.finflashapp.com/trending/fed-rate-hike-january-2027-scenarios",
+      "summary": "FinFlash称，2026年最后一天油价飙升7%后，交易员预计美联储1月加息、6月前再加息两次，CME FedWatch显示1月27日会议加息25个基点概率约85%；美联储12月已将利率目标区间升至4.00%至4.25%，11月核心PCE通胀同比升3.4%。"
+    },
+    {
+      "published_at": "2027-01-01",
       "source": "Reuters",
       "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
       "url": "https://www.reuters.com/world/middle-east/saudi-arabia-approves-67-billion-borrowing-plan-2027-economy-comes-under-2027-01-01/",
@@ -118,31 +139,10 @@
       "title": "Morgan Stanley Sees Three Fed Rate Hikes By April As Inflation Fears Grow",
       "url": "https://talkmarkets.com/article/morgan-stanley-sees-three-fed-rate-hikes-by-april-as-inflation-fears-grow",
       "summary": "TalkMarkets称，摩根士丹利预计美联储2027年1月、3月和4月各加息25个基点、联邦基金利率升至4.75%至5%；CME FedWatch显示交易员对1月27日会议加息25个基点的概率定价为87.3%，11月核心PCE通胀同比升3.4%。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Dollar heads for best year since 2015",
-      "url": "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/",
-      "summary": "Reuters称，美元周四有望创十多年来最佳年度表现，美元指数涨0.11%至107.10、全年料涨9%，欧元跌0.15%至1.0582美元、全年料跌9.9%，均为2015年以来最大年度变动；比特币涨4.19%至50868美元、全年跌42%。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "South African rand ends year on sour note with worst annual loss in five years",
-      "url": "https://www.reuters.com/world/africa/south-african-rand-ends-year-sour-note-with-worst-annual-loss-five-years-2026-12-31/",
-      "summary": "Reuters称，南非兰特2026年兑美元贬值近9%、为2021年以来最大年度跌幅，约翰内斯堡证券交易所Top-40指数自2月下旬纪录高位回落、全年料跌逾5%，强势美元与美联储2027年料再加息两至三次令新兴市场货币承压。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "TSX futures flat despite commodity gains ahead of year-end session",
-      "url": "https://www.reuters.com/markets/europe/tsx-futures-flat-despite-commodity-gains-ahead-year-end-session-2026-12-31/",
-      "summary": "Reuters称，加拿大S&P/TSX指数3月期货周四早盘跌0.03%、在2026年最后一个交易日前基本持平，尽管布伦特原油涨6%、现货金价涨逾0.8%，加拿大主要股指周三受能源与矿业股拖累下跌。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2027-01-02 05:25"
+    "updated_at": "2027-01-02 07:25"
   }
 }
