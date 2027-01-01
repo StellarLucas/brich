@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "published_at": "2027-01-01",
+      "source": "Reuters",
+      "title": "Indian shares to open lower as Mideast worries push oil above $90",
+      "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+      "summary": "Reuters称，印度股市预计在2027年首个交易日低开，中东担忧推动油价升至每桶90美元上方，布伦特原油涨7%至每桶90.2美元；GIFT Nifty期货报25211点，预示Nifty 50指数负面开局，该指数周四收于25309.90点。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "Reuters",
+      "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+      "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
+      "summary": "Reuters称，全球主权财富基金2026年在美国的投资大幅下降，亚洲与AI吸引更多资本；美国仍为最大目的地，吸引1070亿美元、占总部署资本的35%，对中国（含香港）投资增至四倍达200亿美元，科技（含AI）投资增至623亿美元、占总部署五分之一，主权财富基金资产首次突破17万亿美元。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "Reuters",
+      "title": "South Korea exports post best year in more than half a century on AI boom",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+      "summary": "Reuters称，韩国12月出口同比增103.3%至1413亿美元、创单月纪录，AI投资推动芯片销售创纪录；2026年全年出口增68.2%至1.19万亿美元、为1973年以来最大增幅，半导体出口12月跳增258.5%至744.5亿美元、创纪录。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "Business Standard",
+      "title": "Stock Market LIVE: GIFT Nifty drops 100 pts; Brent tops $90 as Trump weighs new attack on Iran",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html",
+      "summary": "Business Standard称，2027年首个交易日GIFT Nifty预示Nifty 50指数大幅低开，期货报25220点、跌149点；地缘紧张担忧下布伦特原油涨近7%并突破每桶90美元，3月期货在洲际交易所收于90.51美元、涨6.91%。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "Reuters",
+      "title": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
+      "url": "https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/",
+      "summary": "Reuters称，印度卢比预计周五小幅走弱开盘，多数主要市场因新年假期休市，交易员认为卢比若滑向94可能引发印度央行干预；卢比预计开于93.55至93.60区间，周四收于93.46兑1美元。"
+    },
+    {
       "published_at": "2026-12-31",
       "source": "The Business Times",
       "title": "Fed rate hike outlook: UOB sees two hikes in early 2027",
@@ -104,45 +139,10 @@
       "title": "Fed December minutes signal more rate hikes in 2027 amid inflation concern",
       "url": "https://www.business-standard.com/amp/world-news/fed-december-minutes-signal-more-rate-hikes-in-2027-amid-inflation-concern-126123100141_1.html",
       "summary": "Business Standard称，美联储12月8日至9日会议纪要显示几乎所有官员认为2027年需进一步加息，会议一致批准加息25个基点至4.00%至4.25%，官员对还需两到三次类似加息存在分歧；11月核心PCE通胀同比升3.4%，投资者预计美联储将在1月26日至27日会议再次加息。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
-      "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
-      "summary": "Reuters称，美股投资者新年首周将聚焦劳动力市场，12月就业报告定于1月8日公布，预计非农就业增加6.7万人、失业率4.1%；截至周三标普500指数2026年涨7.1%，就业与1月13日CPI数据可能影响美联储在1月下旬进一步加息的预期，美联储2026年已两次加息25个基点。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "China's factory sector extends contraction in December, PMI shows",
-      "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/",
-      "summary": "Reuters称，中国官方制造业PMI 12月报49.5、与路透调查预期中值一致，高于11月的49.4，但已连续第三个月处于收缩区间，消费需求疲软拖累制造业并抑制企业信心。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Anadolu Agency",
-      "title": "US stocks fall sharply as Fed signals further rate hikes",
-      "url": "https://www.aa.com.tr/en/americas/us-stocks-fall-sharply-as-fed-signals-further-rate-hikes/4176323",
-      "summary": "Anadolu Agency称，美联储12月8日至9日会议纪要显示几乎所有官员预计还将进一步加息后，美股周三大幅收低，道指跌493.43点或0.98%至49962.51点、跌破50000点，标普500指数跌61.96点或0.84%至7331.44点，纳斯达克综合指数跌206.51点或0.83%至24729.82点。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "The Business Times",
-      "title": "US: Stocks drop as AI uncertainty mounts",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts",
-      "summary": "The Business Times称，美股周三连续第三个交易日下跌，AI交易可持续性的不确定性升温且投资者消化美联储会议纪要，道指跌1%至49962.51点，标普500指数跌0.8%至7331.44点、12月累计跌0.2%并有望连续第四个月下跌，纳斯达克综合指数跌0.8%至24729.82点；美股成交量151亿股，低于过去20个交易日平均181亿股。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Stocks dip, dollar stands tall as AI worries loom over 2027",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/",
-      "summary": "Reuters称，全球股市在2026年最后一个交易日走低，布伦特原油期货全年有望涨约43%、为2021年以来最大年度涨幅，周四报每桶86.34美元、涨近3%；MSCI亚太指数跌0.4%但全年涨约7%，日经指数全年涨21%、韩国KOSPI涨23%、台湾加权指数涨逾33%，沪深300指数全年跌15%、恒生指数跌12%；美元指数报106.97、全年涨近9%，交易员预计美联储明年至少加息两次，1月加息概率为85%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2027-01-01 09:25"
+    "updated_at": "2027-01-01 11:26"
   }
 }
