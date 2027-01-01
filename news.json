@@ -2,6 +2,34 @@
   "items": [
     {
       "published_at": "2027-01-01",
+      "source": "Gulf News",
+      "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
+      "url": "https://gulfnews.com/business/markets/stocks-end-tumultuous-year-on-a-low-note-oil-surges-on-iran-war-fears-1.500801166",
+      "summary": "Gulf News称，全球股市周四多下跌、为动荡一年收官，布伦特与WTI原油全年涨逾40%，道指、标普500与纳斯达克2026年分别涨3%、6.1%和5.4%，伦敦富时100指数全年涨10.3%、德国DAX涨8.6%。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "The Hindu",
+      "title": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
+      "url": "https://www.thehindu.com/business/markets/stock-markets-first-trading-day-of-2027/article71879052.ece",
+      "summary": "The Hindu称，印度股市2027年首个交易日早盘走弱，Sensex指数一度跌281.76点至81967.43点、Nifty指数跌108.70点至25201.20点，布伦特原油涨7.13%至每桶90.33美元，美国10年期国债收益率升至5.22%、美元指数报107.45。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Reuters",
+      "title": "S&P 500 advances for 2026 despite losses in final four months",
+      "url": "https://www.reuters.com/business/sp-500-advances-2026-despite-losses-final-four-months-2026-12-31/",
+      "summary": "Reuters称，标普500、纳斯达克综合与道琼斯工业平均指数2026年均上涨、连续第四年录得年度涨幅，其中标普500涨6.14%、纳斯达克涨5.38%、道指涨3.03%，为四年来最小年度涨幅。"
+    },
+    {
+      "published_at": "2026-12-31",
+      "source": "Reuters",
+      "title": "Dollar heads for best year since 2015",
+      "url": "https://www.reuters.com/business/global-forex-global-forex-2026-12-31/",
+      "summary": "Reuters称，美元周四有望创2015年以来最佳年度表现，美元指数报107.10、全年涨约9%，欧元跌至1.0582美元、全年跌9.9%，美元兑日元升至162.67、全年涨3.9%。"
+    },
+    {
+      "published_at": "2027-01-01",
       "source": "The Economic Times",
       "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
       "url": "http://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hikes-likely-in-early-2027-as-oil-surge-fuels-inflation-concerns/articleshow/137217031.cms",
@@ -111,38 +139,10 @@
       "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
       "url": "https://www.barchart.com/story/news/9487498/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent-2026",
       "summary": "Barchart援引AP称，标普500指数12月31日跌0.9%、录得连续第四个月下跌，道指跌0.9%、纳斯达克指数跌1%，布伦特原油涨7.1%至每桶90.33美元。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "Reuters",
-      "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
-      "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
-      "summary": "Reuters称，美国12月就业报告将于1月8日公布，LSEG调查预计非农就业增加6.7万人、失业率4.1%，数据可能影响美联储利率政策；标普500指数截至周三2026年涨7.1%，1月13日还将公布消费者价格指数。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "The Business Times",
-      "title": "Fed rate hike outlook: UOB sees two hikes in early 2027",
-      "url": "https://www.businesstimes.com.sg/singapore/economy-policy/uob-sees-2-fed-rate-hikes-first-quarter-2027-pause-second-half",
-      "summary": "The Business Times称，美联储12月会议纪要公布后，市场对2027年一季度两次加息的预期升温，CME FedWatch显示1月加息概率为85%、3月再加息25个基点概率为64.1%；大华银行预计美联储2027年1月和3月各加息一次、之后全年按兵不动，华侨银行维持1月和4月各加息25个基点的预测。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "The Economic Times",
-      "title": "Fed officials saw further rate hikes in 2027 as inflation remains elevated, meeting minutes reveal",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-officials-saw-further-rate-hikes-in-2027-as-inflation-remains-elevated-meeting-minutes-reveal/articleshow/137193861.cms",
-      "summary": "The Economic Times援引Reuters称，美联储12月8日至9日会议纪要显示，绝大多数官员认为2027年需进一步加息，会议一致批准加息25个基点至4.00%至4.25%，官员对还需两到三次类似加息存在分歧；11月核心PCE通胀同比升3.4%，投资者预计美联储将在1月26日至27日会议再次加息、并在3月或4月再加息。"
-    },
-    {
-      "published_at": "2026-12-31",
-      "source": "BusinessDay",
-      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-      "url": "https://www.businessday.co.za/markets/2026-12-31-oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/",
-      "summary": "BusinessDay援引Reuters称，原油有望成为2026年涨幅最大的大宗商品，布伦特与WTI原油全年分别涨约43%和37%、均为2021年以来最大年度涨幅；金价自1月每盎司5594.82美元纪录高点跌约37%、有望创2013年以来最大年度跌幅，Reuters 10月调查预计金价2027年均价为每盎司4650美元。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2027-01-01 17:26"
+    "updated_at": "2027-01-01 19:26"
   }
 }
