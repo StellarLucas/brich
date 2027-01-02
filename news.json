@@ -2,6 +2,48 @@
   "items": [
     {
       "published_at": "2027-01-02",
+      "source": "Daily Alpha",
+      "title": "Stock market today, 2 January 2027: the day’s news explained",
+      "url": "https://www.dailyalpha.pt/en/news/2027-01-02/",
+      "summary": "Daily Alpha称，美以周五至周六夜间再次打击伊朗后，全天候交易油价WTI涨逾7%、布伦特涨逾5%，比特币跌破47000美元；标普500当周跌2.22%至7265.61点，美国10年期国债收益率升至5.2%。"
+    },
+    {
+      "published_at": "2027-01-02",
+      "source": "FinFlash",
+      "title": "What the Iran Strikes Mean for Stocks, Oil and Bonds on Monday",
+      "url": "https://www.finflashapp.com/trending/iran-strikes-stocks-oil-bonds-monday",
+      "summary": "FinFlash称，美以新一轮打击伊朗后，美国原油在IG周末交易中跳涨近8%，标普500周四跌0.9%收于7265.61点，美国10年期国债收益率升至5.21%、2年期升至4.99%，市场周一恢复交易。"
+    },
+    {
+      "published_at": "2027-01-02",
+      "source": "Daily Sun",
+      "title": "Oil surges on Iran worries, stocks struggle at year-end",
+      "url": "https://www.daily-sun.com/world/917884/oil-surges-on-iran-worries-stocks-struggle-at-year-end",
+      "summary": "Daily Sun称，2026年最后一个交易日原油因美国考虑新一轮打击伊朗而涨近6%，布伦特与WTI自2月底美以打击伊朗以来均涨近50%，伦敦富时100指数全年涨10.3%。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "TalkMarkets",
+      "title": "Morgan Stanley Sees Three Fed Rate Hikes By April As Inflation Fears Grow",
+      "url": "https://talkmarkets.com/article/morgan-stanley-sees-three-fed-rate-hikes-by-april-as-inflation-fears-grow",
+      "summary": "TalkMarkets称，摩根士丹利预计美联储2027年1月、3月、4月各加息25个基点，联邦基金利率区间升至4.75%至5.00%，CME FedWatch显示1月27日加息概率为87.3%。"
+    },
+    {
+      "published_at": "2027-01-01",
+      "source": "Finance Pressa",
+      "title": "2027 Starts With a Rate-Hike Question, Not a Rate Cut",
+      "url": "https://financepressa.com/2027-starts-with-a-rate-hike-question-not-a-rate-cut/",
+      "summary": "Finance Pressa称，美国10年期国债收益率2026年最后交易日升至约5.21%，期货市场预计美联储1月26日至27日会议加息25个基点概率约87%，12月会议纪要显示几乎所有官员认为2027年进一步加息合适。"
+    },
+    {
+      "published_at": "2027-01-02",
+      "source": "ScionTrade",
+      "title": "Oil price: Brent at $98 after Iran strikes",
+      "url": "https://scion.trade/en/learn/brent-98-dolar-hafta-sonu-iran-pazartesi-2027-01-02",
+      "summary": "ScionTrade称，布伦特原油周四收于每桶90.33美元，美以恢复打击伊朗后，OKX周末永续合约1月2日10:40 UTC升至98.4美元，WTI由80.87美元升至89.5美元，美国油期货周日23:00 UTC恢复交易。"
+    },
+    {
+      "published_at": "2027-01-02",
       "source": "Reuters",
       "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
       "url": "https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/",
@@ -97,52 +139,10 @@
       "title": "Markets shut for New Year: Iran keeps oil on edge, Korean exports hit record",
       "url": "https://finerve.com/en/market-brief/2027-01-02/",
       "summary": "FinErve称，元旦全球主要股市几乎全部休市、仅印度开市并因油价小跌，华尔街、欧洲与亚洲其余市场1月4日恢复交易，美国10年期国债收益率停在5.21%；韩国12月出口同比增103.3%至1413亿美元创单月纪录，高于经济学家预期的87.9%，主要受芯片需求推动。"
-    },
-    {
-      "published_at": "2027-01-02",
-      "source": "Reuters",
-      "title": "Israel says Iran assault will take time",
-      "url": "https://www.reuters.com/business/aerospace-defense/israel-says-iran-assault-will-take-time-2027-01-02/",
-      "summary": "Reuters称，以色列总理埃森科特周六表示对伊朗的军事行动需要时间，称发动行动是因为德黑兰加速谋求核武器，美以联合攻击将密集削弱伊朗政权的核与军事能力。"
-    },
-    {
-      "published_at": "2027-01-02",
-      "source": "Reuters",
-      "title": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
-      "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/",
-      "summary": "Reuters称，沙特国防部表示周六拦截并摧毁五枚从伊朗射向利雅得东南阿尔哈吉省的弹道导弹，并保留在适当时间地点回应的权利；阿尔哈吉驻有美军基地。"
-    },
-    {
-      "published_at": "2027-01-02",
-      "source": "Reuters",
-      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
-      "url": "https://www.reuters.com/world/middle-east/us-israel-attacks-raise-question-over-fate-irans-new-supreme-leader-2027-01-02/",
-      "summary": "Reuters援引知情人士称，周六美以对伊朗的新一轮打击以高级领导层为目标，伊朗最高领袖穆杰塔巴·哈梅内伊的命运与下落再成疑问；他自10个月前就任以来未曾公开露面。"
-    },
-    {
-      "published_at": "2027-01-02",
-      "source": "MarketRadar",
-      "title": "Oil price today: US strikes Iran",
-      "url": "https://marketradarpk.com/news/oil-price-today-us-strikes-iran-brent-9033/",
-      "summary": "MarketRadar称，美以周五晚打击伊朗时油市已休市，布伦特原油12月31日收于每桶90.33美元、单日涨7.1%，WTI收于80.87美元；周六早间比特币跌约5.4%至46689美元，金价报每盎司3577.60美元，市场1月4日重开。"
-    },
-    {
-      "published_at": "2027-01-01",
-      "source": "FinFlash",
-      "title": "Fed Rate Hikes in 2027: Wall Street Splits Between One and Three",
-      "url": "https://www.finflashapp.com/trending/fed-rate-hikes-2027-wall-street-forecasts",
-      "summary": "FinFlash称，摩根士丹利预计美联储2027年4月底前加息三次、峰值区间4.75%至5.00%，高盛预计1月加息一次、11月首次降息；CME FedWatch显示1月27日加息概率达87.3%，美联储12月已将利率区间升至4%至4.25%。"
-    },
-    {
-      "published_at": "2027-01-01",
-      "source": "The Economic Times",
-      "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
-      "url": "http://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hikes-likely-in-early-2027-as-oil-surge-fuels-inflation-concerns/articleshow/137217031.cms",
-      "summary": "The Economic Times援引Reuters称，交易员预计美联储2027年上半年加息三次、可能在1月、3月与6月，油价飙升加剧通胀担忧；11月核心PCE通胀同比升3.4%，美联储12月已将目标区间升至4.00%至4.25%。"
     }
   ],
   "meta": {
     "count": 20,
-    "updated_at": "2027-01-02 17:26"
+    "updated_at": "2027-01-02 19:26"
   }
 }
